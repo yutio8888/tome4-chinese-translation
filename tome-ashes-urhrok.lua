@@ -38,7 +38,7 @@ t("Demonologist", "恶魔使者", "birth descriptor name")
 t("Most simply run, but I understand: a distant planet, ravaged and damned. Burnt creations seek righteous vengeance, Urh'Rok's ashes, now destruction's engines. Harness their power! Capture and tame! I call on you, demons - UNLEASH THE FLAMES!", "多数人只会逃跑，但我明白：遥远的星球，饱受蹂躏，深陷诅咒。焦灼的造物寻求正义的复仇，乌鲁洛克的余烬，如今已成毁灭的工具。驾驭他们的力量！捕获并驯服他们！我召唤你们，恶魔——释放烈焰！", "_t")
 t("Contrary to popular beliefs Demonologists are not the pawns of demons, they enact pacts with them but always very carefully.", "与众人的看法不同，恶魔使者并非恶魔的走卒。他们只是小心谨慎地与恶魔签订契约。", "_t")
 t("They use those demonic powers for their own purpose, often evil but a few have been known to use demonic powers to fight demons.", "他们利用恶魔之力达成自己的目的，往往用于作恶，但也有少数人会用恶魔之力对抗恶魔。", "_t")
-t("Demonologists are melee fighters, bashing their foes skulls with their shields while calling down rains of fire and darkness.", "恶魔使者是近身格斗的战士，用盾牌击碎敌人的头颅，同时能呼唤黑暗与火焰之力。", "_t")
+t("Demonologists are melee fighters, bashing their foes skulls with their shields while calling down rains of fire and darkness.", "恶魔使者是近身格斗的战士，他们用盾牌击碎敌人的头颅，同时召唤火焰与黑暗之雨。", "_t")
 t("#LIGHT_BLUE# * +3 Strength, +0 Dexterity, +2 Constitution", "#LIGHT_BLUE# * +3 力量，+0 敏捷，+2 体质", "_t")
 t("#LIGHT_BLUE# * +4 Magic, +0 Willpower, +0 Cunning", "#LIGHT_BLUE# * +4 魔力，+0 意志，+0 灵巧", "_t")
 t("#GOLD#Life per level:#LIGHT_BLUE# +2", "#GOLD#每等级生命加值：#LIGHT_BLUE# +2", "_t")
@@ -94,8 +94,8 @@ section "tome-ashes-urhrok/data/general/events/demon-statue.lua"
 t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种已经预设好的结局没有任何作用。", "_t")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving no traces.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，没留下一点痕迹。", "logSeen")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a nasty looking %s nearby.", "#CRIMSON#恶魔空间的力量触及了%s，随后消散，在附近留下了一个面目狰狞的%s。", "logSeen")
-t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a nasty effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，留下一个负面效果。", "logPlayer")
-t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a strange effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，留下一个奇怪的效果。", "logPlayer")
+t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a nasty effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，在你身上留下了一个负面效果。", "logPlayer")
+t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a strange effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，在你身上留下了一个奇怪的效果。", "logPlayer")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a strange item behind.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，留下一个奇怪的物品。", "logSeen")
 
 ------------------------------------------------
@@ -177,7 +177,7 @@ t("fire a bolt of plaguefire, dealing damage over time based on your magic stat"
 t("Dethblyd", "死忘太剑", "entity name")
 t("pitch black sword", "黑色的剑", "_t")
 t("Grushgore the Destroyer was as famous for his incredible brutality as he was for his childlike intelligence. He wasn't known for his subtlety of naming, but there's no denying the power of his massive sword.", "毁灭者格鲁什戈尔既以惊人的残暴著称，也以孩童般的智力闻名。他给东西起名向来不讲究含蓄，但他那把巨剑的威力毋庸置疑。", "_t")
-t("Increases all damage dealt, and reduces all damage taken, by 1%, stacking up to 10 times. Resets after 10 turns without attacking.", "增加全部伤害并减少受到的伤害各 1%，最多叠加至 10 层。若 10 回合未攻击则重置。", "_t")
+t("Increases all damage dealt, and reduces all damage taken, by 1%, stacking up to 10 times. Resets after 10 turns without attacking.", "增加所有伤害并减少受到的伤害各 1%，最多叠加至 10 层。若 10 回合未攻击则重置。", "_t")
 t("Quasit's Skull", "夸塞魔之颅", "entity name")
 t("rocky helm", "岩石头盔", "_t")
 t("Some enterprising adventurer seems to have noticed the skin of quasits is actually tougher than most metals, and fashioned this helm from one. Shame about the smell.", "某位有魄力的冒险者似乎注意到了夸塞魔的皮肤其实比大多数金属都要坚硬，于是用一只夸塞魔的皮肤制成了这顶头盔。只可惜气味有点难闻。", "_t")
@@ -199,11 +199,11 @@ t("#RED#The ring refuses to be removed!", "#RED#戒指拒绝被卸下！", "logP
 t("Cannot be unequipped or rerolled until level %d.", "在达到等级%d之前，不能解除装备和重置。", "tformat")
 t("Can be unequipped, can't be rerolled.", "能解除装备，不能重置。", "_t")
 t("Can be unequipped or rerolled.", "能解除装备或重置。", "_t")
-t("re-generate the item with random stats. Can only be done three levels after the last reroll. Cannot be unequipped unless a reroll is available, or you are level 50", "重置戒指属性。每3级能重置一次。除非有重置机会或者人物50级，否则不能解除装备。", "_t")
+t("re-generate the item with random stats. Can only be done three levels after the last reroll. Cannot be unequipped unless a reroll is available, or you are level 50", "重新生成物品的随机属性。距离上次重置须再提升3级后才能再次重置。除非可以重置或你已达到50级，否则无法卸下", "_t")
 t("#RED#The ring does not react.", "#RED#戒指没有反应。", "logPlayer")
 t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种已经预设好的结局没有任何作用。", "_t")
 t("Wheel of Fate", "命运之轮", "_t")
-t("#GREEN#The skull embossed in the ring twists around momentarily. ...Did it just laugh?", "#GREEN#戒指里的头骨似乎扭曲了一瞬间……它刚才笑了么？", "logPlayer")
+t("#GREEN#The skull embossed in the ring twists around momentarily. ...Did it just laugh?", "#GREEN#戒指上浮雕的骷髅短暂地扭动了一下。……它刚才是不是笑了？", "logPlayer")
 t("Helm of the Dominated", "受支配者之盔", "entity name")
 t("horned helm", "长角的头盔", "_t")
 t("An experimental helmet designed to enhance the effects of the Doomelf corruption.", "这是一顶实验性头盔，旨在增强魔化精灵所受腐化的效果。", "_t")
@@ -211,7 +211,7 @@ t("Increases the range of Haste of the Doomed by 1.", "“末日加速”的范�
 t("The Black Crown", "黑之冠", "entity name")
 t("cracked obsidian crown", "破碎的黑曜石之冠", "_t")
 t("\"For the demon who has everything.\"", "“送给应有尽有的恶魔。”", "_t")
-t("Increases all saves by your Shadow Power.", "每点“阴影强度”增加1点全豁免。", "_t")
+t("Increases all saves by your Shadow Power.", "每点“阴影强度”增加1点所有豁免。", "_t")
 t("The Black Core", "黑之核", "entity name")
 t("pitch black gemstone", "黑色的宝石", "_t")
 t("\"Lock your soul away, and death will never reach you.\"", "锁住灵魂，死亡莫及。", "_t")
@@ -239,7 +239,7 @@ t("Increases all damage by 1% for each point of your Shadow Power.", "每点“�
 t("The Black Wall", "黑之墙", "entity name")
 t("massive obsidian shield", "巨大的黑曜石盾牌", "_t")
 t("\"With this, no one will ever harm you again.\"", "披坚持盾，众莫能伤", "_t")
-t("Increases all resists by 0.4% for each point of your Shadow Power.", "每点“阴影强度”增加0.4%全体抗性。", "_t")
+t("Increases all resists by 0.4% for each point of your Shadow Power.", "每点“阴影强度”增加0.4%全部抗性。", "_t")
 t("Planar Beacon", "空间信标", "entity name")
 t("glowing red orb", "闪光的红色球体", "_t")
 t("A strange orb of demonic origins. It glows with a surreal red light.", "一枚源自恶魔的奇异球体，闪耀着超现实的红光。", "_t")
@@ -466,7 +466,7 @@ Above all else, remember: despite <?=player:his_her()?> enhancements, this is a 
 
 这个狡猾难缠的小精灵至今一直是我们的眼中钉。我们已经加固结界，以更好地防范那种侥幸促成<?=player:his_her()?>逃脱的陨石冲击；然而，<?=player:he_she()?>在<?=player:his_her()?>逃跑途中砸碎的水晶使我们无法直接追踪<?=player:his_her()?>位置。不要紧——我们烙在<?=player:him_her()?>身上的印记仍让我们能够监测影响<?=player:him_her()?>的魔法能量信号；占卜师还发现，有某种特定的模式正在传送<?=player:him_her()?>，可能源自夏·图尔。我们已经发出自己的信号来拦截它，并把它重定向到我们的平台；在那里，<?=player:he_she()?>会被安全拘禁，因<?=player:his_her()?>不服从而受到惩罚，随后再次接触启蒙石板，使<?=player:his_her()?>重新服从我们。
 
-话虽如此，鉴于<?=player:he_she()?>自<?=player:his_her()?>逃脱以来力量已大幅增长，我们务必牢记正确的战术。我们的标准改造与这个永恒精灵天生的反应性魔法产生了协同，让<?=player:him_her()?>获得了足以媲美德瑞宝的短距离传送能力，成了一个极难击中的目标。就连<?=player:his_her()?>内脏也受到了影响，会预判打向要害的攻击而自行挪开。与普通的永恒精灵相比，<?=player:he_she()?>无法直接隐身，却似乎采用了某种多瑟顿魔法，仍能藏身于视线之外；如果调集光系结界的申请获批，这种隐匿能力以及该形态赋予的暗影爆发都不足为患。最后，<?=player:his_her()?>干扰我们专注的能力会在一定程度上妨碍我们施展更高阶的战斗技巧，而我们赋予<?=player:him_her()?>的韧性改造会让<?=player:him_her()?>比平时更快地摆脱毒素、火焰之类的影响。
+话虽如此，鉴于<?=player:he_she()?>自<?=player:his_her()?>逃脱以来力量已大幅增长，我们务必牢记正确的战术。我们的标准改造与这个永恒精灵天生的反应性魔法产生了协同，让<?=player:him_her()?>获得了足以媲美德瑞宝的短距离传送能力，成了一个极难击中的目标。就连<?=player:his_her()?>内脏也受到了影响，会预判打向要害的攻击而自行挪开。与普通的永恒精灵相比，<?=player:he_she()?>无法直接隐形，却似乎采用了某种多瑟顿魔法，仍能藏身于视线之外；如果调集光系结界的申请获批，这种隐匿能力以及该形态赋予的暗影爆发都不足为患。最后，<?=player:his_her()?>干扰我们专注的能力会在一定程度上妨碍我们施展更高阶的战斗技巧，而我们赋予<?=player:him_her()?>的韧性改造会让<?=player:him_her()?>比平时更快地摆脱毒素、火焰之类的影响。
 
 这一切意味着什么？只要击伤<?=player:him_her()?>，等<?=player:him_her()?>试图传送逃跑，再把<?=player:him_her()?>堵到角落里，痛揍<?=player:him_her()?>直到<?=player:he_she()?>再也动不了。就是这么简单。只需把这一步纳入我们应付<?=string.a_an(_t(player.descriptor.subclass, "birth descriptor name"):lower())?>的标准方法，并记住：如果<?=player:he_she()?>消失在暗影中，不要破坏阵型，我们很快就能收拾完这个烂摊子。
 
@@ -506,7 +506,7 @@ Operation to secure <?=player.name?> failure.  Primary defense force routed by t
 #{italic}#最后一笔拖出一条线直到页尾，仿佛笔被猛地拽走；那条线随后连到一幅涂鸦，画中的你手持双刃武士刀，与一个标着“忍者阿塔玛森”的巨型构装体交战。你的霸气一定打断了这个恶魔的书写。#{normal}#
 ]], "_t")
 t("first mural painting", "第一幅壁画", "_t")
-t("#{italic}#\"To honor the Masters\" - A thrall#{normal}#", "#{italic}#“吾主万岁”——您的奴仆#{normal}#", "_t")
+t("#{italic}#\"To honor the Masters\" - A thrall#{normal}#", "#{italic}#“谨以此敬献诸位主人”——一名奴仆#{normal}#", "_t")
 t("second mural painting", "第二幅壁画", "_t")
 t("third mural painting", "第三幅壁画", "_t")
 t("fourth mural painting", "第四幅壁画", "_t")
@@ -661,7 +661,7 @@ You must find a way to escape, again.
 
 ]], "_t")
 t("#LIGHT_GREEN#* You have found your way out of the primary ambush.#WHITE#", "#LIGHT_GREEN#* 你已从第一场伏击中脱身。#WHITE#", "_t")
-t("#LIGHT_GREEN#* You have destroyed Rogroth the Eater of Souls and made your escape possible. Flee!#WHITE#", "#LIGHT_GREEN#* 你已经消灭了罗格洛斯灵魂吞噬者，趁现在赶快逃！#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have destroyed Rogroth the Eater of Souls and made your escape possible. Flee!#WHITE#", "#LIGHT_GREEN#* 你已经消灭了灵魂吞噬者罗格洛斯，逃脱的机会就在眼前。快逃！#WHITE#", "_t")
 t("#SLATE#* Find a way back to Eyal.#WHITE#", "#SLATE#* 寻找回到埃亚尔的路。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have escaped the Anteroom of Agony.#WHITE#", "#LIGHT_GREEN#* 你已逃离痛苦前厅。#WHITE#", "_t")
 -- untranslated text
@@ -723,7 +723,7 @@ section "tome-ashes-urhrok/data/talents/corruptions/brutality.lua"
 
 t("Draining Assault", "汲魂痛击", "talent name")
 t("You require a two handed weapon to use this talent.", "你需要装备一把双手武器来施展这个技能。", "logPlayer")
-t("Hits the target twice, doing %d%% weapon damage each hit. You gain life equal to %d%% of the damage dealt, and you gain %d vim for each attack that hits.", "对目标攻击两次，每次造成 %d%% 武器伤害，吸取 %d%% 的伤害回复生命，同时每次击中均回复 %d 活力。", "tformat")
+t("Hits the target twice, doing %d%% weapon damage each hit. You gain life equal to %d%% of the damage dealt, and you gain %d vim for each attack that hits.", "对目标攻击两次，每次造成 %d%% 武器伤害，吸取 %d%% 的伤害回复生命，同时每次击中均回复 %d 活力值。", "tformat")
 t("Fiery Grasp", "炙炎之牢", "talent name")
 t("%s resists the silence!", "%s抵抗了沉默！", "logSeen")
 t("%s resists the grasp!", "%s抵抗了抓取！", "logSeen")
@@ -783,7 +783,7 @@ t([[Randomly (%d%% chance) hurls up to %d flame bolts dealing %0.2f fire damage 
 		伤害受法术强度加成。]], "tformat")
 t("Fiery Cleansing", "火焰净化", "talent name")
 t("%s is cured!", "%s被治愈！", "logSeen")
-t("Deals 20%% of your total life to cleanse your afflictions, removing up to %d physical, mental or magical detrimental effects.", "消耗 20%% 最大生命值来净化自己，移除最多 %d 个物理，精神或魔法负面效果。", "tformat")
+t("Deals 20%% of your total life to cleanse your afflictions, removing up to %d physical, mental or magical detrimental effects.", "消耗 20%% 最大生命值来净化自己，移除最多 %d 个物理、精神或魔法负面效果。", "tformat")
 t("Farstrike", "远程打击", "talent name")
 t("You send your weapon flying to the target, dealing %d%% weapon damage.", "扔出武器攻击远处敌人，造成 %d%% 武器伤害。", "tformat")
 t("Corrosive Slashes", "腐蚀鞭笞", "talent name")
@@ -830,7 +830,7 @@ t([[Whenever you are on an unlit grid you can meld with the shadows, gaining %d 
 t("Blood Shield", "鲜血护盾", "talent name")
 t("You require a weapon and a shield to use this talent.", "你的盾牌或武器装备不符合这个技能的施展要求。", "logPlayer")
 t([[By channeling doom forces in your shield you constantly apply 15%% of its block value as a flat damage reduction against all damage.
-		Whenever you are hit in melee your shield retaliates automatically for %d%% of its block value as fire and darkness damage.]], [[在盾牌中引导毁灭之力，使你受到的全体伤害固定减少，减少量相当于盾牌格挡值的 15%%。
+		Whenever you are hit in melee your shield retaliates automatically for %d%% of its block value as fire and darkness damage.]], [[在盾牌中引导毁灭之力，使你受到的所有伤害固定减少，减少量相当于盾牌格挡值的 15%%。
 		每次你被近战攻击命中时，你的盾牌会自动反击，造成相当于格挡值 %d%% 的火焰暗影混合伤害。]], "tformat")
 t("Silence", "沉默", "talent name")
 t("Corrupt the target, silencing it for %d turns.", "腐化目标，使之沉默 %d 回合。", "tformat")
@@ -879,7 +879,7 @@ t([[Raging flames burn foes and allies alike, doing %0.2f fire damage in a radiu
 		伤害受法术强度加成。]], "tformat")
 t("Pain Affinity", "痛苦协调", "talent name")
 t([[Whenever you take blight damage you bask in the sweet pain for 2 turns, increasing all damage affinity by 15%%.
-		This can only happen every %d turns.]], [[每当你受到枯萎伤害，你沉浸于甜美的痛苦之中，在 2 回合内提升全体伤害亲和 15%%。
+		This can only happen every %d turns.]], [[每当你受到枯萎伤害，你沉浸于甜美的痛苦之中，在 2 回合内提升所有伤害亲和 15%%。
 		这一效果最多每 %d 回合触发一次。]], "tformat")
 t("Hexed Shield", "邪术护盾", "talent name")
 t([[Whenever you block an attack with your shield, you randomly hex the attacker with one of the hexes: Pacification, Domination, Burning or Empathic as if cast at talent level %d.
@@ -966,7 +966,7 @@ section "tome-ashes-urhrok/data/talents/corruptions/demonic-pact.lua"
 
 t("13%% chance to trigger a Blood Spray cast of level %d", "13%%几率触发等级 %d 的鲜血喷射", "tformat")
 t("Reduces duration of detrimental effects by 40%", "降低负面效果的持续时间40%", "_t")
-t("+2 to all Demon Seeds, Spellblaze and Demonic Pact talents", "所有恶魔种子，魔法大爆炸系和恶魔契约系技能等级+2", "_t")
+t("+2 to all Demon Seeds, Spellblaze and Demonic Pact talents", "所有恶魔种子、魔法大爆炸系和恶魔契约系技能等级+2", "_t")
 t("%s (%d/%d life, level %d)", "%s (%d/%d 生命值，等级 %d)", "tformat")
 t("demon seed", "恶魔种子", "_t")
 t("The seed of a demon.", "恶魔的种子。", "_t")
@@ -1061,12 +1061,12 @@ t([[Use your stored vim to supercharge your body, recovering %d stamina and %d l
 	法术暴击也会增加这一技能恢复的体力值。]], "tformat")
 t("Demonic Blood", "恶魔之血", "talent name")
 t([[Demonic Blood flows through your veins, increasing your spellpower by %d and your maximum vim by %d.
-		Additionally, you will recieve a bonus to all damage equal to %d%% of your current vim (Currently %d%%).]], [[你体内涌动着恶魔之血，增加 %d 点法术强度和 %d 点活力上限。
-		同时获得相当于当前活力 %d%% 的全伤害加成（当前 %d%%）。]], "tformat")
+		Additionally, you will recieve a bonus to all damage equal to %d%% of your current vim (Currently %d%%).]], [[你体内涌动着恶魔之血，增加 %d 点法术强度和 %d 点最大活力值。
+		同时获得相当于当前活力 %d%% 的所有伤害加成（当前 %d%%）。]], "tformat")
 t("Abyssal Shield", "深渊护盾", "talent name")
 t([[Surround yourself with a defensive aura, increasing armor by %d, and inflicting %0.2f fire and %0.2f blight damage to all attacking foes.
 Additionally, your vim will enhance your defences, reducing all damage by %d%% of your current vim (currently %d), but never reducing by more than half of the original damage. This will cost vim equal to 5%% of the damage blocked.
-The damage will scale with your Spellpower.]], [[深渊气息围绕着你，增加 %d 点护甲，增加 %0.2f 点火焰、 %0.2f 点枯萎近战反击伤害。
+The damage will scale with your Spellpower.]], [[深渊气息围绕着你，增加 %d 点护甲值，增加 %0.2f 点火焰、 %0.2f 点枯萎近战反击伤害。
 	同时你的活力会增强你的防御，减少相当于当前活力 %d%% 的伤害（目前为 %d 点），但不会减少超过原伤害的一半。此效果会消耗等同于 5%% 减少伤害值的活力。
 	伤害值受法术强度加成。]], "tformat")
 
@@ -1079,7 +1079,7 @@ t([[Your affinity for the shadows grow stronger.
 		If you kill a creature with darkness damage this effect always triggers.
 		You can only gain one stack of Dark Reign per turn.
 		This effect stacks multiplicatively up to %d times.]], [[你与阴影的联系更加紧密了。
-		每次你使用法术造成暗影伤害时，你有 %d%% 几率获得 8%% 全体伤害亲和，持续 8 回合。
+		每次你使用法术造成暗影伤害时，你有 %d%% 几率获得 8%% 所有伤害亲和，持续 8 回合。
 		如果你用暗影伤害杀死一个生物，这一效果必定触发。
 		你每回合最多只能获得一层黑暗支配效果。
 		这个效果以乘法方式叠加，最多 %d 层。]], "tformat")
@@ -1091,7 +1091,7 @@ t([[You learn to use death around you to an even greater advantage.
 		This effect can only happen once per turn.
 		The damage increases with spellpower.
 		At talent level 3 your Dark Reign buff also protects you from death until reaching %d life per stack.]], [[你学会利用死亡来获取力量。
-		当黑暗支配开启，每次你以任意类型的伤害杀死敌对生物或对其造成超过 %d%% 最大生命的伤害时，产生半径 1 的黑暗能量池，持续 5 回合。
+		当黑暗支配开启，每次你以任意类型的伤害杀死敌对生物或对其造成超过 %d%% 最大生命值的伤害时，产生半径 1 的黑暗能量池，持续 5 回合。
 		能量池将在半径 %d 范围内的随机敌人处生成。
 		任何站在里面的敌人每回合将受到 %0.2f 点暗影伤害。
 		这个效果每回合最多触发一次。
@@ -1100,7 +1100,7 @@ t([[You learn to use death around you to an even greater advantage.
 t("Blood Pact", "鲜血契约", "talent name")
 t([[Pay %d%% of your current life and gain 100%% darkness damage conversion for 1 turns.
 			If Dark Reign is active you also gain %d stamina and %d vim per stack.]], [[支付 %d%% 当前生命值，1 回合内你造成的所有伤害转化为暗影伤害。
-			如果黑暗支配开启，每有一层，你获得 %d 体力与 %d 活力。]], "tformat")
+			如果黑暗支配开启，每有一层，你获得 %d 体力值与 %d 活力值。]], "tformat")
 t("Erupting Darkness", "黑暗爆发", "talent name")
 t("raging volcano", "喷发中的火山", "_t")
 t([[When Dread End creates pools of darkness you can focus your raging thoughts on them to make them erupt into volcanos.
@@ -1135,7 +1135,7 @@ t([[Taking example from Mal'Rok, the demon's homeworld you harden yourself.
 t("Demonic Madness", "疯狂旋转", "talent name")
 t([[You spin around madly with your shield, bashing all those around you for %d%% shield damage as darkness, confusing your foes for %d turns.
 		At level 4 you also automatically block at the end.]], [[你疯狂旋转你的盾牌，攻击周围生物，造成 %d%% 暗影盾牌伤害并使其混乱 %d 回合。
-		技能等级 4 时，你自动进入格挡状态。]], "tformat")
+		技能等级 4 时，攻击结束后你还会自动进行格挡。]], "tformat")
 t("Blighted Shield", "枯萎之盾", "talent name")
 t([[Your shield is infused with a powerful blight. Anytime you block and apply a counterstrike effect the target is also afflicted by a curse of impotence.
 		Cursed creatures have all their damage decreased by %d%% for 5 turns.
@@ -1157,7 +1157,7 @@ t([[Open a gateway to the Fearscape, stepping through it to a nearby location. A
 t("Cauterize Spirit", "灵魂焚净", "talent name")
 t([[Removes all detrimental effects but causes you to burn for %d%% of your max health per effect, over 7 turns.
 		This ignores all resists, defenses, and affinities.
-		This does not take a turn.]], [[移除所有负面状态，但每移除一个状态，会在 7 回合内灼烧自身，受到合计 %d%% 最大生命值的伤害。
+		This does not take a turn.]], [[移除所有负面效果，但每移除一个状态，会在 7 回合内灼烧自身，受到合计 %d%% 最大生命值的伤害。
 		伤害无视一切抗性、防御效果和伤害亲和。
 		此技能瞬发。]], "tformat")
 t("Infernal Breath", "地狱吐息", "talent name")
@@ -1276,7 +1276,7 @@ t("Rain of Fire", "陨星火雨", "talent name")
 t([[You unleash the fury of the Spellblaze, constantly draining your vim.
 		While this spell is active at most two meteors will fall near your per turn, dealing %0.2f physical and %0.2f fire damage in radius 2.
 		This spell disabled automatically on rest or run.
-		The effects increase with spellpower.]], [[你释放魔法大爆炸的力量，持续消耗活力。
+		The effects increase with spellpower.]], [[你释放魔法大爆炸的力量，持续消耗活力值。
 		当技能开启时，每回合至多有 2 颗陨石坠落在你身边，在半径 2 的范围内造成伤害，两颗陨石合计造成 %0.2f 物理和 %0.2f 火焰伤害（每颗各半）。
 		这项法术在休息或跑步时自动关闭。
 		效果受法术强度加成。]], "tformat")
@@ -1291,7 +1291,7 @@ t([[Bringing about the darkest days of the Spellblaze you hasten the death of yo
 t("Shattered Mind", "精神破碎", "talent name")
 t([[When you block an attack the shock ripples through your attacker, spreading the force of the Spellblaze in its mind for 5 turns.
 		While affected the creature will suffer %d%% chances to fail using talents and %d reduced physical, mental and spell saves.]], [[当你格挡攻击时，你能将魔法大爆炸的力量传导至攻击者的精神中，持续 5 回合。
-		受影响的生物每次使用技能时有 %d%% 几率失败，同时全体豁免下降 %d 点。]], "tformat")
+		受影响的生物每次使用技能时有 %d%% 几率失败，同时所有豁免下降 %d 点。]], "tformat")
 t("Tale of Destruction", "毁灭传说", "talent name")
 t([[You chant the destruction of Mal'Rok, the demon's homeworld.
 		Each time you kill a creature you send out a magical ripple in radius %d that applies a bane of blindness or confusion for %d turns.
@@ -1322,7 +1322,7 @@ t([[Hits the target with your weapon doing %d%% weapon damage. If the attack hit
 		When Fiery Torment ends the victim will take %d fire damage. This damage will increase by %d%% of all damage taken while under torment.
 		The damage dealt by the effect will increase with spellpower.
 		Demons under fiery torment will be burned by the flames of the Fearscape.]], [[用武器攻击敌人，造成 %d%% 武器伤害。如果命中，目标受到灼魂之罚的影响，持续 %d 回合，火焰抗性降低 %d%%。
-		灼魂之罚结束时，受害者会受到 %d 点火焰伤害；该伤害还会增加相当于受折磨期间所受全部伤害 %d%% 的数值。
+		灼魂之罚结束时，受害者会受到 %d 点火焰伤害；该伤害还会增加相当于受折磨期间所受所有伤害 %d%% 的数值。
 		此效果造成的伤害随法术强度提升。
 		受到灼魂之罚的恶魔会被恶魔空间的火焰灼烧。]], "tformat")
 t("Eternal Suffering", "无尽苦痛", "talent name")
@@ -1352,7 +1352,7 @@ t([[Launch yourself toward a target. If the target is reached you get a free att
 t("Voracious Blade", "饕餮之刃", "talent name")
 t([[Your blade drinks in death. Whenever you score a kill with this talent off cooldown, your next %d melee attacks within 6 turns will always critically strike, and you gain %d%% critical multiplier for the duration.
 		Additionally, you gain an extra %d vim per kill.]], [[你的利刃渴饮死亡。该技能未处于冷却时，每当你完成击杀，接下来 6 回合内的 %d 次近战攻击必定暴击，并在此期间获得 %d%% 暴击伤害。
-		此外，每次击杀会额外获得 %d 点活力。]], "tformat")
+		此外，每次击杀会额外获得 %d 点活力值。]], "tformat")
 t("Destroyer", "毁灭者", "talent name")
 t([[Your body overflows with the power of the Fearscape, turning you into a powerful demon for %d turns. This increases your stamina regen and physical power by %d, and your disarm and stun immunity by %d%%.
 		The physical power, stamina regen, and status resistances increase with your spellpower.
@@ -1363,15 +1363,15 @@ t([[Your body overflows with the power of the Fearscape, turning you into a powe
 		-Abduction: If it hits, get an additional %d attacks at 35%% weapon damage.
 		-Incinerating Blows: Increases chance of bonus damage to %d%%.
 		-Fearfeast: Gain %0.1f vim per stack.
-		-Maw of Urh'rok: Increases cone width by %d degrees.]], [[恶魔空间的力量充溢了你的身体，将你转换成一个强大的恶魔，持续 %d 回合。变身期间，体力恢复和物理强度增加 %d， 缴械和震慑免疫率提高 %d%%。
-		物理强度、体力恢复和状态抗性加值受法术强度加成。
+		-Maw of Urh'rok: Increases cone width by %d degrees.]], [[恶魔空间的力量充溢了你的身体，将你转换成一个强大的恶魔，持续 %d 回合。变身期间，体力值恢复和物理强度增加 %d， 缴械和震慑免疫率提高 %d%%。
+		物理强度、体力值恢复和状态抗性加值受法术强度加成。
 		变身期间，其他技能也受到强化：
 		-汲魂痛击：冷却时间减少 %d。
 		-舍身一击：增加 %d%% 全体抗性穿透，持续 %d 回合。
 		-歼灭挥斩：增加半径 %d。
 		-锁魂之链：如果命中，额外附加 %d 次 35%% 武器伤害的攻击。
 		-焚尽强击：增加额外伤害几率至 %d%%。
-		-恐惧盛宴：每汲取一层叠加的恐惧，获得 %0.1f 点活力。
+		-恐惧盛宴：每汲取一层叠加的恐惧，获得 %0.1f 点活力值。
 		-乌鲁洛克之口：锥形角度增加 %d 度。]], "tformat")
 
 ------------------------------------------------
@@ -1392,7 +1392,7 @@ t([[Hasten yourself out of phase, teleporting you to a specific location up to %
 t("Resilience of the Doomed", "末日强韧", "talent name")
 t([[The tortures you had to endure on the Fearscape have increased your resilience.
 		All detrimental status effects last %d%% less on you and all direct critical hits (physical, mental, spells) against you have a %d%% lower critical multiplier (but always do at least normal damage).]], [[你在恶魔空间忍受的折磨让你更加强韧。
-		所有负面状态持续时间减少 %d%%， 所有对你造成的直接暴击（物理、精神、法术）的暴击伤害降低 %d%% （但至少仍会造成普通伤害）。]], "tformat")
+		所有负面效果持续时间减少 %d%%， 所有对你造成的直接暴击（物理、精神、法术）的暴击伤害降低 %d%% （但至少仍会造成普通伤害）。]], "tformat")
 t("Corruption of the Doomed", "末日腐化", "talent name")
 t([[Your original invisibility talent was corrupted and twisted.
 		You have %d%% chance to turn into a dúathedlen for 5 turns, when hit by a blow doing at least 10%% of your total life.
@@ -1401,7 +1401,7 @@ t([[Your original invisibility talent was corrupted and twisted.
 		- your darkness damage is increased by %d%%
 		- any non mind and non physical damage you deal above %d triggers a darkness explosion of radius 1 for half the damage (this can only happen once per turn)
 		- when you transform the cooldowns of Haste of the Doomed and Pitiless are reset
-		]], [[你原本的隐身技能被腐化扭曲了。
+		]], [[你原本的隐形技能被腐化扭曲了。
 		当你受到一次至少为你总生命值 10%% 的伤害时，有 %d%% 几率转变成多瑟顿形态 5 回合。
 		在多瑟顿形态下：
 		- 你获得永久潜行 (强度 %d)
@@ -1427,7 +1427,7 @@ t("-Demon Blade", "-恶魔之刃", "_t")
 t("curse", "诅咒", "effect subtype")
 t("Fiery Torment", "灼魂之罚", "_t")
 t("The target's fire resistance is reduced by %d%%, and the target is highly vulnerable to the flames of the fearscape. When the effect ends, the target will take %d fire damage. This damage will increase by %d%% of all damage taken while under torment", "目标的火焰抗性下降 %d%%，并且极易受到恶魔空间火焰的伤害。效果结束时将受到 %d 火焰伤害，该伤害还会增加效果期间所受总伤害的 %d%%。", "tformat")
-t("#Target# is surrounded by a vile flame!", "#Target#被邪恶的火焰包围", "_t")
+t("#Target# is surrounded by a vile flame!", "#Target#被邪恶的火焰包围！", "_t")
 t("+Fiery Torment", "+灼魂之罚", "_t")
 t("The black flame around #Target# dies down", "#Target#周围的黑色火焰熄灭了", "_t")
 t("-Fiery Torment", "-灼魂之罚", "_t")
@@ -1440,7 +1440,7 @@ t("#Target# is no longer transformed.", "#Target#恢复了原本的形态。", "
 t("-Destroyer", "-毁灭者", "_t")
 t("corruption", "堕落", "effect subtype")
 t("Voracious Blade", "饕餮之刃", "_t")
-t("Next %d melee attacks are certain to critically strike, and this unit has %d%% more critical power.", "接下来的 %d 次近战攻击必定暴击。效果期间增加 %d%% 暴击系数。", "tformat")
+t("Next %d melee attacks are certain to critically strike, and this unit has %d%% more critical power.", "接下来的 %d 次近战攻击必定暴击。效果期间增加 %d%% 暴击伤害。", "tformat")
 t("#Target#'s weapon glows with critical power!", "#Target#的武器闪耀致命的光芒！", "_t")
 t("+Voracious", "+饕餮", "_t")
 t("#Target#'s weapon stops glowing.", "#Target#的武器停止闪光。", "_t")
@@ -1452,7 +1452,7 @@ t("+Revel", "+烈焰", "_t")
 t("#Target#'s is no longer blazing.", "#Target#不再燃烧。", "_t")
 t("-Revel", "-烈焰", "_t")
 t("Devouring flames", "吞噬之焰", "_t")
-t("This character's flames are feeding the source, healing them for %d per turn and giving them %d vim.", "该生物身上的火焰正向来源生物提供能量，每回合给予其 %d 生命与 %d 活力。", "tformat")
+t("This character's flames are feeding the source, healing them for %d per turn and giving them %d vim.", "该生物身上的火焰正向来源生物提供能量，每回合给予其 %d 生命与 %d 活力值。", "tformat")
 t("#Target#'s is surrounded with an all-consuming flame!", "#Target#被吞噬性的火焰环绕！", "_t")
 t("+Devoured", "+吞噬", "_t")
 t("-Devoured", "-吞噬", "_t")
@@ -1577,14 +1577,14 @@ t("+Only Ashes Left", "+唯余灰烬", "_t")
 t("-Only Ashes Left", "-唯余灰烬", "_t")
 t("spellblaze", "魔法大爆炸", "effect subtype")
 t("Shattered Mind", "精神破碎", "_t")
-t("The target has %d%% chances to fail any talents use and suffers %d reduced physical, mental and spell saves.", "目标使用技能时有 %d%% 几率失败。目标全体豁免下降 %d 点。", "tformat")
+t("The target has %d%% chances to fail any talents use and suffers %d reduced physical, mental and spell saves.", "目标使用技能时有 %d%% 几率失败。目标所有豁免下降 %d 点。", "tformat")
 t("The Spellblaze ripples through #target#!", "魔法大爆炸的力量侵袭了#target#！", "_t")
 t("+Shattered Mind", "+精神破碎", "_t")
 t("#Target# is no longer influenced by the Spellblaze.", "#Target#不再受魔法大爆炸影响。", "_t")
 t("-Shattered Mind", "-精神破碎", "_t")
 t("Dark Reign", "黑暗支配", "_t")
 t([[All damage affinity increased by %d%%.
-Will not die until %d life]], [[全体伤害亲和增加 %d%%。
+Will not die until %d life]], [[所有伤害亲和增加 %d%%。
 生命值不低于 %d 时不会死亡。]], "tformat")
 t("+Dark Reign", "+黑暗支配", "_t")
 t("-Dark Reign", "-黑暗支配", "_t")
@@ -1609,12 +1609,12 @@ t("Spellpower increased by %d.", "法术强度增加 %d。", "tformat")
 t("death", "死亡", "effect subtype")
 t("Blood Drinker", "饮血者", "_t")
 t("Triggers Blood Drinker if this creature dies.", "这个生物死后会触发饮血者效果。", "_t")
-t("%d vim regen and %d%% evasion chance.", "获得 %d 活力值恢复，%d%% 闪避率。", "tformat")
+t("%d vim regen and %d%% evasion chance.", "获得 %d 活力值恢复，%d%% 躲闪率。", "tformat")
 t("#Target# is drunk with blood!", "#Target#饮血狂欢！", "_t")
 t("The bloodlust of #target# subsides.", "#target#的嗜血狂热消退了。", "_t")
 t("affinity", "伤害亲和", "effect subtype")
 t("Pain Affinity", "痛苦协调", "_t")
-t("All damage affinity increased by %d%%.", "全体伤害亲和提升%d%%。", "tformat")
+t("All damage affinity increased by %d%%.", "所有伤害亲和提升%d%%。", "tformat")
 t("Ominous Shadow", "不祥黑影", "_t")
 t("Improves/gives invisibility (power %d), converts all damage to darkness and uses your highest damage penetration and increase for darkness.", "强化或获得隐形（强度 %d）；所有伤害转化为暗影伤害，暗影伤害使用你最高的伤害加成和抗性穿透。", "tformat")
 t("#Target# vanishes from sight.", "#Target#从视线中消失。", "_t")
@@ -1698,7 +1698,7 @@ section "tome-ashes-urhrok/data/zones/searing-halls/npcs.lua"
 t("demon", "恶魔", "entity type")
 t("minor", "小恶魔", "entity subtype")
 t("demonic clerk", "恶魔职员", "entity name")
-t("A small demon, he looks alarmed at your seeming freedom.", "一个小恶魔，他对你的自由感到非常惊惶。", "_t")
+t("A small demon, he looks alarmed at your seeming freedom.", "一个小恶魔，看到你似乎重获自由，他显得十分惊慌。", "_t")
 t("mutilator", "恶魔切割者", "entity name")
 t("A demon with 3 arms, ready to mutilate you. For experiment. Not for fun. Nope.", "一个长着三条手臂的恶魔，准备肢解你。为了实验，不是为了取乐。才不是。", "_t")
 t("investigator", "恶魔调查者", "entity name")
@@ -1754,7 +1754,7 @@ Features:
 ------------------------------------------------
 section "tome-ashes-urhrok/overload/data/chats/ashes-urhrok-walrog-pop.lua"
 
-t("Vengeance for...  companions...", "为同胞…复仇…", "_t")
+t("Vengeance for...  companions...", "为……同伴……复仇……", "_t")
 t([[As the %s falls dead, bubbles start forming beneath you, then frothing as the water grows uncomfortably warm.
 #AQUAMARINE#"Thank you...  interloper..."#WHITE# a low voice rumbles.
 #AQUAMARINE#"Two obstacles to my rule of the sea...  too cowardly to fight themselves for me to finish off the victor..."#WHITE#
@@ -1897,7 +1897,7 @@ Race features:#YELLOW#
 种族特点：#YELLOW#
 - 瞬发相位之门
 - 转化成多瑟顿形态
-- 可以延长敌人的负面效果，缩短敌人的正面效果
+- 可以延长敌人的负面效果，缩短敌人的增益效果
 #WHITE#
 ]], "_t")
 
