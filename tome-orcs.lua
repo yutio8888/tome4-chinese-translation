@@ -4593,9 +4593,9 @@ t("A flying grapple pull %s into %s!", "飞爪将%s拉得撞上%s！", "logSeen"
 t([[You send a small steam-powered flying grapple to a target. The drone is homing so if the target moves it will follow.
 		When it reaches its target it deploys grapples in all directions around it in radius 4.
 		The grapples latch onto any foes and pull them toward the target. If they are stopped by a creature (or the target) both them and the creature take %0.2f physical damage.
-		]], [[向目标发射一枚小型蒸汽动力飞爪无人机械。无人机械会自动追踪，目标移动时会跟随。
-		命中目标后，无人机械朝周围 3 格范围内的各个方向发射金属飞爪，将敌人最多拉近 4 格。
-		飞爪会抓住范围内任何敌人，并将它们向目标拉扯。如果被其他生物（或目标本身）阻挡，两者均受到 %0.2f 物理伤害。
+		]], [[向目标发射一枚小型蒸汽飞爪装置。目标移动时，装置会自动追踪。
+		抵达目标后，装置向四周发射飞爪，覆盖半径 3 格。
+		飞爪抓住范围内的敌人，将其朝目标拉动至多 4 格。若途中撞上其他生物（包括目标），双方各受到 %0.2f 点物理伤害。
 		]], "tformat")
 t("Net Projector", "束网弹射器", "talent name")
 t("%s resists the net.", "%s抵抗了束网。", "logSeen")
