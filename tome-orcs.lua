@@ -1612,7 +1612,7 @@ t("injector", "注射器", "entity subtype")
 t("autosyringe", "自动注射器", "_t")
 t("This injecting unit is complemented by a belt of tiny vials, containing some sickly yellow liquid. The papers describe the contents as 'invigorating' and 'increasing the combat potency.'", "这个注射单元附带一排小药瓶，里面装着某种令人不适的黄色液体。文件将其中液体描述为“提振精神”和“提高作战能力”。", "_t")
 t("inject yourself with painkillers, reducing all incoming damage by 5. Stacks up to 5 times. When the effect ends, lose 5% of your max life per stack", "为自己注射镇痛剂，使受到的所有伤害降低 5 点。最多叠加 5 次。效果结束时，每层使你损失 5% 最大生命值。", "_t")
-t("Qog's Essentials", "寇格的必需品", "entity name")
+t("Qog's Essentials", "寇格的常备品", "entity name")
 t("strange injector", "奇怪的注射器", "_t")
 t("A hypospray full of ...something. There is no telling what you're injecting yourself with.", "一个无针注射器，里面装满了……某种东西。你完全不知道你给自己注射了什么。", "_t")
 t("Gain a random beneficial effect", "获得一个随机增益效果", "_t")
@@ -2632,7 +2632,7 @@ Alas, I was not able to study them for long enough to learn more than this.  Kas
 
 据卡西罗斯所言，这种与世隔绝的状态虽为他们的社会发展提供了安宁的环境，却也滋生出了一种崇尚诡辩、脱离现实的风气；为此，他已开始与太阳堡垒及联合王国开展公开贸易，以期让族人获得一些全新的视角。我停留的时间太短，不敢奢望能对这个社会作出全面剖析；我所观察到的唯一值得记录的深层洞见在于，他们对强健体魄的重视程度几乎与对智识的追求不相上下——这或许是因为，要想增强蒸汽科技的威力，既可以通过改进机械构造的效率来实现，也可以单纯靠自身的排气口强行喷出更多蒸汽。相应地，他们的政府也是通过一种显然折中了民主制度与血腥竞技的方式选举产生的（唯一的例外是特拉格拉玛国王统治的短暂时期，对此卡西罗斯只肯向我透露，那“对所有当事者而言都尴尬至极”）。虽说我不好断定这在更宏观的层面上反映了气之部族怎样的特质，但我觉得必须特别记上一笔：他们掌握了酿造苦艾酒的技艺，那是我尝过的最棒的苦艾酒。
 
-只可惜，我没能在这里研究足够长的时间，无法了解到更多内容了。卡西罗斯告诉我，他不能再陪我了，因为他已经安排好要与马基·埃亚尔的英雄会面——好像是说要把探索用远行传送门拿来作处理废弃物之用？不管怎样，尽管目前我们与气之部族的往来大多仍靠飞艇空投构装体来进行，但我们很快就有机会与更多族人当面接触，或许除我之外的其他外人不久也能获准亲眼一睹他们城市的风采。他们协助我们平定了克鲁克叛乱，并挫败了叛军首领强夺[b]焚灭号，无耻的天空肆虐者[/b]的企图，这足以保证在未来的漫长岁月里，他们都将是我们坚定的盟友。]], "_t")
+只可惜，我没能在这里研究足够长的时间，无法了解到更多内容了。卡西罗斯告诉我，他不能再陪我了，因为他已经安排好要与马基·埃亚尔的英雄会面——好像是说要把探索远行传送门拿来作处理废弃物之用？不管怎样，尽管目前我们与气之部族的往来大多仍靠飞艇空投构装体来进行，但我们很快就有机会与更多族人当面接触，或许除我之外的其他外人不久也能获准亲眼一睹他们城市的风采。他们协助我们平定了克鲁克叛乱，并挫败了叛军首领强夺[b]焚灭号，无耻的天空肆虐者[/b]的企图，这足以保证在未来的漫长岁月里，他们都将是我们坚定的盟友。]], "_t")
 t("Scholar Graynot's Assessment of the Species, Chapter 83: Wei...", "博学者格雷诺特关于人种的调查——第八十三章——Wei……", "_t")
 t("(This note had already caught fire when the paradox anomaly pulled it in from another timeline.  You only had time to read part of the title before it burned away completely.)", "（这张纸条在时空异常把它从另一条时间线拉过来时就已经着火了。你还没来得及看完标题，这张纸条已经被烧得一干二净。）", "_t")
 

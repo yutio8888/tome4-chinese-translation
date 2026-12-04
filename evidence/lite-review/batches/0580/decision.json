@@ -1,0 +1,38 @@
+{
+  "confirmed": [],
+  "advisory": [
+    {
+      "id": "205638cbbf01",
+      "reason": "回调固定核心简中 locale 的「泰勒斯之力」。英文 Spire 的尖塔意象随回调省略。固定核心 special-artifacts.lua:27–73 定义重组法杖，cun.lua:224 按 TELOS_SPIRE 生成。物品类型、三件断杖组件与拼合日志共同交代它是法杖。沿用老玩家可辨认的神器名，避免「泰勒斯之力尖塔」读作地图地点。"
+    }
+  ],
+  "rejected": [],
+  "resolved_before_recheck": [
+    {
+      "id": "23737572e067",
+      "reason": "确认候选「噬法巨口」遗漏 gaping 的张大意象，法力燃烧只是花岗岩战斧的多项效果之一。按固定核心 boss-artifacts.lua:180–219 核对后改为「怒张巨口」，独立 A/B 定点盲审均通过。"
+    }
+  ],
+  "validation": {
+    "strict_proposal_occurrences": 25,
+    "changed_groups": 10,
+    "reviewed_groups": 22,
+    "retained_ammunition_keys": 10,
+    "retained_gem_entity_keys": 12,
+    "retained_alchemist_gem_ui_keys": 6,
+    "farportal_translation_keys": 14,
+    "farportal_name_mentions": 15,
+    "publish_runtime_assertions": 25,
+    "publish_dry_run": {
+      "new_sha256": "c7868e46ecda629243fa78c5237053c78e346ba1192d38618c40caab419472f0",
+      "new_entries": 13809,
+      "dlc_entries": 5461
+    }
+  },
+  "notes": "初轮 A/B 各 25 条，定点复审各 1 条。最终逐条对照最后一次冻结输入，六个直系 child 已确认归档。「寇格的常备品」是宿主采纳维护者给出的候选。核心依 manifest 固定 commit 核验，公开 DLC 树未固定来源或版本。",
+  "review_input_sha256": {
+    "review-initial": "57d35eda79a52b1c84cdd0b75221d0d1fb8233b0ca2cc08b6f2824ac32f65fc0",
+    "review-recheck": "dff1b23a0769daa77a15695ea544fe84c298aa92de8b5f94ce271d54488a7761",
+    "final": "f1b430dbc52df3ff4c86b09571e37dcdede8f93340604e1726de1bd4c809c178"
+  }
+}

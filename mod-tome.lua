@@ -2836,7 +2836,7 @@ t("Killed your future self.", "杀死未来的自己。", "_t")
 t("Paradoxology", "时空悖论", "achievement name")
 t("Both killed your future self and got killed by your future self.", "既杀死过未来的自己，也曾被未来的自己杀死。", "_t")
 t("Explorer", "探索者", "achievement name")
-t("Used the Sher'Tul fortress exploratory farportal at least 7 times with the same character.", "同一角色至少使用 7 次夏·图尔堡垒的探索用远行传送门。", "_t")
+t("Used the Sher'Tul fortress exploratory farportal at least 7 times with the same character.", "同一角色至少使用 7 次夏·图尔堡垒的探索远行传送门。", "_t")
 t("Orbituary", "轨道学者", "achievement name")
 t("Stabilized the Abashed Expanse to maintain it in orbit.", "控制次元浮岛使其稳定在轨道上。", "_t")
 t("Wibbly Wobbly Timey Wimey Stuff", "歪歪扭扭的时空玩意儿", "achievement name")
@@ -5943,7 +5943,7 @@ It is also equiped with various facilities: exploratory farportal, emergency con
 However, the Fortress is badly damaged and has lain dormant for too long. Its energies are nearly depleted.
 Take this Transmogrification Chest. It is linked by a permanent farportal to the Fortress. Any item you put inside will be sent to the power core and dismantled for energy.
 There are, however, unwanted byproducts to this operation: the generation of a metal known as gold. It is of no use to the Fortress and thus will be sent back to you.]], [[这座堡垒被设计为弑神者的移动基地——它能够飞行。
-它还配备了各种设施：探索用远行传送门、紧急遏制力场、远程储藏……
+它还配备了各种设施：探索远行传送门、紧急遏制力场、远程储藏……
 然而，堡垒损毁严重，又休眠了太久，能量已近乎耗尽。
 拿着这个转化之盒。它通过一座永久远行传送门与堡垒相连。你放入其中的任何物品都会被送往能量核心，拆解成能量。
 不过，这个过程会产生一种不需要的副产物：名为黄金的金属。堡垒用不上它，因此会将它送还给你。]], "_t")
@@ -5957,8 +5957,8 @@ t([[Long ago the Sher'tuls used farportals not only for transportation to known 
 This Fortress is equipped with an exploratory farportal, and now has enough energy to allow one teleportation. Each teleportation will take you to a random part of the universe and use 45 energy.
 Beware that the return portal may not be nearby your arrival point; you will need to find it. You can use the rod of recall to try to force an emergency recall, but it has high chances of breaking the exploratory farportal forever.
 You may use the farportal; however, beware - I sense a strange presence in the farportal room.]], [[很久以前，夏·图尔使用远行传送门不仅是为了前往已知地点，还会用它探索世界的未知区域，甚至其他世界。
-这座堡垒配备了一座探索用远行传送门，现在已有足够能量进行一次传送。每次传送都会把你送往宇宙中的随机区域，并消耗 45 点能量。
-注意，返回传送门可能不在抵达点附近，你需要自行寻找。你可以用回归之杖尝试紧急强制返回，但这很可能会永久损坏探索用远行传送门。
+这座堡垒配备了一座探索远行传送门，现在已有足够能量进行一次传送。每次传送都会把你送往宇宙中的随机区域，并消耗 45 点能量。
+注意，返回传送门可能不在抵达点附近，你需要自行寻找。你可以用回归之杖尝试紧急强制返回，但这很可能会永久损坏探索远行传送门。
 你现在可以使用这座远行传送门；不过要小心——我感觉传送门房间里有某种异常存在。]], "_t")
 t("I will check it out, thanks.", "我会去检查一下的，谢谢。", "_t")
 t([[The rod of recall you possess is not a Sher'tul artifact, but it is based on Sher'tul design.
@@ -8503,7 +8503,7 @@ t("multi-hued drake", "七彩龙", "entity name")
 t("A mature multi-hued drake, armed with many deadly breath weapons and nasty claws.", "一条成年七彩龙，拥有许多致命的吐息和锋利的爪子。", "_t")
 t("greater multi-hued wyrm", "强化七彩巨龙", "entity name")
 t("An old and powerful multi-hued drake, armed with many deadly breath weapons and nasty claws.", "一条年长且强大的七彩龙，拥有许多致命的吐息和锋利的爪子。", "_t")
-t("Ureslak the Prismatic", "棱彩的乌瑞斯拉克", "entity name")
+t("Ureslak the Prismatic", "棱彩巨龙乌瑞斯拉克", "entity name")
 t("A huge multi-hued drake. It seems to shift color rapidly.", "一只巨大的七彩龙。它似乎在快速地变幻颜色。", "_t")
 t("#YELLOW#%s's skin turns %s!", "#YELLOW#%s的皮肤变成了 %s！", "logSeen")
 
@@ -9422,7 +9422,7 @@ t("deals %d temporal damage and slows enemies in radius 6 of the target by %d%% 
 t("Rune of Reflection", "反射符文", "entity name")
 t("You can see your own image mirrored in the surface of this silvery rune.", "你可以在这块银色的符文表面看到自己的倒影。", "_t")
 t("shiny rune", "闪光的符文", "_t")
-t("The Gaping Maw", "洞开巨口", "entity name")
+t("The Gaping Maw", "怒张巨口", "entity name")
 t("huge granite battleaxe", "巨大的花岗岩双手斧", "_t")
 t("This huge granite battleaxe is as much mace as it is axe.  The shaft is made of blackened wood tightly bound in drakeskin leather and the sharpened granite head glistens with a viscous green fluid.", "这柄巨大的花岗岩双手斧既是斧也是锤。它的柄由发黑的木材制成，紧紧包裹着龙皮，磨尖的花岗岩斧刃上闪烁着粘稠的绿色液体。", "_t")
 t("deal manaburn damage equal to your mindpower in a radius 3 cone", "在半径3的锥形范围内造成相当于精神强度的法力燃烧伤害", "_t")
@@ -11643,7 +11643,7 @@ t("recall the user to the worldmap after 40 turns", "传送至世界地图（等
 t("The rod emits a strange noise, glows briefly and returns to normal.", "魔杖发出奇怪的响声，闪了下光又恢复了正常。", "logPlayer")
 t("Space around you starts to dissolve...", "你周围的空间开始消解……", "logPlayer")
 t("Force a recall", "强制使用回归之杖", "_t")
-t("The Fortress Shadow warned you that trying to force a recall without finding the portal back could break the exploratory farportal forever.", "堡垒之影警告你，如果尚未找到返回传送门便尝试强制返回，可能会永久损坏探索用远行传送门。", "_t")
+t("The Fortress Shadow warned you that trying to force a recall without finding the portal back could break the exploratory farportal forever.", "堡垒之影警告你，如果尚未找到返回传送门便尝试强制返回，可能会永久损坏探索远行传送门。", "_t")
 t("Cancel", "取消", "_t")
 t("Recall", "启动回归之杖", "_t")
 t("Rod of Recall", "回归之杖", "_t")
@@ -12153,7 +12153,7 @@ t("voratun", "沃瑞钽", "entity short_name")
 ------------------------------------------------
 section "mod-tome/data/general/objects/special-artifacts.lua"
 
-t("Telos Spire of Power", "泰勒斯之力尖塔", "entity name")
+t("Telos Spire of Power", "泰勒斯之力", "entity name")
 t("pulsing staff", "脉动的法杖", "_t")
 t("Telos was an extremely powerful mage during the Age of Dusk, hated by his peers and feared by the common folk; he was hunted for a long while. He finally fell from his place of power, Telmur, but his spirit still lingers.", "泰勒斯是黄昏纪的一位极其强大的法师，为同侪所嫉恨，为平民所惧怕；他被追捕了很长时间。最终他陨落于他的力量之地——泰尔玛，但他的灵魂依然徘徊不去。", "_t")
 t("turn into a corrupted losgoroth (poison, disease, cut and confusion immune; converts half damage into life drain; does not require breath) for 10 turns", "转变为一只堕落的洛斯格罗斯，持续10回合（免疫毒素、疾病、流血和混乱；将一半伤害转化为生命吸收；无需呼吸）", "_t")
@@ -12628,7 +12628,7 @@ t("These gloves make you feel rock steady! These magical gloves feel really soft
 t("Dakhtun's Gauntlets", "达克顿的臂铠", "entity name")
 t("expertly-crafted dwarven-steel gauntlets", "精工打造的矮人钢臂铠", "_t")
 t("Fashioned by Grand Smith Dakhtun in the Age of Allure, these dwarven-steel gauntlets have been etched with golden arcane runes and are said to grant the wearer unparalleled physical and magical might.", "这副矮人钢臂铠由大铁匠达克顿于厄流纪打造，镌刻着金色奥术符文，据说能赋予穿戴者无与伦比的体魄与魔法力量。", "_t")
-t("Voratun Hammer of the Deep Bellow", "沃瑞钽深渊咆哮之锤", "entity name")
+t("Voratun Hammer of the Deep Bellow", "深渊咆哮沃瑞钽锤", "entity name")
 t("flame scorched voratun hammer", "被火烧焦的沃瑞钽之锤", "_t")
 t("The legendary hammer of the Dwarven master smiths. For ages it was used to forge powerful weapons with searing heat until it became highly powerful by itself.", "矮人神匠的传奇铁锤。它年复一年地在高温中锻造强大的武器，直到自身也变得相当强大。", "_t")
 t("Snow Giant Wraps", "冰霜巨人护手", "entity name")
@@ -12704,7 +12704,7 @@ t("The wise ones say that truth is a three-edged sword. And sometimes, the truth
 t("9% chance to stun or confuse the target", "9% 几率震慑或混乱目标", "_t")
 t("Ureslak's Femur", "乌瑞斯拉克的股骨", "entity name")
 t("a strangely colored bone", "一根颜色奇异的骨头", "_t")
-t("A shortened femur of the mighty prismatic dragon Ureslak, this erratic club still resonates with his volatile nature.", "强大的棱晶龙乌瑞斯拉克被截断的腿骨，这根反复无常的棍棒仍与他多变的天性相互共鸣。", "_t")
+t("A shortened femur of the mighty prismatic dragon Ureslak, this erratic club still resonates with his volatile nature.", "这根棍棒由强大的棱彩巨龙乌瑞斯拉克的一截股骨制成，仍带着他那变幻无常的力量。", "_t")
 t("10% chance to shimmer to a different hue and gain powers", "10% 几率闪烁变换成不同色调并获得相应能力", "_t")
 t("Ureslak's %s Femur", "乌瑞斯拉克的%s股骨", "tformat")
 t("#GOLD#Ureslak's Femur glows and shimmers!", "#GOLD#乌瑞斯拉克的股骨发出闪光！", "logSeen")
@@ -12743,7 +12743,7 @@ t("10% chance to return the target to a much younger state", "有 10% 几率使�
 t("Stone Gauntlets of Harkor'Zun", "哈卡祖的岩石臂铠", "entity name")
 t("dark stone gauntlets", "黑石臂铠", "_t")
 t("Fashioned in ancient times by cultists of Harkor'Zun, these heavy granite gauntlets were designed to protect the wearer from the wrath of their dark master.", "古时候由哈卡祖的狂热崇拜者制作，这副花岗岩臂铠被设计为可以保护穿戴者免于遭受黑暗之主的暴怒。", "_t")
-t("Unflinching Eye", "坚定之眼", "entity name")
+t("Unflinching Eye", "凝视之眼", "entity name")
 t("a bloodshot eye", "充血的眼球", "_t")
 t("Someone has strung a thick black cord through this large bloodshot eyeball, allowing it to be worn around the neck, should you so choose.", "有人用一条粗黑线穿过这颗充血的眼球，如果你愿意，可以把它挂在脖子上。", "_t")
 t("Pick of Dwarven Emperors", "矮人皇帝的十字镐", "entity name")
@@ -20042,7 +20042,7 @@ t("As you enter the tunnel you feel a strange compulsion to go backward.", "当�
 section "mod-tome/data/maps/zones/shertul-fortress-caldizar.lua"
 
 t("Control Room", "控制室", "_t")
-t("Exploratory Farportal", "探索用远行传送门", "_t")
+t("Exploratory Farportal", "探索远行传送门", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/maps/zones/tannen-tower-1.lua"
@@ -20581,8 +20581,8 @@ t("#LIGHT_GREEN#* You have unlocked the training room.#WHITE#", "#LIGHT_GREEN#* 
 t("#LIGHT_GREEN#* You have unlocked the hall of reflections.#WHITE#", "#LIGHT_GREEN#* 你解锁了反射之间。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have upgraded your rod of recall to transport you to the fortress.#WHITE#", "#LIGHT_GREEN#* 你升级了回归之杖，现在可以用它传送到堡垒。#WHITE#", "_t")
 t("#SLATE#* The fortress shadow has asked that you come back as soon as possible.#WHITE#", "#SLATE#* 堡垒之影希望你尽快回来。#WHITE#", "_t")
-t("#RED#* You have forced a recall while in an exploratory farportal zone. The farportal was rendered unusable in the process.#WHITE#", "#RED#* 你在探索用远行传送门区域内强制启动了回归之杖，导致这座远行传送门彻底无法使用。#WHITE#", "_t")
-t("#LIGHT_GREEN#* You have entered the exploratory farportal room and defeated the horror lurking there. You can now use the farportal.#WHITE#", "#LIGHT_GREEN#* 你进入了探索用远行传送门所在的房间，并消灭了潜伏其中的恐魔。现在你可以使用这座远行传送门了。#WHITE#", "_t")
+t("#RED#* You have forced a recall while in an exploratory farportal zone. The farportal was rendered unusable in the process.#WHITE#", "#RED#* 你在探索远行传送门区域内强制启动了回归之杖，导致这座远行传送门彻底无法使用。#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have entered the exploratory farportal room and defeated the horror lurking there. You can now use the farportal.#WHITE#", "#LIGHT_GREEN#* 你进入了探索远行传送门所在的房间，并消灭了潜伏其中的恐魔。现在你可以使用这座远行传送门了。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have re-enabled the fortress flight systems. You can now fly around in your fortress!#WHITE#", "#LIGHT_GREEN#* 你重新激活了堡垒的飞行系统。你可以操控你的堡垒飞行了！#WHITE#", "_t")
 t("#SLATE#* The fortress shadow has asked that you find an Ancient Storm Sapphire, along with at least 250 energy, to re-enable the fortress flight systems.#WHITE#", "#SLATE#* 堡垒之影需要你找到远古风暴蓝宝石，并准备至少 250 点能量，才能重启堡垒飞行系统。#WHITE#", "_t")
 t("\
@@ -20590,7 +20590,7 @@ The fortress's current energy level is: #LIGHT_GREEN#%d#WHITE#.", "\n堡垒当�
 t("Fortress Shadow", "堡垒之影", "_t")
 t("Master, you have sent enough energy to improve your rod of recall. Please return to the fortress.", "主人，你已经收集了足够升级回归之杖的能量。请尽快回到堡垒来。", "_t")
 t([[Master, you have sent enough energy to activate the exploratory farportal.
-However, there seems to be a disturbance in that room. Please return as soon as possible.]], [[主人，你已经注入了足够启动探索用远行传送门的能量。
+However, there seems to be a disturbance in that room. Please return as soon as possible.]], [[主人，你已经注入了足够启动探索远行传送门的能量。
 然而，那个房间里似乎有些异动。请尽快回来。]], "_t")
 t("The energy is too low. It needs to be at least 15.", "能量过低，至少需要15点能量。", "_t")
 t("#VIOLET#Your rod of recall glows brightly for a moment.", "#VIOLET#你的回归之杖短暂地闪耀起来。", "log")
@@ -38112,7 +38112,7 @@ t("Claws and teeth. Ice and death. Dragons are not all extinct it seems...", "�
 t("and fed to the hatchlings", "并将其喂给幼龙们分食", "_t")
 t("I have heard there is a dragon hunter in the Daikara that is unhappy about the wyrm being already dead.", "我听说有一名弑龙者来到了岱卡拉，他对于这里栖息的巨龙已经被干掉这件事沮丧不已。", "_t")
 t("fire", "火焰", "entity subtype")
-t("Varsha the Writhing", "蜷曲的瓦莎", "entity name")
+t("Varsha the Writhing", "翻腾的瓦莎", "entity name")
 t("Claws and teeth. Fire and death. Dragons are not all extinct it seems...", "利爪与尖牙，烈焰与死亡。似乎龙族并没有完全灭绝……", "_t")
 t("Massok the Dragonslayer", "弑龙者马萨克", "entity name")
 t("A huge and heavily-scarred orc with a gigantic sword. His helm is fashioned from a dragon's skull.", "一个手持巨剑的高大兽人，浑身伤疤。他的头盔由龙的头骨制成。", "_t")
@@ -39618,7 +39618,7 @@ t("stair back to the lake of Nur", "返回纳尔湖的台阶", "entity name")
 t("teleportation circle to the surface", "通往地面的传送阵", "entity name")
 t("teleportation circle for Melinda", "为梅琳达准备的传送阵", "entity name")
 t("Sher'Tul Control Orb", "夏·图尔控制水晶球", "entity name")
-t("Exploratory Farportal", "探索用远行传送门", "entity name")
+t("Exploratory Farportal", "探索远行传送门", "entity name")
 t([[A farportal is a way to travel incredible distances in the blink of an eye. They were left behind by the powerful Sher'tul race.
 This farportal is not connected to any other portal. It is made for exploration; you cannot know where it will send you.
 It should automatically create a portal back, but it might not be near your arrival zone.]], [[远行传送门能让人眨眼间跨越难以想象的距离。它们是由强大的夏·图尔种族留下的。
@@ -39626,12 +39626,12 @@ It should automatically create a portal back, but it might not be near your arri
 它应该会自动建立一道返程传送门，但那道门未必在你抵达区域的附近。]], "_t")
 t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot in a strangely familiar zone, right next to a farportal...", "#VIOLET#你进入了传送漩涡，一眨眼功夫你发现你到了一个莫名熟悉的地方，在另一个远行传送门旁边……", "log")
 t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot in strange empty space...", "#VIOLET#你进入了传送漩涡，一眨眼功夫，你便置身于一片陌生的虚空之中…", "log")
-t("Exploratory Farportal", "探索用远行传送门", "_t")
+t("Exploratory Farportal", "探索远行传送门", "_t")
 t("The farportal seems to be inactive", "这个远行传送门关闭着", "_t")
 t("The farportal is broken and will not be usable anymore.", "远行传送门损坏了，已经无法使用。", "_t")
 t("The fortress does not have enough energy to power a trip through the portal.", "堡垒能量不足，无法驱动远行传送门进行旅行。", "_t")
 t("Do you want to travel in the farportal? You cannot know where you will end up.", "你想穿过远行传送门么？你可不知道它会把你送到哪里。", "_t")
-t("Exploratory Farportal exit", "探索用远行传送门出口", "_t")
+t("Exploratory Farportal exit", "探索远行传送门出口", "_t")
 t("#VIOLET#As %s falls you notice a portal appearing.", "#VIOLET#当 %s 倒下时你注意到一个传送门出现了。", "logSeen")
 t("#VIOLET#Your rod of recall shakes, a portal appears beneath you.", "#VIOLET#你的回归之杖开始震动，一道传送门出现在你脚下。", "logSeen")
 t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot in an unfamiliar zone, with no trace of the portal...", "#VIOLET#你进入了传送漩涡，一眨眼功夫你发现你到了一个陌生的地方，传送门不见了……", "log")
@@ -39691,7 +39691,7 @@ t("It seems the room has no more space to sort your %s.", "房间里似乎没有
 section "mod-tome/data/zones/shertul-fortress-caldizar/grids.lua"
 
 t("Sher'Tul Control Orb", "夏·图尔控制水晶球", "entity name")
-t("Exploratory Farportal", "探索用远行传送门", "entity name")
+t("Exploratory Farportal", "探索远行传送门", "entity name")
 t([[A farportal is a way to travel incredible distances in the blink of an eye. They were left behind by the powerful Sher'tul race.
 This farportal is not connected to any other portal. It is made for exploration; you cannot know where it will send you.
 It should automatically create a portal back, but it might not be near your arrival zone.]], [[远行传送门能让人眨眼间跨越难以想象的距离。它们是由强大的夏·图尔种族留下的。
@@ -39982,7 +39982,7 @@ t("and perverted into a monstrous aberration as a warning to the surface", "并�
 ------------------------------------------------
 section "mod-tome/data/zones/temple-of-creation/objects.lua"
 
-t("Eldritch Pearl", "骇异珍珠", "entity name")
+t("Eldritch Pearl", "埃尔德里奇珍珠", "entity name")
 t("bright pearl", "闪亮的珍珠", "_t")
 t("Thousands of years spent inside the temple of creation have infused this pearl with the fury of rushing water. It pulses light.", "在造物者神庙中度过的数千年，为这颗珍珠注入了奔流之水的怒火。它散发着脉动的光芒。", "_t")
 t("tract", "小短文", "entity name")
@@ -40412,7 +40412,7 @@ t("Sarah's Herbal Infusions", "萨拉的草药纹身店", "entity name")
 t("Sook's Runes and other Harmless Contraptions", "苏克的符文与其他无害小玩意", "entity name")
 t("Library", "图书馆", "entity name")
 t("The Elder", "长老的寓所", "entity name")
-t("Tannen's Door", "泰恩的门", "entity name")
+t("Tannen's Door", "泰恩家门", "entity name")
 t("Home of Ungrol the Alchemist", "炼金师温格洛的家", "entity name")
 t("Rich merchant", "富商的家", "entity name")
 t("Urthol's Wondrous Emporium", "乌瑟尔奇珍商场", "entity name")
@@ -40600,7 +40600,7 @@ t("A huge troll, he might move slowly but he does look dangerous nonetheless.", 
 t("and eaten raw", "并将其生吞活剥", "_t")
 t("Prox staggers for a moment. A note seems to drop at his feet.", "普罗克斯蹒跚了几步，一张纸条似乎掉在了他脚下。", "logSeen")
 t("... and we thought the trollmire was safer now!", "…谁说巨魔沼泽比以前安全了！", "_t")
-t("Shax the Slimy", "黏糊糊的夏克斯", "entity name")
+t("Shax the Slimy", "黏滑的夏克斯", "entity name")
 t("A huge troll, he seems to be adapted to aquatic life.", "一只巨大的巨魔，他似乎已经习惯了水中的生活。", "_t")
 t("Shax staggers for a moment. A note seems to drop at his feet.", "夏克斯蹒跚了几步，一张纸条似乎掉在了他脚下。", "logSeen")
 t("Bill the Stone Troll", "岩石巨魔比尔", "entity name")

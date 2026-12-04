@@ -21,7 +21,7 @@ golem	傀儡	T.GAME.ENTITY	creatures	entity subtype	existing	global
 ghost	幽灵	T.GAME.ENTITY	creatures	entity subtype	existing	global		
 troll	巨魔	T.GAME.ENTITY	creatures	entity subtype	existing	global		
 #rng# the Invoker	#rng#祈唤者	T.GAME.ENTITY	creatures	_t	preferred	core	怪物称号；与译文一致，保留 #rng# 标记在前的源文顺序	
-eldritch	骇异	T.GAME.ENTITY	creatures	entity subtype	preferred	global	1.8beta 在核心和 Cults of Entropy 中统一使用；专名（Eldritch eye 艾尔德里奇之眼、Eldritch Channeler 埃尔德里奇主宰者）保留音译	
+eldritch	骇异	T.GAME.ENTITY	creatures	entity subtype	preferred	global	1.8beta 在核心和 Cults of Entropy 中统一使用；专名（Eldritch eye 艾尔德里奇之眼、Eldritch Channeler 埃尔德里奇主宰者、Eldritch Pearl 埃尔德里奇珍珠）保留各自既有音译	""
 dread	噩灵	T.GAME.ENTITY	creatures	entity name	preferred	core	Dread 召唤物实体	
 dreadmaster	噩灵之王	T.GAME.ENTITY	creatures	entity name	preferred	core	Dreadmaster 召唤物实体	
 corrupted	腐化	T.GAME.ENTITY	creatures	entity subtype	preferred	global	实体子类型语境	
@@ -46,9 +46,9 @@ bloated ooze	浮肿软泥怪	T.GAME.ENTITY	creatures	_t	preferred	core	软泥系
 multi-hued	多彩	T.GAME.ENTITY	creatures	entity subtype	preferred	global	修饰语、物品前缀、实体子类型用“多彩”；生物与角色名（七彩龙、七彩龙幼仔、强化七彩巨龙、七彩龙战士等）用“七彩”（用户 2026-09-27 裁决，待审 #43）	
 shivgoroth	西弗格罗斯	T.GAME.ENTITY	creatures	entity name	preferred	core	寒冰元素生物专名；统一实体名、形态技能、状态说明与变形日志，不写作“西弗戈洛斯”	
 The Withering Thing	凋零之物	T.GAME.ENTITY	creatures	entity name	preferred	core	黑暗之心中的首领实体；保留 Thing 的名词性，不省略为“凋零”	
-The Dreaming One	梦境者	T.GAME.ENTITY	creatures	entity name	preferred	core	黑暗之心中的沉睡首领；与其必掉物品 Eye of the Dreaming One“梦境之眼”对应（2026-11-01 用户决定同名生物与物品保持一致，名称经 Gemini 4 Argon 讨论；原「沉梦者」）	
+The Dreaming One	梦境者	T.GAME.ENTITY	creatures	entity name	preferred	core	黑暗之心中的沉睡首领；与其装备的 Eye of the Dreaming One“梦境之眼”对应（2026-11-01 用户决定同名生物与物品保持一致，名称经 Gemini 4 Argon 讨论；原「沉梦者」）	""
 DESTRUCTICUS	毁灭号	T.GAME.ENTITY	creatures	_t	preferred	dlc	Embers of Rage 武器“裂天者 毁灭号”的简称；欢呼与叙词统一为“毁灭号”，不写作“毁天灭地”	
-Ureslak	乌瑞斯拉克	T.PN.PERSON	creatures	entity name	preferred	global	七色巨龙；主游戏遗物一族同用此音译，不作“乌尔斯拉克”（待审 #40）	
+Ureslak	乌瑞斯拉克	T.PN.PERSON	creatures	entity name	preferred	global	核心头衔为“棱彩巨龙乌瑞斯拉克”，与 Orcs 复活后的永恒形态同用此音译；核心股骨与蜕鳞、Orcs 的意志和地名同用此人名，不作“乌尔斯拉克”（既有记录来源：待审 #40）	""
 Fire Imp	火焰小鬼	T.GAME.ENTITY	creatures	entity name	preferred	global	主游戏/Ashes/Orcs 的小型火焰恶魔（demon_minor_fire_imp）；用户 2026-09-28 裁决统一为火焰小鬼，不作火魔婴；workset 外旧译将在窗口47b 统一	
 Shalore	永恒精灵	T.PN.RACE	creatures	nil	existing	core		
 Sher'Tul	夏·图尔	T.PN.RACE	creatures	nil	existing	core		
