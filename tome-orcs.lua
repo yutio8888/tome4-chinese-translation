@@ -1054,7 +1054,7 @@ t("Korbek's Spyglass", "库贝克的小型望远镜", "entity name")
 t("golden telescope", "金色望远镜", "_t")
 t("This antique spyglass is weathered from use, but seems well maintained.", "这具古老的小型望远镜因长年使用而饱经磨损，但看起来保养得很好。", "_t")
 t("Talosis' Counterpoint", "泰勒西斯的反驳", "entity name")
-t("ornate gun", "华丽的枪", "_t")
+t("ornate gun", "华丽的蒸汽手枪", "_t")
 t("It's said that Talosis never lost an argument. Now you know why.", "据说泰勒西斯从没有输过一场争吵。现在你知道原因了。", "_t")
 t("The Twisted Blade", "扭曲之刃", "entity name")
 t("vile, twisted steamsaw", "邪恶、扭曲的蒸汽链锯", "_t")
@@ -2187,7 +2187,7 @@ t([[#{italic}#(You hear loud, mechanical rumbling; in the distance, you hear sou
 
 “求救，求救，我们在撤离！坦塔洛斯完蛋了，我们绝对不会再回去救他的！通往烟雾宫殿的隧道不挖了，那整个该死的议会也不管了，我们必须赶紧跑，越远越好——”巨大的嘶嘶声。“狗娘——！”闷哼声，挤压声，劈砍声。“给我全速冲向太阳堡垒，我们要通过第一座能离开这片大陆的远行传送门，不管那些小不点喜不喜欢！严格说来，这大概算叛国、哗变，随便你们怎么叫吧，可要是议会在听着，就把你们的屁话塞回自己的蒸汽孔里去，我们宁愿活命！海拔上升，准备接近地面，这里是阴霾指挥官帕默，播报完毕——”]], "_t")
 t("erratic scribblings", "潦草的字迹", "_t")
-t("why is it down there why is it ANYWHERE", "它为什么会在下面？它为什么会出现在任何地方？", "_t")
+t("why is it down there why is it ANYWHERE", "它怎么会在下面？这东西怎么会存在啊？！", "_t")
 t("If anyone finds this, tell the Jarsovi brothers their father lov", "如果有人能找到这张纸，请告诉贾索维兄弟，他们的父亲爱…", "_t")
 t("Too many of them.  Couldn't pull more Atmos back in, wasn't safe, couldn't tell them from the others.  Hope we've got enough fuel to get us to the surface.", "他们太多了！我们没法救回更多的同胞，这太危险了，已经没法分辨哪些是他们，哪些是那些家伙了。希望还有足够的燃料让我们可以钻出地面。", "_t")
 t("What have we done...  why didn't I stop it?", "我们到底做了什么…为什么我没有阻止这一切！", "_t")
@@ -2640,7 +2640,7 @@ t("(This note had already caught fire when the paradox anomaly pulled it in from
 section "tome-orcs/data/lore/orcs.lua"
 
 t("orc prides", "兽人部落", "newLore category")
-t("The Shunned Kruk", "遭排斥的克鲁克部族", "_t")
+t("The Shunned Kruk", "受排挤的克鲁克部族", "_t")
 t([[Our pride has never been held in high esteem by the others.  We were the backbone of Garkul's army, the supply-runners, the road-builders, the medics tending to the wounded - all roles that had to be done to support those who gloriously fought in the thick of battle...  Alas, all this meant is that the others only barely accepted our necessity, barely concealing their distaste for us "cowards" and "weaklings."  Garkul stood up for us whenever the opportunity arose, so their prejudices were a moot point until his defeat; unfortunately, once the Allied Kingdoms started pushing us back and attacking the fortified towns we'd built in Maj'Eyal, we took the blame for not making them strong enough to hold off all attackers.  "What good are they?"  Rak'shor once asked.  "Even when they're hiding behind us, they still can't make anything worthwhile!"  When it was revealed that our then-leader had held off the Allied Kingdoms at one of their strongholds to buy enough time for most of our Pride's women and children to retreat to Var'Eyal, by way of launching ancient Nargol golems into human ranks via trebuchet, the accusations of cowardice gave way to ones of selfishness and betrayal.  We kept quiet about them, hoping to change their minds when rebuilding Orcish towns in Var'Eyal, hoping that they would come to see reason when they had roofs over their heads and wells to drink from, courtesy of our Pride; it seemed to work for the time being.  We kept our distance from the others, building our own homes in a distant corner of the continent, and only sending small groups out to do minor repair and construction.  The walls we built were strong enough to keep the Sunwall forces from simply walking over them, and that seemed to be enough.
 
 Alas, this acceptance would neither grow nor last.  One fateful night, Grand Architect Kruk came running back after a meeting with the other leaders of the Prides, saying we had to leave immediately, and that the women had to go first.  To this day, we are not entirely certain what drove her to such a panic...  she only told us that we would never want peace with the other Prides if we knew what we were running from, and that we may need that peace someday.  We swiftly built a bridge to the Clork Peninsula over the next few days, looking back over our shoulders towards the other Prides as we worked, and on the night the last Orc made it across, Kruk set it ablaze with burning arrows.  On the distant shore, we could only see the torches of those who we had narrowly escaped.
@@ -7315,7 +7315,7 @@ t("and dispersed across the timelines", "并将其分散到各个世界线", "_t
 section "tome-orcs/data/zones/pocket-time/zone.lua"
 
 t("Pocket of Distorted Time", "扭曲时间之隙", "_t")
-t("Time-locked Vault", "时间锁定宝库", "_t")
+t("Time-locked Vault", "时锁宝库", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/primal-forest/grids.lua"
@@ -7443,8 +7443,8 @@ t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s叫着：“你逃不�
 t("Amakthel's Eye", "阿马克泰尔的眼睛", "entity name")
 t("spiked tentacle", "尖刺触手", "entity name")
 t("A huge tentacle, ready to crush you with its many spikes.", "一个巨大的触手，准备用它的许多尖刺粉碎你。", "_t")
-t("oozing tentacle", "粘液触手", "entity name")
-t("Ooze pours out of this disgusting tentacle.", "粘液从这个恶心的触手中渗出。", "_t")
+t("oozing tentacle", "黏液触手", "entity name")
+t("Ooze pours out of this disgusting tentacle.", "黏液从这条恶心的触手中涌出。", "_t")
 t("eyed tentacle", "带眼触手", "entity name")
 t("A single malevolent eye is set atop this tentacle. And it watches you.", "触手上长着一只恶毒的眼睛。它正紧盯着你。", "_t")
 t("Sher'Tul High Priest", "夏·图尔高阶祭司", "entity name")
@@ -7637,7 +7637,7 @@ t("This big undead minotaur is carrying a nasty looking hammer, imbued with ligh
 ------------------------------------------------
 section "tome-orcs/data/zones/town-kruk/objects.lua"
 
-t("The Shunned Kruk", "遭排斥的克鲁克部族", "entity name")
+t("The Shunned Kruk", "受排挤的克鲁克部族", "entity name")
 t("A history lesson.", "历史课。", "_t")
 t("Yeti Mind Controller", "雪人精神控制仪", "entity name")
 t("This device seems to be designed to 'hack' the mind of a wild yeti to make it able to be used as a weapon of war.", "该装置似乎是为了“侵入”荒野雪人的心智而设计的，以便将其用作战争武器。", "_t")

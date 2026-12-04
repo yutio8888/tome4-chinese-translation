@@ -10,8 +10,8 @@ Free Whitehooves	自由白蹄	T.PN.FACTION	society	faction name	existing	dlc	Emb
 Whitehooves	白蹄	T.PN.FACTION	society	faction name	existing	dlc	Embers of Rage 阵营	
 Kar'Haïb Dominion	卡尔·亥巴巨魔帝国	T.PN.FACTION	society	faction name	existing	dlc	Embers of Rage 阵营	
 Atmos Tribe	气之部族	T.PN.FACTION	society	faction name	preferred	dlc	Embers of Rage 阵营专名；统一为“气之部族”（叙事文本曾作“气之部落”），与气之部族 NPC/叙事一致	
-The Shunned Kruk	遭排斥的克鲁克部族	T.PN.FACTION	society	_t	preferred	dlc	Embers of Rage 克鲁克部族史手札标题；Shunned 表示遭其他兽人部族排斥，并非主动隐逸	
-The Shunned Kruk	遭排斥的克鲁克部族	T.PN.FACTION	society	entity name	preferred	dlc	同名手札实体；与手札标题统一	
+The Shunned Kruk	受排挤的克鲁克部族	T.PN.FACTION	society	_t	preferred	dlc	Embers of Rage 克鲁克部族史手札标题；Shunned 表示遭其他兽人部族排斥，并非主动隐逸	""
+The Shunned Kruk	受排挤的克鲁克部族	T.PN.FACTION	society	entity name	preferred	dlc	同名手札实体；与手札标题统一	""
 Marus of Elvala	埃尔瓦拉的马鲁斯	T.PN.PERSON	society	nil	existing	core		
 Ungrol of Last Hope	最后的希望城的温格洛	T.PN.PERSON	society	nil	preferred	core	最后的希望城炼金术士；统一独立名称与墓地任务中的称呼	
 Tannen	泰恩	T.PN.PERSON	society	entity name	preferred	core	最后的希望城法师与传送门研究者；统一实体名、任务说明和对话中的称呼	

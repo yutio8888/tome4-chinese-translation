@@ -1,0 +1,58 @@
+{
+  "confirmed": [],
+  "advisory": [
+    {
+      "id": "0b1c580504f5",
+      "reason": "固定核心的 Oozewalk 通过黏液移动。「探戈」是现行既有名称。该技能的授权范围为黏液用字与关联说明，名称只换规范字。"
+    },
+    {
+      "id": "e8732cffb317",
+      "reason": "弹药说明中的百分比速记原有。燃烧弹条已同步「黏性沥青」，其他弹种说明与现有布局沿用基线。"
+    },
+    {
+      "id": "5dc2665a67d1",
+      "reason": "固定 unlock 文本表示可创建软泥使角色，译文「能学习」是基线措辞。当前引用仅因职业特点中的「黏液」纳入，角色创建句保留。"
+    }
+  ],
+  "rejected": [],
+  "resolved_before_recheck": [
+    {
+      "id": "c62f0b16afdb",
+      "reason": "同一短语内「粘稠的黏液」统一为「黏稠的黏液」，补齐同词的未鉴定名和梦境分泌物说明。"
+    },
+    {
+      "id": "f0257b250a3f",
+      "reason": "对照 mucus.lua:283–315，直接相关技能说明补「个」、分明视野和射程要求及起点必须是自己的黏液，保持两个参数。"
+    },
+    {
+      "id": "28b52f4407a1",
+      "reason": "对照 npcs.lua 的投掷、爆开、缩减视野三步，用同一术语并理顺实际语序，保持两个参数。"
+    },
+    {
+      "id": "9fbd47624a1f",
+      "reason": "对照 Orcs slumbering-caves 的触手描述，统一「黏液」，采用合适量词并保留 pours out 的流量语感。"
+    }
+  ],
+  "validation": {
+    "strict_proposal_occurrences": 63,
+    "strict_lint": {
+      "translations": 30317,
+      "errors": 0,
+      "warnings": 0
+    },
+    "published_runtime_assertions": 63,
+    "protected_lua_occurrences": 44,
+    "publish_dry_run": {
+      "new_sha256": "786faf38ceeee1403c8b42966afb8c94f8e07e0706d86d24f20a8b5b3ea8b006",
+      "new_entries": 13835,
+      "dlc_entries": 5461
+    }
+  },
+  "candidate_sha256": {
+    "initial": "c44d9733e3abe5bf337e43bec7f5bdb217fc761e9e045588631047a75f77a24e",
+    "recheck": "856915a072b25e4c0ac2b23598fa23011c1660614bec839cba68be0ce315c040",
+    "final": "4789a34f5f47019a511dba7f54c5cca26df56a4c324513ccd87e46f71e69c3f7",
+    "source_evidence": "cba51a67f3b8fc9f45e8dd6d36eaa70fb7a11008a5d3a3128223ecb2d3099a8c"
+  },
+  "notes": "初轮 A/B 各 61 条，定点 A/B 各 6 条，最终逐条匹配冻结 revision，63 条记入 T2。历法、深渊咆哮及厚重的珊瑚板保持。六个子 agent 均确认归档。"
+}

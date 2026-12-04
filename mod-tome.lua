@@ -4051,7 +4051,7 @@ Yes master.]], [[#LIGHT_GREEN#*傀儡用毫无起伏的声音说道*#WHITE#
 ------------------------------------------------
 section "mod-tome/data/chats/alchemist-hermit.lua"
 
-t("SON OF A RITCH! YOU SHOW UP TEN MINUTES AFTER I GET THE NEWS THAT SOME JACKASS ALREADY FINISHED THE ELIXIRS AND IS GETTING ACCEPTED BY THE BROTHERHOOD. WHAT THE HELL TOOK YOU SO LONG? MIRVENIA'S MAMMARIES, I'LL TAKE THESE AND MAKE YOU YOUR REWARD, BUT ONLY BECAUSE A CURSE WILL KILL ME IF I DON'T. AND IF IT TASTES LIKE PISS, THAT'S YOUR IMAGINATION, I'M SURE.", "见鬼！我刚收到消息说某个蠢货已经制成了药剂、要被兄弟会接纳了，十分钟后你才出现，到底什么该死的事情耽误了你这么久？！米尔维妮娅的奶子！把你那些该死的材料给我，我会给你做奖品——但这只是因为不做的话诅咒会要了我的命。要是药水味道尝上去像马尿一样的话那一定是你的错觉，我敢肯定。", "_t")
+t("SON OF A RITCH! YOU SHOW UP TEN MINUTES AFTER I GET THE NEWS THAT SOME JACKASS ALREADY FINISHED THE ELIXIRS AND IS GETTING ACCEPTED BY THE BROTHERHOOD. WHAT THE HELL TOOK YOU SO LONG? MIRVENIA'S MAMMARIES, I'LL TAKE THESE AND MAKE YOU YOUR REWARD, BUT ONLY BECAUSE A CURSE WILL KILL ME IF I DON'T. AND IF IT TASTES LIKE PISS, THAT'S YOUR IMAGINATION, I'M SURE.", "见鬼！我刚收到消息说某个蠢货已经制成了药剂、要被兄弟会接纳了，十分钟后你才出现，到底什么该死的事情耽误了你这么久？！米雯尼雅的奶子！把你那些该死的材料给我，我会给你做奖品——但这只是因为不做的话诅咒会要了我的命。要是药水味道尝上去像马尿一样的话那一定是你的错觉，我敢肯定。", "_t")
 t([[#LIGHT_GREEN#*The halfling hands you a note that says, 'Heard %s managed to make a %s while you've been loafing. Hurry the hell up next time.*#WHITE#
 		I STILL CAN'T HEAR A DAMNED THING. FORTUNATELY, YOU DON'T LOOK LIKE THE SORT THAT MAKES INTERESTING CONVERSATION.]], [[#LIGHT_GREEN#*那个半身人递给你一张纸条，上面写着：听说 %s 趁你磨洋工的工夫制造了 %s。下次给我快点。*#WHITE#
 		我还是什么都听不见。幸运的是，看你的样子，跟你聊天也没什么意思。]], "tformat")
@@ -6944,7 +6944,7 @@ t("pinning cold", "定身寒冷", "damage type")
 t("freeze", "冰冻", "damage type")
 t("Frozen!", "冻结！", "_t")
 t("Resist!", "抵抗！", "_t")
-t("sticky smoke", "粘性烟雾", "damage type")
+t("sticky smoke", "黏性烟雾", "damage type")
 t("acid blind", "酸性致盲", "damage type")
 t("blinding darkness", "致盲暗影", "damage type")
 t("blinding light", "致盲之光", "damage type")
@@ -7081,7 +7081,7 @@ t("distorting physical", "物理扭曲", "damage type")
 t("dreamforge", "梦之熔炉", "damage type")
 t("%s resists the forge bellow!", "%s抵抗了熔炉鼓风！", "logSeen")
 t("%s resists the dream forge!", "%s抵抗了梦之熔炉！", "logSeen")
-t("natural mucus", "自然粘液", "damage type")
+t("natural mucus", "自然黏液", "damage type")
 t("disarming acid", "酸性缴械", "damage type")
 t("%s resists disarming!", "%s抵抗了缴械！", "logSeen")
 t("corrosive acid", "腐蚀之酸", "damage type")
@@ -7110,7 +7110,7 @@ t("%s<smoke>#LAST#", "%s<烟雾>#LAST#", "tformat")
 t("flare", "闪光弹", "damage type")
 t("%s resists the blinding flare!", "%s抵抗了致盲闪光！", "logSeen")
 t("flare light", "闪光弹光", "damage type")
-t("sticky pitch", "粘性沥青", "damage type")
+t("sticky pitch", "黏性沥青", "damage type")
 t("fire sunder", "火焰破甲", "damage type")
 t("shadow smoke", "暗影烟雾", "damage type")
 t("frozen earth", "冻结大地", "damage type")
@@ -7409,7 +7409,7 @@ t("Stairs lead downwards into rubble.", "向下通往瓦砾之中的楼梯。", 
 ------------------------------------------------
 section "mod-tome/data/general/events/slimey-pool.lua"
 
-t("slimey pool", "史莱姆池", "_t")
+t("slimey pool", "黏液池", "_t")
 t("%s (slimey)", "%s（黏滑）", "tformat")
 
 ------------------------------------------------
@@ -8284,7 +8284,7 @@ t("A headless, round creature with stubby legs and arms.  Its body seems to be a
 t("blade horror", "刀锋恐魔", "entity name")
 t("Blades whirl in the air around this thin, floating figure. The air around it swirls with force, threatening to tear apart anything that approches, if the blades don't do it first.", "刀锋环绕着这个瘦削漂浮的身影旋转。周围的空气猛烈涌动，威胁着要将任何靠近的东西撕成碎片——如果刀锋没有先做到的话。", "_t")
 t("oozing horror", "黏液恐魔", "entity name")
-t("A massive, amorphous blob of green slime crawls on the ground towards you. Eyes drift through the viscous mass, scanning for potential prey.", "一团巨大的、无定形的绿色粘液在地面上向你爬来。一只只眼睛在这团黏稠物质中游移，搜寻潜在的猎物。", "_t")
+t("A massive, amorphous blob of green slime crawls on the ground towards you. Eyes drift through the viscous mass, scanning for potential prey.", "一团巨大的、无定形的绿色黏液在地面上向你爬来。一只只眼睛在这团黏稠物质中游移，搜寻潜在的猎物。", "_t")
 t("umbral horror", "暗影恐魔", "entity name")
 t("A dark shifting shape stalks through the shadows, blending in seamlessly.", "一个暗色变换的身影在阴影中潜行，完美地融入其中。", "_t")
 t("dreaming horror", "梦境恐魔", "entity name")
@@ -11094,7 +11094,7 @@ t("green worm", "绿色蠕虫", "entity name")
 t("dead green worm", "死亡的绿色蠕虫", "_t")
 t("A dead green worm, painstakingly separated from its tangle of companions.", "一条死掉的绿色蠕虫，是费尽心思才从缠作一团的同伴中分离出来的。", "_t")
 t("vial of wight ectoplasm", "一瓶尸妖灵质", "entity name")
-t("viscous slime", "粘稠的黏液", "_t")
+t("viscous slime", "黏稠的黏液", "_t")
 t("Cloudy and thick. Only by bottling it can you prevent it from evaporating within minutes.", "浑浊且粘稠的液体。只有把它装进瓶子里，才能防止它在几分钟内蒸发。", "_t")
 t("xorn fragment", "索尔石碎片", "entity name")
 t("chunk of stone", "一块石头", "_t")
@@ -11444,9 +11444,9 @@ section "mod-tome/data/general/objects/lore/fun.lua"
 t("trollish poem", "巨魔诗歌", "entity name")
 t("A poem written by a... troll?", "一首由……巨魔？所写的诗歌", "_t")
 t("necromancer poem", "死灵法师颂", "entity name")
-t("A poem written by a... Necromancer?", "一首诗歌，作者是……死灵法师？", "_t")
+t("A poem written by a... Necromancer?", "一首……死灵法师写的诗？", "_t")
 t("rogues do it from behind", "盗贼从背后下手", "entity name")
-t("A poem written for a rogue?", "一首写给某个盗贼的诗歌？", "_t")
+t("A poem written for a rogue?", "写给盗贼的一首诗？", "_t")
 t("how to become a necromancer, part %d", "如何成为死灵法师，第%d章", "tformat")
 t("How to become a powerful Necromancer!", "如何成为强大的死灵法师！", "_t")
 t("\"Dust to Dust\", an undead hunter's guide, by Aslabor Borys", "“尘归尘”，亡灵猎手指南，作者：阿斯拉伯·波利斯", "entity name")
@@ -11474,7 +11474,7 @@ t("memories of Artelia Firstborn", "首生者亚特莱的记忆", "entity name")
 t("The memories of the first elf ever to awaken.", "第一个醒来的精灵的记忆。", "_t")
 t("human myth of creation", "人类的创世传说", "entity name")
 t("Myth of creation of the humans.", "人类的创世传说。", "_t")
-t("a logical analysis of creation, by philosopher Smythen", "对创世的逻辑分析，哲学家斯迈森著", "entity name")
+t("a logical analysis of creation, by philosopher Smythen", "创世的逻辑分析，哲学家斯迈森著", "entity name")
 t("Myth of creation of the halflings.", "半身人的创世传说。", "_t")
 t("Tale of the Moonsisters", "月亮姐妹的传说", "entity name")
 t("The creation of Eyal's moons.", "埃亚尔月亮的创造。", "_t")
@@ -12955,11 +12955,11 @@ t("charm", "护符", "entity type")
 t("totem", "图腾", "entity subtype")
 t("The Guardian's Totem", "守卫者图腾", "entity name")
 t("a cracked stone totem", "损坏的石头图腾", "_t")
-t("This totem of ancient stone oozes a thick slime from myriad cracks. Nonetheless, you sense great power within it.", "这个古老的石制图腾的石缝里不断涌出粘液。尽管如此，你仍能感受到它的巨大能量。", "_t")
+t("This totem of ancient stone oozes a thick slime from myriad cracks. Nonetheless, you sense great power within it.", "这个古老的石制图腾的石缝里不断涌出黏液。尽管如此，你仍能感受到它的巨大能量。", "_t")
 t("call forth an immobile antimagic pillar for 10 turns.  (It spits slime, pulls in, stuns, and burns the arcane resources of your foes, while emitting an aura of silence against them within range 5, and will silence you for 5 turns when first summoned.)", "召唤一个无法移动的反魔石柱 10 回合。（它可以喷吐史莱姆、拉拽、震慑并燃烧敌人的奥术资源，同时在5格范围内对它们施放沉默光环，并且首次召唤时会沉默你5回合。）", "_t")
 t("Not enough space to invoke!", "没有足够的空间召唤！", "logPlayer")
 t("Stone Guardian", "石制守护者", "_t")
-t("This massive stone pillar drips with a viscous slime. Nature's power flows through it, obliterating magic all around it...", "这根巨大的石柱滴落着粘稠的粘液。自然之力在其中奔涌，湮灭周围的一切魔法……", "_t")
+t("This massive stone pillar drips with a viscous slime. Nature's power flows through it, obliterating magic all around it...", "这根巨大的石柱滴落着黏稠的黏液。自然之力在其中奔涌，湮灭周围的一切魔法……", "_t")
 t("#Source# uses %s to summon a natural guardian!", "#Source#使用%s召唤自然守卫者！", "logCombat")
 t("Cloth of Dreams", "梦幻披风", "entity name")
 t("Touching this cloak of otherworldly fabric makes you feel both drowsy yet completely aware.", "这件披风由异界的织物制成，触摸它时你会既昏昏欲睡又十分清醒。", "_t")
@@ -13165,7 +13165,7 @@ t("These cracked boots are caked with a thick layer of mud. It isn't clear who t
 t("boost movement speed by 300% for up to 5 turns (or until you perform a non-movement action)", "增加移动速度300%，最多持续五回合。（任何非移动行动会打断这个效果）", "_t")
 t("%s digs in %s %s.", "%s使用了%s%s。", "logSeen")
 t("Sludgegrip", "泥泞之握", "entity name")
-t("slimy gloves", "粘液覆盖的手套", "_t")
+t("slimy gloves", "黏液覆盖的手套", "_t")
 t("These gloves are coated with a thick, green liquid.", "这双手套被粘稠的绿色液体覆盖。", "_t")
 t("Ring of the Archlich", "大巫妖之戒", "entity name")
 t("dusty, cracked ring", "布满尘土且有裂纹的戒指", "_t")
@@ -16450,7 +16450,7 @@ And they can feel it now. Each in turn grabs a weapon and begins to head your wa
 他们曾经想杀死你，但最终却选择抛弃你，让你自生自灭。他们当时能察觉你变成了什么。
 如今，他们又感觉到了。他们一个接一个拿起武器，开始朝你走来……
 ]], "_t")
-t("The Dream's End", "梦的终结", "_t")
+t("The Dream's End", "梦境终结", "_t")
 t([[You wake up in the tranquil meadow, feeling refreshed. The dream seemed to release you from a burden you've been carrying.
 As you lie there you notice yourself turning something around in your hand. It is the small acorn from the dream.
 You open your hand and see that it has been stained with someone else's blood. You grip the acorn tighter until you can feel the pain of the biting iron.
@@ -16660,7 +16660,7 @@ You rise and prepare to kill again.
 section "mod-tome/data/lore/kor-pul.lua"
 
 t("kor'pul", "卡·普尔", "newLore category")
-t("journal page (kor'pul)", "日记书页（卡·普尔）", "_t")
+t("journal page (kor'pul)", "日记残页（卡·普尔）", "_t")
 t([[Damn that Zemekkys! Damn his insane experiments!! Why in the blackest night did I ever agree to take part in them?!
 
 Oh yeah, because I was broke. Bah...
@@ -16804,7 +16804,7 @@ Quoth King Toknor: "I have lived for the future, a future of peace and prosperit
 
 万王之王，最后的希望创始人，兽人清剿者，卓越纪的缔造者。这位为和平而战并赢得胜利的战士，值得世人永远铭记。
 图库纳国王曾言：“我为未来而活——一个和平繁荣、人人自由的未来。如今能亲眼见到这个未来，我何其欣慰……是啊，它比任何刀剑更明亮，比任何护甲更坚固，比任何战争更长久。纵然我在肉体与思想上都是一名战士，我的心却属于和平。”]], "_t")
-t("All Hail Queen Mirvenia the Inspirer!", "鼓舞者米雯尼雅女王万岁！", "_t")
+t("All Hail Queen Mirvenia the Inspirer!", "启迪者米雯尼雅女王万岁！", "_t")
 t([[Born the 5th Flare, Year of Pyre 688
 Died the 2th Summertide, Year of Ascendancy 113
 
@@ -17769,7 +17769,7 @@ But Human did not cry, for the coal in his heart burned hot, and he knew he was 
 盖里克十分难过，他看着人类说：“对不起，现在已不是创世者的时代了，我也必须离开。”
 于是盖里克缓缓步入了黑暗。
 人类并未因此哭泣，因为他胸中的煤炭炽热地燃烧着，而他知道自己并非真正孤单。]], "_t")
-t("a logical analysis of creation, by philosopher Smythen", "对创世的逻辑分析，哲学家斯迈森著", "_t")
+t("a logical analysis of creation, by philosopher Smythen", "创世的逻辑分析，哲学家斯迈森著", "_t")
 t([[Many are the tales of how our world was made, from the absurd to the romantic to the horrific. But they are all mere myths, with no more than seeds of truth to even the most reliable. The history of our race goes back far, but it is tantalisingly scant in details from before we met the other races. Indeed, it is only through our battles with the others that we halflings have any ancient records at all.
 
 The elves one would suspect of having the greatest knowledge of elder times, but they are aloof and silent. One must judge from this that either they do not know, or that the truth ashames them. The latter would certainly not surprise me.
@@ -18313,7 +18313,7 @@ Now to Nature you are dust"]], [[厄流纪崛起一位大法师
 你却信奉奥术之器
 如今你已化为尘土，归于自然”]], "_t")
 t("dreamscape", "梦境空间", "newLore category")
-t("If I Should Die Before I Wake", "若我死于醒来之前", "_t")
+t("If I Should Die Before I Wake", "若我在醒来前死去", "_t")
 t([[You wake suddenly from your unexpected slumber and attempt to quickly regain your bearings. However, you are not prepared for the bizarre vision that greets you: instead of land and sky you see only amorphous shapes and varying degrees of light. A strange psychedelic haze permeates the air and otherworldly colors and shadows flicker in and out of your peripheral vision. 
 As you begin to come to grips with this strange environment, you realize with horror that you cannot move! Your body feels as if it is completely without weight and try as you may you cannot budge an inch. You experience a sense of Déjà Vu as you recall past nightmares of being paralyzed. That's when it strikes you: you never woke up at all, you're still asleep! This epiphany is only reinforced when you notice a strange phenomenon: mirror copies of yourself are being slowly projected from where you stand and are moving about of their own volition.
 They all seem to be focused on something in particular, but what? Just as soon as you set your mind to discerning what your dreamselves are focusing on, you feel it. With horror, you realize that you are not alone here. 
@@ -18599,7 +18599,7 @@ And what I think is what is real.]], [[破碎的土地，破碎的思绪。我�
 section "mod-tome/data/lore/old-forest.lua"
 
 t("old forest", "古老森林", "newLore category")
-t("journal entry (old forest)", "日志条目（古老森林）", "_t")
+t("journal entry (old forest)", "日志一则（古老森林）", "_t")
 t([[#{italic}#From the notes of Darwood Oakton, explorer:
 #{bold}#CHAPTER ONE: THE SHER'TUL
 
@@ -19861,7 +19861,7 @@ section "mod-tome/data/maps/towns/last-hope.lua"
 
 t("Statue of King Tolak the Fair", "公正王托拉克的雕像", "_t")
 t("Statue of King Toknor the Brave", "勇者图库纳国王的雕像", "_t")
-t("Statue of Queen Mirvenia the Inspirer", "鼓舞者米雯尼雅女王的雕像", "_t")
+t("Statue of Queen Mirvenia the Inspirer", "启迪者米雯尼雅女王的雕像", "_t")
 t("Declaration of the Unification of the Allied Kingdoms", "联合王国统一公告", "_t")
 
 ------------------------------------------------
@@ -24987,8 +24987,8 @@ t("higher draconic abilities", "高等龙族", "talent type")
 t("Take on the aspects of aged and powerful dragons.", "继承远古真龙的力量使你能使用强大的龙族技能。", "_t")
 t("mindstar mastery", "灵晶掌握", "talent type")
 t("Learn to channel your mental power through mindstars, forming powerful psionic blades.", "学会将你的精神能量灌注于灵晶中，产生心灵利刃。", "_t")
-t("mucus", "粘液", "talent type")
-t("Cover the floor with natural mucus.", "用自然粘液覆盖地面。", "_t")
+t("mucus", "黏液", "talent type")
+t("Cover the floor with natural mucus.", "用自然黏液覆盖地面。", "_t")
 t("ooze", "软泥", "talent type")
 t("Your body and internal organs are becoming more ooze-like in nature, allowing you to spawn more of you.", "你的身体和内脏正变得越来越像软泥怪，使你能够分裂出更多的自己。", "_t")
 t("moss", "苔藓", "talent type")
@@ -25204,49 +25204,49 @@ t([[Instantly grow a moss circle of radius %d at your feet.
 ------------------------------------------------
 section "mod-tome/data/talents/gifts/mucus.lua"
 
-t("Mucus", "粘液", "talent name")
+t("Mucus", "黏液", "talent name")
 t([[For %d turns, you lay down mucus where you walk or stand.
 		The mucus is placed automatically every turn and lasts %d turns.
 		At talent level 4 or greater, the mucus will expand to a radius 1 area from where it is placed.
 		Your mucus will poison all foes crossing it, dealing %0.1f nature damage every turn for 5 turns (stacking).
 		In addition, each turn, you will restore %0.1f Equilibrium while in your own mucus, and other friendly creatures in your mucus will restore 1 Equilibrium both for you and for themselves.
-		The Poison damage and Equilibrium regeneration increase with your Mindpower, and laying down more mucus in the same spot will intensify its effects and refresh its duration.]], [[你开始在你经过或站立的地方滴落粘液，持续 %d 回合。
-		粘液每回合自动放置，持续 %d 回合。
-		技能等级达到 4 级或以上时，粘液会从放置位置扩展到半径 1 的范围。
-		粘液会使所有经过的敌人中毒，每回合造成 %0.1f 自然伤害，持续 5 回合（可叠加）。
-		站在自己的粘液上时，你每回合降低 %0.1f 点失衡值；每个处在你粘液中的其他友方单位，每回合都会为你和其自身各降低 1 点失衡值。
-		毒素伤害和失衡值降低量受精神强度加成；在同一位置铺设更多粘液会强化其效果，并刷新持续时间。]], "tformat")
+		The Poison damage and Equilibrium regeneration increase with your Mindpower, and laying down more mucus in the same spot will intensify its effects and refresh its duration.]], [[你开始在你经过或站立的地方滴落黏液，持续 %d 回合。
+		黏液每回合自动放置，持续 %d 回合。
+		技能等级达到 4 级或以上时，黏液会从放置位置扩展到半径 1 的范围。
+		黏液会使所有经过的敌人中毒，每回合造成 %0.1f 自然伤害，持续 5 回合（可叠加）。
+		站在自己的黏液上时，你每回合降低 %0.1f 点失衡值；每个处在你黏液中的其他友方单位，每回合都会为你和其自身各降低 1 点失衡值。
+		毒素伤害和失衡值降低量受精神强度加成；在同一位置铺设更多黏液会强化其效果，并刷新持续时间。]], "tformat")
 t("Acid Splash", "酸液飞溅", "talent name")
 t([[Calling upon nature, you cause the ground to erupt in an radius %d acidic explosion, dealing %0.1f acid damage to all creatures and creating mucus in the area.
 		Any Mucus Oozes you have active will, if in line of sight, instantly spit slime (at reduced power) at one of the targets hit by the splash.
-		The damage increases with your Mindpower.]], [[你召唤大自然的力量，引发半径 %d 格的酸液爆炸，对所有目标造成 %0.1f 酸性伤害，并在区域内制造粘液。
-		你现有的粘液软泥怪若在视线内，会立即以较低威力向一个被酸液飞溅命中的目标喷吐粘液。
+		The damage increases with your Mindpower.]], [[你召唤大自然的力量，引发半径 %d 格的酸液爆炸，对所有目标造成 %0.1f 酸性伤害，并在区域内制造黏液。
+		你现有的黏液软泥怪若在视线内，会立即以较低威力向一个被酸液飞溅命中的目标喷吐黏液。
 		伤害受精神强度加成。]], "tformat")
 t("Slime Spit", "史莱姆喷吐", "talent name")
 t([[Spits a beam of slime doing %0.2f slime damage.
 		The damage will increase with mindpower.]], [[喷射一道射线造成 %0.2f 史莱姆伤害。
 		伤害受精神强度加成。]], "tformat")
-t("Living Mucus", "粘液伙伴", "talent name")
-t("%s's mucus ooze", "%s的粘液软泥怪", "tformat")
-t("It's made from mucus and it's oozing.", "它由粘液构成，还在不断往外渗。", "_t")
+t("Living Mucus", "黏液伙伴", "talent name")
+t("%s's mucus ooze", "%s的黏液软泥怪", "tformat")
+t("It's made from mucus and it's oozing.", "它由黏液构成，还在不断往外渗。", "_t")
 t([[Your mucus is brought to near sentience.
 		Each turn, there is a %d%% chance that a random spot of your mucus will spawn a Mucus Ooze.
 		Mucus Oozes last %d turns and will attack any of your foes by spitting slime at them.
 		You may have up to %d Mucus Oozes active at any time (based on your Cunning).
 		Any time you deal a mental critical, the remaining time on all of your Mucus Oozes will increase by 2.
-		The spawn chance increases with your Mindpower.]], [[你的粘液有了自己的感知。
-		每回合有 %d%% 几率，随机一个滴有你的粘液的格子会产生一只粘液软泥怪。
-		粘液软泥怪会存在 %d 回合，会向你的任何敌人释放史莱姆喷吐。
-		同时场上最多可存在 %d 只粘液软泥怪（基于你的灵巧值）。
-		每当你造成一次精神暴击，你的所有粘液软泥怪的存在时间会延长 2 回合。
+		The spawn chance increases with your Mindpower.]], [[你的黏液有了自己的感知。
+		每回合有 %d%% 几率，随机一个滴有你的黏液的格子会产生一只黏液软泥怪。
+		黏液软泥怪会存在 %d 回合，会向你的任何敌人释放史莱姆喷吐。
+		同时场上最多可存在 %d 只黏液软泥怪（基于你的灵巧值）。
+		每当你造成一次精神暴击，你的所有黏液软泥怪的存在时间会延长 2 回合。
 		生成概率受精神强度加成。]], "tformat")
-t("Oozewalk", "粘液探戈", "talent name")
-t("You can only Oozewalk from one area of mucus to another.", "你只能从粘液传送到另一处粘液。", "logPlayer")
+t("Oozewalk", "黏液探戈", "talent name")
+t("You can only Oozewalk from one area of mucus to another.", "你只能从黏液传送到另一处黏液。", "logPlayer")
 t([[You temporarily merge with your mucus, cleansing yourself of %d physical or magical detrimental effects.
 		You can then reemerge on any tile within sight and range that is also covered by mucus.
-		This is quick, performed in only %d%% of the normal time, but you must be in contact with your mucus.]], [[你暂时性的和粘液融为一体，净化你身上 %d 物理或魔法负面效果。
-		然后，你可以闪现到视野且射程内任何有粘液覆盖的区域。
-		此技能使用速度很快，只消耗一般技能使用时间的 %d%%， 但只有当你站在粘液区时才能使用。]], "tformat")
+		This is quick, performed in only %d%% of the normal time, but you must be in contact with your mucus.]], [[你暂时与自己的黏液融为一体，清除身上 %d 个物理或魔法负面效果。
+		然后，你可以闪现到能看到、在射程内且被黏液覆盖的格子。
+		你必须站在自己的黏液上才能使用，行动耗时仅为通常的 %d%%。]], "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/gifts/ooze.lua"
@@ -25254,7 +25254,7 @@ section "mod-tome/data/talents/gifts/ooze.lua"
 t("Mitosis", "有丝分裂", "talent name")
 t("You try to split, but there is no free space close enough to summon!", "你尝试分裂，但是周围空余空间不足！", "logPlayer")
 t("bloated ooze", "浮肿软泥怪", "_t")
-t("It's made from your own flesh and it's oozing.", "它由你自己的血肉构成，还在不断渗出粘液。", "_t")
+t("It's made from your own flesh and it's oozing.", "它由你自己的血肉构成，还在不断渗出黏液。", "_t")
 t([[In addition, you restore %0.1f Equilibrium per turn while this talent is active.
 		]], [[同时，当这个技能开启时，每回合降低 %0.1f 点失衡值。
 		]], "tformat")
@@ -25320,7 +25320,7 @@ t([[You use your psiblades to fire a small worm at a foe.
 t("Unstoppable Nature", "自然无阻", "talent name")
 t([[Surround yourself with natural forces, ignoring %d%% nature resistance of your targets.
 		In addition, any time you deal damage with a wild gift there is a %d%% chance that one of your mucus oozes will spit at the target as a free action.]], [[你的周围充满了自然力量，忽略目标 %d%% 的自然伤害抗性。
-		同时，每次你使用自然力量造成伤害时，有 %d%% 概率你的一个粘液软泥怪会向目标释放喷吐，这个攻击不消耗时间。]], "tformat")
+		同时，每次你使用自然力量造成伤害时，有 %d%% 概率你的一个黏液软泥怪会向目标释放喷吐，这个攻击不消耗时间。]], "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/gifts/sand-drake.lua"
@@ -25387,8 +25387,8 @@ t("Slime Spit", "史莱姆喷吐", "talent name")
 t([[Spit slime at your target doing %0.1f nature damage and slowing it down by 30%% for 3 turns.
 		The slime can bounce from foe to foe, hitting up to a total of %d target(s).
 		Additional targets must be within 6 tiles of each other and the slime loses %0.1f%% damage per bounce.
-		The damage will increase with your Mindpower]], [[向目标喷吐粘液，造成 %0.1f 自然伤害，并使其减速 30%%，持续 3 回合。
-		粘液会在敌人之间弹射，最多命中总计 %d 个目标。
+		The damage will increase with your Mindpower]], [[向目标喷吐黏液，造成 %0.1f 自然伤害，并使其减速 30%%，持续 3 回合。
+		黏液会在敌人之间弹射，最多命中总计 %d 个目标。
 		后续目标彼此之间必须相距不超过 6 格，每次弹射都会损失 %0.1f%% 伤害。
 		伤害随精神强度提高。]], "tformat")
 t("Poisonous Spores", "毒性孢子", "talent name")
@@ -25670,8 +25670,8 @@ t("", "", "_t")
 section "mod-tome/data/talents/gifts/summon-melee.lua"
 
 t("Jelly Spread", "果冻散布", "talent name")
-t("@source@ oozes over the ground!!", "@source@在地上散布粘液！！", "_t")
-t("Ooze over the floor, spreading caustic jelly in a radius of 1 lasting %d turns and dealing %d nature damage per turn to hostile creatures caught within.", "在 1 格范围内的地板上散布腐蚀性的粘液，持续 %d 回合，每回合对范围内所有敌对生物造成 %d 自然伤害。", "tformat")
+t("@source@ oozes over the ground!!", "@source@在地上散布黏液！！", "_t")
+t("Ooze over the floor, spreading caustic jelly in a radius of 1 lasting %d turns and dealing %d nature damage per turn to hostile creatures caught within.", "在 1 格范围内的地板上散布腐蚀性的黏液，持续 %d 回合，每回合对范围内所有敌对生物造成 %d 自然伤害。", "tformat")
 t("Mitotic Split", "受创裂变", "talent name")
 t("%d%% chance to split upon taking a single hit dealing at least %d%% of your maximum life.", "有 %d%% 的几率在受到至少相当于最大生命值 %d%% 的单次伤害时分裂。", "tformat")
 t("War Hound", "召唤：战争猎犬", "talent name")
@@ -26510,10 +26510,10 @@ t("Deadly Strikes", "致命破击", "talent name")
 t([[You hit your target, doing %d%% damage. If your attack hits, you gain %d armor penetration (APR) for %d turns.
 		The APR will increase with your Cunning.]], [[你打击目标，造成 %d%% 伤害。如果你击中了目标，你获得 %d 护甲穿透，持续 %d 回合。
 		护甲穿透受你的灵巧值加成。]], "tformat")
-t("Sticky Smoke", "粘性烟雾", "talent name")
+t("Sticky Smoke", "黏性烟雾", "talent name")
 t([[Throws a vial of sticky smoke that explodes in radius %d on your foes, reducing their vision range by %d for 5 turns.
 		Creatures affected by smoke bomb can never prevent you from stealthing, even if their proximity would normally forbid it.
-		Use of this will not break stealth.]], [[向你的敌人投掷一小瓶在半径 %d 格范围内爆炸的粘性烟雾，使他们的视野范围减少 %d， 持续5回合。
+		Use of this will not break stealth.]], [[你向敌人投掷一小瓶黏性烟雾，烟雾在半径 %d 格内爆开，使敌人的视野范围减少 %d 格，效果持续 5 回合。
 		受烟雾弹影响的生物永远不会阻止你潜行，即使通常情况下接近它们会导致无法潜行。
 		使用这个技能不会打破潜行。]], "tformat")
 t("Switch Place", "换位", "talent name")
@@ -30619,7 +30619,7 @@ Incendiary - Fire a shot that deals %d%% weapon damage as fire and covers target
 Venomous - Fire a shot that deals %d%% weapon damage as nature and explodes into a radius %d cloud of crippling poison for %d turns, dealing %0.2f nature damage each turn and giving affected targets a %d%% chance to fail talent usage.
 Piercing - Fire a shot that explodes into a radius %d burst of shredding shrapnel, dealing %d%% weapon damage as physical and removing %d beneficial physical effects or sustains.
 The poison damage dealt increases with your Physical Power, and status chance increases with your Accuracy.]], [[根据当前装填的弹药进行一次特殊的射击：
-燃烧弹- %d%% 火焰武器伤害。在半径 %d 格范围内用粘稠的沥青包裹目标 %d 回合，减少 %d%% 整体速度并降低其火焰抗性 %d%%。
+燃烧弹- %d%% 火焰武器伤害。在半径 %d 格范围内用黏性沥青包裹目标 %d 回合，减少 %d%% 整体速度并降低其火焰抗性 %d%%。
 剧毒弹- %d%% 自然武器伤害。爆炸会形成半径 %d 的致残毒气云，持续 %d 回合，每回合造成 %0.2f 自然伤害并使目标使用技能有 %d%% 几率失败。
 穿甲弹- 在半径 %d 格范围内爆炸，造成 %d%% 物理武器伤害，并移除 %d 个有益的物理效果或持续技能。
 毒素伤害受物理强度加成，状态触发几率受命中加成。]], "tformat")
@@ -34646,7 +34646,7 @@ The higher it gets the more off-balance they are with it. A high Equilibrium mak
 - 远距离的自然与酸性攻击
 - 天生反魔
 - 短暂召唤各种软泥怪到你身边
-- 使用软泥、史莱姆、粘液和苔藓来对抗自然的敌人#WHITE#
+- 使用软泥、史莱姆、黏液和苔藓来对抗自然的敌人#WHITE#
 
 所有野性系职业使用自然失衡值作为其能量，它代表着他们与自然之间的联系。
 失衡值越高，他们与自然越不平衡。失衡值过高可能导致能力使用失败并损失一个回合。
@@ -34799,8 +34799,8 @@ t("Whistling Vortex", "尖啸漩涡", "floorEffect desc")
 t("The target is in a whistling vortex, granting +%d ranged defense, -%d ranged accuracy and incoming projectiles are 30%% slower.", "目标处于尖啸漩涡中，获得 +%d 远程闪避、-%d 远程命中，向其飞来的抛射物速度降低 30%%。", "tformat")
 t("Fell Aura", "毁灭光环", "floorEffect desc")
 t("The target is surrounded by a fell aura, granting 40% critical damage bonus but -20% to all resistances.", "目标被毁灭光环所包围，增加 40% 暴击伤害，同时减少 20% 全体伤害抗性。", "_t")
-t("Slimey Pool", "史莱姆池", "floorEffect desc")
-t("The target is walking on slime. Decreasing movement speed by 20% and dealing 20 slime damage to any creatures attacking it.", "目标行走在史莱姆上。减少 20% 移动速度并对任何近战命中它的生物造成 20 点史莱姆伤害。", "_t")
+t("Slimey Pool", "黏液池", "floorEffect desc")
+t("The target is walking on slime. Decreasing movement speed by 20% and dealing 20 slime damage to any creatures attacking it.", "目标行走在黏液上。减少 20% 移动速度并对任何近战命中它的生物造成 20 点史莱姆伤害。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/timed_effects/magical.lua"
@@ -37375,11 +37375,11 @@ t("Fungal Blood", "真菌血液", "_t")
 t("You have %d fungal energies stored. Release them to heal by using the Fungal Blood prodigy.", "已储存 %d 真菌能量。使用真菌血液天赋来释放能量治疗。", "tformat")
 t("+Fungal Blood", "+真菌血液", "_t")
 t("-Fungal Blood", "-真菌血液", "_t")
-t("mucus", "粘液", "effect subtype")
-t("Mucus", "粘液", "_t")
-t("You lay mucus where you walk.", "在你行走过的地方留下粘液。", "tformat")
-t("+Mucus", "+粘液", "_t")
-t("-Mucus", "-粘液", "_t")
+t("mucus", "黏液", "effect subtype")
+t("Mucus", "黏液", "_t")
+t("You lay mucus where you walk.", "在你行走过的地方留下黏液。", "tformat")
+t("+Mucus", "+黏液", "_t")
+t("-Mucus", "-黏液", "_t")
 t("Corrosive Nature", "自然腐蚀", "_t")
 t("Acid damage increased by %d%%.", "酸性伤害增加 %d%%。", "tformat")
 t("#Target#'s acid damage is more potent.", "#Target#的酸性伤害增加。", "_t")
@@ -37568,9 +37568,9 @@ t("+Sentinel!", "+哨兵！", "_t")
 t("-Sentinel", "-哨兵", "_t")
 t("Rapid Movement", "高速移动", "_t")
 t("Increases movement speed by %d%%.", "增加移动速度 %d%%。", "tformat")
-t("Sticky Pitch", "粘稠沥青", "_t")
+t("Sticky Pitch", "黏性沥青", "_t")
 t("The target's global speed is reduced by %d%% and fire resistance by %d%%.", "目标整体速度减少 %d%%，火焰抗性减少 %d%%。", "tformat")
-t("#Target# is covered in sticky, flammable pitch.", "#Target#被粘稠易燃的沥青覆盖。", "_t")
+t("#Target# is covered in sticky, flammable pitch.", "#Target#被黏稠易燃的沥青覆盖。", "_t")
 t("+Pitch", "+沥青", "_t")
 t("#Target# is free from the pitch.", "#Target#脱离了沥青覆盖。", "_t")
 t("-Pitch", "-沥青", "_t")
@@ -38314,7 +38314,7 @@ t("Do you have anything worth living for?", "你有什么值得为之活下去�
 t("GRrrrrrllllll!", "噶呃～！", "_t")
 t("lost wife", "迷路的妻子", "entity name")
 t("bloated horror", "浮肿恐魔", "entity subtype")
-t("Your wife has been turned into a giant, bloated form that towers above you. Mucus and slime ooze from every orifice, dripping onto the floor. The sight and the smell make you retch.", "你的妻子变成了一只铁塔般的浮肿怪物。黏液和粘稠的液体从每个孔洞向外渗出，不断滴落在地板上。眼前的景象和扑鼻的气味使你异常反胃。", "_t")
+t("Your wife has been turned into a giant, bloated form that towers above you. Mucus and slime ooze from every orifice, dripping onto the floor. The sight and the smell make you retch.", "你的妻子变成了一只铁塔般的浮肿怪物。黏液和黏稠的液体从每个孔洞向外渗出，不断滴落在地板上。眼前的景象和扑鼻的气味使你异常反胃。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/zones/dreams/zone.lua"
@@ -38514,7 +38514,7 @@ t("Gorbat Pride", "加伯特部落", "_t")
 ------------------------------------------------
 section "mod-tome/data/zones/grushnak-pride/grids.lua"
 
-t("entrance to a slimy pit", "粘液坑入口", "entity name")
+t("entrance to a slimy pit", "黏液坑入口", "entity name")
 t("training dummy", "训练傀儡", "entity name")
 t("training", "训练", "entity type")
 t("dummy", "傀儡", "entity subtype")
@@ -38780,7 +38780,7 @@ t("subterranean", "地下", "_t")
 t("crystalline", "水晶", "_t")
 t("sandy", "沙质", "_t")
 t("arrid", "干旱", "_t")
-t("slimey", "粘液", "_t")
+t("slimey", "黏液", "_t")
 t("humid, tropical", "潮湿热带", "_t")
 t("unhewn", "未开凿的", "_t")
 t("burned", "烧灼", "_t")
