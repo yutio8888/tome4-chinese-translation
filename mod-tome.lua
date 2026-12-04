@@ -3705,7 +3705,7 @@ t("- great poison resistance", "- 极高的中毒免疫率", "_t")
 t("- bleeding immunity", "- 流血免疫", "_t")
 t("- stun resistance", "- 震慑抵抗", "_t")
 t("- fear immunity", "- 恐惧免疫", "_t")
-t("- special ghoul talents: ghoulish leap, gnaw and retch", "- 特殊食尸鬼技能：食尸鬼跳跃、啃噬和腐秽呕吐", "_t")
+t("- special ghoul talents: ghoulish leap, gnaw and retch", "- 特殊食尸鬼技能：食尸鬼跳跃、啃噬和腐秽喷吐", "_t")
 t("The rotting bodies of ghouls also force them to act a bit more slowly than most creatures.", "食尸鬼腐烂的身体同时使它比别的生物行动要慢一些。", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#属性修正：", "_t")
 t("#LIGHT_BLUE# * +3 Strength, +1 Dexterity, +5 Constitution", "#LIGHT_BLUE# * +3 力量，+1 敏捷，+5 体质", "_t")
@@ -6994,11 +6994,11 @@ t("item manaburn arcane", "物品奥术法力燃烧", "damage type")
 t("* #DARK_ORCHID#%d arcane resource#LAST# burn%s", "* 燃烧#DARK_ORCHID#%d点奥术资源#LAST#%s", "tformat")
 t("item nature slow", "物品自然减速", "damage type")
 t("* #LIGHT_GREEN#%d%%#LAST# chance to slow global speed by #YELLOW#%d%%#LAST#%s", "* #LIGHT_GREEN#%d%%#LAST#几率降低#YELLOW#%d%%#LAST#整体速度%s", "tformat")
-t("item antimagic scouring", "物品反魔清除", "damage type")
+t("item antimagic scouring", "物品反魔涤荡", "damage type")
 t("* #LIGHT_GREEN#%d%%#LAST# chance to #ORCHID#reduce effective powers#LAST# by %d%%%s", "* #LIGHT_GREEN#%d%%#LAST#几率降低%d%%#ORCHID#有效强度#LAST#%s", "tformat")
 t("item lightning daze", "物品闪电眩晕", "damage type")
 t("* #LIGHT_GREEN#%d%%#LAST# chance to #ROYAL_BLUE#daze#LAST# at end of turn%s", "* #LIGHT_GREEN#%d%%#LAST#几率在回合结束时#ROYAL_BLUE#眩晕#LAST#%s", "tformat")
-t("item light blind", "物品光致盲", "damage type")
+t("item light blind", "物品光系致盲", "damage type")
 t("* #LIGHT_GREEN#%d%%#LAST# chance to #YELLOW#blind#LAST#%s", "* #LIGHT_GREEN#%d%%#LAST#几率#YELLOW#致盲#LAST#%s", "tformat")
 t("item mind gloom", "物品黑暗光环", "damage type")
 t("* #LIGHT_GREEN#%d%%#LAST# chance to cause #YELLOW#random gloom#LAST#%s", "* #LIGHT_GREEN#%d%%#LAST#几率触发#YELLOW#随机黑暗光环#LAST#%s", "tformat")
@@ -7025,7 +7025,7 @@ t("#DARK_ORCHID#Your damage shield cannot be extended any farther and has explod
 t("judgement", "审判", "damage type")
 t("healing nature", "自然治疗", "damage type")
 t("infective blight", "枯萎感染", "damage type")
-t("hindering blight", "阻碍性枯萎", "damage type")
+t("hindering blight", "阻滞枯萎", "damage type")
 t("life leech", "吸血", "damage type")
 t("physical stun", "物理震慑", "damage type")
 t("warp", "翘曲", "damage type")
@@ -7088,14 +7088,14 @@ t("corrosive acid", "腐蚀之酸", "damage type")
 t("bouncing slime", "弹跳史莱姆", "damage type")
 t("caustic mire", "腐蚀之地", "damage type")
 t("sun path", "阳光大道", "damage type")
-t("telekinetic shove", "念力推挤", "damage type")
+t("telekinetic shove", "念力推击", "damage type")
 t("%s resists pinning!", "%s抵抗了定身！", "logSeen")
 t("%s resists the shove!", "%s抵抗了推挤！", "logSeen")
 t("dimensional anchor", "空间之锚", "damage type")
 t("phase pulse", "相位脉动", "damage type")
 t("brain storm", "头脑风暴", "damage type")
 t("%s resists the mind attack!", "%s抵抗了精神攻击！", "logSeen")
-t("static net", "静电网络", "damage type")
+t("static net", "静电网", "damage type")
 t("wormblight", "蠕虫枯萎", "damage type")
 t("pestilent blight", "致命枯萎", "damage type")
 t("* #LIGHT_GREEN#%d%%#LAST# chance to cause #GREEN#random blight#LAST#%s", "* #LIGHT_GREEN#%d%%#LAST#几率触发#GREEN#随机枯萎效果#LAST#%s", "tformat")
@@ -7812,14 +7812,14 @@ t("way to the next level", "通往下一层的路", "entity name")
 section "mod-tome/data/general/grids/slime.lua"
 
 t("floor", "地板", "entity type")
-t("slime", "烂泥", "entity subtype")
-t("slime floor", "烂泥地", "entity name")
+t("slime", "黏液", "entity subtype")
+t("slime floor", "黏液地面", "entity name")
 t("wall", "墙壁", "entity type")
-t("slime wall", "烂泥墙", "entity name")
+t("slime wall", "黏液墙", "entity name")
 t("previous level", "通往上一层的通道", "entity name")
 t("next level", "通往下一层的通道", "entity name")
-t("slime door", "烂泥覆盖的门", "entity name")
-t("open slime door", "敞开的烂泥覆盖的门", "entity name")
+t("slime door", "黏液覆盖的门", "entity name")
+t("open slime door", "敞开的黏液覆盖的门", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/general/grids/slimy_walls.lua"
@@ -21871,7 +21871,7 @@ t("Manifold", "多重效应", "talent type")
 t("Passive effects that Weapon Folding can trigger.", "武器折叠触发的被动效果。", "_t")
 t("Other", "其他", "talent type")
 t("Miscellaneous Chronomancy effects.", "杂项时空效果。", "_t")
-t("Age Manipulation", "年龄操纵", "talent type")
+t("Age Manipulation", "岁月操纵", "talent type")
 t("Manipulate the age of creatures you encounter.", "操纵你所遇生物的年龄。", "_t")
 t("Temporal Archery", "时空射击", "talent type")
 t("paradox", "紊乱", "talent type")
@@ -22758,7 +22758,7 @@ t("Become one with rot and decay.", "与腐烂和衰败融为一体。", "_t")
 ------------------------------------------------
 section "mod-tome/data/talents/corruptions/curses.lua"
 
-t("Curse of Defenselessness", "无防备诅咒", "talent name")
+t("Curse of Defenselessness", "失防诅咒", "talent name")
 t([[Curses your target, decreasing its Defense and all saves by %d for 5 turns.  This cannot be saved against.
 		The effects will improve with your Spellpower.]], [[诅咒目标，减少它 %d 点闪避和所有豁免，持续 5 回合。这一效果不能豁免。
 		效果受法术强度加成。]], "tformat")
@@ -23333,7 +23333,7 @@ t("Blinding Powder", "致盲粉", "talent name")
 t([[Throw a cloud of blinding dust in a radius %d cone. Enemies within will be blinded, as well as having their accuracy reduced by %d and movement speed decreased by %d%% for %d turns.
 		The chance to inflict these effects increase with your Accuracy.]], [[撒出致盲粉，致盲前方 %d 格锥形范围内的敌人。受影响的敌人命中减少 %d， 移动速度减少 %d%%， 持续 %d 回合。
 		效果成功率受命中加成。]], "tformat")
-t("Twist the Knife", "伤口拧刀", "talent name")
+t("Twist the Knife", "绞刃", "talent name")
 t("#CRIMSON#%s's %s was extended!#LAST#", "#CRIMSON#%s的%s被延长了！#LAST#", "logSeen")
 t("#CRIMSON#%s's %s was stripped!#LAST#", "#CRIMSON#%s的%s被解除了！#LAST#", "logSeen")
 t("#CRIMSON#%s's %s was disrupted!#LAST#", "#CRIMSON#%s的%s被干扰了！#LAST#", "logSeen")
@@ -24852,7 +24852,7 @@ t([[Merge your target (within range %d) with one of your stone vines that has se
 ------------------------------------------------
 section "mod-tome/data/talents/gifts/eyals-fury.lua"
 
-t("Reclaim", "自然回收", "talent name")
+t("Reclaim", "归于自然", "talent name")
 t([[You focus the inexorable pull of nature against a single creature, eroding it and allowing it to be reclaimed by the cycle of life.
 		This deals %0.1f Nature and %0.1f Acid damage to the target, and is particularly devastating against undead and constructs, dealing %d%% more damage to them.
 		The damage increases with your Mindpower.]], [[你将自然无情的力量集中于某个目标上，腐蚀他并让他重归生命轮回。
@@ -25105,9 +25105,9 @@ t([[Both of you swap place in an instant, creatures attacking one will target th
 		Damage and healing increase with Mindpower.]], [[你和分裂体相互交换位置，误导敌人，使敌人的目标锁定为另一个分身。
 		当你和分裂体交换位置时，双方会短暂融合，使你的自然和酸性伤害增加 %d%%， 持续6回合，同时治疗你 %d 点生命值。
 		伤害和治疗量受精神强度加成。]], "tformat")
-t("Indiscernible Anatomyblabla", "难以辨认的解剖结构", "talent name")
+t("Indiscernible Anatomyblabla", "无定形躯体", "talent name")
 t([[Your body's internal organs are melted together, making it much harder to suffer critical hits.
-		All direct critical hits (physical, mental, spells) against you have a %d%% chance to instead do their normal damage.]], [[你身体的内部器官融化在一起，使你更难遭受暴击。
+		All direct critical hits (physical, mental, spells) against you have a %d%% chance to instead do their normal damage.]], [[你体内的器官融合在一起，削弱了暴击对你的伤害。
 		所有对你产生的直接暴击（物理、精神、法术）的额外暴击伤害都会减少 %d%%。]], "tformat")
 -- untranslated text
 --[==[
@@ -25287,7 +25287,7 @@ t([[Instantly call all of your bloated oozes to your aid.
 		如果当前软泥怪数量低于“有丝分裂”技能允许的上限，最多会生成 %d 只，每只拥有 %d 点生命（相当于“有丝分裂”所允许最大生命值的 %d%%）。
 		每只软泥怪会移动到视野内某个随机敌人附近（每个目标最多一只），并吸引其注意。
 		随后，你会通过软泥怪对其目标发动一次近战攻击，造成 %d%% 武器伤害（转化为酸性伤害）。]], "tformat")
-t("Indiscernible Anatomy", "难以辨认的解剖结构", "talent name")
+t("Indiscernible Anatomy", "无定形躯体", "talent name")
 t([[Your body's internal organs are indistinct, disguising your vital areas.
 		You have a %d%% chance to shrug off all direct critical hits (physical, mental, spell).
 		In addition you gain %d%% resistance to disease, poison, wounds and blindness.]], [[你体内的器官模糊难辨，掩盖了你的要害部位。
@@ -25317,7 +25317,7 @@ t([[You use your psiblades to fire a small worm at a foe.
 		当攻击击中时，它会进入目标大脑，并在那里待 6 回合，干扰对方使用技能的能力。
 		每次对方使用技能时，有 %d%% 概率 %d 个技能被打入 %d 个回合的冷却。
 		概率受精神强度加成。]], "tformat")
-t("Unstoppable Nature", "势不可挡的自然", "talent name")
+t("Unstoppable Nature", "自然无阻", "talent name")
 t([[Surround yourself with natural forces, ignoring %d%% nature resistance of your targets.
 		In addition, any time you deal damage with a wild gift there is a %d%% chance that one of your mucus oozes will spit at the target as a free action.]], [[你的周围充满了自然力量，忽略目标 %d%% 的自然伤害抗性。
 		同时，每次你使用自然力量造成伤害时，有 %d%% 概率你的一个粘液软泥怪会向目标释放喷吐，这个攻击不消耗时间。]], "tformat")
@@ -25843,7 +25843,7 @@ t([[Bites the target for %d%% weapon damage, potentially causing it to bleed for
 		The frenzy will increase global speed by %d%%, physical crit chance by %d%%, and prevent death until -%d%% life.]], [[咬伤目标，造成 %d%% 武器伤害，可能让目标进入流血状态，在五回合内造成 %d%% 武器伤害。
 		如果咬中且目标未免疫流血，吞噬者就会进入狂热状态 %d 回合（也会让周围的其他吞噬者进入狂热状态）。
 		狂热状态会增加整体速度 %d%%， 物理暴击率 %d%%， 并使其在生命值降至 -%d%% 时才会死亡。]], "tformat")
-t("Abyssal Shroud", "深渊裹幕", "talent name")
+t("Abyssal Shroud", "深渊帷幕", "talent name")
 t("Creates a shroud of darkness over a radius 3 area that lasts %d turns.  The shroud causes %0.2f darkness damage each turn, reduces light radius by %d, and darkness resistance by %d%% of those within.", "在半径 3 格区域制造一片持续 %d 回合的暗影帷幕。帷幕每回合造成 %0.2f 点暗影伤害，使区域内生物的光照范围降低 %d、 暗影抗性降低 %d%%。", "tformat")
 t("Echoes From The Void", "虚空回响", "talent name")
 t("@Source@ shows @Target@ the madness of the void.", "@Source@向@Target@展示了虚空的疯狂。", "_t")
@@ -26175,7 +26175,7 @@ t("You cannot teleport there.", "你不能传送到那里。", "log")
 t([[Use the onboard short-range teleport of the Fortress to beam down to the surface.
 	Requires being in flight above the ground of a planet.]], [[使用堡垒自带的短程传送装置回到地面。
 	需要在某个星球的空中飞行。]], "_t")
-t("Fire a blast of energy", "发射能量冲击", "talent name")
+t("Fire a blast of energy", "能量轰击", "talent name")
 t([[Use 10 Fortress energy to send a powerful blast to the ground, directly below the Fortress, heavily damaging any creatures caught inside.
 	Requires being in flight above the ground of a planet.]], [[消耗 10 点堡垒能量，向堡垒正下方的地面发出一道强力冲击，重创被波及的任何生物。
 	需要在某个星球的空中飞行。]], "_t")
@@ -26457,7 +26457,7 @@ t("Bloodrage", "血怒", "talent name")
 t("Each time one of your foes bites the dust, you feel a surge of power, increasing your strength by 2 (stacking up to a maximum of %d) for %d turns.", "每当你让一个敌人扑街，你会感到一股力量涌起，增加你 2 点力量，上限 %d， 持续 %d 回合。", "tformat")
 t("Martyrdom", "殉难", "talent name")
 t("Designate a target as a martyr for 10 turns. When the martyr deals damage, it also damages itself for %d%% of the damage dealt.", "将目标标记为殉难者，持续10回合。当殉难者造成伤害时，自身也会受到相当于该伤害 %d%% 的伤害。", "tformat")
-t("Overpower", "强力压倒", "talent name")
+t("Overpower", "强力压制", "talent name")
 t("You require a weapon and a shield to use this talent.", "你的盾牌或武器装备不符合这个技能的施展要求。", "logPlayer")
 t("You cannot use Overpower without a shield!", "必须装备一面盾牌施展该技能！", "logPlayer")
 t([[Hits the target with your weapon doing %d%% damage and two shield strikes doing %d%% damage each, trying to overpower your target.
@@ -26766,7 +26766,7 @@ t([[Highers were originally created during the Age of Allure by the human Concla
 		Also, when you cast a spell dealing damage, you gain a 20%% bonus to the damage type for 5 turns. (This effect has a cooldown.)]], [[高等人类们最初是在厄流纪由孔克雷夫创造的。他们天生具有魔法天赋。
 		提高 %d 点法术豁免和 %d%% 奥术抗性。
 		每次释放伤害法术时，5 回合内该伤害类型获得 20%% 伤害加成。（该效果有冷却时间。）]], "tformat")
-t("Highborn's Bloom", "高等人类之绽放", "talent name")
+t("Highborn's Bloom", "高裔绽放", "talent name")
 t([[Activate some of your inner magic, using it to power your abilities.  For the next %d turns all active talents will be used without resource cost.
 		Your resources must still be high enough to initially power the talent and failure rates (etc.) still apply.
 		]], [[激活你的一部分内在魔力，用它来驱动你的能力。在接下来 %d 回合中，所有主动技能的使用都不消耗资源。
@@ -27114,7 +27114,7 @@ t([[Detect the mental activity of creatures in a radius of %d for %d turns.
 		The defense scales with you Mindpower and the range with your Willpower.]], [[感知半径 %d 范围内生物的精神活动，持续 %d 回合。
 		这会揭示它们的位置，并使你的闪避提高 %d 点。
 		闪避受精神强度加成，范围受意志加成。]], "tformat")
-t("Static Net", "静电网络", "talent name")
+t("Static Net", "静电网", "talent name")
 t([[Cast a net of static electricity in a radius of %d for %d turns.
 		Enemies standing in the net will take %0.1f Lightning damage and be slowed by %d%%.
 		When you move through the net, a static charge will accumulate on your weapon which will add %0.1f additional Lightning damage to your next attack for each turn you spend within its area.
@@ -27138,7 +27138,7 @@ t([[Unleash your subconscious on the world around you.  While active, you fire u
 		This effect is a psionic channel, increasing the range of Mind Sear, Psychic Lobotomy, and Sunder Mind to 10 but will break if you move.
 		The damage will scale with your Mindpower.]], [[将你的潜意识释放到周围的世界。当此技能激活时，每回合你最多射出 %d 枚心灵飞弹（每个敌方目标一枚），造成 %0.2f 精神伤害。每枚飞弹消耗 5 点反馈值。
 		当获得的反馈值超出最大值时，每超出 %d 点反馈值可能产生 1 枚额外飞弹；这些额外飞弹会再分配给敌方目标，每个目标至多 1 枚，且每回合总数不超过 %d 枚。
-		此效果是一种灵能通道，可将心灵灼烧、心灵脑叶切除和碾碎心灵的射程提升至 10，但你一旦移动便会中断。
+		此效果是一种灵能通道，可将心灵灼烧、心智切除和碾碎心灵的射程提升至 10，但你一旦移动便会中断。
 		受精神强度影响，伤害按比例加成。]], "tformat")
 t("Feedback Loop", "反馈循环", "talent name")
 t("You have no feedback to start a feedback loop!", "你没有反馈值，不能这么做！", "logPlayer")
@@ -27795,8 +27795,8 @@ t("Mind Sear", "心灵灼烧", "talent name")
 t([[Sends a telepathic attack, trying to destroy the brains of any target in the beam, doing %0.2f mind damage.
 		The damage will increase with your Mindpower.]], [[向前方发出一道心灵光束，摧毁范围内所有目标的神经系统，造成 %0.2f 精神伤害。
 		伤害受精神强度加成。]], "tformat")
-t("Psychic Lobotomy", "心灵脑叶切除", "talent name")
-t("%s resists the lobotomy!", "%s抵抗了脑叶切除！", "logSeen")
+t("Psychic Lobotomy", "心智切除", "talent name")
+t("%s resists the lobotomy!", "%s抵抗了心智切除！", "logSeen")
 t([[Inflicts %0.2f mind damage and cripples the target's higher mental functions, reducing cunning by %d and confusing (%d%% power) the target for %d turns.
 		The damage, cunning penalty, and confusion power will scale with your Mindpower.]], [[造成 %0.2f 精神伤害，并严重损害目标的高级心智功能，降低 %d 灵巧并混乱目标 （%d%% 强度），持续 %d 回合。
 		受精神强度影响，伤害、灵巧降幅和混乱强度按比例加成。]], "tformat")
@@ -28005,7 +28005,7 @@ t([[Activate to purge negative status effects (100%% chance for the first effect
 		Only one trance may be active at a time.]], [[激活以清除负面状态（第一个状态 100%% 清除，此后每清除一个，几率再降低 %d%%）。 当此技能激活时，你的所有豁免值增加 %d。
 		受精神强度影响，净化几率和豁免增益按比例加成。
 		同一时间只能维持一种入定。]], "tformat")
-t("Trance of Well-Being", "康健入定", "talent name")
+t("Trance of Well-Being", "调息入定", "talent name")
 t([[Activate to heal yourself for %0.2f life.  While this talent is sustained your healing modifier will be increased by %d%% and your life regen by %0.2f.
 		The effects will scale with your mindpower.
 		Only one trance may be active at a time.]], [[激活以治疗你 %0.2f 生命值。当此技能激活时，你的治疗量会增加 %d%%， 同时你的生命回复会提高 %0.2f 点。
@@ -31466,7 +31466,7 @@ t([[You infuse blighted energies into all of your summons, granting them Bone Sh
 		你的自然召唤和死灵随从将会得到特殊的腐化技能（等级 3），其他的召唤物将会获得 10%% 枯萎伤害转换，并获得剧毒瘟疫（等级 3）。
 		#GREEN#自然召唤：#LAST#
 		- 战争猎犬：啃噬
-		- 果冻怪：无防备诅咒
+		- 果冻怪：失防诅咒
 		- 米诺陶：毁伤
 		- 岩石傀儡：酸性血液
 		- 喷火里奇：生命分流
@@ -31782,7 +31782,7 @@ t("Ghoulish Leap", "食尸鬼跳跃", "talent name")
 t([[Leap toward your target.
 		When you land your global speed is increased by %d%% for 4 turns.]], [[跳向你的目标。
 		落地后你的整体速度增加 %d%%， 持续 4 回合。]], "tformat")
-t("Retch", "腐秽呕吐", "talent name")
+t("Retch", "腐秽喷吐", "talent name")
 t("%s #YELLOW_GREEN#VOMITS#LAST# on the ground!", "%s在地上#YELLOW_GREEN#呕吐#LAST#！", "logSeen")
 t([[Vomit on the ground around you, healing any undead in the area and damaging anyone else.
 		Lasts %d turns and deals %d blight damage or heals %d life.
@@ -34543,7 +34543,7 @@ Race features:#YELLOW#
 - 流血免疫
 - 震慑抵抗
 - 恐惧免疫
-- 特殊的食尸鬼技能：食尸鬼跳跃、啃噬和腐秽呕吐#WHITE#
+- 特殊的食尸鬼技能：食尸鬼跳跃、啃噬和腐秽喷吐#WHITE#
 ]], "_t")
 
 ------------------------------------------------
@@ -34982,7 +34982,7 @@ t("#Target# is no longer cursed.", "#Target#不再被诅咒。", "_t")
 t("-Curse", "-诅咒", "_t")
 t("Curse of Impotence", "虚弱诅咒", "_t")
 t("The target is cursed, reducing all damage done by %d%%.", "目标被诅咒，造成的所有伤害降低 %d%%。", "tformat")
-t("Curse of Defenselessness", "无防备诅咒", "_t")
+t("Curse of Defenselessness", "失防诅咒", "_t")
 t("The target is cursed, reducing defence and all saves by %d.", "目标被诅咒，降低闪避和所有豁免 %d。", "tformat")
 t("darkness", "暗影", "effect subtype")
 t("Curse of Death", "死亡诅咒", "_t")
@@ -35168,12 +35168,12 @@ t("Death Rush", "死亡加速", "_t")
 t("Movement speed increased by %d%%.", "移动速度增加 %d%%。", "tformat")
 t("#Target# is invogorated by death!", "#Target#被死亡加速！", "_t")
 t("#Target# is less fast.", "#Target#不再被加速。", "_t")
-t("Abyssal Shroud", "深渊裹幕", "_t")
+t("Abyssal Shroud", "深渊帷幕", "_t")
 t("The target's lite radius has been reduced by %d, and its darkness resistance by %d%%.", "目标光照范围减少 %d，暗影抗性下降 %d%%。", "tformat")
 t("#Target# feels closer to the abyss!", "#Target#感到深渊更近了！", "_t")
-t("+Abyssal Shroud", "+深渊裹幕", "_t")
+t("+Abyssal Shroud", "+深渊帷幕", "_t")
 t("#Target# is free from the abyss.", "#Target#逃离了深渊。", "_t")
-t("-Abyssal Shroud", "-深渊裹幕", "_t")
+t("-Abyssal Shroud", "-深渊帷幕", "_t")
 t("Spin Fate", "命运之丝", "_t")
 t("The target's defense and saves have been increased by %d.", "目标的闪避与豁免增加 %d。", "tformat")
 t("%d Spin", "%d 命运之丝", "tformat")
@@ -35606,12 +35606,12 @@ t("Shadowguard", "暗影守护", "_t")
 t("The target is enveloped in shadows gaining %d spellpower and defense.", "目标被阴影笼罩，获得 %d 法术强度和闪避。", "tformat")
 t("#Target#'s fully exits the shadows.", "#Target#完全离开了阴影。", "_t")
 t("undead", "亡灵", "effect subtype")
-t("Retched", "腐秽呕吐", "_t")
+t("Retched", "腐秽喷吐", "_t")
 t("The target is walking in its own retch, negating the natural ghoul's speed penalty.", "目标站在自己的呕吐物中，抵消了食尸鬼天生的速度惩罚。", "tformat")
 t("#Target# speeds up in the retch.", "#Target#站在呕吐物中，速度恢复了。", "_t")
-t("+Retched", "+腐秽呕吐", "_t")
+t("+Retched", "+腐秽喷吐", "_t")
 t("#Target# speeds down outside of the retch.", "#Target#离开呕吐物后，速度降低了。", "_t")
-t("-Retched", "-腐秽呕吐", "_t")
+t("-Retched", "-腐秽喷吐", "_t")
 t("wound", "创伤", "effect subtype")
 t("cut", "流血", "effect subtype")
 t("bleed", "流血", "effect subtype")
@@ -35875,12 +35875,12 @@ t("#Target# is surrounded by a cursed miasma.", "#Target#被诅咒瘴气环绕�
 t("+Cursed Miasma", "+诅咒瘴气", "_t")
 t("The cursed miasma around #target# dissipates.", "#target#周围的诅咒瘴气消失了。", "_t")
 t("-Cursed Miasma", "-诅咒瘴气", "_t")
-t("Harassed", "被骚扰", "_t")
-t("The target has been harassed by its stalker, reducing damage by %d%%.", "目标受到追踪者骚扰，伤害降低 %d%%。", "tformat")
-t("#Target# has been harassed.", "#Target#受到骚扰。", "_t")
-t("+Harassed", "+被骚扰", "_t")
-t("#Target# is no longer harassed.", "#Target#不再受到骚扰。", "_t")
-t("-Harassed", "-被骚扰", "_t")
+t("Harassed", "遭袭扰", "_t")
+t("The target has been harassed by its stalker, reducing damage by %d%%.", "目标遭到追踪者袭扰，造成的伤害降低 %d%%。", "tformat")
+t("#Target# has been harassed.", "#Target#遭到袭扰。", "_t")
+t("+Harassed", "+遭袭扰", "_t")
+t("#Target# is no longer harassed.", "#Target#不再遭到袭扰。", "_t")
+t("-Harassed", "-遭袭扰", "_t")
 t("Dominated", "支配意志", "_t")
 t("The target has been dominated.  It is unable to move and has lost %d armor and %d defense. Attacks from %s gain %d%% damage penetration.", "目标已被支配，无法移动，并失去 %d 点护甲和 %d 点闪避。来自 %s 的攻击获得 %d%% 抗性穿透。", "tformat")
 t("#F53CBE##Target# has been dominated!", "#F53CBE##Target#受到支配！", "_t")
@@ -36115,12 +36115,12 @@ t("#Target#'s frantic summoning ends.", "#Target#的疯狂召唤效果消失了�
 t("-Frantic Summoning", "-疯狂召唤", "_t")
 t("Wild Summon", "野性召唤", "_t")
 t("%d%% chance to get a more powerful summon.", "%d%% 几率召唤出更强大的召唤物。", "tformat")
-t("Lobotomized (confused)", "脑叶切除（混乱）", "_t")
+t("Lobotomized (confused)", "心智受损（混乱）", "_t")
 t("The target's mental faculties have been severely impaired, making it act randomly each turn (%d%% chance) and reducing its cunning by %d.", "目标的精神判断力严重受损，每回合有 %d%% 概率随机行动，并且灵巧降低 %d。", "tformat")
 t("#Target# higher mental functions have been imparied.", "#Target#的高级精神功能受到破坏。", "_t")
-t("+Lobotomized", "+脑叶切除", "_t")
+t("+Lobotomized", "+心智受损", "_t")
 t("#Target#'s regains its senses.", "#Target#恢复了神智。", "_t")
-t("-Lobotomized", "-脑叶切除", "_t")
+t("-Lobotomized", "-心智受损", "_t")
 t("Psionic Shield", "灵能护盾", "_t")
 t("%s Psionic Shield", "%s 灵能护盾", "tformat")
 t("Reduces all incoming %s damage by %d.", "减少受到的 %s 伤害 %d。", "tformat")
@@ -36389,7 +36389,7 @@ t("#Target# is taking damage received in the past!", "#Target#受到过去累积
 t("+Smeared", "+转化", "_t")
 t("#Target# stops taking damage received in the past.", "#Target#不再受到过去累积的伤害。", "_t")
 t("-Smeared", "-转化", "_t")
-t("was smeared across all space and time", "被涂抹到所有时空之中", "_t")
+t("was smeared across all space and time", "被抹散至无尽时空之中", "_t")
 t("See the Threads", "命运螺旋", "_t")
 t("You walk three different timelines, choosing the one you prefer at the end (current timeline: %d).", "你经历三条不同的时间线，最后选择你偏好的一条(当前时间线：%d)。", "tformat")
 t("#LIGHT_RED#The see the threads spell fizzles and cancels, leaving you in this timeline.", "#LIGHT_RED#命运螺旋法术失败了，你停留在了当前时间线。", "logSeen")
@@ -36437,7 +36437,7 @@ t([[An aura of death surrounds you.
 #CRIMSON# 惩罚：#WHITE# 死亡恐惧：%+d%% 对亡灵的伤害抗性。
 #CRIMSON# 强度 1+：%s 死亡力量：%+d%% 对亡灵的伤害加成。
 #CRIMSON# 强度 2+：%s%+d 幸运，%+d 力量，%+d 魔力
-#CRIMSON# 强度 3+：%s 活死人之躯：腐秽呕吐能治疗你。每 %d 回合一次，当你生命值降至 %d%% 以下时，释放一次等级 %d 的腐秽呕吐。
+#CRIMSON# 强度 3+：%s 活死人之躯：腐秽喷吐能治疗你。每 %d 回合一次，当你生命值降至 %d%% 以下时，释放一次等级 %d 的腐秽喷吐。
 #CRIMSON# 强度 4+：%s 死缓：你杀死的人形生物有 %d%% 几率变成食尸鬼并替你作战 6 回合。]], "tformat", {1,2,3,4,5,6,7,8,9,11,10,12,13})
 t("walking corpse", "行尸", "_t")
 t("This corpse was recently alive but moves as though it is just learning to use its body.", "这具尸体不久前还活着，它活动起来就像刚刚学会使用自己的身体一样。", "_t")
@@ -36530,7 +36530,7 @@ t("The target has faded and is no longer taking damage.", "目标消隐了，不
 t("#Target# fades!", "#Target#消失了！", "_t")
 t("+Faded", "+隐匿", "_t")
 t("arcane", "奥术", "effect subtype")
-t("Highborn's Bloom", "高等人类之绽放", "_t")
+t("Highborn's Bloom", "高裔绽放", "_t")
 t("The target is using talents without consuming resources.", "目标使用技能时不消耗资源。", "_t")
 t("Victory Rush", "胜利的狂喜", "_t")
 t("The thrill of victory makes this creature invulnerable.", "胜利的激励使目标刀枪不入。", "_t")
@@ -36569,7 +36569,7 @@ t("Noxious fumes", "毒性气体", "_t")
 t("Zone-wide effect: +10% acid damage, -10% acid resistance, -10% defense, -20% disarm immunity.", "区域效果：+10% 酸性伤害，-10% 酸性抗性，-10% 闪避，-20% 缴械免疫。", "_t")
 t("Echoes of the void", "虚空回响", "_t")
 t("Zone-wide effect: +10% darkness damage, -10% darkness resistance, -10% mental save, -20% fear immunity.", "区域效果：+10% 暗影伤害，-10% 暗影抗性，-10% 精神豁免，-20% 恐惧免疫。", "_t")
-t("Eerie silence", "诡异的寂静", "_t")
+t("Eerie silence", "诡异寂静", "_t")
 t("Zone-wide effect: +10% mind damage, -10% mind resistance, -10% spellpower, -20% silence immunity.", "区域效果：+10% 精神伤害，-10% 精神抗性，-10% 法术强度，-20% 沉默免疫。", "_t")
 t("Aura of light", "光明光环", "_t")
 t("Zone-wide effect: +10% light damage, -10% light resistance, -10% accuracy, -20% blind immunity.", "区域效果：+10% 光系伤害，-10% 光系抗性，-10% 命中，-20% 致盲免疫。", "_t")

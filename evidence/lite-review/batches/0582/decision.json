@@ -1,0 +1,55 @@
+{
+  "confirmed": [],
+  "advisory": [
+    {
+      "id": "2557abd55317",
+      "reason": "冻结输入的 args_order 原样含 9,11,10，故拒绝 B 路关于乱序和 args_order 缺失的判断。用固定引擎 I18N:t 与 default_tformat 加载原版和发布预演，16 回合、等级 4、生命 42% 分别落在正确位置。A 路指出的颜色标记后空格是基线格式，名称联动保留。"
+    },
+    {
+      "id": "94a328fdeb49",
+      "reason": "全角逗号后的空格沿用基线。严格 talent-placeholder-spacing 以 ASCII 空白分隔技能升级预览数字片段，保留该空格以隔开 %d%% 与后续汉字。"
+    }
+  ],
+  "rejected": [],
+  "outside_release_companion": {
+    "component": "possessors",
+    "source": "游戏随附 DarkGod Possessor Bonus Class GPL v3+ 包，init.lua 声明 1.7.4，manifest 未固定。SHA-256 ba0ae8fad408424d43c14f38a36ee388af3331a92f89c039abe95287be39e935。",
+    "reviewed_occurrences": 4,
+    "resolved_before_recheck": [
+      {
+        "id": "0173fcef9923",
+        "reason": "状态 resists.all 对齐术语表与技能说明的「全部抗性」，改为「全部抗性提高 %d%%。受到的直接暴击额外伤害降低 %d%%。」并定点双审。"
+      }
+    ],
+    "advisory": [
+      {
+        "id": "8b0721c98b58",
+        "reason": "技能预览严格校验依赖数值占位符后的 ASCII 分隔，保留 %d%% 和后续汉字间的原工作区空格。"
+      }
+    ]
+  },
+  "validation": {
+    "strict_proposal_occurrences": 82,
+    "release_review_units": 78,
+    "published_runtime_assertions": 78,
+    "strict_lint": {
+      "translations": 30317,
+      "errors": 0,
+      "warnings": 0
+    },
+    "protected_lua_occurrences": 59,
+    "publish_dry_run": {
+      "new_sha256": "31328cb106ef7d9c03dcfb681533e4cb1de61f78d0eb529248849dc40c97a161",
+      "new_entries": 13816,
+      "dlc_entries": 5461
+    }
+  },
+  "candidate_sha256": {
+    "input": "b4813a53b9fef773f66467e0f2864ef13ca43b05aab5cb0a59dfc05f849d5300",
+    "initial_possessors": "1e8946d2ebca02a4eed3997ae7f8e79771c981621516bdda799f6673acb4a1bc",
+    "recheck_possessors": "6c5a2bdafb23676f7de93d69fc5aa183fe802ba031c0de6a84987f0129fc5158",
+    "final_possessors": "4955204b7635bf13aab7cf85f817376fe288b53f0ba17bfd98277ca01c809dfd",
+    "source_evidence": "5b1d530a97f1ffae9a122a88b682171e54c5cf65b5bd1138e32725574315ec50"
+  },
+  "notes": "每路初轮审发布范围 78 条和仓库附带 4 条，列入发布账本 78 条；一次补充定点复审每路 1 条。六个子 agent 已确认归档。固定核心内的原游戏 tooltip 差异见逐项记录，当前批只在授权且可真实表达的说明中纠正。"
+}

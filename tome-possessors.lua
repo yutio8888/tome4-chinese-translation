@@ -121,13 +121,13 @@ t([[For a brief moment your whole body becomes etheral and you dash into a nearb
 		]], [[短暂的一瞬间，你的整个身体变得飘渺，你向附近一个生物及其身后直线上的所有生物冲去（范围 %d）。
 		你再次出现在另一边，获得 %d 灵能值并对这些目标造成 %0.2f 精神伤害。
 		]], "tformat")
-t("Writhing Psionic Mass", "扭动灵能团", "talent name")
+t("Writhing Psionic Mass", "灵能畸体", "talent name")
 t([[Your physical form is but a mere extension of your mind, you can bend it at will for %d turns.
 		While under the effect you gain %d%% all resistances and have %d%% chance to ignore all critical hits.
 		On activation you also remove up to %d physical or mental effects.
 		]], [[你的身体形态只不过是你心灵的延伸，你可以随意扭曲它 %d 回合。
-		效果生效时，你全部抗性提升 %d%% 并有 %d%% 几率避免被暴击。
-		激活时，你最多可以移除 %d 个物理或者精神效果。
+		效果生效时，你的全部抗性提升 %d%%， 受到的直接暴击额外伤害降低 %d%%。
+		激活时，你最多可以移除 %d 个物理负面效果。
 		]], "tformat")
 t("Ominous Form", "不祥躯体", "talent name")
 t("You are already assuming a form.", "你已经占据了一个躯体。", "logPlayer")
@@ -409,8 +409,8 @@ t("Stolen talent: %s", "偷取技能: %s", "tformat")
 t("#Target# stole a talent!", "#Target#偷取了一个技能！", "_t")
 t("#Target# forgot a talent.", "#Target#忘掉了一个技能。", "_t")
 t("%s can not use %s because it was stolen!", "%s无法使用%s，因为它被偷走了！", "_t")
-t("Writhing Psionic Mass", "扭动灵能团", "_t")
-t("All resists increased by %d%%, chance to be crit reduced by %d%%.", "所有抗性增加 %d%%, 被暴击率减少 %d%%。", "tformat")
+t("Writhing Psionic Mass", "灵能畸体", "_t")
+t("All resists increased by %d%%, chance to be crit reduced by %d%%.", "全部抗性提高 %d%%。受到的直接暴击额外伤害降低 %d%%。", "tformat")
 t("#Target#'s body writhe in psionic energies!", "#Target#的身体在灵能中扭曲！", "_t")
 t("#Target#'s body looks more at rest.", "#Target#的身体恢复了原状。", "_t")
 t("damage", "伤害", "effect subtype")

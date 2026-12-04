@@ -607,7 +607,7 @@ t("blighted needles", "枯萎之针", "damage type")
 t("infective darkness", "传染黑暗", "damage type")
 t("fiery vapour", "火焰蒸汽", "damage type")
 t("repairing", "修复", "damage type")
-t("mind drone", "精神无人机械", "damage type")
+t("mind drone", "精神无人机", "damage type")
 t("20% chance of physical repulsion", "20% 几率物理排斥", "damage type")
 t("temporal ripples", "时空波纹", "damage type")
 t("curse of amakthel", "阿马克泰尔的诅咒", "damage type")
@@ -876,7 +876,7 @@ t("#{italic}##ANTIQUE_WHITE#From a bygone era it slithers...#LAST##{normal}#", "
 section "tome-orcs/data/general/npcs/steam-drone.lua"
 
 t("mechanical", "机械", "entity type")
-t("drone", "无人机械", "entity subtype")
+t("drone", "机器人", "entity subtype")
 t("steam drone", "蒸汽机器人", "entity name")
 t("This eight legged mechanical construct looks suspiciously like a spider. A huge clonking spider that runs to you at great speed ready to cut you to pieces with its two rotating saws in place of mandibles.", "这个八腿机械构造体看上去像极了蜘蛛——一只哐当作响的巨大蜘蛛，正飞速向你冲来，准备用取代双颚的两把旋转锯刃将你切成碎片。", "_t")
 
@@ -1359,7 +1359,7 @@ t("%s voltaic shell", "%s伏特弹", "tformat")
 t("%s antimagic shell", "%s反魔弹", "tformat")
 t("%s botanical shell", "%s植物弹", "tformat")
 t("%s corrosive shell", "%s腐蚀弹", "tformat")
-t("%s toxic shell", "%s毒性弹", "tformat")
+t("%s toxic shell", "%s剧毒炮弹", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/general/objects/tinkers/mechanical.lua"
@@ -1546,7 +1546,7 @@ t("bursts into an cloud of spydric poison, pinning those inside (with a 10 turn 
 t("Scattermind", "破碎意志", "entity name")
 t("shattered mindstar", "破碎的灵晶", "_t")
 t("A linen pouch of jagged mindstar fragments, each radiating a palpable sense of confusion and pain. They must have made up an impressive whole originally, before some cretin turned it to bits.", "一个亚麻布袋中装着锯齿状的灵晶碎片，让人清晰地感受到混乱和痛苦。在某个混蛋把它打成碎片之前，它一定是一个令人惊叹的整体。", "_t")
-t("strike the target with one of Mind Sear, Psychic Lobotomy, or Sunder Mind, at random.", "随机使用以下技能之一打击目标：心灵灼烧、心灵脑叶切除或碾碎心灵。", "_t")
+t("strike the target with one of Mind Sear, Psychic Lobotomy, or Sunder Mind, at random.", "随机使用以下技能之一打击目标：心灵灼烧、心智切除或碾碎心灵。", "_t")
 t("Thundercrack", "雷电打击", "entity name")
 t("pouch of copper shots", "一袋铜制弹丸", "_t")
 t("Through a combination of magic and airborne probes, these shots incite powerful bolts of lightning to strike your target from above, frying them and those around them!", "这些弹药通过魔法和探针从天空引导强力的闪电冲击你的目标，灼烧目标及周边的单位！", "_t")
@@ -2035,7 +2035,7 @@ Even if you have no fear of the orcish tribes, ritch swarms, and other assorted 
 卡托尔的
 枪械、护甲及其他军用杂货
 
-我怀着沉重的心情宣布本店即将停业。经营二十多年后，我只得关门——气之部族的居民显然宁愿把自己的安危托付给守卫，而守卫也选择维护现有武器，不愿购买诸如“#{italic}#精良的自动装填式兽人驱逐装置#{normal}#”（仅售 30 金币！）或“#{italic}#压力强化型防斩击作战服#{normal}#”（仅售 450 金币！）之类的商品。我甚至推出了“#{italic}#小小大惊喜#{normal}#”（现仅售 15 金币！）等折扣商品，可城里仍然无人问津。看来，无论是我的服务还是才华，都根本没人需要。
+我怀着沉重的心情宣布本店即将停业。经营二十多年后，我只得关门——气之部族的居民显然宁愿把自己的安危托付给守卫，而守卫也选择维护现有武器，不愿购买诸如“#{italic}#精良的自动装填式兽人驱逐装置#{normal}#”（仅售 30 金币！）或“#{italic}#增压防斩作战服#{normal}#”（仅售 450 金币！）之类的商品。我甚至推出了“#{italic}#小小大惊喜#{normal}#”（现仅售 15 金币！）等折扣商品，可城里仍然无人问津。看来，无论是我的服务还是才华，都根本没人需要。
 
 即使你不害怕潜伏在城墙外的兽人部落、里奇虫群及其他种种威胁，也请考虑购买一些商品。它们确实是精美的工艺杰作，很适合作为书桌摆件，或在妥善拆除危险部件后作为孩子的玩具。至少这样一来，你可以让一位曾经自豪、深爱并尊重自己手艺的工匠不至于沦落街头乞讨。]], "_t")
 t("ornately-painted poster", "绘制精美的海报", "_t")
@@ -2116,7 +2116,7 @@ I'm sure you have your doubts as to the efficacy of my lovingly-made armaments; 
 
 你们如今看出我这些绝妙的自卫装置有多么必要了吗？你们明白我为什么如此殚精竭虑、孜孜不倦地制作这些奇特精妙的装置了吗？要是你们当初肯付我开的价——那仅仅是它们实际价值的一小部分——它们本可以拯救无数性命。那些没用的城市守卫看明白了吗？他们本该购买我最新的改良型号，例如#{italic}#精良的自动装填式兽人驱逐装置#{normal}#（仅售 600 金币！马上购买！保护你的家人！），而不是仗着我的产品经久耐用，把我最初那批产品凑合着用了十多年。
 
-别再犯第二次错误了！只需 150 金币就能买下#{italic}#小小大惊喜#{normal}#！什么？你连这个入门价都付不起？那你就该趁我还在生产时买下它！不想被绿皮小野蛮人扯出肠子吧？我给#{italic}#压力强化型防斩击作战服#{normal}#定的原价 700 金币简直是白送——如果你现在想要一件，我相信你至少愿意为自己的命付 3800 金币。它利用你自己的排气孔为藏在关节中的微型马达供能，兼具无与伦比的坚固与灵活；保证抵御那些野蛮人施加的任何伤害，又绝不会拖慢你的脚步！看到周围那些死去的守卫了吗？看到没有？他们不顾我的苦苦劝告，根本没穿#{italic}#压力强化型防斩击作战服#{normal}#！别让你或你所爱的人落得同样下场！
+别再犯第二次错误了！只需 150 金币就能买下#{italic}#小小大惊喜#{normal}#！什么？你连这个入门价都付不起？那你就该趁我还在生产时买下它！不想被绿皮小野蛮人扯出肠子吧？我给#{italic}#增压防斩作战服#{normal}#定的原价 700 金币简直是白送——如果你现在想要一件，我相信你至少愿意为自己的命付 3800 金币。它利用你自己的排气孔为藏在关节中的微型马达供能，兼具无与伦比的坚固与灵活；保证抵御那些野蛮人施加的任何伤害，又绝不会拖慢你的脚步！看到周围那些死去的守卫了吗？看到没有？他们不顾我的苦苦劝告，根本没穿#{italic}#增压防斩作战服#{normal}#！别让你或你所爱的人落得同样下场！
 
 我相信你对我精心制作的武器是否有效心存疑虑；若想免费见识我的商品有多么优质、多么有效，欢迎试着用武力来抢。我等着你——城市守卫也一样，假如他们妄想以公共利益为由没收这些商品。公众是自掘坟墓，我可不会只出于善心就把他们拉出来；毕竟，他们过去也从未对我施舍过这种善心。
 
@@ -5097,7 +5097,7 @@ t([[You have learned to fire while moving.
 		你用双持蒸汽枪开火（100%% 武器伤害，射程 -1），随后可以移动到相邻的一格（除非被定身或无法移动）。
 		该技能在冷却前最多能连续激活 %d 回合，耗时取决于蒸汽科技速度，或在移动时取决于移动速度，取较慢者。
 		扫射结束时，你可以立刻装填 %d 到 %d 发弹药（取决于你进行扫射的次数和弹药容量）。]], "tformat")
-t("Startling Shot", "惊吓射击", "talent name")
+t("Startling Shot", "惊魂射击", "talent name")
 t("Something", "某物", "_t")
 t("%s misses %s shot.", "%s开了枪，%s这一枪射偏了。", "logSeen")
 t([[You deliberately fire a missing shot at a target, startling it for 3 turns.
@@ -5536,7 +5536,7 @@ t([[You activate hidden springs to project a saw towards your foes.
 		The damage increases with your Steampower.]], [[你启动隐藏的弹簧，向敌人射出一片锯刃。
 锯刃直线路径上的任何生物都会受到 %0.2f 点物理伤害，并在 5 回合内额外受到相当于一半伤害的流血伤害。
 伤害随蒸汽强度提高。]], "tformat")
-t("Voltaic Bolt", "伏特电箭", "talent name")
+t("Voltaic Bolt", "电弧箭", "talent name")
 t([[Fires a bolt of lightning, doing %0.2f lightning damage.
 		The damage will increase with your Steampower.]], [[发射一枚闪电箭，造成 %0.2f 闪电伤害。
 		伤害受蒸汽强度加成。]], "tformat")
@@ -5651,12 +5651,12 @@ t([[You fire a special corrosive shot with your steamgun(s) at a target for %d%%
 		弹丸释放的酸液还会腐蚀目标，使其命中、闪避和护甲降低 %d 点。
 		此技能不会消耗弹药，因为弹丸本身就是弹药。
 		腐蚀强度随蒸汽强度提升。]], "tformat")
-t("Toxic Shell", "毒性弹", "talent name")
+t("Toxic Shell", "剧毒炮弹", "talent name")
 t("%s resists the toxin!", "%s抵抗了剧毒！", "logSeen")
 t([[You fire a special toxic shot with your steamgun(s) at a target for 100%% weapon damage as blight.
 		The shot will release heavy metals into the target, inflicting %0.2f blight damage per turn and reducing their global speed by %d%% for %d turns.
 		This talent does not use ammo as it is the ammo.
-		Toxin strength scales with Steampower.]], [[你使用蒸汽枪发射特殊毒性弹药，以枯萎属性对目标造成 100%% 武器伤害。
+		Toxin strength scales with Steampower.]], [[你使用蒸汽枪发射特殊剧毒弹药，以枯萎属性对目标造成 100%% 武器伤害。
 		弹药会向目标体内释放重金属，使其每回合受到 %0.2f 枯萎伤害，并使其整体速度降低 %d%%， 持续 %d 回合。
 		这个技能不消耗弹药，因为它本身就是弹药。
 		毒素强度受蒸汽强度加成。]], "tformat")
@@ -5858,11 +5858,11 @@ t([[Using psionic energies you temporarily alter your blood, turning it into mol
 		处于铁水血液状态时，所有近战命中你的生物都会受到 %0.2f 点火焰伤害；你的所有伤害抗性提高 %d%%， 且新施加于你的所有负面效果持续时间缩短 %d%%。
 		伤害随蒸汽强度提高。
 		]], "tformat")
-t("Mind Drones", "精神无人机械", "talent name")
+t("Mind Drones", "精神无人机", "talent name")
 t([[Melding psionics with steamtech you create 5 mind drones at your sides that fly towards your target.
 		If they encounter a creature they will latch on it and bore into its skull for 6 turns, disrupting its thoughts.
-		Disrupted creatures have %d%% chances to fail to use talents and suffer a -%d%% reduction to fear and sleep immunity.]], [[将灵能和蒸汽科技结合，你在身边制造 5 架精神无人机械飞向目标。
-		无人机械接触到生物时，会附着其上并钻入其颅骨 6 回合，干扰思考能力。
+		Disrupted creatures have %d%% chances to fail to use talents and suffer a -%d%% reduction to fear and sleep immunity.]], [[将灵能和蒸汽科技结合，你在身边制造 5 架精神无人机飞向目标。
+		无人机接触到生物时，会附着其上并钻入其颅骨 6 回合，干扰思考能力。
 		受影响的生物有 %d%% 几率使用技能失败，同时恐惧和睡眠免疫减少 %d%%。]], "tformat")
 t("Psionic Mirror", "灵能之镜", "talent name")
 t([[You cleanse your mind of %d mental debuffs.
@@ -6173,10 +6173,10 @@ t("#Target# is drained of all powers.", "#Target#的全部强度被吸干了。"
 t("#Target# is more powerful.", "#Target#的强度恢复了。", "_t")
 t("steam", "蒸汽", "effect subtype")
 t("disrupt", "干扰", "effect subtype")
-t("Mind Drone", "精神无人机械", "_t")
+t("Mind Drone", "精神无人机", "_t")
 t("Talents fail chance %d%%, fear and sleep immunity reduced by %d%%.", "技能失败率 %d%%，恐惧和睡眠免疫下降 %d%%。", "tformat")
-t("A mind drone bores into #Target#!", "一架精神无人机械钻入了#Target#！", "_t")
-t("#Target# is free from the mind drone.", "#Target#脱离精神无人机械影响。", "_t")
+t("A mind drone bores into #Target#!", "一架精神无人机钻入了#Target#！", "_t")
+t("#Target# is free from the mind drone.", "#Target#脱离精神无人机影响。", "_t")
 t("biologic", "生物", "effect subtype")
 t("physical", "物理", "effect subtype")
 t("save", "豁免", "effect subtype")
@@ -6265,8 +6265,8 @@ t("#LIGHT_RED##Target# is out of sight of its master; direct control will break!
 t("+Out of sight", "+视野外", "_t")
 t("#LIGHT_RED#You lost sight of your mecharachnid for too long; direct control is broken!", "#LIGHT_RED#你失去机械蜘蛛视野太久，直接控制被中断了！", "logPlayer")
 t("mecharachnid out of sight", "机械蜘蛛在视野外", "_t")
-t("Piloted", "被驾驶中", "_t")
-t("Currently piloted.", "当前正被驾驶。", "tformat")
+t("Piloted", "有人驾驶", "_t")
+t("Currently piloted.", "当前有驾驶员操控。", "tformat")
 t("#GREEN#%s takes direct control of their mecharachnid!", "#GREEN#%s直接控制机械蜘蛛！", "logSeen")
 t("Direct Control", "直接控制", "_t")
 t("Direct control by the pilot increases damage by %d%% and resistances by %d%%.", "机械蜘蛛被驾驶员直接控制，增加全部伤害 %d%%，增加全部抗性 %d%%。", "tformat")
@@ -6439,7 +6439,7 @@ t("-Net Projector", "-束网弹射器", "_t")
 t("Molten Point", "融化点数", "_t")
 t("You have %d charges.", "叠加次数：%d。", "tformat")
 t("steam", "蒸汽", "effect subtype")
-t("Pressure-enhanced Slashproof Combat Suit", "压力强化型防斩击作战服", "_t")
+t("Pressure-enhanced Slashproof Combat Suit", "增压防斩作战服", "_t")
 t("psionic", "灵能", "effect subtype")
 t("Molten Iron Blood", "铁水血液", "_t")
 t("All resistances increased by %d%%, all new detrimental effects reduced by %d%%, %0.2f fire splash damage.", "全部抗性提高 %d%%，新施加的负面效果持续时间缩短 %d%%，近战命中持有者的生物受到 %0.2f 点火焰伤害。", "tformat")
@@ -6549,7 +6549,7 @@ t("+AED", "+电击除颤器", "_t")
 t("#Target#'s AED deactivates.", "#Target#的电击除颤器解除了。", "_t")
 t("-AED", "-电击除颤器", "_t")
 t("%s's AED triggers!", "%s的电击除颤器触发了！", "logSeen")
-t("Burning Phosphorous", "燃烧的磷", "_t")
+t("Burning Phosphorous", "磷火灼烧", "_t")
 t("The target is covered in burning chemicals, taking %0.2f fire damage each turn. Subsequent shots deal %0.2f fire damage, and if they fall below 25%% life they have a %d%% chance to panic.", "目标身上沾满了燃烧的化学物质，每回合受到 %0.2f 火焰伤害。之后的射击会造成 %0.2f 火焰伤害；若目标生命值低于 25%%，则有 %d%% 的几率慌乱逃跑。", "tformat")
 t("#F53CBE#%s resists the fear.", "#F53CBE#%s抵抗恐惧。", "logSeen")
 t("#F53CBE#%s panics and flees from %s!", "#F53CBE#%s恐惧，逃离了%s！", "logSeen")
@@ -6703,7 +6703,7 @@ t("Voltaic Shell", "伏特弹", "_t")
 t("A special shot that releases electricity on impact.", "击中时可以放出电流的特殊弹头。", "_t")
 t("Botanical Shell", "植物弹", "_t")
 t("A special shot grows moss on impact.", "击中时会长出苔藓的特殊弹头。", "_t")
-t("Toxic Shell", "毒性弹", "_t")
+t("Toxic Shell", "剧毒炮弹", "_t")
 t("A special shot that contains a deadly toxin.", "带有致命毒素的特殊弹头。", "_t")
 
 ------------------------------------------------
@@ -7153,7 +7153,7 @@ t("As Kaltor falls you quickly grab a big golden key from his waist. Surely this
 ------------------------------------------------
 section "tome-orcs/data/zones/kaltor-shop/objects.lua"
 
-t("Pressure-enhanced Slashproof Combat Suit", "压力强化型防斩击作战服", "entity name")
+t("Pressure-enhanced Slashproof Combat Suit", "增压防斩作战服", "entity name")
 t("steam-enhanced leather coat", "蒸汽强化皮衣", "_t")
 t("A simple leather armour of excellent facture that has been craftily enhanced with hidden miniature steam engines to enhance reflexes and provide safety features.", "一件制作精良的简洁皮甲，巧妙嵌入了隐藏的微型蒸汽引擎，既能提升反应速度，又提供了多项安全功能。", "_t")
 t("When you take a hit of more than 10% of your total life the suit's motors activate for the next turn, displacing you before any blow could hit you.", "当你受到超过总生命值 10% 的单次伤害后，作战服的马达会启动一回合，让你移位闪开期间受到的首次伤害。", "_t")
@@ -7412,7 +7412,7 @@ t("Mirror of Reflection", "反射之镜", "entity name")
 ------------------------------------------------
 section "tome-orcs/data/zones/shertul-cave/objects.lua"
 
-t("Pressure-enhanced Slashproof Combat Suit", "压力强化型防斩击作战服", "entity name")
+t("Pressure-enhanced Slashproof Combat Suit", "增压防斩作战服", "entity name")
 t("steam-enhanced leather coat", "蒸汽强化皮衣", "_t")
 t("A simple leather armour of excellent facture that has been craftily enhanced with hidden miniature steam engines to enhance reflexes and provide safety features.", "一件制作精良的简洁皮甲，巧妙嵌入了隐藏的微型蒸汽引擎，既能提升反应速度，又提供了多项安全功能。", "_t")
 t("When you take a hit of more than 10% of your total life the suit's motors activate fo the next turn, displacing you before any blow could hit you.", "当你受到超过总生命值 10% 的单次伤害后，作战服的马达会启动一回合，让你移位闪开期间受到的首次伤害。", "_t")

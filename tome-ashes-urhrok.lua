@@ -887,7 +887,7 @@ t([[Whenever you block an attack with your shield, you randomly hex the attacker
 		这一效果最多每回合触发一次。]], "tformat")
 t("Cursed Arm", "诅咒之手", "talent name")
 t([[Whenever make a melee attack, you have a %d%% chance to randomly curse the target with one of the curses: Defenselessness, Impotence, Death or Vulnerability as if cast at talent level %d.
-		This may only happen once per turn.]], [[每当你进行一次近战攻击，你有 %d%% 几率随机对目标释放一次诅咒：无防备诅咒、虚弱诅咒、死亡诅咒或弱点诅咒，技能等级为 %d。
+		This may only happen once per turn.]], [[每当你进行一次近战攻击，你有 %d%% 几率随机对目标释放一次诅咒：失防诅咒、虚弱诅咒、死亡诅咒或弱点诅咒，技能等级为 %d。
 		这一效果最多每回合触发一次。]], "tformat")
 t("Doom Storm", "毁灭风暴", "talent name")
 t("firestorm", "火焰风暴", "_t")

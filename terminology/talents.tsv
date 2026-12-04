@@ -131,11 +131,11 @@ Tumble	翻筋斗	T.GAME.TALENT	talents	talent name	existing	core
 Vault	撑杆跳	T.GAME.TALENT	talents	talent name	existing	core		
 Warshout	战争怒吼	T.GAME.TALENT	talents	talent name	existing	core		
 Mind Sear	心灵灼烧	T.GAME.TALENT	talents	talent name	preferred	core	sear 指灼烧；技能机制虽为射线，名称不增译“光束”	
-Psychic Lobotomy	心灵脑叶切除	T.GAME.TALENT	talents	talent name	preferred	core	与技能日志中的 lobotomy 统一	
+Psychic Lobotomy	心智切除	T.GAME.TALENT	talents	talent name	preferred	core	损害高级心智功能，造成精神伤害、降低灵巧并施加混乱；技能与 lobotomy 日志统一；状态用“心智受损（混乱）”	""
 Slumber	沉睡	T.GAME.TALENT	talents	talent name	preferred	core	技能名；指睡眠状态，不是催眠动作	
 Thought-Forms	具象之弧	T.GAME.TALENT	talents	talent name	preferred	core	技能名及同系技能前缀统一（2026-11-20 维护者裁决回退为“具象之弧”）	思想形态
 Trance of Purity	净化入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列	
-Trance of Well-Being	康健入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列	
+Trance of Well-Being	调息入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 入定系列；激活时治疗，维持时提高治疗系数和生命回复；与净化入定、专注入定并列	""
 Trance of Focus	专注入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列	
 Deep Trance	深度入定	T.GAME.TALENT	talents	talent name	preferred	core	Trance 技能系列	
 Constrict	缠绕	T.GAME.TALENT	talents	talent name	preferred	core	1.8beta 在技能名、状态和战斗日志中统一使用	
@@ -157,13 +157,13 @@ Cosmic Cycle	宇宙圈	T.GAME.TALENT	talents	talent name	preferred	core	时空�
 Polarity Shift	极性转换	T.GAME.TALENT	talents	talent name	preferred	core	宇宙圈极性切换天赋；polarity 译作“极性”，不是“奇点”	
 Polarity Bolt	极性飞弹	T.GAME.TALENT	talents	_t	preferred	core	极性转换触发的追踪飞弹；与 Polarity Shift 的“极性”统一	
 Temporal Hounds	时空猎犬	T.GAME.TALENT	talents	talent type	preferred	core	时空系召唤技能类别及生物称谓；统一不用“时空猎狗”	
-Manifold	多重效应	T.GAME.TALENT	talents	talent type	preferred	core	Weapon Folding 可触发的多种被动效果类别；区别于 Spacetime Folding“时空折叠”	
-Age Manipulation	年龄操纵	T.GAME.TALENT	talents	talent type	preferred	core	操纵生物年龄的时空技能类别，不泛化为“时光操纵”	
+Manifold	多重效应	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	chronomancy/manifold 被动效果技能类别，包含 Fold Fate、Fold Gravity、Fold Warp；区别于独立技能 Weapon Manifold“多态武器”和 Spacetime Folding“时空折叠”	""
+Age Manipulation	岁月操纵	T.GAME.TALENT	talents	talent type	preferred	core	操纵生物年龄的时空技能类别；涵盖衰老、生命循环等机制，不泛化为“时光操纵”	""
 paradox	紊乱	T.GAME.TALENT	talents	talent type	preferred	core	时空技能类别名；资源数值在其他语境使用“紊乱值”	
 two-handed maiming	双手重创	T.GAME.TALENT	talents	talent type	preferred	core	双手武器致残系技能类别；区别于 two-handed assault“双手战技”	
 Haste of the Doomed	末日加速	T.GAME.TALENT	talents	talent name	preferred	dlc	Ashes of Urh'Rok 魔化精灵种族技能；保留 of the Doomed 限定，不缩写为“加速”	
 Mental Tyranny	心灵暴政	T.GAME.TALENT	talents	talent name	preferred	core	意志系奥义技能名；Tyranny 表示以意志统治一切，不译作“灵魂之怒”	
-Retch	腐秽呕吐	T.GAME.TALENT	talents	talent name	preferred	core	食尸鬼种族技能；在地面制造呕吐区域，治疗不死族并伤害其他生物	
+Retch	腐秽喷吐	T.GAME.TALENT	talents	talent name	preferred	core	食尸鬼种族技能；向周围地面呕吐，区域治疗不死族并伤害其他生物；技能、Retched 状态及技能引用统一，普通呕吐意象保留	""
 Gnaw	啃噬	T.GAME.TALENT	talents	talent name	preferred	core	食尸鬼近战技能及召唤物能力；与技能描述中的啃咬动作保持一致	
 Lich Regeneration	巫妖再生	T.GAME.TALENT	talents	tformat	preferred	core	不死之躯死亡选项；强调身体再生至满生命，不泛化为普通复活	
 Moment of Prescience	预知时刻	T.GAME.TALENT	talents	talent name	preferred	core	短暂将意识完全收束于当下并强化侦测、闪避与命中；Moment 不译作“门”	
@@ -178,13 +178,13 @@ Arcane Amplification Drone	奥术增幅装置	T.GAME.TALENT	talents	talent name	
 Cleansing Flames	净化之焰	T.GAME.TALENT	talents	talent name	preferred	core	净化者站在火焰地形中触发的持续净化效果；统一技能名、状态名、说明及获得日志，不写作“净化之炎”	
 Corrupting Strike	腐化打击	T.GAME.TALENT	talents	talent name	preferred	core	疫病双持攻击技能，先腐化目标、移除自然持续效果再以双武器攻击；统一技能名、使用条件日志及同名状态，不写作“黑暗连击”	
 Chromatic Fury	多彩之怒	T.GAME.TALENT	talents	talent name	preferred	core	高等龙族被动技能，强化多种伤害、抗性与抗性穿透；与 Chromatic Resonance、Chromatic Resistance 的“多彩”译法统一，不引入原文没有的天龙概念	
-Indiscernible Anatomyblabla	难以辨认的解剖结构	T.GAME.TALENT	talents	talent name	preferred	core	软泥身体技能；上游名称带有残留占位后缀 blabla，按内部器官融合、解剖结构模糊的实际语境翻译，不误写成仅指骨骼	
+Indiscernible Anatomyblabla	无定形躯体	T.GAME.TALENT	talents	talent name	preferred	core	软泥身体技能；上游残留后缀 blabla 保留在 source；内部器官融合，与 Indiscernible Anatomy 同译；ignore_direct_crits 实际减少额外暴击伤害	""
 Darkest Light	至暗之光	T.GAME.TALENT	talents	talent name	preferred	core	堕落太阳系日蚀技能；同时造成光系与暗影伤害并在两者间转换敌方伤害，不误写为“无尽黑暗”	
 Cloaking Device	隐形装置	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 蒸汽科技技能；利用披风上的反射镜获得潜行强度，不译作含义模糊的“屏蔽设备”	
 Explosive Steam Engine	爆炸蒸汽引擎	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 战争机械技能；投掷会爆炸的不稳定蒸汽引擎，保持名词性技能名并同步后续说明中的引用	
 Hymn of Detection	侦测圣诗	T.GAME.TALENT	talents	talent name	preferred	core	月亮圣诗技能；提高潜行与隐形侦测、允许无惩罚攻击不可见目标并强化暴击伤害，统一技能名及圣诗入门/专家中的引用	
 thuggery	暴徒手段	T.GAME.TALENT	talents	talent type	preferred	core	以头槌、暴力抗性、恶毒打击和不择手段为主题的技能树类别；与 assassination“暗杀”区分，叙述语境可按句义译作“暴力”	
-Curse of Defenselessness	无防备诅咒	T.GAME.TALENT	talents	talent name	preferred	core	堕落系诅咒技能；降低目标闪避与所有豁免，使其难以防御，不写作含义宽泛的“衰竭诅咒”	
+Curse of Defenselessness	失防诅咒	T.GAME.TALENT	talents	talent name	preferred	core	降低目标闪避与所有豁免的诅咒；技能、同名状态与召唤物能力列表统一；区别于 Breach“破防”及 exposing“破势”	""
 Reality Breach	现实切裂	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 科技法术技能名；统一技能标题、施放条件和相关技能说明中的引用	
 Medical Injector	医疗注射器	T.GAME.TALENT	talents	talent name	preferred	dlc	Embers of Rage 药剂注射技能与植入物选择项名称；统一为“医疗注射器”，不写作“药物注射器”	
 Time Shield	时间盾	T.GAME.TALENT	talents	talent name	preferred	core	时空静止系技能及同名状态；统一技能说明与异常效果中的引用，并与 Temporal Shield“时光之盾”区分	
@@ -212,12 +212,12 @@ Flamethrower	火焰喷射器	T.GAME.TALENT	talents	tformat	preferred	dlc	重装�
 Trained Reactions	特种训练	T.GAME.TALENT	talents	talent name	preferred	core	杂耍系防御持续技能；2026-11-20 维护者裁决回退为经典译名“特种训练”，并统一两个技能定义及相关冷却、触发状态	反应训练
 Anomaly Spacetime Tear	异常：时空裂口	T.GAME.TALENT	talents	talent name	preferred	core	时空异常技能名；在时空结构上撕开裂口，不写作“异常：空间撕裂”	
 Cannibalize	吞噬	T.GAME.TALENT	talents	talent name	preferred	dlc	possessors 支配系技能：吞噬储备身体以补充当前身体；统一技能名、对话框按钮与描述，不写作“合并”	
-Writhing Psionic Mass	扭动灵能团	T.GAME.TALENT	talents	talent name	preferred	dlc	possessors 深恐系技能：身体周围扭动的灵能团块；统一技能名与状态串，不写作“扭曲装甲”	
+Writhing Psionic Mass	灵能畸体	T.GAME.TALENT	talents	talent name	preferred	dlc	possessors 深恐系技能与同名状态：以灵能扭曲自身物质肉身，无召唤；增加全抗并降低直接暴击的额外伤害；实读分发包 action 仅解物理负面效果，英文提示的 physical or mental 与代码不符；包内 version=1.7.4，源码未由 manifest 固定；不作离体魂魄或身体周围独立团块	""
 superiority	战术优化	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	core	superiority 技能树分类译名；与 effect subtype 的“优势”区分；P0 审核确认	
 Breach	破防	T.GAME.TALENT	talents	talent name	preferred	core	时空战斗系主动技能：通过降低护甲强度和震慑、定身、致盲、混乱免疫来突破防御，而非毁灭目标；不得译为“破灭”	
 Breach	破防	T.GAME.TALENT	talents	_t	preferred	core	与技能名“破防”一致的效果/状态显示名（+破防/-破防）	
 Writhing One	苦痛者	T.GAME.TALENT	talents	talent name	preferred	dlc	恐怖之路第4级被动，与职业同名（2026-11-20 用户裁决回退为中文社区惯用译名“苦痛者”）	扭曲者
-Mind Drones	精神无人机械	T.GAME.TALENT	talents	talent name	preferred	dlc	钢铁之思技能：灵能与蒸汽科技融合的机械造物，drone＝无人机械，不作“雄蜂”；效果 Mind Drone 与伤害类型 mind drone 同作“精神无人机械”（2026-09-28 Gemini 裁决“精神无人机”；2026-11-02 用户采纳 Gemini 4 Argon 方案改为“无人机械”；当时与 steam drone“蒸汽无人机械”、subtype drone“无人机械”统一）。现 steam drone 作为独立实体名译作“蒸汽机器人”；Mind Drones、Mind Drone、mind drone 仍用“精神无人机械”，subtype drone 仍用“无人机械”	""
+Mind Drones	精神无人机	T.GAME.TALENT	talents	talent name	preferred	dlc	钢铁之思技能：结合灵能与蒸汽科技，发射五架飞行装置钻入目标颅骨；Mind Drones、Mind Drone 与 mind drone 统一“精神无人机”；steam drone 独立实体仍为“蒸汽机器人”，其 drone 亚型用“机器人”。历史：2026-09-28 裁决“精神无人机”，2026-11-02 改“无人机械”，2026-12-04 本批授权回调；飞爪装置等其他 drone 语境不随改	""
 Aether Avatar	以太之体	T.GAME.TALENT	talents	talent name	preferred	core	技能可用状态提示同名；2026-10-01 三方讨论统一	
 Aether Permeation	以太渗透	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
 Algid Rage	寒冰之怒	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	

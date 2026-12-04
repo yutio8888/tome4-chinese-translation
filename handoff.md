@@ -1,8 +1,9 @@
-# 当前恢复入口（2026-12-04，v0.3.18 已发布，0581 本地收口）
+# 当前恢复入口（2026-12-04，v0.3.18 已发布，0582 本地收口）
 
 **交接快照（2026-12-04，优先阅读）**
 
-- **发布。** `tome4-chn-mod` 的 `v0.3.18` 已于 2026-11-22 发布，tag 指向 `c9d083d`。译文来源为 `7b93b9920`，包含批次 `0575`。本地 `develop` 的 `0577–0581` 待宿主核验。[发布凭据](evidence/releases/addon-0.3.18.json) · [发布说明](evidence/releases/addon-0.3.18-release-notes.md)
+- **发布。** `tome4-chn-mod` 的 `v0.3.18` 已于 2026-11-22 发布，tag 指向 `c9d083d`。译文来源为 `7b93b9920`，包含批次 `0575`。本地 `develop` 的 `0577–0582` 待宿主核验。[发布凭据](evidence/releases/addon-0.3.18.json) · [发布说明](evidence/releases/addon-0.3.18-release-notes.md)
+- **0582 技能与状态名称维护。** 核验 A 档 20 组和 B 档 13 组，修订 82 条译文。双审和定点复审覆盖 78 条发布译文及 4 条 Possessors 仓库译文，完整 17 项门禁、full / addon 构建和发布预演通过。污印及宝石色系保留，六个子 agent 已确认归档。[源码与关联项](evidence/quality/skill-names-20261204.md) · [裁决](evidence/lite-review/batches/0582/decision.json) · [完整门禁](evidence/lite-review/batches/0582/gates.json)
 - **0581 装备词缀维护。** 17 组逐项核验，13 组调整，覆盖 33 条名称和关键词及一条既有术语注记。两路复审、17 项完整门禁、full / addon 构建、发布预演和 LuaJIT 拼接验证均已完成，三个子 agent 已确认归档。[源码与拼接记录](evidence/quality/ego-names-20261204.md) · [裁决](evidence/lite-review/batches/0581/decision.json) · [完整门禁](evidence/lite-review/batches/0581/gates.json)
 - **0580 B 档名称维护。** 核验 22 组，10 组调整名称，保留 10 条弹药名与 12 条宝石实体名。共修订 25 条译文及四条既有术语记录，其中 14 条译文同步「探索远行传送门」。覆盖 T2 A/B 双审、定点复审、完整门禁、full / addon 构建和发布预演。六个子 agent 已确认归档。[源码与定稿](evidence/quality/b-entity-names-20261204.md) · [裁决](evidence/lite-review/batches/0580/decision.json) · [完整门禁](evidence/lite-review/batches/0580/gates.json)
 - **0579 成就名称维护。** 17 项逐条核验，13 条改名、4 条保留，另同步 4 条关联译文。T2 A/B 双审与定点复审、17 项完整门禁、full / addon 构建和发布预演均通过，九个子 agent 已确认归档。[源码与定稿](evidence/quality/achievement-names-20261204.md) · [裁决](evidence/lite-review/batches/0579/decision.json) · [完整门禁](evidence/lite-review/batches/0579/gates.json)
@@ -99,7 +100,7 @@
 
 **未决与可选的下一步**
 
-- **待发布修订。** `0577–0581` 的已审修订待维护者安排发版。「乌瑞斯拉克沉睡处」仍待确认，涉及 DLC 来源及社区地名取舍。[逐条裁决](evidence/quality/sample-20261130.md#宿主裁决)
+- **待发布修订。** `0577–0582` 的已审修订待维护者安排发版。「乌瑞斯拉克沉睡处」仍待确认，涉及 DLC 来源及社区地名取舍。[逐条裁决](evidence/quality/sample-20261130.md#宿主裁决)
 - **发布后玩家反馈。** 在 `tome4-chn-mod` GitHub Issues 收集 `v0.3.18` 的实机验收反馈。
 - **历史 advisory 未处理**：共享 `" and "` 连接词（岩石尖刺）、熵之魔杖上游 6/10 回合不一致、0530–0536 记录的 13 条上游 Type ③ 数值/逻辑不一致、将真实 I18N harness 并入插件长期测试。
 - **未授权项（勿自主扩大）**：技能撞名的其余跨类候选、潜行/隐形侦测术语进一步统一；22 条死键按原决定保留；实机未覆盖项只作玩家检查点，现行流程不再开本地实测。

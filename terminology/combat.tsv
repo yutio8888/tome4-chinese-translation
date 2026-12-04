@@ -102,7 +102,7 @@ Eldritch Stone Shield	奥术岩盾	T.GAME.EFFECT	combat	_t	preferred	core	Eldrit
 Maligned	恶意缠身	T.GAME.EFFECT	combat	_t	preferred	core	精神诅咒状态名；表示受到恶意影响并降低所有伤害抗性，不引入“感染”含义；说明与日志可按语法写作“受到恶意影响”	
 Death Momentum	死亡动量	T.GAME.EFFECT	combat	_t	preferred	dlc	Embers of Rage 白蹄族移动叠层状态；移动时积累并提高速度，未移动时衰减，统一状态名、技能说明和装备加成，不写作“死亡波纹/死亡波动”	
 Reviving Phoenix	凤凰涅槃	T.GAME.EFFECT	combat	_t	preferred	core	凤凰复生效果；统一效果标题及正负状态显示键，使用标准写法“涅槃”，不写作“涅磐”	
-Curse of Defenselessness	无防备诅咒	T.GAME.EFFECT	combat	_t	preferred	core	同名负面状态；与技能名及召唤物能力列表统一	
+Curse of Defenselessness	失防诅咒	T.GAME.EFFECT	combat	_t	preferred	core	降低目标闪避与所有豁免的诅咒；技能、同名状态与召唤物能力列表统一；区别于 Breach“破防”及 exposing“破势”	""
 blight poison	枯萎毒素	T.GAME.EFFECT	combat	tformat	preferred	core	腐烂系啃噬技能注入的枯萎毒素；与战斗日志和 Blight Poison 状态名统一，不写作“瘟疫病毒”	
 Lightblight	光之枯萎	T.GAME.EFFECT	combat	_t	preferred	core	裁决施加的光系负面状态；降低豁免与暴击伤害，并使所受光系伤害按比例范围溅射；与 Illumination“照明”区分	
 Thrall	奴仆	T.GAME.EFFECT	combat	_t	preferred	core	精神支配后目标的状态身份；与 Mental Domination“精神控制”能力名区分	
@@ -165,7 +165,7 @@ Not enough space to summon!	没有足够的空间召唤。	T.RUNTIME.LOG	combat	
 %s resists the stun!	%s抵抗了震慑！	T.RUNTIME.LOG	combat	logSeen	preferred	global	震慑抵抗日志（11 处）；与 %s resists! 通用抵抗日志并列	
 debilitating acid	弱化酸液	T.GAME.DAMAGE	combat	damage type	preferred	dlc	Orcs 伤害类型：酸液伤害并延长负面效果；debilitating 译为“弱化”，避免“虚弱酸液”被理解为酸液本身较弱	
 draining physical	生命汲取（物理）	T.GAME.DAMAGE	combat	damage type	preferred	core	从目标汲取生命造成物理伤害并治疗施法者；名称保留物理类型限定，不写作“物理吸收”；依据固定commit 624a67329fe2ad440c5b344785a9c73fcf22ae63 damage_types.lua:3243-3263。	
-item antimagic scouring	物品反魔清除	T.GAME.DAMAGE	combat	damage type	preferred	core	降低攻强类物品伤害类型（Reduces all offensive powers by 20%）；scouring 为清除而非灼烧；P0 审核确认；仅指 ITEM_ANTIMAGIC_SCOURING，不同于手套／盾牌词缀 scouring「涤魔」（使用 ITEM_ANTIMAGIC_MANABURN 燃烧奥术资源）	""
+item antimagic scouring	物品反魔涤荡	T.GAME.DAMAGE	combat	damage type	preferred	core	仅指 ITEM_ANTIMAGIC_SCOURING：按概率施加 3 回合 scoured 状态；描述参数为 20%，实际命中及物理／法术／精神强度的消费在重缩放前将原始值除以 1.2，并非最终值直接减 20%；涤荡强调削弱攻强，区别于手套／盾牌 scouring“涤魔”及 keyword（ITEM_ANTIMAGIC_MANABURN 燃烧奥术资源）；cleansing“洁净”保留	""
 pulse detonator	脉冲爆弹	T.GAME.DAMAGE	combat	damage type	preferred	dlc	Orcs 伤害类型；与技能 Pulse Detonator 译名一致，区别于 shock grenade 震荡榴弹；P0 审核确认	
 power	强度	T.GAME.EFFECT	combat	effect subtype	preferred	global	效果类别：physical power/spellpower 等强度增益，不是能量；entity keyword 语境仍译“能量”；P0 审核确认	
 superiority	优势	T.GAME.EFFECT	combat	effect subtype	preferred	core	superiority 系效果类别（Juggernaut 等）；talent type 语境保持“战术优化”；P0 审核确认	
