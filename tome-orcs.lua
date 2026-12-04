@@ -877,7 +877,7 @@ section "tome-orcs/data/general/npcs/steam-drone.lua"
 
 t("mechanical", "机械", "entity type")
 t("drone", "无人机械", "entity subtype")
-t("steam drone", "蒸汽无人机械", "entity name")
+t("steam drone", "蒸汽机器人", "entity name")
 t("This eight legged mechanical construct looks suspiciously like a spider. A huge clonking spider that runs to you at great speed ready to cut you to pieces with its two rotating saws in place of mandibles.", "这个八腿机械构造体看上去像极了蜘蛛——一只哐当作响的巨大蜘蛛，正飞速向你冲来，准备用取代双颚的两把旋转锯刃将你切成碎片。", "_t")
 
 ------------------------------------------------
@@ -1023,7 +1023,7 @@ t("undead", "亡灵", "entity type")
 t("minotaur", "米诺陶", "entity subtype")
 t("whitehoof ghoul", "白蹄尸鬼", "entity name")
 t("It is a cross between a human and a bull, but more ... dead.", "它是人类与公牛的混种，只不过更……死一些。", "_t")
-t("whitehoof maulotaur", "白蹄玛诺陶", "entity name")
+t("whitehoof maulotaur", "巨锤白蹄", "entity name")
 t("This big undead minotaur is carrying a nasty looking hammer, imbued with lightning.", "这个巨大的亡灵米诺陶拿着一把灌注了闪电的可怕巨锤。", "_t")
 t("whitehoof invoker", "白蹄唤魔者", "entity name")
 t("Vortexes of sickly arcane energies circle this great undead frame.", "病态的奥术能量漩涡环绕着这具庞大的亡灵躯体。", "_t")
@@ -1719,7 +1719,7 @@ t("Grinder", "绞肉机", "entity name")
 t("bloody steamsaw", "染血的蒸汽链锯", "_t")
 t("Originally a kitchen implement used by the giants to saw through tough, frozen carcasses. Something is especially sinister about this example though.", "这原本是巨人用来锯开坚硬冰冻兽尸的厨具，但这一把却透着格外邪恶的气息。", "_t")
 t("On Taking Damage: Blindside the attacker (range 6).", "受伤触发：对相距 2 至 5 格的攻击者施放闪电突袭。", "_t")
-t("Overclocked Radius", "超频半径", "entity name")
+t("Overclocked Radius", "超频", "entity name")
 t("distorted steamsaw", "扭曲的蒸汽链锯", "_t")
 t([[Faced with the petty quandaries of 'conventional physics', some mad tinker must have coated this sawblade with a fine sheathe of dilated time to maximize its speed.
  

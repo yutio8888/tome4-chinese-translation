@@ -1,0 +1,55 @@
+{
+  "confirmed": [],
+  "rejected": [],
+  "advisory": [
+    {
+      "id": "0b55677463bd",
+      "reason": "矿物学区分成立。固定核心和公开 DLC 未检出 Covellite 实体或同名游戏宝石，按维护者明确指示使用官方神器旧名「风之铜蓝」。湖南省自然资源厅《矿物学》https://zrzyt.hunan.gov.cn/zrzyt/xxgk/kxpj2017/202001/t20200115_4689577.html"
+    },
+    {
+      "id": "52d5fdd544f9",
+      "reason": "字面上是转场式标题，任务在最后的希望墓地追查赛利亚。按维护者明确指示回调官方任务名「绝望的坟墓」，源码和全库无同名任务冲突。"
+    },
+    {
+      "id": "4323caa1027c",
+      "reason": "任务原题和地区原名各用独立运行键。按维护者指示回调官方任务名「鲜血之环」，任务正文已经用同一词指竞技场，对话、日志与奖励也已统一。"
+    },
+    {
+      "id": "2f7236dddf41",
+      "reason": "短名省去 Radius 的字面意象。公开 Orcs 源码来源未固定，本次检出显示其为蒸汽链锯、以紊乱值改变攻速，Radius 没有独立的范围机制。采用维护者允许的官方短名「超频」，武器种类和机制由未鉴定名与说明承接。"
+    }
+  ],
+  "resolved_before_recheck": [
+    {
+      "id": "25f9abfad55b",
+      "reason": "固定源码 data/lore/daikara.lua:28–37 将矮人向导归入 Thronesmen。标题改为「钢铁王座胸甲」，沿用全称及手札的集体含义。"
+    },
+    {
+      "id": "e31ad656fca0",
+      "reason": "调整动宾搭配为「坠向神位」，保留坠落和趋近神位的反差。"
+    },
+    {
+      "id": "bc00433a383a",
+      "reason": "改为「一再回到未来」，用自然中文表现反复回溯。"
+    },
+    {
+      "id": "de266c2e6d14",
+      "reason": "更新 Mind Drones 术语行注记，明确「蒸汽机器人」适用于该实体名，保留技能、效果、伤害类型与生物亚型的无人机械用法。"
+    }
+  ],
+  "notes": "首轮 A/B 各 28 条，四处裁决修订的复审各 4 条均 OK。其余 24 条逐条核对输入一致后沿用原 verdict。四条保留原名的意见记为 advisory。六个直系 child 均已确认归档。",
+  "review_input_sha256": {
+    "initial": "c5a7b0a8f02e036b2dc40ad9bd0eab07f7b7b48d416b4befbc95e2fb25464ca9",
+    "recheck": "b515ac44966c35ffc20e1c7654fa36e534a5e52e379da173bcc301670b5b081b",
+    "final": "121c90b70d1216adb25c55316947da0cc8d4858f288b2061b6bd8ff3c34f8295"
+  },
+  "validation": {
+    "strict_proposal_occurrences": 28,
+    "gate_environment": "将 PATH 中的 pi 启动脚本解析到宿主已安装 Pi 的 npm 可执行目录。原异常为启动脚本路径上查不到 package.json，复测质量研究组 202 项及完整门禁全部通过。",
+    "publish_dry_run": {
+      "new_sha256": "b897068bbdbf274851794d712f8370740546a02a888c9b0240082ed8e08cd406",
+      "new_entries": 13811,
+      "dlc_entries": 5461
+    }
+  }
+}

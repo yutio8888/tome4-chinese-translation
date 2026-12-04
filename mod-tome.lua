@@ -8000,7 +8000,7 @@ section "mod-tome/data/general/npcs/aquatic_demon.lua"
 
 t("aquatic", "水栖生物", "entity type")
 t("demon", "恶魔", "entity subtype")
-t("water imp", "水小鬼", "entity name")
+t("water imp", "水波小鬼", "entity name")
 t("A small water demon, lobbing spells at you.", "水中的小恶魔，向你投出法术。", "_t")
 t("Walrog", "乌尔罗格", "entity name")
 t("Walrog, the lord of Water, is fearsome to behold. The water writhes around him as if trying to escape, making his form indistinct. He does not seem surprised to see you.", "乌尔罗格，水之主，望之令人生畏。水在他周围蠕动，仿佛想要逃离，使他的身形模糊不清。他看到你似乎并不惊讶。", "_t")
@@ -9835,8 +9835,8 @@ t(" of resilience", "坚韧之", "entity name")
 t("resilience", "坚韧", "entity keyword")
 t(" of valiance", "英勇之", "entity name")
 t("valiance", "英勇", "entity keyword")
-t(" of containment", "容纳之", "entity name")
-t("containment", "容纳", "entity keyword")
+t(" of containment", "蓄能之", "entity name")
+t("containment", "蓄能", "entity keyword")
 t("noble's ", "贵族之", "entity name")
 t("noble", "贵族", "entity keyword")
 
@@ -9992,8 +9992,8 @@ t(" of sorcery", "咒术之", "entity name")
 t("sorcery", "咒术", "entity keyword")
 t(" of mindcraft", "心灵锻造之", "entity name")
 t("mindcraft", "心灵锻造", "entity keyword")
-t("spellcowled ", "法术兜帽的", "entity name")
-t("spellcowled", "法术兜帽", "entity keyword")
+t("spellcowled ", "御法的", "entity name")
+t("spellcowled", "御法", "entity keyword")
 t("marshal's ", "元帅的", "entity name")
 t("marshal", "元帅", "entity keyword")
 t("murderer's ", "谋杀者的", "entity name")
@@ -10636,8 +10636,8 @@ t("shocking ", "电击的", "entity name")
 t("shocking", "电击", "entity keyword")
 t("acidic ", "强酸的", "entity name")
 t("acidic", "强酸", "entity keyword")
-t("exposing ", "揭弱的", "entity name")
-t("exposing", "揭弱", "entity keyword")
+t("exposing ", "破势的", "entity name")
+t("exposing", "破势", "entity keyword")
 t("coruscating ", "闪光的", "entity name")
 t("coruscating", "闪光", "entity keyword")
 t("crackling ", "爆裂的", "entity name")
@@ -11069,7 +11069,7 @@ t("This tooth has been blunted with age, but still looks more than capable of do
 t("red crystal shard", "红色水晶碎片", "entity name")
 t("red crystal shard", "红色水晶碎片", "_t")
 t("Tiny flames still dance ethereally inside this transparent crystal, though its heat seems to have faded... you hope.", "小巧的火焰依然在这颗透明的水晶里轻盈舞动，尽管它的热量似乎已经消退……你希望如此。", "_t")
-t("vial of fire wyrm saliva", "一瓶火焰巨龙的唾液", "entity name")
+t("vial of fire wyrm saliva", "一瓶火龙涎", "entity name")
 t("wyrm saliva", "龙涎", "_t")
 t("Clear and slightly thicker than water. It froths when shaken.", "清澈，比水稍稠一些。摇晃时会起泡沫。", "_t")
 t("chunk of ghoul flesh", "腐烂的食尸鬼肉块", "entity name")
@@ -12481,7 +12481,7 @@ t("#DARK_GREEN#The armor molds comfortably to one of its caretakers.", "#DARK_GR
 ------------------------------------------------
 section "mod-tome/data/general/objects/world-artifacts.lua"
 
-t("Windborne Azurite", "风之蓝铜矿", "entity name")
+t("Windborne Azurite", "风之铜蓝", "entity name")
 t("blue", "蓝色", "entity subtype")
 t("windy gem", "微风环绕的宝石", "_t")
 t("Air currents swirl around this bright blue jewel.", "空气在这块亮蓝色宝石周围旋转。", "_t")
@@ -12694,7 +12694,7 @@ t("Scale Mail of Kroltar", "库洛塔的龙鳞甲", "entity name")
 t("perfectly-wrought suit of dragon scales", "锻造精良的龙鳞铠甲", "_t")
 t("A heavy shirt of scale mail constructed from the remains of Kroltar, whose armour was like tenfold shields.", "一件用库洛塔的遗骸打造的厚重鳞甲，他的护甲坚如十重盾牌。", "_t")
 t("Kroltar's head would turn up the heat.", "若再配上库洛塔的龙盔，火势会更旺。", "_t")
-t("Cuirass of the Thronesmen", "钢铁王座子民胸甲", "entity name")
+t("Cuirass of the Thronesmen", "钢铁王座胸甲", "entity name")
 t("heavy dwarven-steel armour", "重型矮人钢护甲", "_t")
 t("This heavy dwarven-steel armour was created in the deepest forges of the Iron Throne. While it grants incomparable protection, it demands that you rely only on your own strength.", "这件沉重的矮人钢护甲打造于钢铁王座最深的熔炉。虽然它能提供举世无双的防护，但它要求你只依靠自身的力量。", "_t")
 t("#LIGHT_BLUE#You feel your dwarven power swelling to meet the challenge of this armor!", "#LIGHT_BLUE#你感到你的矮人力量在这件护甲的挑战面前被激发！", "logPlayer")
@@ -12728,13 +12728,13 @@ t("Razorblade, the Cursed Waraxe", "剃刀·诅咒战斧", "entity name")
 t("razor sharp war axe", "剃刀战斧", "_t")
 t([[This mighty axe can cleave through armour like the sharpest swords, yet hit with all the impact of a heavy club.
 It is said the wielder will slowly grow mad. This, however, has never been proven - no known possessor of this item has lived to tell the tale.]], "这把强力的斧头能像最锋利的剑一样劈开护甲，却能造成如同钝器一般的重击。\n据说持有者会慢慢变得疯狂。不过，这种说法从未得到证实——已知的持有者无一活下来讲述此事。", "_t")
-t("Sword of Potential Futures", "可能未来之剑", "entity name")
+t("Sword of Potential Futures", "万千未来之剑", "entity name")
 t("under-wrought blade", "未完工的剑", "_t")
 t("Legend has it this blade is one of a pair: twin blades forged in the earliest of days of the Wardens. To an untrained wielder it is less than perfect; to a Warden, it represents the untapped potential of time.", "传说这把长剑是一对兵器中的一把；这对兵器打造于时空守卫最初的年代。对于未经训练的持有者来说它还不是那么完善；对于时空守卫来说，它代表着时间尚未开发的潜能。", "_t")
 t("In the past there was a dagger with it.", "过去有柄匕首和它成套。", "_t")
 t("10% chance to reduce the target's resistances to all damage", "10% 几率降低目标对所有伤害的抗性。", "_t")
 t("#CRIMSON#The echoes of time resound as the blades are reunited once more.", "#CRIMSON#双刃再度重聚，时间的回响随之激荡。", "logSeen")
-t("#CRIMSON#Time seems less perfect in your eyes as the blades are separated.", "#CRIMSON#双剑分离之时，在你眼中时间似乎不再那么完美。", "logPlayer")
+t("#CRIMSON#Time seems less perfect in your eyes as the blades are separated.", "#CRIMSON#双刃分离之时，在你眼中时间似乎不再那么完美。", "logPlayer")
 t("Dagger of the Past", "往昔之匕", "entity name")
 t("rusted blade", "锈蚀的匕首", "_t")
 t("Legend has it this blade is one of a pair: twin blades forged in the earliest of days of the Wardens. To an untrained wielder it is less than perfect; to a Warden, it represents the opportunity to learn from the mistakes of the past.", "传说这把匕首是一对兵器中的一个；这对兵器打造于时空守卫最初的年代。对于未经训练的持有者来说它还不是那么完善；对于时空守卫来说，它代表着从过去的失误中吸取教训的机会。", "_t")
@@ -13114,7 +13114,7 @@ t("Enhances the effectiveness of Meditation by 20%", "强化冥想效果20%", "_
 t("Hand of the World-Shaper", "世界塑形之手", "entity name")
 t("otherworldly stone gauntlets", "异世界的石质手套", "_t")
 t("These heavy stone gauntlets make the very ground beneath you bend and warp as they move.", "这双沉重的石质手套移动时，会使你脚下的大地随之扭曲变形。", "_t")
-t("Guise of the Hated", "被憎恨者的伪装", "entity name")
+t("Guise of the Hated", "怨影斗篷", "entity name")
 t("gloomy black cloak", "阴郁的黑色斗篷", "_t")
 t([[Forget the moons, the starry sky,
 The warm and greeting sheen of sun,
@@ -13590,7 +13590,7 @@ t("vial of squid ink", "一瓶乌贼墨汁", "ingredient name")
 t("bear paw", "熊掌", "ingredient name")
 t("ice wyrm tooth", "冰霜巨龙的牙齿", "ingredient name")
 t("red crystal shard", "红色水晶碎片", "ingredient name")
-t("vial of fire wyrm saliva", "一瓶火焰巨龙的唾液", "ingredient name")
+t("vial of fire wyrm saliva", "一瓶火龙涎", "ingredient name")
 t("chunk of ghoul flesh", "腐烂的食尸鬼肉块", "ingredient name")
 t("mummified bone", "木乃伊骨头", "ingredient name")
 t("sandworm tooth", "沙虫之牙", "ingredient name")
@@ -13665,7 +13665,7 @@ t("Ice Wyrms lose teeth fairly often, so you might get lucky and not have to do 
 t("red crystal shard", "红色水晶碎片", "entity name")
 t("Tiny flames still dance ethereally inside this transparent crystal, though its heat seems to have faded... you hope.", "小巧的火焰依然在这颗透明的水晶里轻盈舞动，尽管它的热量似乎已经消退……你希望如此。", "_t")
 t("I hear these can be found in a cave near Elvala. I also hear that they can cause you to spontaneously combust, so no need to explain if you come back hideously scarred.", "我听说这些东西可以在埃尔瓦拉附近的洞穴里找到。我还听说它们会使你自燃，所以要是你回来时遍体伤疤，也用不着解释了。", "_t")
-t("vial of fire wyrm saliva", "一瓶火焰巨龙的唾液", "entity name")
+t("vial of fire wyrm saliva", "一瓶火龙涎", "entity name")
 t("Clear and slightly thicker than water. It froths when shaken.", "清澈，比水稍稠一些。摇晃时会起泡沫。", "_t")
 t("Keep this stuff well away from your campfire unless you want me to have to find a new, more alive adventurer.", "让这瓶东西远离你的篝火，除非你想让我再去找一个新的、活着的冒险家。", "_t")
 t("chunk of ghoul flesh", "腐烂的食尸鬼肉块", "entity name")
@@ -18373,7 +18373,7 @@ Take 2 vials fire wyrm saliva and dissolve 2 pouches faeros ash in each. Be sure
 #{italic}#The remainder of the scroll has been singed into a pile of char, illegible and scattering into a cloud of ash as you grasp it#{normal}#
 	]], [[#{bold}#如何召唤凤凰#{normal}#
 	  10袋法罗的灰烬
-	  5瓶火焰巨龙的唾液
+	  5瓶火龙涎
 	  3块红色水晶碎片
 	  3袋骨巨人骨灰
 	  1瓶大恶魔胆汁
@@ -18384,7 +18384,7 @@ Take 2 vials fire wyrm saliva and dissolve 2 pouches faeros ash in each. Be sure
 
 仪式首先需要一个容器，随便哪个人都可以充当。用耐火的束缚物把他绑住，塞住他的嘴巴。虽然塞住嘴巴这一步不是必须的，但是那个人痛苦的惨叫会让人相当分心，几天下来容易让你在仪式中出错。
 
-取2瓶火焰巨龙的唾液，每瓶各溶入2袋法罗的灰烬。一定要充分溶解。如果难以溶解，朝瓶子打几发火球就能解决。取其中一瓶配好的唾液溶液，在作为容器的那个人皮肤上蚀刻，同时加热，烙出的形状应为——
+取2瓶火龙涎，每瓶各溶入2袋法罗的灰烬。一定要充分溶解。如果难以溶解，朝瓶子打几发火球就能解决。取其中一瓶配好的火龙涎，在作为容器的那个人皮肤上蚀刻，同时加热，烙出的形状应为——
 
 #{italic}#卷轴的剩余部分已经被烧焦了，无法辨认。当你抓到这份卷轴的时候，那些残存的纸页就化为了灰烬#{normal}#
 	]], "_t")
@@ -20235,7 +20235,7 @@ t("???", "???", "_t")
 ------------------------------------------------
 section "mod-tome/data/quests/grave-necromancer.lua"
 
-t("And now for a grave", "接下来，是一座坟墓", "_t")
+t("And now for a grave", "绝望的坟墓", "_t")
 t("Ungrol of Last Hope asked you to look for his wife's friend Celia, who has been reported missing. She frequently visits her late husband's mausoleum, in the graveyard near Last Hope.", "最后的希望城的温格洛请你寻找他妻子的朋友赛利亚；据说她失踪了。赛利亚常去最后的希望附近墓地中她亡夫的陵墓。", "_t")
 t("You searched for Celia in the graveyard near Last Hope, and found a note. In it, Celia reveals that she has been conducting experiments in the dark arts, in an attempt to extend her life... also, she is pregnant.", "你在最后的希望附近的墓地寻找赛利亚，并发现了一张字条。字条中，赛利亚透露自己一直在研究黑暗法术，试图延长寿命……而且她怀孕了。", "_t")
 t("You have tracked Celia to her husband's mausoleum in the graveyard near Last Hope. It seems she has taken some liberties with the corpses there.", "你跟踪赛利亚，找到了她亡夫位于最后的希望附近墓地中的陵墓。看来她对那里的尸体做了些出格的事。", "_t")
@@ -20245,7 +20245,7 @@ t("You have laid Celia to rest, putting an end to her failed experiments. You ha
 ------------------------------------------------
 section "mod-tome/data/quests/high-peak.lua"
 
-t("Falling Toward Apotheosis", "坠向神化", "_t")
+t("Falling Toward Apotheosis", "坠向神位", "_t")
 t("You have vanquished the masters of the Orc Pride. Now you must venture inside the most dangerous place of this world: the High Peak.", "你击败了兽人部落的首领们，现在你必须向这个世界最危险的地方挺进：巅峰。", "_t")
 t("Seek the Sorcerers and stop them before they bend the world to their will.", "找到那些巫师，在他们让世界屈从于自己的意志之前阻止他们。", "_t")
 t("To enter, you will need the four orbs of command to remove the shield over the peak.", "想要进去的话，你必须找到那四个指令水晶球来移除峰顶的防护罩。", "_t")
@@ -20549,7 +20549,7 @@ t([[You must find a way to Maj'Eyal through the tunnel to the north of the islan
 ------------------------------------------------
 section "mod-tome/data/quests/ring-of-blood.lua"
 
-t("Till the Blood Runs Clear", "直到鲜血流清", "_t")
+t("Till the Blood Runs Clear", "鲜血之环", "_t")
 t("You have found a slavers' compound and entered it.", "你发现了一处奴隶贩子的营地，并走了进去。", "_t")
 t("You decided to join the slavers and take part in their game. You won the ring of blood!", "你决定加入奴隶贩子，参与他们的游戏。你赢得了鲜血之环！", "_t")
 t("You decided you cannot let slavers continue their dirty work and destroyed them!", "你认定不能任由奴隶贩子继续干这种肮脏勾当，于是消灭了他们！", "_t")
@@ -20809,7 +20809,7 @@ t("A portal opens to the flooded cave.", "一道通往被淹没洞穴的传送�
 ------------------------------------------------
 section "mod-tome/data/quests/temporal-rift.lua"
 
-t("Back and Back and Back to the Future", "回到、回到、回到未来", "_t")
+t("Back and Back and Back to the Future", "一再回到未来", "_t")
 t([[After passing through some kind of time anomaly you met a temporal warden who told you to destroy the abominations of this alternate timeline.
 ]], [[穿过某种时间异常后，你碰到了一个时空守卫，他告诉你去摧毁另一条时间线里的怪物。
 ]], "_t")

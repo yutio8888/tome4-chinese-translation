@@ -3896,7 +3896,7 @@ t("back to the tunnels", "返回通道", "entity name")
 t("incubator", "孵化器", "entity name")
 t("A strange kind of huge glass tube, something seems to be floating inside...", "一种奇怪的巨大玻璃管，里面好像漂浮着什么东西……", "_t")
 t("wall", "墙壁", "entity type")
-t("wheeing and buzzing thing", "喘息并嗡嗡作响的东西", "entity name")
+t("wheeing and buzzing thing", "嗡嗡叫的东西", "entity name")
 
 ------------------------------------------------
 section "tome-cults/data/zones/dremshor-tunnel/npcs.lua"
@@ -4201,7 +4201,7 @@ t("glass throne", "玻璃王座", "entity name")
 ------------------------------------------------
 section "tome-cults/data/zones/ft-illusory-castle/npcs.lua"
 
-t("minotaur mindscrew", "米诺陶心灵拧转者", "entity name")
+t("minotaur mindscrew", "米诺陶扰心者", "entity name")
 t("A belligerent minotaur with a frightening amount of mind powers, and armed with a hammer and a pack of huge rocks.", "这个好战的米诺陶拥有骇人的精神力量，手持一把锤子，还带着一大包巨石。", "_t")
 t("The Glass Golem", "玻璃傀儡", "entity name")
 t("A huge golem-like construct made entirely out of glass. It seems to be the custodian of the whole castle and likely the key to those nice looking chests around the throne.", "这是一个完全由玻璃制成的巨大傀儡造物。它似乎是整座城堡的看守者，也很可能是打开王座周围那些漂亮宝箱的关键。", "_t")

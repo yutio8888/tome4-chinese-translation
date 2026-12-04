@@ -1,9 +1,10 @@
-# 当前恢复入口（2026-11-30，v0.3.18 已发布，0577 双审收口）
+# 当前恢复入口（2026-12-04，v0.3.18 已发布，0578 本地收口）
 
-**交接快照（2026-11-30，优先阅读）**
+**交接快照（2026-12-04，优先阅读）**
 
-- **发布。** `tome4-chn-mod` 的 `v0.3.18` 已于 2026-11-22 发布，tag 指向 `c9d083d`。译文来源为 `7b93b9920`，包含批次 `0575`。本地 `develop` 相比该来源有两条待发布译文修订，均来自 `0577`。[发布凭据](evidence/releases/addon-0.3.18.json) · [发布说明](evidence/releases/addon-0.3.18-release-notes.md)
-- **轻量审核。** `0576`（`00058e240`）覆盖 3 条铭文短描述，两路各 3 条 OK。`0577`（`1b3718704`）修复「不朽的恩赐」速度加成歧义，以及时空猎犬「时空活力」说明的语序和四种免疫分隔。两条新 revision 均通过 A/B 盲审和严格 proposal 校验，17 项完整门禁全绿并已 `--mark`。当前 29,554 个 release-required 单元中，`reviewed_A=29,297`、`reviewed_B=29,297`、`attested_M=257`、`pending_A=0`、`pending_AB_incl_M=257`、`pending_B_backfill=0`。两条旧 revision 的 `M` 认证保留在历史记录中。[0577 门禁凭据](evidence/lite-review/batches/0577/gates.json)
+- **发布。** `tome4-chn-mod` 的 `v0.3.18` 已于 2026-11-22 发布，tag 指向 `c9d083d`。译文来源为 `7b93b9920`，包含批次 `0575`。本地 `develop` 的 `0577` 与 `0578` 待宿主核验。[发布凭据](evidence/releases/addon-0.3.18.json) · [发布说明](evidence/releases/addon-0.3.18-release-notes.md)
+- **0578 本地维护。** 维护者批准的 A 档 12 项实体名称与 4 条任务标题共涉及 28 条译文。T2 A/B 双盲审及四处联动复审已完成，账本 `pending_A=0`、`pending_B_backfill=0`。严格 proposal、17 项完整门禁、full / addon 构建和发布预演均通过，六个子 agent 已确认归档。[源码与联动证据](evidence/quality/a-names-20261204.md) · [裁决](evidence/lite-review/batches/0578/decision.json) · [完整门禁](evidence/lite-review/batches/0578/gates.json)
+- **轻量审核。** `0576`（`00058e240`）覆盖 3 条铭文短描述，两路各 3 条 OK。`0577`（`1b3718704`）修复「不朽的恩赐」速度加成歧义，以及时空猎犬「时空活力」说明的语序和四种免疫分隔。两条新 revision 均通过 A/B 盲审和严格 proposal 校验，17 项完整门禁全绿并已 `--mark`。0577 收口时的 29,554 个 release-required 单元中，`reviewed_A=29,297`、`reviewed_B=29,297`、`attested_M=257`、`pending_A=0`、`pending_AB_incl_M=257`、`pending_B_backfill=0`。两条旧 revision 的 `M` 认证保留在历史记录中。[0577 门禁凭据](evidence/lite-review/batches/0577/gates.json)
 - **交叉复核。** A 路默认 `antigravity/gemini-4-neon`，备选 `antigravity/gemini-4-carbon`（均为 `high`、`full-access`），B 路为 `codex/gpt-6.1-sol`（`medium`、`auto-review`）。原 `lite_dispatch.sh` 依赖祖先进程的 `--mcp-config`，当前 Codex 进程无此参数。`0577` 改用容器内的 Paseo CLI 0.17.4，已实测派发、等待、收取和归档，重复运行沿用已有 agent ID。[脚本操作说明](docs/lite-review-workflow-20261101.md#驱动脚本2026-11-03-收入-tools)
 - **维护架构。** T1 处理明确错字与已授权术语，S2.4 术语红线阻断；T2 对变更做盲审，机制改动走双路；T3 定期抽查变更及存量。审核状态由快照和增量账本承载，人工裁决留在 `evidence/`，可重生成的过程文件放在 `.artifacts/`。[轻量审核流程](docs/lite-review-workflow-20261101.md)
 - **首轮 T3。** 变更层 30 条（含 `M` 19 条）、存量层 30 条。宿主逐条查证 6 条，确认的两处既有正文缺陷已在 `0577` 修复。存量层未检出问题；「乌瑞斯拉克沉睡处」地名留待重新核定。[T3 抽检报告](evidence/quality/sample-20261130.md)
@@ -95,7 +96,7 @@
 
 **未决与可选的下一步**
 
-- **待发布修订。** `0577` 的两处已审修订待维护者安排发版。「乌瑞斯拉克沉睡处」仍待确认，涉及 DLC 来源及社区地名取舍。[逐条裁决](evidence/quality/sample-20261130.md#宿主裁决)
+- **待发布修订。** `0577` 和 `0578` 的已审修订待维护者安排发版。「乌瑞斯拉克沉睡处」仍待确认，涉及 DLC 来源及社区地名取舍。[逐条裁决](evidence/quality/sample-20261130.md#宿主裁决)
 - **发布后玩家反馈。** 在 `tome4-chn-mod` GitHub Issues 收集 `v0.3.18` 的实机验收反馈。
 - **历史 advisory 未处理**：共享 `" and "` 连接词（岩石尖刺）、熵之魔杖上游 6/10 回合不一致、0530–0536 记录的 13 条上游 Type ③ 数值/逻辑不一致、将真实 I18N harness 并入插件长期测试。
 - **未授权项（勿自主扩大）**：技能撞名的其余跨类候选、潜行/隐形侦测术语进一步统一；22 条死键按原决定保留；实机未覆盖项只作玩家检查点，现行流程不再开本地实测。
