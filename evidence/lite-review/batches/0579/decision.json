@@ -1,0 +1,39 @@
+{
+  "confirmed": [],
+  "advisory": [
+    {
+      "id": "24da97c170f6",
+      "reason": "「有人」泛指可与玩家交流的个体，既有剧情与官方中文亦称「夏·图尔人」。标题保留身份悬念，并未指定物种或更改游戏实体分类。"
+    }
+  ],
+  "rejected": [],
+  "resolved_before_recheck": [
+    {
+      "id": "24da97c170f6",
+      "reason": "固定核心 ShowAchievements.lua:48–55 证实 show=name 的成就在未解锁时仅露标题。定向复审指出「活口」易联想到俘虏或人证，最终改为「居然还有人活着！」，句意完整并保留夏·图尔人身份的悬念。",
+      "source": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=84107"
+    },
+    {
+      "id": "ce125caf0b77",
+      "reason": "固定核心 ShowAchievements.lua:48–55 与 quests.lua:262–264 证实同一隐藏说明规则。改为「灭族之举」，保留英文语义，解锁对象由成就说明告知。"
+    }
+  ],
+  "validation": {
+    "strict_proposal_occurrences": 17,
+    "changed_achievement_names": 13,
+    "retained_achievement_names": 4,
+    "gate_recovery": "首轮术语域测试发现额外新增单条局部称号导致 932 行。三处相关 Lua 键与逐项证据已承载该称号，移除重复登记；真实术语库保持 931 行。使用已安装 Pi 的 npm 可执行目录跑完整门禁。",
+    "publish_dry_run": {
+      "new_sha256": "0b7a1ca1de4ae599998c091e05e4e37827ad3720b46d8a5b3841435eb28d37a5",
+      "new_entries": 13811,
+      "dlc_entries": 5461
+    }
+  },
+  "notes": "初轮 A/B 各 17 条，第一组定向复审各 5 条，最终定向复审各 1 条。逐条比较确认其余候选和上一有效冻结输入完全一致。九个直系 child 已确认归档。",
+  "review_input_sha256": {
+    "review-initial": "bad96edd21bcf1aff9efaeb66aefebc7e98d1401998df038e6f329f42c4a2082",
+    "review-recheck": "aca11c053fde1059ae6d9c81c8b419086f63deaea86e3f67b0a1ea8731e024ed",
+    "review-final": "67848e00b4676dd23ba14a50242bd1fbedcc2cb0c9d7d7554ed75f9f2436207e",
+    "final": "8228a2819dc40ab8512f3ceb056f58ebb7020b82097e122fda034e8d598b1432"
+  }
+}
