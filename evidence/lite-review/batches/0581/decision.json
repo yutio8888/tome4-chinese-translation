@@ -1,0 +1,50 @@
+{
+  "confirmed": [],
+  "advisory": [
+    {
+      "id": "956bebf7e063",
+      "reason": "承认 hide 的材质意象随回调省略，采用维护者明确授权的固定核心旧译「巨魔的」及现有关键词「巨魔」。egos/light-armor.lua:28–39 只合并治疗、生命回复及生命上限，底材仍由 light-armors.lua 指定。两种应用顺序都验证过粗制皮甲和龙皮甲。用「巨魔皮的」会在「巨魔皮的龙皮甲」中重新叠写材质。"
+    },
+    {
+      "id": "1e5c258f8aae",
+      "reason": "承认全名单独写成「魔战士的短柄法杖」可以自然成句。这里是一个需要独立拼接的词缀。固定 Zone.lua:533–544 在简中后应用的词缀直接前置，改为「魔战士的短柄」会再次出现「魔战士的短柄强力之龙骨法杖」。采用维护者指定的「魔战士短柄的」，两种次序均经 LuaJIT 验证。固定 staves.lua:515–518 证明 magewarrior 只用于该单手词缀，关键词同步为「魔战士短柄」。"
+    }
+  ],
+  "rejected": [],
+  "implementation_checks": [
+    {
+      "source": "dreamer / dreamers",
+      "disposition": "「织梦的／织梦」与戒指 solipsist 已有的「织梦者的／织梦者」区分；灯具 guide 仍为「向导」。"
+    },
+    {
+      "source": "living",
+      "disposition": "固定 I18N.set/get 与发布预演证实候选「生机」会覆盖未指定 tag 的显示。维持盾牌「生命的／生命」，同时保住该泛用显示及灵晶短名。"
+    },
+    {
+      "source": "scouring",
+      "disposition": "手套和盾牌同用「涤魔」，调用 ITEM_ANTIMAGIC_MANABURN。独立的 ITEM_ANTIMAGIC_SCOURING 仍叫「物品反魔清除」，仅补术语注记。"
+    }
+  ],
+  "validation": {
+    "changed_groups": 13,
+    "reviewed_groups": 17,
+    "strict_proposal_occurrences": 33,
+    "strict_lint": {
+      "translations": 30317,
+      "errors": 0,
+      "warnings": 0
+    },
+    "executor_naming_cases": 146,
+    "publish_naming_cases": 77,
+    "publish_runtime_assertions": 33,
+    "publish_dry_run": {
+      "new_entries": 13810,
+      "dlc_entries": 5461,
+      "new_sha256": "8b3e197dd2dcf68814c94b4fdd794c5d7a0ec77806ecc259051e8ed8e362a684"
+    },
+    "gate_recovery": "首轮独立检查 17 项均通过，但运行期间证据文档尚在收口，最终绑定校验拒绝签发。冻结并校验 Lua、术语及证据哈希后重跑完整 17 项，取得 PASS。"
+  },
+  "review_input_sha256": "16b9286d123b7b99a6bb931b4094e53b2556a85adf3f8acb3b50049e908a5004",
+  "source_evidence_sha256": "3d97b22051a55bf24e64f8ecd75856a54ce9d287b463ccef6206ccc98118d68b",
+  "notes": "固定核心源码核验 17 组。两路各审 33 条译文，无待修 finding。唯一写入者及 A/B 共三个子 agent 已确认归档。三份官方 DLC 来源未固定，仅用于直接同源引用排查。"
+}
