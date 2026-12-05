@@ -498,7 +498,7 @@ t("Your clan is free Metash, the tyrant is no more.", "梅塔什，你的氏族�
 t("Not now.", "以后再说。", "_t")
 t("Soft-foot of the Kruk, I come to give you a warning, an apology, and a plea for help.  An incredible magical force has awakened within one of our elders, Nektosh the One-Horned, and he has gone mad with its power.  Those who stood up against him were reduced to less than ashes by a beam from his horn, a beam that tunneled far up through the rock above him until we could see the sky.  He has convinced some of us that he can use this terrible force to conquer Eyal and terrified others into going along with him; he has announced that his first step will be to lead his followers in an attack on Kruk Pride.", "克鲁克部落的软脚者，我来到这里，是为了向你发出警告、向你道歉，并请求你的帮助。我们的一位长老——独角者纳克托什——体内觉醒了一股强大的魔法力量，他也因这股力量而陷入疯狂。所有阻挡他的人，都在他的独角射线下连灰烬都没剩下；那道射线向上贯穿了他头顶的岩层，一直打通到我们能看见天空。他让我们中的一些人相信，他能用这股可怕的力量征服埃亚尔，又恐吓其余族人随他同行。他宣布，他的第一步行动将是带着追随者们攻击克鲁克部落。", "_t")
 t("[listen]", "[听他说话]", "_t")
-t("The rest of us have fled, hiding in caverns across the peninsula...  I cannot in good conscience ask you to face certain death before his magic for our sakes, but striking first may be the only way to save your people.  He appears to be stalling the invasion, buying you some time, but if you cannot catch him off-guard before he finally commits to it...  I've seen his power cut through a mountain like it was a leaf, soft-foot.  There can be no victory against that kind of magic.  Run, hide, and hope he falls victim to an accident or loses the remaining fragments of his sanity that keep him capable of casting spells.", "我们其他人都已逃走，藏身在半岛各处的洞穴里……凭良心说，我不能为了我们，要求你在他的魔法面前直面必死的命运；但抢先出手或许是拯救你族人的唯一办法。他似乎在拖延入侵，为你争取了一些时间，但如果你不能在他最终发起进攻之前打他个措手不及……软脚者，我曾亲眼看见他的力量像穿过一片树叶一样洞穿山脉。面对那种魔法，不可能取胜。快跑，躲起来，祈祷他遭遇意外，或者失去仍让他能够施法的最后一丝理智吧。", "_t")
+t("The rest of us have fled, hiding in caverns across the peninsula...  I cannot in good conscience ask you to face certain death before his magic for our sakes, but striking first may be the only way to save your people.  He appears to be stalling the invasion, buying you some time, but if you cannot catch him off-guard before he finally commits to it...  I've seen his power cut through a mountain like it was a leaf, soft-foot.  There can be no victory against that kind of magic.  Run, hide, and hope he falls victim to an accident or loses the remaining fragments of his sanity that keep him capable of casting spells.", "我们其余族人都已逃离，藏身在半岛各处的洞穴里……凭良心说，我无法为了我们，要求你去他的魔法面前白白送死；但先发制人或许是拯救你族人的唯一办法。他似乎在拖延入侵，为你争取了一些时间，可若你不能在他真正大举进攻前打他个措手不及……软脚者，我亲眼见过他的力量像刺穿树叶一样洞穿山脉。面对那种魔法，根本毫无胜算。快逃吧，藏起来，只盼他遭遇不测，或者彻底丧失仅存的理智，再也无法施法。", "_t")
 t("I will check it out", "我要去看看", "_t")
 t("We of the Krimbul Clan have faced our near-certain deaths all too many times, even after our hearts stopped beating; this is the first time we have been shown the kindness of utter salvation by an outsider.  Those who were not enthralled by Nektosh and are not delusionally faithful to his \"cause\" will reclaim the Mana Caves in time; until then, we will join your Pride in your revolution.  You have liberated us, and we will not rest until you are freed of your oppressors as well.", "我们克里布尔部族曾无数次直面几乎注定的死亡，哪怕是在我们的心脏停止跳动之后；然而，这是第一次有外人善意地彻底拯救了我们。那些未被纳克托什蛊惑、也未执迷于他的“事业”的人，终将收复魔法洞穴。在此之前，我们将加入你的部落，参与你的革命。你解放了我们，在你们脱离压迫者之前，我们都不会停下脚步。", "_t")
 t("Thanks.", "多谢。", "_t")
@@ -524,7 +524,7 @@ t("To you too, Metash.", "也祝你好运，梅塔什。", "_t")
 section "tome-orcs/data/chats/phonograph.lua"
 
 t("[insert %s]", "[插入 %s]", "tformat")
-t("#LIGHT_GREEN#*This machine seems to have a slot for some kind of disks.*#WHITE#", "#LIGHT_GREEN#*这台机器上似乎有一个用于某种唱片的插槽。*#WHITE#", "_t")
+t("#LIGHT_GREEN#*This machine seems to have a slot for some kind of disks.*#WHITE#", "#LIGHT_GREEN#*这台机器上似乎有一个用来放入某种唱片的插槽。*#WHITE#", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/shertul-priest.lua"
@@ -534,7 +534,7 @@ Who are you, young creature, to stand up to a High Priest of Amakthel? Do you no
 年轻的生物，你是谁，竟敢对抗阿马克泰尔的大祭司？难道你不知道，站在你面前的是全能造物主、太阳之父、众神之神、埃亚尔之主的仆从吗？在我活过的数千年里，我曾亲手灭绝过无数像你这样的种族，甚至曾将不朽神明的灵魂从这世间生生扯出。所以，小家伙，你究竟是谁，竟敢违抗我？]], "_t")
 t("I... am %s, of the seed of Garkul the Devourer. Garkul taught us to fight legends, and to flinch not from even the most desperate deed. Here and now I face you without fear or hesitation, for the spirit of Garkul burns within me. And in his name I will #{bold}#break#{normal}# you!", "我……名为%s，是吞噬者加库尔的后裔。加库尔教导我们挑战传奇，面对绝境也绝不退缩。此时此刻，我毫无畏惧与迟疑地面对你，因加库尔之意志在我体内燃烧。以他之名，我必将#{bold}#击垮#{normal}#你！", "tformat")
 t("I... am %s, though I lack my original body my mind is bound to Garkul the Devourer. Garkul taught us to fight legends, and to flinch not from even the most desperate deed. Here and now I face you without fear or hesitation, for the spirit of Garkul burns within me. And in his name I will #{bold}#break#{normal}# you!", "我……名为%s，尽管失去了原本的躯体，我的精神仍与吞噬者加库尔紧密相连。加库尔教导我们挑战传奇，面对绝境也绝不退缩。此时此刻，我毫无畏惧与迟疑地面对你，因加库尔之意志在我体内燃烧。以他之名，我必将#{bold}#击垮#{normal}#你！", "tformat")
-t("I... am %s and I am not mortal! Garkul taught the orcs to fight legends, and to flinch not from even the most desperate deed. We learned that from them! Here and now I face you without fear or hesitation, for cold touch of undeath is within me. And I will #{bold}#break#{normal}# you!", "我……名为%s，且我并非凡胎！加库尔教导兽人挑战传奇，面对绝境也绝不退缩。我们从他们身上学到了这些！此时此刻，我毫无畏惧与迟疑地面对你，因亡灵的冰冷触感在我体内流淌。我必将#{bold}#击垮#{normal}#你！", "tformat")
+t("I... am %s and I am not mortal! Garkul taught the orcs to fight legends, and to flinch not from even the most desperate deed. We learned that from them! Here and now I face you without fear or hesitation, for cold touch of undeath is within me. And I will #{bold}#break#{normal}# you!", "我……名为%s，并非凡人之躯！加库尔教导兽人挑战传奇，面对绝境也绝不退缩，我们也从他们身上学到了这一点！此时此刻，我毫无恐惧、毫不犹豫地直面于你，因为亡灵的冰冷气息正充盈在我体内。我必将#{bold}#击垮#{normal}#你！", "tformat")
 t("I... am %s. Here and now I face you without fear or hesitation, for the utter determination burns within me. And I will #{bold}#break#{normal}# you!", "我……名为%s。此时此刻，我毫无畏惧与迟疑地面对你，因决绝的意志在我体内燃烧。我必将#{bold}#击垮#{normal}#你！", "tformat")
 
 ------------------------------------------------
@@ -552,7 +552,7 @@ t("I have muscle tissue for you.", "我有一些肌肉组织要给你。", "_t")
 t("[leave]", "[离开]", "_t")
 t("#LIGHT_GREEN#*You feel a powerful presence in your mind.*#WHITE#", "#LIGHT_GREEN#*你感觉到脑海中有一个强大的存在。*#WHITE#", "_t")
 t("I see...", "我明白了……", "_t")
-t("Yes. We predict you will be useful to us. If you are not, another will be.", "是的。我们预测你将对我们有所助益。如果你对我们无用，也会有其他人对我们有用。", "_t")
+t("Yes. We predict you will be useful to us. If you are not, another will be.", "是的。我们预测你将对我们有所助益。倘若不然，自会有他人派上用场。", "_t")
 t([[We require recent yeti muscle tissue from powerful specimens. You will help us, or you will not. Either way they will come to us.
 If you do so we shall reward you with petty knowledge so that you may postpone your death.]], [[我们需要从强大的雪人个体身上取得新鲜的肌肉组织。你可以帮我们，也可以选择不帮；无论如何，它们都会到我们手上。
 如果你帮了我们，我们会赏你一点微不足道的知识，好让你推迟死亡。]], "_t")
@@ -907,7 +907,7 @@ t("This steam giant carries a steamgun in each hand.", "这个蒸汽巨人双手
 t("steam giant flameshot", "蒸汽巨人火焰射手", "entity name")
 t("This steam giant carries a steamgun in each hand. The barrels appear to be flaming.", "这个蒸汽巨人双手各拿着一把枪管在燃烧的蒸汽枪。", "_t")
 t("retaliator of Atmos", "气之部族复仇者", "entity name")
-t("This steam giant carries a steamgun in each hand. She is here to eliminate any and all aggression towards the Atmos tribe.", "这个蒸汽巨人双手各拿着一把蒸汽枪。她来此是为了铲除一切针对气之部族的侵犯。", "_t")
+t("This steam giant carries a steamgun in each hand. She is here to eliminate any and all aggression towards the Atmos tribe.", "这个蒸汽巨人双手各持一把蒸汽枪。她来此是为了粉碎一切针对气之部族的进犯。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/npcs/steam-giant-warrior.lua"
@@ -1488,7 +1488,7 @@ If you're very careful.]], [[这双靴子似乎出自某位颇具……创造力
 不过这双靴子看上去倒是能用。
 大概吧。
 只要你非常非常小心。]], "_t")
-t("These boots have a %d%% chance to fail to operate properly (reduced by Cunning).", "这套鞋子有%d%%几率无法正常运作（随灵巧降低）。", "tformat")
+t("These boots have a %d%% chance to fail to operate properly (reduced by Cunning).", "这双靴子有 %d%% 几率无法正常运作（随灵巧降低）。", "tformat")
 t("jump to a nearby location within range %d, blasting everything within radius 2 (%d burning fire damage, 2 tile knockback) of the jump point and within radius 3 (%d burning fire damage, 3 tile knockback) of the landing point (damage based on Cunning)", "跳向半径%d格范围内的地点，轰炸起跳点附近半径2格范围内的一切目标 (%d 火焰燃烧伤害，击退2格)以及落地点附近半径3格范围内的一切目标 (%d 火焰燃烧伤害，击退3格)（伤害随灵巧值提升）", "tformat")
 t("#LIGHT_RED#You see no place to land near there.", "#LIGHT_RED#附近没有可以着陆的地点。", "logPlayer")
 t("#Source# ignites %s %s, creating a #LIGHT_RED#blast of fire#LAST# that %s!", "#Source#点燃了%s%s，引发一场#LIGHT_RED#火焰爆炸#LAST#，%s！", "logCombat")
@@ -1588,7 +1588,7 @@ It also seems to have been carefully balanced to work like a dual gun set.]], [[
 t("When fired, shoots up to 4 extra shots at random foes with a radius 4 cone centered on the target.", "发射时，在以目标为中心的半径 4 锥形范围内，向随机敌人额外射出至多 4 发子弹。", "_t")
 t("Cloak of Daggers", "匕首披风", "entity name")
 t("bladed cloak", "布满刀刃的披风", "_t")
-t("This cloak seems to incorporate a series of blades attached to various spring mechanisms.  Apparently the designer believed that the best defense was an active one.", "这件披风似乎装着一系列连在各种弹簧机关上的刀刃。显然制作者认为“最好的防御就是进攻”。", "_t")
+t("This cloak seems to incorporate a series of blades attached to various spring mechanisms.  Apparently the designer believed that the best defense was an active one.", "这件披风似乎暗藏着各种弹簧机关，其上连着一排刀刃。显然，制作者认为“最好的防御就是主动进攻”。", "_t")
 t("Has a 50%% chance each turn to slash an adjacent enemy for %d physical damage (based on Cunning), making them bleed.", "每回合有50%%几率打击邻近的敌人，造成%d物理伤害（基于灵巧），并造成目标流血。", "tformat")
 t("#Source#'s %s #GOLD#lashes out#LAST#, cutting #Target#!", "#Source#的%s#GOLD#猛然挥出#LAST#，割伤了#Target#！", "logCombat")
 t("Jetpack", "飞行背包", "entity name")
@@ -3319,11 +3319,11 @@ The Orcish scouts are getting bolder.  They've been approaching closer before fl
 
 然而……
 
-仍有一群兽人存在。一个小小的兽人部落——其实更像一座小镇——躲过了救世主的怒火……如整洁花园边缘的一株杂草，又像威胁点燃整片大陆的一点余烬。托拉克国王试图树立比复仇心切的父亲更好的榜样，志向固然高尚；可若他经历过我们所经历的一切，我怀疑他是否还会冒险尝试让兽人改过自新。联合王国不知道活在四大部落阴影下是什么滋味，不知道太阳堡垒随时可能被攻陷、我们的头颅被割下当作战利品的恐惧。他们有远行传送门可作屏障，无需担心家园和亲人遭遇我们一生都在抗争的同样恐怖。如果他们也要担这种心……只消说，在大陆真正安全之前，他们绝不会费心为幸存兽人搭起舒适营地。
+仍有一群兽人存在。一个小小的兽人部落——其实更像一座小镇——躲过了救世主的怒火……如整洁花园边缘的一株杂草，又像随时可能引燃整片大陆的一点余烬。托拉克国王试图树立比复仇心切的父亲更好的榜样，志向固然高尚；可若他经历过我们所经历的一切，我怀疑他是否还会冒险尝试让兽人改过自新。联合王国不知道活在四大部落阴影下是什么滋味，不知道太阳堡垒随时可能被攻陷、我们的头颅被割下当作战利品的恐惧。他们有远行传送门可作屏障，无需担心家园和亲人经历我们一生都在抗争的那种恐怖。如果他们也体会过这种滋味……这么说吧，在大陆真正安全之前，他们绝不会费心为幸存兽人搭起舒适营地。
 
 以太阳之名……经历这一切之后，我们的高阶太阳骑士为何还会同意这份条约？
 
-兽人斥候越来越大胆。他们逃走前会靠得更近，出现得也更频繁。虽然尚未交战，却只是时间问题……而我获准做的只有坐在这座难看的小桥上等待；西方人则从另一个大陆远远观望。就像盯着一道敞开的伤口，等它感染，只因他们宁愿把绷带系成漂亮的蝴蝶结。]], "tformat")
+兽人斥候越来越大胆。他们逃走前会靠得更近，出现得也更频繁。虽然尚未交战，却只是时间问题……而上面只准我坐在这座难看的小桥上干等；西方人则从另一个大陆远远观望。就像盯着一道敞开的伤口，等它感染，只因他们宁愿把绷带系成漂亮的蝴蝶结。]], "tformat")
 t("hero", "英雄", "_t")
 t("heroine", "女英雄", "_t")
 t("a letter addressed to Outpost Leader John", "一封写给前哨站首领约翰的信", "_t")
@@ -3755,7 +3755,7 @@ section "tome-orcs/data/quests/kruk-invasion.lua"
 
 t("Homeland", "家园", "_t")
 t("The giants have breached the mountain-side of Kruk pride!", "巨人们已经攻破了克鲁克部落依山的一侧！", "_t")
-t("They are invading the town just when most of our forces are outside.", "他们偏在我军大部分兵力都在外面时进攻城镇。", "_t")
+t("They are invading the town just when most of our forces are outside.", "他们偏偏趁着我军主力大多在外时进犯城镇。", "_t")
 t([[Only you and few others are left to close the breach by collapsing the tunnel from the inside.
 ]], [[只有你和少量同伴还留在这里，必须炸毁他们的隧道，封锁突破口。
 ]], "_t")
@@ -3893,7 +3893,7 @@ t("Wild yetis are mostly found in yeti's caves.", "野生雪人主要出现在�
 t("#LIGHT_GREEN#* Captured eight yetis (will be available to summon at level 20).#WHITE#", "#LIGHT_GREEN#* 抓住了八只雪人（你至少需要20级才能召唤它们）#WHITE#", "_t")
 t("#LIGHT_GREY#* Captured %d/8 yetis.#WHITE#", "#LIGHT_GREY#* 捕获了 %d/8 个雪人。#WHITE#", "tformat")
 t("Yeti's Psychoportation Beacon", "雪人精神传送信标", "_t")
-t("Call a trained yeti to your side.", "召唤受训练的雪人来协助你。", "_t")
+t("Call a trained yeti to your side.", "召唤一只受过训练的雪人到你身边。", "_t")
 t("Yetis left to call: %d", "剩余可召唤的雪人：%d", "tformat")
 t("call a trained yeti for help", "召唤受训练的雪人来帮助你", "_t")
 t("The yetis are not ready yet.", "雪人还没有准备好。", "log")
@@ -4478,8 +4478,8 @@ t("You need an arcane dynamo and an active spiderbot to cast this spell.", "你�
 t([[Command a random spiderbot to jump onto your target at ramming speed. The impact destroys the bot (possibly triggering Cryogenic Digs).
 		This creates a radius %d explosion dealing %0.2f terrene damage to all creatures while also freezing them for %d turns and rendering them wet for %d turns.
 		The cooldown of this spell is affected by Body of Stone.
-		The damage will increase with your Spellpower.]], [[命令一个剩余持续时间最短的蜘蛛机器人以冲撞速度跃向目标。撞击会摧毁机器人（可能触发低温掘进）。
-		这会产生半径为 %d 的爆炸，对所有生物造成 %0.2f 寒岩伤害，同时将它们冻结 %d 回合并使其浸湿 %d 回合。
+		The damage will increase with your Spellpower.]], [[命令一个剩余持续时间最短的蜘蛛机器人跃起高速撞向目标。撞击会摧毁该机器人（可能触发低温掘进）。
+		这会引发半径 %d 格的爆炸，对所有生物造成 %0.2f 点寒岩伤害，同时将其冻结 %d 回合并使其浸湿 %d 回合。
 		此法术的冷却时间受岩石身躯影响。
 		伤害随法术强度提高。]], "tformat")
 t("Spiderbot Shield", "蜘蛛机器人护盾", "talent name")
@@ -4589,7 +4589,7 @@ t([[Sends a pulse detonator to the target. Upon arrival it explodes in radius 4 
 		伤害受蒸汽强度加成。]], "tformat")
 t("Flying Grapple", "飞爪擒拿", "talent name")
 t("Flying Grapple", "飞爪擒拿", "_t")
-t("A flying grapple pull %s into %s!", "飞爪将%s拉得撞上%s！", "logSeen")
+t("A flying grapple pull %s into %s!", "飞爪将%s拉去撞上了%s！", "logSeen")
 t([[You send a small steam-powered flying grapple to a target. The drone is homing so if the target moves it will follow.
 		When it reaches its target it deploys grapples in all directions around it in radius 4.
 		The grapples latch onto any foes and pull them toward the target. If they are stopped by a creature (or the target) both them and the creature take %0.2f physical damage.
@@ -4695,7 +4695,7 @@ t([[Firmly plant your steamsaws in the ground, using them to propel yourself ver
 		#{italic}#The wheels of death! Amazing!#{normal}#]], [[把蒸汽链锯牢牢插入地面，借助它们推动自己快速移动（移动速度增加 %d%%）。
 		在你移动路线两侧的敌人会被链锯撕碎，并被击退 3 格。
 		攻击或使用任何技能都会中断该效果。
-		当该效果被中断或取消时，运动的骤变会对周围所有敌人造成 %d%% 武器伤害。至少移动 5 次才能造成全额伤害，否则伤害降低（未移动则无伤害）。
+		当该效果被中断或取消时，骤然急停的冲击会对周围所有敌人造成 %d%% 武器伤害。至少移动 5 次才能造成全额伤害，否则伤害降低（未移动则无伤害）。
 		#{italic}#死亡之轮！太棒了！#{normal}#]], "tformat")
 t("Grinding Shield", "利齿护盾", "talent name")
 t([[Spin your saws wildly around you to create a wall of steamy sawteeth.
@@ -6392,7 +6392,7 @@ t("Algid Rage", "寒冰之怒", "_t")
 t("You have %d%% chances to encase your foes in iceblocks.", "你有 %d%% 几率将敌人封入冰块。", "tformat")
 t("disease", "疾病", "effect subtype")
 t("Larvae Infestation", "里奇幼虫寄生", "_t")
-t("The target has been impregnated with %d developing ritch larvae which are feeding on it%s.  After a %d turn gestation period, each will burst out violently, dealing %0.2f physical and %0.2f fire damage to its host.", "目标被 %d 个里奇幼虫寄生%s。在%d回合的发育期结束后，每个幼虫都会从宿主体内猛烈破体而出，对宿主造成 %0.2f 物理和 %0.2f 火焰伤害。", "tformat")
+t("The target has been impregnated with %d developing ritch larvae which are feeding on it%s.  After a %d turn gestation period, each will burst out violently, dealing %0.2f physical and %0.2f fire damage to its host.", "目标被 %d 只里奇幼虫寄生%s。在 %d 回合的发育期结束后，每只幼虫都会猛然破体而出，对宿主造成 %0.2f 物理和 %0.2f 火焰伤害。", "tformat")
 t(" for %0.2f physical damage (increasing) each turn", "，每回合受到 %0.2f 物理伤害（随回合递增）", "tformat")
 t("#Target# is #ORANGE#INFESTED#LAST# with ritch larvae!", "#Target#被里奇幼虫#ORANGE#寄生#LAST#！", "_t")
 t("+Larvae Infestation", "+里奇幼虫寄生", "_t")
@@ -8171,7 +8171,7 @@ t("Name your item", "为你的装备命名", "_t")
 t("Name", "名称", "_t")
 t("#LIGHT_BLUE#The merchant carefully hands you: %s", "#LIGHT_BLUE#商人小心地交给了你：%s", "log")
 t("No thanks.", "不用了，谢谢。", "_t")
-t("Oh I am sorry, it seems we could not make the item your require.", "啊真抱歉，看来我们无法制作你所要求的装备。", "_t")
+t("Oh I am sorry, it seems we could not make the item your require.", "啊，真抱歉，看来我们没法做出你要的装备。", "_t")
 t("Oh, let's try something else then.", "好吧，我们试试别的东西。", "_t")
 t("Oh well, maybe later then.", "好吧，以后再说。", "_t")
 

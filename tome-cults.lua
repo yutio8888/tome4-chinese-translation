@@ -33,7 +33,7 @@ t("Demented", "疯狂系", "birth descriptor name")
 t("The thirst for knowledge is seen by most arcane users as as good thing.", "对知识的渴望被大多数奥术使用者视为一件好事。", "_t")
 t("But some take it too far, some delve into lost knowledge. They may gain huge power from it, but at what cost?", "但有些人走得太远，有些人深入钻研失落的知识。他们或许从中获得了强大的力量，但代价又是什么呢？", "_t")
 t("Writhing One", "苦痛者", "birth descriptor name")
-t("Writhing Ones know that what we call #{italic}#horrors#{normal}# hold the key to some ancient knowledge and power from the Age of Haze and they are ready to do anything to access it.", "苦痛者知道，我们所谓的#{italic}#恐魔#{normal}#掌握着混沌纪远古知识与力量的关键，他们愿意为获取这些而不择手段。", "_t")
+t("Writhing Ones know that what we call #{italic}#horrors#{normal}# hold the key to some ancient knowledge and power from the Age of Haze and they are ready to do anything to access it.", "苦痛者深知，我们所谓的#{italic}#恐魔#{normal}#掌握着混沌纪远古知识与力量的关键，为了获取这一切，他们愿意不择手段。", "_t")
 t("In their lust for power they somehow lost a part of themselves, turning more and more into the horrors they study.", "在极度渴求力量的同时，他们似乎失去了部分自我，和他们所研究的恐魔越来越相似。", "_t")
 t("Most of them forgo an entire arm to turn it into a deadly tentacle.", "他们中大部分人选择将一整只手臂化作致命触手。", "_t")
 t("Some are even known to never leave their sanctuary without their own worm that walks friend.", "某些人甚至拒绝在没有蠕虫合体的陪同下离开避难所。", "_t")
@@ -105,7 +105,7 @@ t("Tatoos", "纹身", "birth facial category")
 t("Special", "特殊", "birth facial category")
 t("Krog", "克罗格", "birth descriptor name")
 t("Once an abomination, now a weapon.", "曾为憎恶，现为兵器。", "_t")
-t("Krogs were formerly Ogres, that have been radically changed. Stripped of the runes from their bodies, the Ziguranth have managed to prevent the Krog from dying by injecting them with a concoction of natural infusions and drake blood. The Krog are entirely devoted to the anti-magic cause and seemingly know of nothing else in their lives.", "克罗格由食人魔彻底转变而来。伊格兰斯去除他们身上的符文，并为他们注射自然药剂与龙血的混合物以防止他们死亡。克罗格完全献身于反魔事业，生活中似乎对其他事物一无所知。", "_t")
+t("Krogs were formerly Ogres, that have been radically changed. Stripped of the runes from their bodies, the Ziguranth have managed to prevent the Krog from dying by injecting them with a concoction of natural infusions and drake blood. The Krog are entirely devoted to the anti-magic cause and seemingly know of nothing else in their lives.", "克罗格由食人魔彻底转变而来。伊格兰斯剥去了他们身上的符文，并通过注射自然药剂与龙血的合剂才保住他们的性命。克罗格全心投身于反魔事业，生命中似乎除此之外再无他物。", "_t")
 t("They possess the #GOLD#Wrath of the Wilds#WHITE# talent which allows them to stun/daze their foes.", "他们拥有#GOLD#自然之怒#WHITE#技能，让他们能震慑/眩晕敌人。", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#属性修正：", "_t")
 t("#LIGHT_BLUE# * +3 Strength, -1 Dexterity, +2 Constitution", "#LIGHT_BLUE# * +3 力量，-1 敏捷，+2 体质", "_t")
@@ -2177,9 +2177,9 @@ When the god slayer Branzir came for it, Ralkur came to know fear and fled. The 
 t("Researcher Dremnot's Demystification of the Gods: Chapter 5 - Gerlyk", "研究员德瑞姆诺特的《揭露诸神》：第五章 盖里克", "_t")
 t([[Gerlyk, according to some ancient myths, is the creator of humanity and interacted the most with them during those times. Its contact with humanity seems dubious, however, when other sources are consulted. It interacted with mortals on its own whims and did not seem to particularly favour any species according to these stories. It seemed to be a more curious god than others, as a handful of myths mention it making contact with mortals so it could learn more about how they lived. The myths surrounding Gerlyk are noticeably less numerous than those of other gods and there appears to be large time gaps between them, suggesting that Gerlyk simply did not interact with Eyalites for the most part. For this reason, it is seen to be a god who observed, but didn't interfere.
 
-During the Godhunt, there are no records indicating that any of the God Slayers slew Gerlyk or even found it. This suggests that the god hid somewhere even the Sher'tul could not find it.]], [[根据一些古代传说的记载，盖里克是人类一族的创造者，并且在过去与他们有着最多的交往。但据其他来源的信息，它与人类之间交往的记载并不可靠。在这些故事里，它只是偶尔心血来潮才与凡人接触，而且并没有特别青睐某些种族。它看起来比其他诸神更具好奇心，少数传说提到，它与凡人交往是为了了解他们如何生活。与盖里克有关的传说明显少于其他诸神的传说，而且这些传说之间似乎有很长的时间间隔，表明盖里克大部分时候并不与埃亚尔的居民接触。因此，它被视为一个只观察、不干涉的神。
+During the Godhunt, there are no records indicating that any of the God Slayers slew Gerlyk or even found it. This suggests that the god hid somewhere even the Sher'tul could not find it.]], [[据一些古代传说记载，盖里克是人类的创造者，昔日与他们往来最为密切。但参考其他典籍便会发现，它与人类交往的记载颇为可疑。在这些故事里，它不过是偶尔心血来潮才与凡人接触，并未特别偏爱哪一个种族。它似乎比其他诸神更具好奇心，少数传说提到，它接触凡人只是为了了解他们的生活。关于盖里克的传说明显少于其他诸神，且彼此之间相隔甚久，说明它大多数时候并不与埃亚尔居民打交道。因此，它被视作一位只旁观、不干涉的神明。
 
-在弑神之战之中，没有任何记载表明弑神者杀死过盖里克，甚至没有记载表明他们找到过它。这表明它可能躲藏在一个连夏·图尔人也无法找到的地方。]], "_t")
+在弑神之战中，没有任何记载显示弑神者曾杀死过盖里克，甚至连寻获其踪迹的记录也未曾留下。这或许意味着它躲藏在了一个连夏·图尔人都无法找到的地方。]], "_t")
 t("Researcher Dremnot's Demystification of the Gods: Chapter 8 - Quekorja", "研究员德瑞姆诺特的《揭露诸神》：第八章 奎科加", "_t")
 t([[Quekorja was the god of time and possibilities. What stands out about Eyal's myths regarding Quekorja is how wildly inconsistent they are. In particular, tales after the Godhunt tend to have a far less favourable outlook of the god than pre-Godhunt myths. Speculation regarding this is due to Quekorja supposedly taking an interest in written history and appointing its own librarians to record its tales. Since there are no surviving records of this library existing, this theory is considered to be pure conjecture and has no concrete evidence to validate it. There have been some unusual records found too, supposedly written by the same authors on the same dates, but wildly varying in their tone and their description of the god itself. Given the god's ability to control time, it is thought these notes might be from alternate timelines, further obscuring the truth about the god itself.
 
@@ -3541,7 +3541,7 @@ t([[Creates a shell around you, absorbing %d damage. Lasts for 10 turns.
 section "tome-cults/data/talents/spell/necro.lua"
 
 t("The massive ribcage in the middle beats with loud, audible cracks, as many a skeletal hand protrude forth, entwining, fusing, forming long skeletal appendages to support itself, while others crumble and collapse inward. During all this, somehow, it seems they grasp for you.", "它中央巨大的胸廓在清脆响亮的骨裂声中搏动，无数骸骨之手从中探出，彼此缠绕、融合，化作长长的骨肢支撑起躯体，而另一些则寸寸碎裂、向内坍塌。就在这一片混乱之中，不知为何，它们似乎正朝你抓来。", "_t")
-t("#VIOLET#As the bone horror is destroyed you see the remaining bones reassembling in the form of new skeletons!", "#VIOLET#骨灵恐魔被摧毁了，你看到剩余的骨头重新组装成了新的骷髅！", "logSeen")
+t("#VIOLET#As the bone horror is destroyed you see the remaining bones reassembling in the form of new skeletons!", "#VIOLET#骨灵恐魔被摧毁了，你看到散落的残骨重新拼合成了新的骷髅！", "logSeen")
 
 ------------------------------------------------
 section "tome-cults/data/timed_effects.lua"
@@ -3715,7 +3715,7 @@ t("#F53CBE#%s struggles to resist the prophecy.", "#F53CBE#%s试图抵抗预言�
 t("#F53CBE#%s succumbs to the prophecy, attacking %s!", "#F53CBE#%s屈服于预言，攻击了%s！", "logSeen")
 t("#F53CBE#%s succumbs to the prophecy, striking themself!", "#F53CBE#%s屈服于预言，攻击了自己！", "logSeen")
 t("Mark of Treason", "背叛印记", "_t")
-t("When this target is damaged %d%% of the damage will also be done to the source of this effect.", "当目标受到伤害时，效果来源也受到目标所受伤害的 %d%%。", "tformat")
+t("When this target is damaged %d%% of the damage will also be done to the source of this effect.", "当目标受到伤害时，效果来源也会承受其中 %d%% 的伤害。", "tformat")
 t("#Target# is linked through the prophecy.", "#Target#被预言联结。", "_t")
 t("+Mark of Treason", "+背叛印记", "_t")
 t("#Target# prophetic link disappears.", "#Target#的预言联结消失了。", "_t")

@@ -191,9 +191,9 @@ t("The battered remains of a flame imp's hand. It still burns with that unnatura
 t("Wheel of Fate", "命运之轮", "entity name")
 t([["This isn't what I wished for!" - Howar Muransk, Cornac demonologist.
 
-This band of gothic obsidian menaces with an embossed image of a grinning skull. It beckons you to tempt fate and put it on. Do you?]], [[“这不是我想要的结果！”- 豪瓦尔·穆朗斯，科纳克人恶魔使者。
+This band of gothic obsidian menaces with an embossed image of a grinning skull. It beckons you to tempt fate and put it on. Do you?]], [[“这不是我想要的结果！”——豪瓦尔·穆朗斯，科纳克人恶魔使者。
 
-这枚哥特式黑曜石戒指上浮雕着一个狞笑的骷髅，透着一股不祥的威胁。它在引诱你挑战命运，把它戴上。你会这么做吗？]], "_t")
+这枚哥特式黑曜石指环上浮刻着一颗狞笑的骷髅，透着不祥的凶意。它正诱惑你挑战命运、将它戴在手上。你会戴上吗？]], "_t")
 t("strange black ring", "奇怪的黑色戒指", "_t")
 t("#RED#The ring refuses to be removed!", "#RED#戒指拒绝被卸下！", "logPlayer")
 t("Cannot be unequipped or rerolled until level %d.", "在达到等级%d之前，不能解除装备和重置。", "tformat")
@@ -1321,9 +1321,9 @@ t("Fiery Torment", "灼魂之罚", "talent name")
 t([[Hits the target with your weapon doing %d%% weapon damage. If the attack hits, the target is afflicted with Fiery Torment for %d turns, reducing their fire resistance by %d%%.
 		When Fiery Torment ends the victim will take %d fire damage. This damage will increase by %d%% of all damage taken while under torment.
 		The damage dealt by the effect will increase with spellpower.
-		Demons under fiery torment will be burned by the flames of the Fearscape.]], [[用武器攻击敌人，造成 %d%% 武器伤害。如果命中，目标受到灼魂之罚的影响，持续 %d 回合，火焰抗性降低 %d%%。
-		灼魂之罚结束时，受害者会受到 %d 点火焰伤害；该伤害还会增加相当于受折磨期间所受全部伤害 %d%% 的数值。
-		此效果造成的伤害随法术强度提升。
+		Demons under fiery torment will be burned by the flames of the Fearscape.]], [[用武器攻击敌人，造成 %d%% 武器伤害。如果命中，目标会陷入灼魂之罚，持续 %d 回合，期间火焰抗性降低 %d%%。
+		灼魂之罚结束时，目标将受到 %d 点火焰伤害，并额外附加其在灼魂之罚期间所受全部伤害的 %d%%。
+		此效果造成的伤害受法术强度加成。
 		受到灼魂之罚的恶魔会被恶魔空间的火焰灼烧。]], "tformat")
 t("Eternal Suffering", "无尽苦痛", "talent name")
 t([[Your strikes are imbued with a vile power that extends your victim's suffering. When hitting in melee, you have a (%d%%) chance to extend the length of all negative effects and reduce the length of all positive effects on the target by %d turn(s).
@@ -1556,7 +1556,7 @@ t("cut", "流血", "effect subtype")
 t("bleed", "流血", "effect subtype")
 t("darkness", "暗影", "effect subtype")
 t("Demonic Cut", "恶魔伤口", "_t")
-t("Huge demonic that bleeds, doing %0.2f darkness damage per turn. Anytime you hit it you get healed for %d.", "巨大的恶魔伤口每回合造成 %0.2f 暗影伤害。当造成该伤口的来源以近战攻击命中目标时，将会恢复 %d 生命。", "tformat")
+t("Huge demonic that bleeds, doing %0.2f darkness damage per turn. Anytime you hit it you get healed for %d.", "巨大的恶魔伤口每回合造成 %0.2f 暗影伤害。施加者以近战攻击命中目标时，将恢复 %d 生命。", "tformat")
 t("#Target# starts to bleed darkness.", "#Target#流出黑暗的血液。", "_t")
 t("+Demonic Cut", "+恶魔伤口", "_t")
 t("#Target# stops bleeding darkness.", "#Target#的黑暗伤口愈合了。", "_t")
@@ -1764,7 +1764,7 @@ A few meters away, you see the bubbles combining and congregating around a trans
 #AQUAMARINE#"我统治海洋的两个障碍……却懦弱得不敢相互厮杀好让我收拾胜者……"#WHITE#
 几米开外，你看见气泡相互融合，聚集在一个透明的身形周围；它此前隐形，如今也只能借由周围沸腾的水流辨认。
 #AQUAMARINE#"真是方便……如此多的夏·图尔魔法任我取用……反过来对付其创造者的魔法……但是现在……出现了一个新的障碍……波涛之下最后一位伟大的战士……"#WHITE#]], "tformat")
-t("The oceans are yours.  The people of Eyal gave up sea travel ages ago!", "海洋是你的了！埃亚尔人早就放弃海上旅行了！", "_t")
+t("The oceans are yours.  The people of Eyal gave up sea travel ages ago!", "海洋是你的了！埃亚尔人早就放弃航海了！", "_t")
 t("You're the new Lord of the Seas?  What would you have me do?", "你就是海洋新的霸主？你想要我干什么？", "_t")
 t("The seas of Eyal shall know no lord, foul demon!  The chaos and death ends now!", "污秽的恶魔，埃亚尔的海洋绝不臣服于任何领主！混沌与死亡就此终结！", "_t")
 t("Stop bubbling and start dying, you overgrown tea-kettle!  Your treasures are mine!", "别吐泡泡了，去死吧，你这水壶怪！你的财宝是我的了！", "_t")
