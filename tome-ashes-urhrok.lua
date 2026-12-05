@@ -793,8 +793,8 @@ t([[You cover your weapon in acid, turning all melee damage into acid.
 t("Acidic Bath", "酸浴", "talent name")
 t([[You spawn a pool of acid in radius 4 around you for %d turns, dealing %0.2f acid damage to all creatures, including you.
 		You also gain 40%% acid resistance and %d%% acid affinity.
-		The damage scales with your Spellpower.]], [[在半径 4 的范围内制造持续 %d 回合的酸池，造成 %0.2f 酸性伤害（包括自己）。
-		你获得 40%% 酸性抗性与 %d%% 酸性伤害亲和。
+		The damage scales with your Spellpower.]], [[在你周围半径 4 格内制造一片持续 %d 回合的酸池，对范围内所有生物（包括你自己）造成 %0.2f 点酸性伤害。
+		你还会获得 40%% 酸性抗性与 %d%% 酸性伤害亲和。
 		伤害受法术强度加成。]], "tformat")
 t("Blighted Path", "枯萎之路", "talent name")
 t("Blighted Path", "枯萎之路", "_t")
@@ -903,12 +903,12 @@ t([[Fire a blast of frostfire in radius %d, doing %0.2f fire damage and freezing
 		你每冻结一个敌人，就恢复 %d 活力值。
 		伤害受法术强度加成。]], "tformat")
 t("Fetid Breath", "恶臭吐息", "talent name")
-t("@Source@ breathes fetid matter!", "@Source@吐出恶臭的物质！", "_t")
+t("@Source@ breathes fetid matter!", "@Source@喷吐出恶臭的秽物！", "_t")
 t([[You breathe a mix of darkness and flight in a frontal cone of radius %d. Any target caught in the area will take %0.2f darkness/blight damage.
 		In addition each time you do a melee attack there is a 10%% chance to trigger the breath at no cost.
 		The damage will increase with your Spellpower.
-		]], [[你朝前方 %d 格锥形区域吐出一团黑暗的疫气。所有被击中的目标会受到 %0.2f 暗影/枯萎伤害。
-		此外，你的近战攻击命中时有 10%% 几率免费触发一次吐息。
+		]], [[你朝前方 %d 格的锥形区域喷吐一团黑暗疫气，使范围内所有目标受到 %0.2f 点暗影/枯萎伤害。
+		此外，你的近战攻击命中时有 10%% 几率无消耗触发一次吐息。
 		伤害受法术强度加成。
 		]], "tformat")
 t("Blood Drinker", "饮血者", "talent name")
@@ -950,10 +950,10 @@ t([[For every turn where you take damage you have a %d%% chance to store a seism
 		You can activate this spell to consume the charges, spawning a raging volcano that lasts for 2 turns per charges.
 		Each turn the volcano spews 2 flaming boulders that deal %0.2f fire and %0.2f physical damage.
 		The charges quickly fade when outside of combat.
-		The damage increases with your spellpower.]], [[每次受到伤害时，你有 %d%% 的几率存储一层地震充能，每回合至多存储一层。
-		你可以主动使用这一技能，消耗所有地震充能，召唤出一座火山，每层充能使火山持续 2 回合。
-		每个回合，火山会喷出 2 块熔岩巨岩，造成 %0.2f 火焰和 %0.2f 物理伤害。
-		充能会在战斗外快速消退。
+		The damage increases with your spellpower.]], [[每次受到伤害时，你有 %d%% 几率积蓄一层地震充能，每回合至多积蓄一层。
+		你可以主动使用这一技能，消耗所有地震充能召唤一座火山，每层充能使火山持续 2 回合。
+		每回合火山都会喷出 2 块炽燃巨石，造成 %0.2f 点火焰和 %0.2f 点物理伤害。
+		充能会在脱离战斗后快速消退。
 		伤害受法术强度加成。]], "tformat")
 -- untranslated text
 --[==[
@@ -1038,10 +1038,10 @@ t([[You use your demon seeds to the fullest of their potential.
 		Each time you enter combat you automatically summon a random demon from your worn seeds for %d turns. Demons are only summoned if their life is over 70%% and only if not other summoned demon is from Doom Concordat.
 		Each time you kill a creature a random worn demon seed with less than 100%% life will be healed for %d%% life and resurrected if it was dead and the target was an elite or more.
 		In addition you feed of the arrival, departure or death of your demons, each time healing yourself for %d life.
-		The healing is based on your Spellpower.]], [[你发挥你恶魔种子的全部力量。
-		每当你进入战斗的时候，你将会自动从装备的种子中召唤一个随机恶魔，持续 %d 回合。恶魔只有在生命值大于 70%% 的时候才可以被召唤，且末日契约同时最多召唤一个恶魔。
-		每当你杀死一个生物，你装备的不满血的随机恶魔种子将会恢复 %d%% 生命值。如果目标是精英怪以上，你可以复活一个恶魔。
-		此外，每当你的恶魔降临、离开或死亡时，你都会恢复 %d 点生命值。
+		The healing is based on your Spellpower.]], [[你彻底激发了恶魔种子的全部潜能。
+		每次进入战斗时，你都会自动从已装备的恶魔种子中随机召唤一名恶魔，持续 %d 回合。只有生命值高于 70%% 的恶魔才能被召唤，且末日契约同时最多召唤一名恶魔。
+		每当你击杀一个生物，已装备的恶魔种子中随机一颗未满血的种子将恢复 %d%% 生命值；若该恶魔已死亡且目标为精英或更高级别，则会将其复活。
+		此外，每当你的恶魔降临、离场或死亡时，你都会恢复 %d 点生命值。
 		治疗量受法术强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -1066,8 +1066,8 @@ t([[Demonic Blood flows through your veins, increasing your spellpower by %d and
 t("Abyssal Shield", "深渊护盾", "talent name")
 t([[Surround yourself with a defensive aura, increasing armor by %d, and inflicting %0.2f fire and %0.2f blight damage to all attacking foes.
 Additionally, your vim will enhance your defences, reducing all damage by %d%% of your current vim (currently %d), but never reducing by more than half of the original damage. This will cost vim equal to 5%% of the damage blocked.
-The damage will scale with your Spellpower.]], [[深渊气息围绕着你，增加 %d 点护甲，增加 %0.2f 点火焰、 %0.2f 点枯萎近战反击伤害。
-	同时你的活力会增强你的防御，减少相当于当前活力 %d%% 的伤害（目前为 %d 点），但不会减少超过原伤害的一半。此效果会消耗等同于 5%% 减少伤害值的活力。
+The damage will scale with your Spellpower.]], [[深渊气息环绕周身，增加 %d 点护甲，并提供 %0.2f 点火焰与 %0.2f 点枯萎近战反击伤害。
+	同时，你的活力也会强化防御，使你受到的所有伤害减少相当于当前活力 %d%% 的数值（当前为 %d 点），但最多不超过原伤害的一半。此效果会消耗相当于所减免伤害 5%% 的活力。
 	伤害值受法术强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -1229,7 +1229,7 @@ t([[Demon horns temporarily grow on your shield as you bash a foe with it for %d
 section "tome-ashes-urhrok/data/talents/corruptions/npcs.lua"
 
 t("Soul Eater", "灵魂吞噬者", "talent name")
-t("#CRIMSON#%s is bound to %s will.", "#CRIMSON#%s被绑定到%s的意志。", "logSeen")
+t("#CRIMSON#%s is bound to %s will.", "#CRIMSON#%s受缚于%s的意志。", "logSeen")
 t("#PURPLE#As %s falls down you see %s reach to it, devour its essence and raise it back as a demonic husk.", "#PURPLE#当%s倒下时，你看到%s靠向它，吞噬了它的精华，并将其复活为恶魔尸傀。", "logSeen")
 t("%s (demonic husk)", "%s（恶魔尸傀）", "tformat")
 t([[Any nearby allied creature that is not a summon will be bound to your will.
@@ -1237,10 +1237,10 @@ t([[Any nearby allied creature that is not a summon will be bound to your will.
 		Demonic husks have:
 		- slow movement speed
 		- more life
-		- new demonic talents]], [[任何附近的友方非召唤生物将被绑定到你的意志。
-		每次被绑定到你意志的生物死亡时，将会以恶魔尸傀的形式复活。
-		恶魔尸傀具有如下性质：
-		- 缓慢的移动速度
+		- new demonic talents]], [[附近所有非召唤友方生物都将受缚于你的意志。
+		每当受缚于你意志的生物死亡时，便会化作恶魔尸傀复活。
+		恶魔尸傀具有以下特性：
+		- 移动速度较慢
 		- 更多生命值
 		- 新的恶魔技能]], "tformat")
 
@@ -1260,7 +1260,7 @@ t([[Your successful melee hits apply a stacking effect that decreases damage don
 		此技能无视豁免和免疫。
 		]], "tformat")
 t("Mass Hysteria", "恐惧之潮", "talent name")
-t("Amplifies the power of your fear on the target by %d%% per stack and sets its duration to %d.  The amplified fear spreads to all enemies in a radius of %d.", "增强目标的恐惧，目标身上每有一次恐惧叠加，效果增强 %d%%， 持续时间增大到 %d 回合。增强后的恐惧效果影响 %d 格内所有敌对生物。", "tformat")
+t("Amplifies the power of your fear on the target by %d%% per stack and sets its duration to %d.  The amplified fear spreads to all enemies in a radius of %d.", "强化目标身上的恐惧效果：每层恐惧使其效果增强 %d%% ，并将持续时间设为 %d 回合。强化后的恐惧还会扩散至半径 %d 格内的所有敌对生物。", "tformat")
 t("Fearfeast", "恐惧盛宴", "talent name")
 t("You gain %.1f turns!", "你获得了%.1f个回合！", "logPlayer")
 t("You consume the fear of enemies in radius %d, healing for %d life and gaining %0.1f%% of a turn for each stack up to a max of %.1f turns.", [[你汲取 %d 格内敌对生物的恐惧（不会移除恐惧），每层恐惧为你恢复 %d 点生命，并获得 %0.1f%% 回合的行动时间，至多 %.1f 回合。]], "tformat")

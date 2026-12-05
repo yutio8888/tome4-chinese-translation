@@ -2644,7 +2644,7 @@ t([[You form a link between yourself and the chosen target for %d turns, tying y
 section "tome-cults/data/talents/demented/chronophage.lua"
 
 t("Atrophy", "衰亡", "talent name")
-t("%s has been cut from the timeline!", "%s被从时间线中切除", "logSeen")
+t("%s has been cut from the timeline!", "%s已从时间线中被切除！", "logSeen")
 t([[You are surrounded by a vortex of entropic energy that feeds on the timelines of others. Each time you cast a spell random targets in radius 10 begin rapidly aging and decaying, reducing all stats by %d for 8 turns, stacking up to %d times.
 			Up to %d stacks total will be applied to enemies each cast with a max of 2 stacks on the same target.]], [[吸收他人时间的熵能漩涡围绕着你。当你释放法术时，半径 10 格内的随机目标将迅速老化、凋零，所有属性降低 %d， 持续 8 回合，效果可叠加 %d 层。
 			每次施法可以释放最多 %d 层衰亡，但同一目标一次最多增加 2 层效果。]], "tformat")
@@ -2722,7 +2722,7 @@ t("Continue your journey on the side of horror.", "继续你成为恐魔的旅�
 t("controlled horrors", "恐魔操控", "talent type")
 t("Summon decaying horrors to do your bidding!", "召唤腐朽的恐魔来执行你的命令！", "_t")
 t("slow death", "慢性死亡", "talent type")
-t("Turn the insides of your body into a digesting weapon of pain!", "将你的体内变成一件带来痛苦的消化武器！", "_t")
+t("Turn the insides of your body into a digesting weapon of pain!", "将你的五脏六腑化作带来痛苦的消化利器！", "_t")
 t("disfigured face", "毁容", "talent type")
 t("Your face is the stuff of nightmares!", "你的脸简直是噩梦！", "_t")
 t("friend of the worm", "蠕虫之友", "talent type")
@@ -2844,9 +2844,9 @@ t([[Your unnatural existence causes the fabric of reality to reject your presenc
 
 You may activate this talent to channel your entropy onto a nearby enemy, removing all entropic backlash to inflict darkness and temporal damage equal to %d%% of your entropy over 4 turns.
 
-The damage dealt when applying this to an enemy will increase with your Spellpower.]], [[你非自然的存在令现实排斥你。你在战斗中所受直接治疗量的 25%% 将以熵能反冲的形式在 8 回合内对你造成伤害，这种伤害不可抗拒、无视所有护盾，但不会致死。
+The damage dealt when applying this to an enemy will increase with your Spellpower.]], [[你非自然的存在令现实排斥你。你在战斗中所受直接治疗量的 25%% 将以熵能反冲的形式在 8 回合内对你造成伤害，这种伤害无法抵抗、无视所有护盾，但不会致死。
 
-你可以主动开启该技能，将你身上的熵转移给附近的一名敌人，除去所有熵能反冲并对其造成持续 4 回合的暗影和时空伤害，伤害值等于你自身熵能的 %d%%。
+你可以主动开启该技能，将你身上的熵转移给附近的一名敌人，清除所有熵能反冲，并在 4 回合内对其造成相当于你自身熵能 %d%% 的暗影与时空伤害。
 
 该伤害不直接受法术强度加成。]], "tformat")
 t("Reverse Entropy", "熵能逆转", "talent name")
@@ -2889,10 +2889,10 @@ t([[You invoke a long standing pact with a fellow horror, a Worm that Walks, to 
 		Level 4:  Ring, Ring
 		Level 5:  Ring, Ring, Trinket
 
-		To change your horror's equipment and talents first transfer the equipment from your inventory then take control of it.]], [[你启用与恐魔同伴蠕虫合体之间的长期契约，令其在旅途中协助你。
-		你可以完全控制、升级、更换它的装备和技能。
-		使用该法术将复活你已死亡的友方恐魔，使其恢复 %d%% 生命。
-		原始技能等级提升将带来更多装备格：
+		To change your horror's equipment and talents first transfer the equipment from your inventory then take control of it.]], [[你唤起与恐魔同伴蠕虫合体之间的古老契约，令其在旅途中协助你。
+		你可以完全控制并培养它，自由调整它的装备和技能。
+		若你的友方恐魔已死亡，使用该法术可将其复活并恢复 %d%% 生命值。
+		提升原始技能等级可解锁更多装备格：
 
 		等级 1：主手、副手
 		等级 2：躯体
@@ -2900,7 +2900,7 @@ t([[You invoke a long standing pact with a fellow horror, a Worm that Walks, to 
 		等级 4：戒指、戒指
 		等级 5：戒指、戒指、饰品
 
-		要改变其装备和技能，先将装备从你的物品栏转交给它，再切换控制。]], "tformat")
+		要调整其装备和技能，请先将装备从物品栏转交给它，再切换控制。]], "tformat")
 t("Foul Convergence", "污秽夹击", "talent name")
 t("Your friendly horror is dead.", "你的恐魔伙伴死了。", "logPlayer")
 t("%s's teleport fizzles!", "%s的传送失败了！", "logSeen")
@@ -2935,8 +2935,8 @@ t([[You shed the outer layer of your mutated skin and empower it to act as a dam
 t("Pustulent Growth", "脓包生长", "talent name")
 t([[Each time your shed skin looses %d%% of its max power or you take damage over 15%% of your maximum life a black putrescent pustule grows on your body for 5 turns.
 		Each pustule increases all your resistances by %d%%. You can have up to %d pustules at once.
-		Resistance scales with your Spellpower.]], [[每次你的蜕皮护盾损失其最大护盾量的 %d%% 或者你受到超过 15%% 最大生命值的伤害时，一个黑色的腐败脓包将在你身上生长 5 回合。
-		每个脓包增加你 %d%% 全体伤害抗性。你最多能同时拥有 %d 个脓包。
+		Resistance scales with your Spellpower.]], [[每当你的蜕皮护盾损失其最大护盾量的 %d%% ，或你受到超过最大生命值 15%% 的伤害时，你身上都会长出一个黑色腐败脓包，持续 5 回合。
+		每个脓包使你的全体伤害抗性提高 %d%% 。你最多能同时拥有 %d 个脓包。
 		抗性受法术强度加成。]], "tformat")
 t("Pustulent Fulmination", "脓包爆裂", "talent name")
 t("You make all your putrescent pustules explode at once, splashing all creatures in radius %d with black fluids that deal %0.2f darkness damage per pustule and healing you for %0.1f per pustule.", "你同时引爆身上所有脓包，将黑色液体溅射到半径 %d 格内的所有敌人身上，每个脓包造成 %0.2f 暗影伤害并治疗你 %0.1f 生命。", "tformat")
@@ -2987,7 +2987,7 @@ t([[Fire a beam of energy that rakes across the ground, dealing %0.2f darkness d
 		伤害受法术强度加成。]], "tformat")
 t("Spatial Distortion", "空间扭曲", "talent name")
 t("Select a teleport location...", "选择传送位置…", "logPlayer")
-t("The spell fizzles on %s!", "法术在 %s 上失败了！", "logSeen")
+t("The spell fizzles on %s!", "法术对 %s 失效了！", "logSeen")
 t("#CRIMSON#%s is swallowed by a portal!", "#CRIMSON#%s被传送门吞噬！", "logSeen")
 t("%s resists the warp!", "%s抵抗了传送！", "logSeen")
 t("entropic maw", "熵之巨口", "_t")
@@ -3017,7 +3017,7 @@ t("Nihil", "空无", "talent name")
 t("Your entropy bleeds into the world around you. On having entropic backlash applied or increased to you, %d random enemies you can see within radius 10 will be shrouded in entropic forces for 8 turns. This increases the duration of new negative effects and reduces the duration of new beneficial effects applied to the target by %d%%.", "将你身体上的熵能向周围辐射。每当你被施加熵能反冲或其强度增加时，在你半径 10 格内、未被地形阻隔的随机 %d 个敌人都将被熵能侵蚀 8 回合。这会使施加于目标的新负面效果持续时间增加、正面效果持续时间减少 %d%%。", "tformat")
 t("Unravel Existence", "解构存在", "talent name")
 t("herald of oblivion", "破灭之兆", "_t")
-t("Space warps and blurs around this titanic being, as if reality itself was struggling against it.", "时空在这个巨大的生物的周围扭曲模糊，仿佛现实本身正在和它斗争。", "_t")
+t("Space warps and blurs around this titanic being, as if reality itself was struggling against it.", "空间在这个庞大生物周围扭曲模糊，仿佛现实本身正与之抗衡。", "_t")
 t("Summon", "召唤", "_t")
 t([[Your Nihil unravels the existence of the target, tearing them apart with entropy.
 		If 6 negative magical effects are applied before Nihil expires a Herald of Oblivion will be summoned to assist you for %d turns.
@@ -3082,9 +3082,9 @@ t([[The sheer power of your entropy tears holes through spacetime, opening this 
 On casting a Demented spell you have a 30%% chance of creating a void rift lasting %d turns in a nearby tile, which will launch void blasts each turn at a random enemy in range 7, dealing %0.2f darkness and %0.2f temporal damage.
 
 You may activate this talent to forcibly destabilize spacetime, spawning %d void rifts around you.]], [[你强大的熵之力撕裂了时空，将这个世界与虚空相连。
-当施放疯狂系法术时，你有 30%% 几率在附近的空地里打开一个虚空裂隙，持续 %d 回合。它每回合将会对范围 10 内的一个随机敌人释放虚空轰击，造成 %0.2f 点暗影伤害和 %0.2f 点时空伤害。
+施放疯狂系法术时，你有 30%% 几率在附近空地打开一个持续 %d 回合的虚空裂隙。它每回合会对范围 10 内的随机敌人发射虚空轰击，造成 %0.2f 点暗影伤害和 %0.2f 点时空伤害。
 
-你可以主动激活这个技能来强制使得时空不稳定，在你周围创造 %d 个虚空裂隙。]], "tformat")
+你可以主动激活此技能强行扰乱时空，在你周围制造 %d 个虚空裂隙。]], "tformat")
 t("Quantum Tunnelling", "量子隧道", "talent name")
 t("You do not have line of sight.", "你没有视线。", "logPlayer")
 t("You must target a void rift.", "你必须瞄准虚空裂隙。", "logPlayer")
@@ -3142,9 +3142,9 @@ t("Maggot Breath", "蛆虫吐息", "talent name")
 t("@Source@ breathes a wave of maggots!", "@Source@吐出一波蛆虫！", "_t")
 t([[You breathe a wave of dead maggots in a cone of radius %d. Any target caught in the area will take %0.2f blight damage and be infected with a crippling disease for 10 turns.
 		Crippling disease slows creatures by %d%% and deals %0.2f blight damage per turn.
-		The damage will increase with your Magic, and the critical chance is based on your Spell crit rate.]], [[你向半径为 %d 的锥形区域内吐出一道由蛆虫尸体组成的波浪。任何在范围内的目标受到 %0.2f 枯萎伤害，并被残废恶疾感染，持续 10 回合。
-		残废恶疾减慢目标 %d%% 速度，并且每回合造成 %0.2f 枯萎伤害。
-		伤害受魔力值加成，暴击率基于法术暴击。]], "tformat")
+		The damage will increase with your Magic, and the critical chance is based on your Spell crit rate.]], [[你向半径 %d 的锥形区域喷出一股死蛆浪潮。区域内的目标会受到 %0.2f 点枯萎伤害，并感染残废恶疾，持续 10 回合。
+		残废恶疾会使目标减速 %d%% ，且每回合造成 %0.2f 点枯萎伤害。
+		伤害受魔力属性加成，暴击率取决于你的法术暴击率。]], "tformat")
 
 ------------------------------------------------
 section "tome-cults/data/talents/demented/slow-death.lua"
@@ -3166,11 +3166,11 @@ t([[The pain you inflict to the victim you are digesting is so intense something
 		At talent level 5 you can choose which talent to use.
 		You may not steal a talent which you already know.
 		The stolen talent will not use any resources to activate.
-		]], [[正在被你消化的目标承受着极大的痛苦，其体内有什么东西崩溃了，让你能趁机侵入它的思维。
-		消化时，你可以窃取并使用它的一个随机技能（技能等级 %d）。
-		技能等级 5 时，你可以指定窃取的技能。
-		你不能窃取你已知的技能。
-		窃取的技能使用时不消耗资源。
+		]], [[被你消化的目标承受着剧烈痛苦，其内心的某道防线随之崩裂，让你得以趁机侵入它的思维。
+		消化期间，你可以随机窃取并使用它的一个技能（技能等级 %d）。
+		技能等级达到 5 时，你可以指定要窃取的技能。
+		你无法窃取自己已学会的技能。
+		使用窃取的技能不消耗任何资源。
 		]], "tformat")
 t("Inner Tentacles", "内生触手", "talent name")
 t([[Your stomatch grows small tentacles inside which probe and torment your digested victim even more.
@@ -3292,7 +3292,7 @@ t("Black Monolith", "黑色巨石", "talent name")
 t("You must have at least 1 void star to summon a monolith.", "你必须有一颗虚空之星才能召唤巨石。", "logPlayer")
 t("Not enough space to summon your monolith!", "没有足够空间，无法召唤巨石", "logPlayer")
 t("void monolith", "虚空巨石", "_t")
-t("This bizarre oblong shape floats in the air, defying gravity. Its form seems to subtly shift, and you feel an intense desire to move towards it.", "这个奇异的长方体无视重力漂浮在空气中。它的形态似乎正在微妙地转换着，你感受到向着它走去的强烈愿望。", "_t")
+t("This bizarre oblong shape floats in the air, defying gravity. Its form seems to subtly shift, and you feel an intense desire to move towards it.", "这个奇异的长方体无视重力悬浮在空中。它的形态似乎在微妙地变幻，令你产生一股向它走去的强烈冲动。", "_t")
 t("Summon", "召唤", "_t")
 t([[Consuming a void star, you use it to summon a void monolith at the targeted location for %d turns. The monolith is very durable, and while immobile it will attempt to daze enemies within radius %d for 2 turns every half a turn using your spellpower.
 			The monolith will gain %d life rating and %d%% all resist based on your Magic stat.]], [[消耗一枚虚空之星，在目标位置召唤持续 %d 回合的虚空巨石。巨石非常坚固，无法移动，每半回合尝试对 %d 格范围内敌人施加 2 回合眩晕（基于你的法术强度）。
@@ -3326,9 +3326,9 @@ t("Mutated Hereragegand", "异变之手", "talent name")
 t([[		Also increases Physical Power by %d, and increases weapon damage by %d%% for your tentacles attacks.
 
 		Your tentacle hand currently has those stats%s:
-		%s]], [[		同时增加 %d 点物理强度，并使触手攻击的武器伤害提高 %d%%。
+		%s]], [[		同时增加 %d 点物理强度，并使触手攻击的武器伤害提高 %d%% 。
 
-		你的触手之手当前具有以下属性%s：
+		你的触手当前具有以下属性%s：
 		%s]], "tformat")
 t("Lash Outrthrthrth", "旋风鞭挞", "talent name")
 t([[Spin around, extending your weapon and damaging all targets around you for %d%% weapon damage while your tentacle hand extends and hits all targets in radius 3 for %d%% tentacle damage.
@@ -3345,18 +3345,18 @@ t("Mutated Hereragegand", "Mutated Hereragegand", "talent name")
 t([[		Also increases Physical Power by %d, and increases weapon damage by %d%% for your tentacles attacks.
 
 		Your tentacle hand currently has those stats%s:
-		%s]], [[		Also increases Physical Power by %d, and increases weapon damage by %d%% for your tentacles attacks.
+		%s]], [[		同时增加 %d 点物理强度，并使触手攻击的武器伤害提高 %d%% 。
 
-		Your tentacle hand currently has those stats%s:
+		你的触手当前具有以下属性%s：
 		%s]], "tformat")
 t("Lash Outrthrthrth", "Lash Outrthrthrth", "talent name")
 t([[Spin around, extending your weapon and damaging all targets around you for %d%% weapon damage while your tentacle hand extends and hits all targets in radius 3 for %d%% tentacle damage.
-		]], [[Spin around, extending your weapon and damaging all targets around you for %d%% weapon damage while your tentacle hand extends and hits all targets in radius 3 for %d%% tentacle damage.
+		]], [[飞速旋转，挥展武器对周围单位造成 %d%% 武器伤害，同时伸长触手打击 3 格内所有单位，造成 %d%% 触手伤害。
 		]], "tformat")
 t("Piercing Tentacle", "Piercing Tentacle", "talent name")
 t([[You quickly extend your tentacle hand up to range %d, impaling all creatures in the way.
-		Impaled creatures take %d%% tentacle damage and get sick, gaining a random disease for %d turns that deals %0.2f blight damage per turn and reduces strength, dexterity or constitution by %d.]], [[You quickly extend your tentacle hand up to range %d, impaling all creatures in the way.
-		Impaled creatures take %d%% tentacle damage and get sick, gaining a random disease for %d turns that deals %0.2f blight damage per turn and reduces strength, dexterity or constitution by %d.]], "tformat")
+		Impaled creatures take %d%% tentacle damage and get sick, gaining a random disease for %d turns that deals %0.2f blight damage per turn and reduces strength, dexterity or constitution by %d.]], [[你迅速伸长触手，最远达到 %d 格，刺穿沿途所有生物。
+		被刺穿的生物受到 %d%% 触手伤害，并感染一种随机疾病，持续 %d 回合；该疾病每回合造成 %0.2f 枯萎伤害，并使力量、敏捷或体质降低 %d 点。]], "tformat")
 t("Tentaclesrsthrhrhrh Ground", "Tentaclesrsthrhrhrh Ground", "talent name")
 --]==]
 
