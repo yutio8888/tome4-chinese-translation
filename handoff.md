@@ -1,8 +1,10 @@
-# 当前恢复入口（2026-12-04，v0.3.18 已发布，0583 本地收口）
+# 当前恢复入口（2026-12-05，v0.3.19 已发布）
 
-**交接快照（2026-12-04，优先阅读）**
+**交接快照（2026-12-05，优先阅读）**
 
-- **发布。** `tome4-chn-mod` 的 `v0.3.18` 已于 2026-11-22 发布，tag 指向 `c9d083d`。译文来源为 `7b93b9920`，包含批次 `0575`。本地 `develop` 的 `0577–0583` 待宿主核验。[发布凭据](evidence/releases/addon-0.3.18.json) · [发布说明](evidence/releases/addon-0.3.18-release-notes.md)
+- `tome4-chn-mod` 于 2026-12-05 将 `v0.3.19` 发布为最新版。`master` 已快进至 `d4601c6`，注释标签指向同一提交，重新下载的资产已通过 SHA-256 和归档内容核验。源仓库通过 `tools/push_github.sh` 将发布凭据同步到过滤镜像。版本清单沿用既有插件提交 pin。[公开发布](https://github.com/yutio8888/tome4-chn-mod/releases/tag/v0.3.19) · [发布凭据](evidence/releases/addon-0.3.19.json) · [发布说明](evidence/releases/addon-0.3.19-release-notes.md)
+- 本次译文来自 `1a083679d`，涵盖 `0576–0583`、首轮 T3 抽检修订和飞爪擒拿。飞爪擒拿按本地公开 Orcs 1.1.10 源码核验，DLC 源码提交未固定。`0582` 的四条 Possessors 修订保留在源仓库，插件覆盖层只纳入三款已映射官方 DLC。[T3 抽检报告](evidence/quality/sample-20261130.md) · [0582 裁决](evidence/lite-review/batches/0582/decision.json)
+- 插件补入七个固定 Boss 名称的静态排除项，按静态 874 条、运行时 815 条和当前译文更新测试基线，保留排除集成员与 R1–R3 碰撞断言。Lua 5.1 和 LuaJIT 上随机 Boss 命名、随机神器命名及汉化设置测试全数通过，源仓库 17 项门禁通过。[发布凭据](evidence/releases/addon-0.3.19.json)
 - **0583 专名与字形维护。** 核对文献、区域、未鉴定名及一条成就，统一相关黏液、黏性沥青和黏性烟雾用字。63 条译文和两条术语行已收口，历法、「深渊咆哮」及「厚重的珊瑚板」保留。双审与定点复审、17 项完整门禁、full / addon 构建和发布预演均通过，六个子 agent 已确认归档。[逐项源码与定稿](evidence/quality/proper-names-20261204.md) · [裁决](evidence/lite-review/batches/0583/decision.json) · [完整门禁](evidence/lite-review/batches/0583/gates.json)
 - **0582 技能与状态名称维护。** 核验 A 档 20 组和 B 档 13 组，修订 82 条译文。双审和定点复审覆盖 78 条发布译文及 4 条 Possessors 仓库译文，完整 17 项门禁、full / addon 构建和发布预演通过。污印及宝石色系保留，六个子 agent 已确认归档。[源码与关联项](evidence/quality/skill-names-20261204.md) · [裁决](evidence/lite-review/batches/0582/decision.json) · [完整门禁](evidence/lite-review/batches/0582/gates.json)
 - **0581 装备词缀维护。** 17 组逐项核验，13 组调整，覆盖 33 条名称和关键词及一条既有术语注记。两路复审、17 项完整门禁、full / addon 构建、发布预演和 LuaJIT 拼接验证均已完成，三个子 agent 已确认归档。[源码与拼接记录](evidence/quality/ego-names-20261204.md) · [裁决](evidence/lite-review/batches/0581/decision.json) · [完整门禁](evidence/lite-review/batches/0581/gates.json)
@@ -22,6 +24,7 @@
   - 状态层升级为 `evidence/lite-review/state-snapshot.json`（4.1 MB，schema v2，`compact` 自动验等价）+ 增量 `ledger.jsonl`（116 KB）；`lite_review.py` 新增 `compact`、`attest`（独立 `M` lane）、盲审 `--from-diff` + `--expand-runtime-keys`、单路 `--lane {A,B}`、0-ISSUE 免空 `decision.json` 及双分层盲抽 `sample-t3`（不附逐条 `preferred` 提示）；`lite_gates.py` 仅在完整门禁 PASS 时写入 `evidence/.../gates.json`。
   - 术语红线机器阻断：`terminology/*.tsv` 11 个文件统一扩展为 9 列（新增可选 `reject` 列，兼容 8 列旧夹具），填入 18 条零歧义社区红线（含 `Gunslinger` 按 `birth descriptor name` 限定不误伤 NPC `快枪手`）；`tools/audit_dynamic.py` 新增 S2.4 红线检查，命中即返回退出码 1；新增单测 `tests/i18n/test_lite_review_and_reject_gate.py` 并注册于 `tests/i18n/test_groups.json`。
 - **`v0.3.18` 内容批次（位于 `v0.3.17` 来源 `10c6cf260` 之上）**
+  - 2026-11-22 发布，标签指向 `c9d083d`，译文来源为 `7b93b99201`。[发布凭据](evidence/releases/addon-0.3.18.json) · [发布说明](evidence/releases/addon-0.3.18-release-notes.md)
   - **0575 墓穴召唤与地窖地名/伴随文案统一（`de3ff2869`，过滤镜像 `b20db50e86`，维护批，17/17 完整门禁通过）**：`mod-tome.lua` 共 12 处精确编辑（`terminology/*.tsv` 保持 931 条不变）：① 亡灵系技能 `Call of the Crypt` 回调为 `墓穴召唤`（原 `地宫召唤`）；② `Shadow Crypt` 回调为 `阴影地窖`、`Entrance to a dark crypt` 回调为 `阴影地窖入口`（2 处区名 + 1 处入口）；③ `Dark crypt`（`crypt-kryl-feijan`）伴随文案（区名 `Crypt`、遭遇提示/选项、`greater-crypt` 地形变化、卡洛·斐济逃脱任务日志、梅琳达对话共 8 处）由 `地宫` 统一为 `地窖`（`Forsaken Crypt` 保持 `废弃地宫`）。
 - 上一版公开插件 **v0.3.17**（2026-11-20 发布，发布仓库 `tome4-chn-mod` 的 `v0.3.17` tag 指向 `c1c17b91`，Release id `452645190`）。
   - 来源：`10c6cf260`（批次 `0569–0574`，位于 `v0.3.16` 来源 `0a73abb35` 之上）。
@@ -101,8 +104,8 @@
 
 **未决与可选的下一步**
 
-- **待发布修订。** `0577–0583` 的已审修订待维护者安排发版。「乌瑞斯拉克沉睡处」仍待确认，涉及 DLC 来源及社区地名取舍。[逐条裁决](evidence/quality/sample-20261130.md#宿主裁决)
-- **发布后玩家反馈。** 在 `tome4-chn-mod` GitHub Issues 收集 `v0.3.18` 的实机验收反馈。
+- 「乌瑞斯拉克沉睡处」仍待确认，涉及 DLC 来源及社区地名取舍。[逐条裁决](evidence/quality/sample-20261130.md#宿主裁决)
+- 在发布仓库收集 `v0.3.19` 的实机验收反馈。[玩家检查点](evidence/releases/addon-0.3.19-release-notes.md#发布后验收请测试玩家帮忙) · [GitHub Issues](https://github.com/yutio8888/tome4-chn-mod/issues)
 - **历史 advisory 未处理**：共享 `" and "` 连接词（岩石尖刺）、熵之魔杖上游 6/10 回合不一致、0530–0536 记录的 13 条上游 Type ③ 数值/逻辑不一致、将真实 I18N harness 并入插件长期测试。
 - **未授权项（勿自主扩大）**：技能撞名的其余跨类候选、潜行/隐形侦测术语进一步统一；22 条死键按原决定保留；实机未覆盖项只作玩家检查点，现行流程不再开本地实测。
 
