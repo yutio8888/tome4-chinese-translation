@@ -293,21 +293,21 @@ This includes, but is not limited to:
 
 #{bold}##CRIMSON#This is an extremely restrictive setting. It is recommended you only activate it if you have no other choice as it will remove many fun and acclaimed features.#{normal}#
 
-If you disable this option you can always re-activate it in the Online category of the Game Options menu later on.]], [[即将禁止所有网络请求。
-包括但不仅限于：
-- 用户信息：不能登录或者注册。
-- 角色仓库：不能将任何角色上传到在线仓库来展示你的荣耀。
-- 物品仓库：不能访问你的在线物品仓库（包括存入和取回）。
-- 游戏内聊天：游戏内聊天需要连接服务器才能与其他玩家交谈，这将无法使用。
-- 购买者/捐赠者福利：基础游戏免费，公平发放捐赠者奖励的唯一途径是检查他们的在线档案，因此该功能将被禁用。
-- 插件便捷下载与安装：你将无法在游戏内看到可用插件列表，也无法一键安装，但仍可手动安装。
-- 插件版本检查：插件将不再检查新版本。
-- Discord：如果你是 Discord 用户，此设置也会禁用 Rich Presence 集成。
-- 游戏内新闻：主菜单将不再显示游戏更新信息。
+If you disable this option you can always re-activate it in the Online category of the Game Options menu later on.]], [[你即将禁用所有网络连接。
+受影响的功能包括但不限于：
+- 玩家账户：无法登录或注册。
+- 角色仓库：无法将角色上传至在线仓库以展示你的战绩与荣耀。
+- 物品仓库：无法访问在线物品仓库（包括存入与取回物品）。
+- 游戏内聊天：游戏内聊天需要连接服务器才能与其他玩家交流，禁用后将无法使用。
+- 购买者/捐赠者福利：由于基础游戏免费，校验在线账户是公平发放捐赠者奖励的唯一方式，因此这些福利也将被禁用。
+- 插件便捷下载与安装：无法在游戏内浏览可用插件列表或一键安装，但仍可手动安装。
+- 版本检查：将不再自动检查插件是否有新版本。
+- Discord：如果你使用 Discord，此设置也会同时禁用 Rich Presence 状态集成。
+- 游戏内新闻：主菜单将不再显示游戏更新资讯。
 
-#{bold}##CRIMSON#这是一个极端的选项。如果不是迫不得已，推荐你不要打开它，这会让你失去很多好用的功能和一些游戏体验。#{normal}#
+#{bold}##CRIMSON#这是一项限制性极强的设置。除非迫不得已，否则强烈建议不要开启，因为它会移除许多有趣且广受好评的功能。#{normal}#
 
-关闭后，可以通过游戏设置菜单的在线选项卡打开。]], "_t")
+即使现在关闭联网功能，之后也随时可以在游戏设置菜单的“在线”分类中重新开启。]], "_t")
 t("Cancel", "取消", "_t")
 t("#RED#Disable all!", "#RED#全部禁用！", "_t")
 
@@ -344,7 +344,7 @@ t("Really delete #{bold}##GOLD#%s#WHITE##{normal}#", "真的要删除#{bold}##GO
 t("Old game data", "旧版游戏数据", "_t")
 t("No data available for this game version.", "没有该游戏版本的数据。", "_t")
 t("Downloading old game data: #LIGHT_GREEN#", "正在下载旧版游戏数据：#LIGHT_GREEN#", "_t")
-t("Old game data for %s correctly installed. You can now play.", "%s 的旧版游戏数据已经安装成功了。你可以现在游玩了。", "tformat")
+t("Old game data for %s correctly installed. You can now play.", "%s 的旧版游戏数据已安装完成，现在可以开始游玩了。", "tformat")
 t("Failed to install.", "安装失败。", "_t")
 
 ------------------------------------------------
@@ -371,13 +371,13 @@ t([[#{bold}##GOLD#Ashes of Urh'Rok - Expansion#LAST##{normal}#
 #LIGHT_UMBER#New artifacts, lore, zones, events...#WHITE# For your demonic delight!
 
 ]], [[#{bold}##GOLD#乌鲁洛克之烬 - 游戏扩展包#LAST##{normal}#
-#{italic}##ANTIQUE_WHITE#很多马基·埃亚尔的居民都曾经听说过“恶魔”的名字，它们是一群似乎凭空出现的暴虐生物，无论走到哪里都会带来痛苦和毁灭。#{normal}##LAST#
+#{italic}##ANTIQUE_WHITE#许多马基·埃亚尔的居民都曾听闻“恶魔”之名——这群残暴的生物仿佛凭空现身，所到之处只余痛苦与毁灭。#{normal}##LAST#
 
-#{bold}#扩展包特性#{normal}#:
-#LIGHT_UMBER#新职业：#WHITE# 毁灭使者。他们是恶魔毁灭力量的化身，手拿双手武器加入战斗，将敌人化为一片火海。他们的手中掌握着火焰的魔法和恶魔的力量，在与势不可挡的敌人战斗中寻求欢愉。
-#LIGHT_UMBER#新职业：#WHITE# 恶魔使者。这些近战施法者手拿盾牌，掌握魔法大爆炸本身的力量，可以从倒下的敌人身上培育出恶魔种子。将这些恶魔种子附魔到你的物品里，可以获得各种全新的技能和被动的能力，并召唤种子里的恶魔来加入战斗！
-#LIGHT_UMBER#新种族：#WHITE# 魔化精灵。那些对恶魔改造适应尤其良好的永恒精灵，他们的种族能力被腐化成了黑暗的形态。
-#LIGHT_UMBER#更多新神器、新手札、新地图、新事件……#WHITE# 体验恶魔的欢愉吧！
+#{bold}#扩展包特性#{normal}#：
+#LIGHT_UMBER#新职业：#WHITE# 毁灭使者。这些恶魔毁灭之力的化身挥舞着巨型双手武器冲锋陷阵，在敌群中劈开一片烈焰焦土。他们手握火焰魔法与恶魔之力，最乐于在以寡敌众的激战中纵情厮杀。
+#LIGHT_UMBER#新职业：#WHITE# 恶魔使者。这些近战施法者手持盾牌，驾驭魔法大爆炸本身的魔力，能从倒下的敌人身上培育恶魔种子。将种子附魔到装备上，即可获得丰富的新技能与被动加成，并召唤其中的恶魔为你而战！
+#LIGHT_UMBER#新种族：#WHITE# 魔化精灵。格外适应恶魔改造的永恒精灵，其原本的种族能力已腐化为更加黑暗的形态。
+#LIGHT_UMBER#更多新神器、新手札、新地图、新事件……#WHITE# 尽情享受恶魔的狂欢吧！
 
 ]], "_t")
 t("#LIGHT_GREEN#Installed", "#LIGHT_GREEN#已安装", "_t")
@@ -419,16 +419,16 @@ t([[#{bold}##GOLD#Forgotten Cults - Expansion#LAST##{normal}#
 #LIGHT_UMBER#A ton#WHITE# of artifacts, lore, events... 
 
 ]], [[#{bold}##GOLD#禁忌邪教 - 游戏扩展包#LAST##{normal}#
-#{italic}##ANTIQUE_WHITE#不是所有的冒险者都在寻求财富，也不是所有保卫世界的人都心存善念。最近，恐魔在大陆上出现的次数急剧增加。不断有人在偏僻的小路上失踪，有时几年后才被人发现，身体却遭受了恐怖的变异，神智也部分失常，也有时候再也无法寻到踪迹。很明显，在马基·埃亚尔的大地深处，有某种东西正在暗中活动。那种东西——就是你。#{normal}##LAST#
+#{italic}##ANTIQUE_WHITE#并非所有冒险者都在追逐财富，也并非所有守护世界之人都心存善念。近来，恐魔在大陆上的目击事件急剧增多。不断有人偏离常径而去，数年后才被人寻回——如果还能被找到的话——却早已身遭可怖异变，神智亦半陷癫狂。很明显，在马基·埃亚尔的大地深处，某种存在正蠢蠢欲动。而那，正是你。#{normal}##LAST#
 
 #{bold}#扩展包特性#{normal}#:
-#LIGHT_UMBER#新职业：#WHITE# 苦痛者。屈服于腐化的力量，让自己逐渐变成一只恐魔。你可以召唤恐魔在战斗中协助自己，褪去自己的皮肤，融化自己的脸庞，作为攻击的武器。当你的手臂也被转化成触手之后，还有什么敌人能阻挡你呢？
-#LIGHT_UMBER#新职业：#WHITE# 熵教徒。这种法师职业使用疯狂的能力，掌控了熵的力量，颠覆了传统的物理定律。他们可以将治疗转换成伤害，并召唤虚空的力量，将敌人粉碎为尘土。
-#LIGHT_UMBER#新种族：#WHITE# 德瑞姆。他们是矮人的一支腐化分支，但是因为某种原因，保持了一定程度的理性，而没有完全退化成无意识的恐魔。他们可以进入狂热状态，并学会召唤恐魔。
-#LIGHT_UMBER#新种族：#WHITE# 克罗格。他们是被本该杀死他们的力量所转化的食人魔。他们强大的攻击可以震慑敌人，而且他们力量强大，可以双持任何单手武器。
-#LIGHT_UMBER#大量全新地图：#WHITE# 探索天灾之穴，在一只巨大蠕虫的身体内杀出一条血路（不要问我你是怎么*进来*的），探索神秘的出口，以及更多奇异的，充满触手的地图！
-#LIGHT_UMBER#新的恐魔：#WHITE# 你喜欢光芒恐魔吗？你一定会喜欢上灼光恐魔的！还有彼世之门，还有熵之碎片，还有其他更多怪物！
-#LIGHT_UMBER#厌倦了你自己的头？#WHITE#  把它换成一个舒适惬意的恐魔吧！
+#LIGHT_UMBER#新职业：#WHITE# 苦痛者。屈服于腐化之力，让自己逐渐化身为恐魔。你可以召唤恐魔为你效命，蜕下皮囊、融化面庞来袭击敌人。当你的手臂都已化作触手，还有什么生灵能阻挡你？
+#LIGHT_UMBER#新职业：#WHITE# 熵教徒。这一施法者职业凭借自身癫狂与对熵之力的掌控，瓦解常规物理法则；他们能将治疗化作攻势，并呼唤虚空之力将敌人碾为齑粉。
+#LIGHT_UMBER#新种族：#WHITE# 德瑞姆。矮人的腐化亚种，却不知何故保留了一丝理智，没有彻底退化为毫无心智的恐魔。他们可以进入狂热状态，甚至学会召唤恐魔。
+#LIGHT_UMBER#新种族：#WHITE# 克罗格。本应夺去他们性命的力量，反倒将这群食人魔重塑新生。他们攻势凌厉，足以震慑敌人，且天生神力，能双持任意单手武器。
+#LIGHT_UMBER#大量全新地图：#WHITE# 探索天灾之穴，在巨型蠕虫的腹中杀出一条血路（别问你是怎么*进去*的），见识神秘的出口中的种种奇观，以及更多光怪陆离、布满触手的地图！
+#LIGHT_UMBER#新的恐魔：#WHITE# 你喜欢光芒恐魔？那你一定会爱上灼光恐魔！还有彼世之门、熵之碎片，以及……更多怪物！
+#LIGHT_UMBER#厌倦了自己的脑袋？#WHITE#  把它换成一个温馨舒适的恐魔吧！
 #LIGHT_UMBER#大量#WHITE# 全新神器、手札、事件……
 
 ]], "_t")

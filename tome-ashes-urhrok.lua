@@ -152,7 +152,7 @@ section "tome-ashes-urhrok/data/general/npcs/major-demon.lua"
 t("demon", "恶魔", "entity type")
 t("major", "大恶魔", "entity subtype")
 t("wretch titan", "腐化泰坦", "entity name")
-t("Many an adventurer has encounted the wretchling. Terrible things, wretchlings. Swarming, gnashing, burning. What those adventurers don't know is that those are just the children.", "许多冒险家都遭遇过小劣魔。相当可怕，小劣魔们，成群出现，撕咬，灼烧腐蚀。但这些冒险家们不知道，那些只是幼体。", "_t")
+t("Many an adventurer has encounted the wretchling. Terrible things, wretchlings. Swarming, gnashing, burning. What those adventurers don't know is that those are just the children.", "许多冒险家都遭遇过小劣魔。这些小劣魔实在可怕——成群结队，撕咬噬人，灼烧腐蚀。可那些冒险家并不知道，它们不过只是幼体罢了。", "_t")
 
 ------------------------------------------------
 section "tome-ashes-urhrok/data/general/objects/world-artifacts.lua"

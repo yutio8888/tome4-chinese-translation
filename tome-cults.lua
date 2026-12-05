@@ -169,7 +169,7 @@ t("Golem becomes a Glass Golem", "傀儡变成玻璃傀儡", "_t")
 ------------------------------------------------
 section "tome-cults/data/chats/fanged-collar.lua"
 
-t("#{italic}##GREY#You feel the creeping blackness of oblivion overtaking you. Somehow, the darkness does not completely enclose around you. Something else is here with you. You feel as though it wishes to help you. Wordlessly, it reassures you that everything will be fine and that it can help you escape your fate. You only have to say yes.#{normal}#", "#{italic}##GREY#你感受到湮灭的黑暗淹没了你。不知为何，黑暗并没有完全包围你。有什么东西正在陪伴着你，你觉得它似乎想要帮助你。它无言地向你承诺，一切都会好起来的，它可以帮你脱离死亡的命运。你只要说“是”就行了。#{normal}#", "_t")
+t("#{italic}##GREY#You feel the creeping blackness of oblivion overtaking you. Somehow, the darkness does not completely enclose around you. Something else is here with you. You feel as though it wishes to help you. Wordlessly, it reassures you that everything will be fine and that it can help you escape your fate. You only have to say yes.#{normal}#", "#{italic}##GREY#你感到湮灭的漆黑正悄然吞没自己。不知为何，黑暗并未将你彻底笼罩。这里还有别的存在与你同在，你隐约觉得它想要帮你。它无声地安抚你，告诉你一切都会好起来，它可以助你逃脱死亡的命运——你只需答应就好。#{normal}#", "_t")
 t("Silently you agree. You want to live!", "你默默的同意了，你想活下去！", "_t")
 t("Silently you refuse, the presence creeps you out too much.", "你默默地拒绝了，这个存在太可怕了。", "_t")
 t("#{italic}##GREY#The presence shirks back sadly, but you feel like it has respected your decision. It allows you to find the peace that only death can give.#{normal}#", "#{italic}##GREY#那个存在伤心地离开了，但是你觉得它尊重了你的选择。它让你得到了只有死亡才能给予的安宁。#{normal}#", "_t")
@@ -218,9 +218,9 @@ section "tome-cults/data/chats/space-dwarf-trinket.lua"
 
 t([[#YELLOW_GREEN##{bold}#Suddenly the strange metallic device emits some beeps and starts to speak. Somehow.#{normal}##LAST#
 Uplink established with remote satellite. Activating emergency communication array.
-Current user does not match with previous user records. Performing scan.]], [[#YELLOW_GREEN##{bold}#突然，这台奇怪的金属装置发出了哔哔声，然后开始说话了。不知怎么地。#{normal}##LAST#
-与卫星建立上行链接。启动紧急通信阵列。
-当前用户和之前的用户记录不匹配。正在扫描。]], "_t")
+Current user does not match with previous user records. Performing scan.]], [[#YELLOW_GREEN##{bold}#突然，这台奇怪的金属装置发出一阵哔哔声，不知怎么回事，竟然开口说话了。#{normal}##LAST#
+已与远程卫星建立上行链路。正在启动紧急通信阵列。
+当前用户与先前用户记录不匹配。正在进行扫描。]], "_t")
 t("..what?", "…啥啥啥？", "_t")
 t([[#YELLOW_GREEN##{bold}#The device beeps again and speaks.#{normal}##LAST#
 User's biological signature matches expected species, but does not match any identity records in database. Sending information for further analysis.
@@ -242,7 +242,7 @@ t([[#YELLOW_GREEN##{bold}#The device beeps again and speaks.#{normal}##LAST#
 User's biological signature does not match any currently known species in database. Sending information for further analysis.]], [[#YELLOW_GREEN##{bold}#这个机器哔哔了几下，又说了起来。#{normal}##LAST#
 用户的生理学特征不符合数据库中的任何已知物种。正在发送信息以供进一步分析。]], "_t")
 t("Database?", "数据库？", "_t")
-t("#YELLOW_GREEN##{bold}#The machine beeps twice, then goes completely silent. Any further attempts to get it to speak prove futile.#{normal}##LAST#", "#YELLOW_GREEN##{bold}#机器发出两下哔哔声，然后完全安静了下来。你再也没法让它再次说话了。#{normal}##LAST#", "_t")
+t("#YELLOW_GREEN##{bold}#The machine beeps twice, then goes completely silent. Any further attempts to get it to speak prove futile.#{normal}##LAST#", "#YELLOW_GREEN##{bold}#机器哔哔响了两声，随后彻底沉寂下来。之后无论怎么尝试，都再也无法让它开口了。#{normal}##LAST#", "_t")
 t("That was weird...", "真奇怪…", "_t")
 
 ------------------------------------------------
@@ -407,7 +407,7 @@ section "tome-cults/data/general/grids/fortress-multiverse.lua"
 t("entropic breach", "熵之裂口", "entity name")
 t("Entropic Wormhole Control Orb", "熵虫洞控制球", "entity name")
 t("#CRIMSON#The entropic forces are already at work. FIGHT!", "#CRIMSON#熵已经在起作用了。战斗！", "say")
-t("#CRIMSON#The entropic control orb seems unresponsive...", "#CRIMSON#熵控制球看上去不对你起反应……", "say")
+t("#CRIMSON#The entropic control orb seems unresponsive...", "#CRIMSON#熵控制球似乎毫无反应……", "say")
 t("#PURPLE#Make sure you are connected and joined the main Tales of Maj'Eyal chat channel.", "#PURPLE#请确认你已连接至在线服务，并加入了《马基·埃亚尔的传说》主聊天频道。", "log")
 
 ------------------------------------------------
@@ -542,7 +542,7 @@ t("Acid. Fire. Pain.", "酸液。火焰。痛苦。", "_t")
 t("dendritic hemospinner", "树突胞织血者", "entity name")
 t("This strange cell can somehow connect to Eyal itself.", "这个奇怪的细胞似乎可以通过某种方法连接到埃亚尔本身。", "_t")
 t("acidic digestor", "酸胞消化者", "entity name")
-t("You look like nutriments.", "你看起来像是营养成分。", "_t")
+t("You look like nutriments.", "你看起来像是养分。", "_t")
 t("protosentient globula", "原知觉球体", "entity name")
 t("A huge globula of protoplasma. You can feel a kind of protosentience emanating from it, and you can tell it is hungry.", "一大团原生质球体。你能感觉到某种原始感知从它身上散发出来，并且能看出它很饥饿。", "_t")
 
@@ -561,7 +561,7 @@ t("Acid. Fire. Pain.", "酸液。火焰。痛苦。", "_t")
 t("corrupted dendritic hemospinner", "腐化的树突胞织血者", "entity name")
 t("This strange cell can somehow connect to Eyal itself.", "这个奇怪的细胞似乎可以通过某种方法连接到埃亚尔本身。", "_t")
 t("corrupted acidic digestor", "腐化的酸胞消化者", "entity name")
-t("You look like nutriments.", "你看起来像是营养成分。", "_t")
+t("You look like nutriments.", "你看起来像是养分。", "_t")
 t("corrupted protosentient globula", "腐化的原知觉球体", "entity name")
 t("A huge globula of protoplasma. You can feel a kind of protosentience emanating from it, and you can tell it is hungry.", "一大团原生质球体。你能感觉到某种原始感知从它身上散发出来，并且能看出它很饥饿。", "_t")
 
@@ -3540,7 +3540,7 @@ t([[Creates a shell around you, absorbing %d damage. Lasts for 10 turns.
 ------------------------------------------------
 section "tome-cults/data/talents/spell/necro.lua"
 
-t("The massive ribcage in the middle beats with loud, audible cracks, as many a skeletal hand protrude forth, entwining, fusing, forming long skeletal appendages to support itself, while others crumble and collapse inward. During all this, somehow, it seems they grasp for you.", "中央的巨大胸腔伴随着响亮而清晰的碎裂声搏动着，许多骷髅手臂从中伸出，缠绕、融合，形成长长的骨骼肢体支撑自身，而其他部分则碎裂、向内坍塌。在此期间，它们似乎都想抓住你。", "_t")
+t("The massive ribcage in the middle beats with loud, audible cracks, as many a skeletal hand protrude forth, entwining, fusing, forming long skeletal appendages to support itself, while others crumble and collapse inward. During all this, somehow, it seems they grasp for you.", "它中央巨大的胸廓在清脆响亮的骨裂声中搏动，无数骸骨之手从中探出，彼此缠绕、融合，化作长长的骨肢支撑起躯体，而另一些则寸寸碎裂、向内坍塌。就在这一片混乱之中，不知为何，它们似乎正朝你抓来。", "_t")
 t("#VIOLET#As the bone horror is destroyed you see the remaining bones reassembling in the form of new skeletons!", "#VIOLET#骨灵恐魔被摧毁了，你看到剩余的骨头重新组装成了新的骷髅！", "logSeen")
 
 ------------------------------------------------
@@ -4124,7 +4124,7 @@ t("next chapter", "下一章", "entity name")
 t("book", "书", "entity type")
 t("book of binding", "束缚之书", "entity name")
 t("#YELLOW#You hear a terrible shriek!", "#YELLOW#你听到了可怕的尖叫！", "say")
-t("#CRIMSON#You hear a terrible shriek, followed by the rustling of pen and papers.  You feel the guardian of this place grow in power.", "#CRIMSON#你听到一声可怕的尖叫，接着是钢笔和纸的沙沙声。你感受到这个地方的守护者的移动速度增加了。", "say")
+t("#CRIMSON#You hear a terrible shriek, followed by the rustling of pen and papers.  You feel the guardian of this place grow in power.", "#CRIMSON#你听到一声可怕的尖叫，接着是纸笔摩擦的沙沙声。你感到此地的守护者变得更加强大了。", "say")
 
 ------------------------------------------------
 section "tome-cults/data/zones/ft-horrors/npcs.lua"
@@ -4398,7 +4398,7 @@ t("Chanting Necromancer", "念咒的死灵法师", "entity name")
 t("A grim looking necromancer vampire. It seems to be draining the krogs of their life force for some nefarious purpose.", "一个冷酷的吸血鬼死灵法师。他似乎正在吸取克罗格的生命能量，以达成某种邪恶的目的。", "_t")
 t("and raised to serve", "并将其复活以供驱使", "_t")
 t("Grand Necromancer", "大死灵法师", "entity name")
-t("You can hardly believe your eyes, standing in from of you as the grand master of the necromancers is a lich.", "你不敢相信你的眼睛，在你面前死灵法师们的领袖竟然是一个巫妖。", "_t")
+t("You can hardly believe your eyes, standing in from of you as the grand master of the necromancers is a lich.", "你简直不敢相信自己的眼睛——站在你面前的死灵法师领袖，竟然是一名巫妖。", "_t")
 t("giant", "巨人", "entity type")
 t("krog", "克罗格", "entity subtype")
 t("captive krog", "被抓走的克罗格", "entity name")
@@ -4944,14 +4944,14 @@ All our other elite fighting forces are currently abroad, you are their only hop
 Please, go there at once, free them and show the necromancers filth the True Wrath of the Ziguranth!
 
 #{italic}#Protector Myssil#{normal}#
-]], [[当你进入最后的希望时，一个信使找到你并给你一份来自伊格的守护者米歇尔的信：
+]], [[当你踏入最后的希望时，一名信使找到你，递上一封来自伊格守护者米歇尔的信：
 
-%s，当你在外面打击肮脏的奥术势力时，我收到了一个令人震惊的消息。
-一群克罗格遭到伏击并被带到伊格附近的萨希之海东岸一处隐藏的废墟中。
-据侦察员判断，他们是被一群死灵法师带走的，可能会被用来进行邪恶的实验。
+%s，在你外出清剿肮脏的奥术势力期间，我收到了一则严峻的消息。
+一群克罗格遭到伏击，被掳往伊格附近、萨希之海东岸的一处隐秘废墟。
+据斥候回报，动手的是一群死灵法师，恐怕是要拿他们做邪恶的实验。
 
-我们其他所有的精英部队都在外面，你是他们唯一的希望。
-请立刻去那里解救他们，并让死灵法师见识一下伊格兰斯真正的愤怒！
+我们其余的精锐部队眼下均远在外地，你是他们唯一的希望。
+请立刻前去解救他们，让这群肮脏的死灵法师见识一下伊格兰斯真正的怒火！
 
 #{italic}#守护者米歇尔#{normal}#
 ]], "_t")

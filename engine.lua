@@ -343,7 +343,7 @@ Mouse: #00FF00#Left click#FFFFFF# to accept; #00FF00#right click#FFFFFF# to go b
 ]], "_t")
 t("Random", "随机", "_t")
 t("Quick Birth", "快速角色生成", "_t")
-t("Do you want to recreate the same character?", "你想要以同一角色重新生成吗？", "_t")
+t("Do you want to recreate the same character?", "你想重新创建同一个角色吗？", "_t")
 t("Recreate", "重建同一角色", "_t")
 t("New character", "新角色", "_t")
 t("Randomly selected %s.", "随机选择%s。", "log")
@@ -433,7 +433,7 @@ t("#CRIMSON#%s#WHITE# is one of the top ten killers", "#CRIMSON#%s#WHITE#是十�
 t("#LIGHT_BLUE#%s#WHITE# is one of the top ten race/class combo", "#LIGHT_BLUE#%s#WHITE#是十大种族/职业组合之一", "tformat")
 t("There are currently %d people playing online", "当前有%d人在线游玩", "tformat")
 t("The character's vault has registered a total of #RED#%d#WHITE# character's deaths", "官网角色库中记录了#RED#%d#WHITE#个角色的死亡", "tformat")
-t("The character's vault has registered a total of #LIGHT_BLUE#%d#WHITE# winners for the current version", "官网角色库中共有#LIGHT_BLUE#%d#WHITE#个赢得当前版本的游戏的角色", "tformat")
+t("The character's vault has registered a total of #LIGHT_BLUE#%d#WHITE# winners for the current version", "官网角色库中已记录#LIGHT_BLUE#%d#WHITE#名在当前版本通关的角色", "tformat")
 t("The latest donator is #LIGHT_GREEN#%s#WHITE#. Many thanks to all donators, you are keeping this game alive!", "最近的捐赠者是#LIGHT_GREEN#%s#WHITE#。感谢所有捐赠者，是你们延续了这个游戏的生命！", "tformat")
 t("#LIGHT_RED#Online profile disabled(switching to offline profile) due to %s.", "#LIGHT_RED#由于%s，在线账户已禁用（切换至离线账户）。", "log")
 
@@ -780,7 +780,7 @@ t("", "", "_t")
 section "engine/engine/dialogs/ShowErrorStack.lua"
 
 t("Lua Error", "Lua脚本错误", "_t")
-t("If you already reported that error, you do not have to do it again (unless you feel the situation is different).", "如果你已经汇报过了这个错误，你不需要再次进行汇报（除非你认为这一情况和之前有所不同）。", "_t")
+t("If you already reported that error, you do not have to do it again (unless you feel the situation is different).", "如果你已经报告过此错误，无需再次提交（除非你认为情况有所不同）。", "_t")
 t("You #LIGHT_GREEN#already reported#WHITE# that error, you do not have to do it again (unless you feel the situation is different).", "你#LIGHT_GREEN#已经汇报过#WHITE#这个错误，你不需要再次进行汇报（除非你认为这一情况和之前有所不同）。", "_t")
 t("You have already got this error but #LIGHT_RED#never reported#WHITE# it, please do.", "你以前遇到过这个错误，但#LIGHT_RED#还没有汇报过#WHITE#，请汇报一下。", "_t")
 t("You have #LIGHT_RED#never seen#WHITE# that error, please report it.", "你之前#LIGHT_RED#从未遇到过#WHITE#这个错误，请汇报这个错误。", "_t")
@@ -1000,10 +1000,10 @@ t("#GOLD##{bold}#OpenGL Shaders: Advanced#WHITE##{normal}#", "#GOLD##{bold}#Open
 t([[Activates distorting shaders.
 This option allows for distortion effects (like spell effects doing a visual distortion, ...). Disabling it can improve performance.
 
-#LIGHT_RED#You must restart the game for it to take effect.#WHITE#]], [[开启扭曲着色器效果。
-这个选项可以激活一些扭曲视频特效（例如会造成视觉扭曲的法术）。关闭它可以提升运行速度。
+#LIGHT_RED#You must restart the game for it to take effect.#WHITE#]], [[启用扭曲着色器。
+此选项允许启用视觉扭曲效果（如附带画面扭曲的法术特效等）。关闭它可以提升性能。
 
-#LIGHT_RED#你必须重启游戏才能看到效果。#WHITE#]], "_t")
+#LIGHT_RED#必须重启游戏才能使更改生效。#WHITE#]], "_t")
 t("#GOLD##{bold}#OpenGL Shaders: Distortions#WHITE##{normal}#", "#GOLD##{bold}#OpenGL 着色器：扭曲#WHITE##{normal}#", "_t")
 t([[Activates volumetric shaders.
 This option allows for volumetricion effects (like deep starfields). Enabling it will severely reduce performance when shaders are displayed.
@@ -1081,20 +1081,20 @@ As for what kind of purchases are/will be available:
 I hope I've convinced you of my non-evil intentions (ironic for a DarkGod I know ;)). I must say feel dirty doing microtransactions even as benign as those but I want to find all the ways I can to ensure the game's future.
 Thanks, and have fun!]], [[欢迎！
 
-我是游戏的制造者 #{italic}##ANTIQUE_WHITE#DarkGod#LAST##{normal}#。在愉快的探险开始之前，我希望占用短暂的时间向你解释游戏内购的存在意义。
+我是本作的作者 #{italic}##ANTIQUE_WHITE#DarkGod#LAST##{normal}#。在你踏上愉快的冒险之前，我想占用你几秒钟时间，说明一下为什么游戏里会有内购。
 
-请不要听到“内购”就惊慌逃跑，听完我的解释再做选择：我本人#{bold}#坚决#CRIMSON#反对#LAST#氪金胜利#{normal}#，因此我保证绝不会做这种事情。
+在你吓得掉头就跑之前，我先把话说清楚：我本人#{bold}#坚决#CRIMSON#反对#LAST#氪金变强#{normal}#，请放心，我绝不会加入这类东西。
 
-那么，为什么要加入内购呢？马基·埃亚尔的传说是一款便宜/免费的游戏，也不需要会员订阅。它就像我的孩子一样；我非常爱它，并计划为之长久工作（从2009年开始我就一直这么干了！）。但是，为了生存，我仍然需要在现实世界中取得必要的收入。
+那么，为什么要加入内购呢？《马基·埃亚尔的传说》是一款低价/免费游戏，也无需订阅即可游玩。它就像我的孩子一样，我深爱着它，并打算在未来很多年里继续开发下去（就像我从 2009 年起一直做的那样！）。但现实如此，为了让这款游戏能够长久维持下去，我必须确保有稳定的收入来源。
 
-目前，我提供了以下几种内购项：
-- #GOLD#时装#LAST#：除了游戏内现有的种族、物品时装之外，你可以获得更多时装效果，让你看起来更靓！
-- #GOLD#氪金速死#LAST#：已经不想玩这个角色了吗？用这个选项来迎接一个帅气的终结吧！
-- #GOLD#额外在线仓库格#LAST#：对于捐赠者而言，可以把那些“无用”的捐赠换成更多在线仓库格。
-- #GOLD#社区事件#LAST#：服务器会自动触发部分在线事件，而你可以强制让服务器触发特定事件。当然，当前在线的所有玩家都会收到该事件！
+至于游戏内提供或将要提供的内购项目包括：
+- #GOLD#时装#LAST#：除了游戏内现有的种族外观与物品幻化之外，你还可以购买纯外观向的道具和皮肤包，让自己看起来更加拉风！
+- #GOLD#氪金速死#LAST#：玩腻当前角色了吗？用帅气的方式给它画上句号吧！
+- #GOLD#仓库空间#LAST#：捐赠过的玩家可以把那些“没用”的捐赠额兑换成更多在线仓库格。
+- #GOLD#社区事件#LAST#：服务器会自动随机触发一些在线事件，而你可以强制触发其中一项；更棒的是，这类事件会面向全服生效，每次触发都能让所有在线玩家一同受益！
 
-我希望这些能说服你，我并没有什么邪恶的想法（虽然我名为DarkGod）。我不得不说，做内购让我感觉很龌龊，即使是上面这些无伤大雅的内购也不例外，但为了游戏的未来，我必须想尽一切办法。
-感谢你看到这里，去享受游戏吧！]], "_t")
+希望这番话能让你相信我并无歹意（虽然叫 DarkGod 的人这么说挺讽刺的，我懂 ;)）。老实说，哪怕是这些无伤大雅的内购，做起来还是让我心里挺不是滋味，但我愿意想尽一切办法来保障这款游戏的未来。
+谢谢，祝你玩得开心！]], "_t")
 
 ------------------------------------------------
 section "engine/engine/dialogs/microtxn/ShowPurchasable.lua"
@@ -1102,7 +1102,7 @@ section "engine/engine/dialogs/microtxn/ShowPurchasable.lua"
 t("#{italic}##UMBER#Bonus vault slots from this order: #ROYAL_BLUE#%d#{normal}#", "#{italic}##UMBER#这项购买提供的额外在线仓库空间：#ROYAL_BLUE#%d#{normal}#", "_t")
 t([[For every purchase of #{italic}##GREY#%s#LAST##{normal}# you gain a permanent additional vault slot.
 #GOLD##{italic}#Because why not!#{normal}#]], [[每消费 #{italic}##GREY#%s#LAST##{normal}#，你就会永久获得一个额外的在线仓库格。
-#GOLD##{italic}#为什么不呢！#{normal}#]], "_t")
+#GOLD##{italic}#何乐而不为呢！#{normal}#]], "_t")
 t("#{italic}##UMBER#Voratun Coins available from your donations: #ROYAL_BLUE#%d#{normal}#", "#{italic}##UMBER#可用沃瑞钽硬币数：#ROYAL_BLUE#%d#{normal}#", "_t")
 t([[For every donations you've ever made you have earned voratun coins. These can be spent purchasing expansions or options on the online store. This is the amount you have left, if your purchase total is below this number you'll instantly get your purchase validated, if not you'll need to donate some more first.
 #GOLD##{italic}#Thanks for your support, every little bit helps the game survive for years on!#{normal}#]], [[你的每一笔捐赠都会获得沃瑞钽硬币，可用于购买扩展包或在线商店中的商品。这里显示的是你剩余的硬币数量；如果购买总额低于此数值，购买会立即生效，否则你需要先追加捐赠。
@@ -1182,7 +1182,7 @@ Make sure you have #GOLD##{bold}#Allow online events#WHITE##{normal}# in the #GO
 可能是你当前关闭了这一选项，或者正在游玩不支持这类事件的战役（主要是竞技场）。
 请确保在游戏设置的#GOLD##{bold}#在线#WHITE##{normal}#选项中将#GOLD##{bold}#允许在线事件#WHITE##{normal}# 设置为“全部”。收到事件之后，你可以把它改回你原本的设置。
 ]], "_t")
-t("This pack is already installed and in use for your character.", "这个包已经安装，并且正在你的角色上使用中。", "_t")
+t("This pack is already installed and in use for your character.", "该内容包已安装，且已对当前角色生效。", "_t")
 t("You are about to use a charge of this option. You currently have %d charges remaining.", "你准备使用这个选项，这将消耗一次使用次数。你当前还剩 %d 次。", "tformat")
 t("Please wait while contacting the server...", "请稍候，正在与服务器进行通信", "_t")
 t("The option has been activated.", "选项已激活。", "_t")
@@ -1206,7 +1206,7 @@ t("missing %s (level %s )", "缺少%s(等级%s )", "tformat")
 t("missing %s", "缺少%s", "tformat")
 t("not enough levels", "等级不足", "_t")
 t("missing dependency", "未满足前置条件", "_t")
-t("cannot use currently due to an other worn object", "由于目前穿戴的其他装备，无法装备此物品", "_t")
+t("cannot use currently due to an other worn object", "因与当前穿戴的其他装备冲突，暂无法使用", "_t")
 t("%s is not wearable.", "%s无法装备。", "logSeen")
 t("%s can not wear %s.", "%s不能装备%s。", "logSeen")
 t("%s can not wear (%s): %s (%s).", "%s无法装备（%s）：%s（%s）。", "logSeen")
@@ -1353,17 +1353,17 @@ Gestures movements are color coded to better display which movement to do:
 #d6ed15##{italic}#yellow#{normal}##LAST#: moving right
 
 If you do not wish to see gestures anymore, you can hide them in the UI section of the Game Options.
-]], [[你第一次开始绘制鼠标手势了！
-鼠标手势可以让你通过简单的鼠标动作释放技能或执行键盘操作。你只需要#{bold}#按住右键并拖动#{normal}#就可以绘制鼠标手势。
-默认情况下，鼠标手势没有绑定到任何操作。如果你需要使用鼠标手势，你可以在“按键绑定”中添加一些，操作简单又有趣！
+]], [[这是你首次绘制鼠标手势！
+鼠标手势可以让你通过简单的鼠标滑动来释放技能或执行键盘操作。只需#{bold}#按住右键并拖动#{normal}#即可绘制。
+默认情况下，鼠标手势尚未绑定任何操作。如果你想使用这项功能，可以前往“按键绑定”自行设置，简单又有趣！
 
-手势动作以颜色编码，方便你更清楚地看出该做哪个动作：
-#15ed2f##{italic}#绿色#{normal}##LAST#: 向上拖动
-#1576ed##{italic}#蓝色#{normal}##LAST#: 向下拖动
-#ed1515##{italic}#红色#{normal}##LAST#: 向左拖动
-#d6ed15##{italic}#黄色#{normal}##LAST#: 向右拖动
+手势方向以不同颜色区分，方便你直观辨认滑动方向：
+#15ed2f##{italic}#绿色#{normal}##LAST#：向上拖动
+#1576ed##{italic}#蓝色#{normal}##LAST#：向下拖动
+#ed1515##{italic}#红色#{normal}##LAST#：向左拖动
+#d6ed15##{italic}#黄色#{normal}##LAST#：向右拖动
 
-如果你不希望看到手势动作，请在游戏设置的UI栏设置关闭它。
+如果你不想再看到鼠标手势提示，可以在游戏设置的界面（UI）选项中将其隐藏。
 ]], "_t")
 
 ------------------------------------------------
@@ -1384,9 +1384,9 @@ section "engine/engine/ui/WebView.lua"
 t("Download: ", "下载：", "tformat")
 t("Cancel", "取消", "_t")
 t("Confirm addon install/update", "确认插件安装/更新", "_t")
-t("Are you sure you want to install this addon: #LIGHT_GREEN##{bold}#%s#{normal}##LAST# ?", "你确认要安装这个插件吗：#LIGHT_GREEN##{bold}#%s#{normal}##LAST#？", "_t")
+t("Are you sure you want to install this addon: #LIGHT_GREEN##{bold}#%s#{normal}##LAST# ?", "你确认要安装插件 #LIGHT_GREEN##{bold}#%s#{normal}##LAST# 吗？", "_t")
 t("Confirm module install/update", "确认模组安装/更新", "_t")
-t("Are you sure you want to install this module: #LIGHT_GREEN##{bold}#%s#{normal}##LAST#?", "你确认要安装这个模组吗：#LIGHT_GREEN##{bold}#%s#{normal}##LAST#？", "tformat")
+t("Are you sure you want to install this module: #LIGHT_GREEN##{bold}#%s#{normal}##LAST#?", "你确认要安装模组 #LIGHT_GREEN##{bold}#%s#{normal}##LAST# 吗？", "tformat")
 t("Addon installed!", "插件安装完成！", "_t")
 t("Addon installation successful. New addons are only active for new characters.", "插件安装成功。新插件只对新角色生效。", "_t")
 t("Game installed!", "游戏安装完成！", "_t")
@@ -1707,21 +1707,21 @@ This includes, but is not limited to:
 
 #{bold}##CRIMSON#This is an extremely restrictive setting. It is recommended you only activate it if you have no other choice as it will remove many fun and acclaimed features.#{normal}#
 
-If you disable this option you can always re-activate it in the Online category of the Game Options menu later on.]], [[即将禁止所有网络请求。
-包括但不仅限于：
-- 用户信息：不能登录或者注册。
-- 角色仓库：不能将任何角色上传到在线仓库来展示你的荣耀。
-- 物品仓库：不能访问你的在线物品仓库（包括存入和取回）。
-- 游戏内聊天：游戏内聊天需要连接服务器才能与其他玩家交谈，这将无法使用。
-- 购买者/捐赠者福利：基础游戏免费，公平发放捐赠者奖励的唯一途径是检查他们的在线档案，因此该功能将被禁用。
-- 插件便捷下载与安装：你将无法在游戏内看到可用插件列表，也无法一键安装，但仍可手动安装。
-- 插件版本检查：插件将不再检查新版本。
-- Discord：如果你是 Discord 用户，此设置也会禁用 Rich Presence 集成。
-- 游戏内新闻：主菜单将不再显示游戏更新信息。
+If you disable this option you can always re-activate it in the Online category of the Game Options menu later on.]], [[你即将禁用所有网络连接。
+受影响的功能包括但不限于：
+- 玩家账户：无法登录或注册。
+- 角色仓库：无法将角色上传至在线仓库以展示你的战绩与荣耀。
+- 物品仓库：无法访问在线物品仓库（包括存入与取回物品）。
+- 游戏内聊天：游戏内聊天需要连接服务器才能与其他玩家交流，禁用后将无法使用。
+- 购买者/捐赠者福利：由于基础游戏免费，校验在线账户是公平发放捐赠者奖励的唯一方式，因此这些福利也将被禁用。
+- 插件便捷下载与安装：无法在游戏内浏览可用插件列表或一键安装，但仍可手动安装。
+- 版本检查：将不再自动检查插件是否有新版本。
+- Discord：如果你使用 Discord，此设置也会同时禁用 Rich Presence 状态集成。
+- 游戏内新闻：主菜单将不再显示游戏更新资讯。
 
-#{bold}##CRIMSON#这是一个极端的选项。如果不是迫不得已，推荐你不要打开它，这会让你失去很多好用的功能和一些游戏体验。#{normal}#
+#{bold}##CRIMSON#这是一项限制性极强的设置。除非迫不得已，否则强烈建议不要开启，因为它会移除许多有趣且广受好评的功能。#{normal}#
 
-关闭后，可以通过游戏设置菜单的在线选项卡打开。]], "_t")
+即使现在关闭联网功能，之后也随时可以在游戏设置菜单的“在线”分类中重新开启。]], "_t")
 t("Cancel", "取消", "_t")
 t("#RED#Disable all!", "#RED#全部禁用！", "_t")
 
@@ -1758,7 +1758,7 @@ t("Really delete #{bold}##GOLD#%s#WHITE##{normal}#", "真的要删除#{bold}##GO
 t("Old game data", "旧版游戏数据", "_t")
 t("No data available for this game version.", "没有该游戏版本的数据。", "_t")
 t("Downloading old game data: #LIGHT_GREEN#", "正在下载旧版游戏数据：#LIGHT_GREEN#", "_t")
-t("Old game data for %s correctly installed. You can now play.", "%s 的旧版游戏数据已经安装成功了。你可以现在游玩了。", "tformat")
+t("Old game data for %s correctly installed. You can now play.", "%s 的旧版游戏数据已安装完成，现在可以开始游玩了。", "tformat")
 t("Failed to install.", "安装失败。", "_t")
 
 ------------------------------------------------
@@ -1785,13 +1785,13 @@ t([[#{bold}##GOLD#Ashes of Urh'Rok - Expansion#LAST##{normal}#
 #LIGHT_UMBER#New artifacts, lore, zones, events...#WHITE# For your demonic delight!
 
 ]], [[#{bold}##GOLD#乌鲁洛克之烬 - 游戏扩展包#LAST##{normal}#
-#{italic}##ANTIQUE_WHITE#很多马基·埃亚尔的居民都曾经听说过“恶魔”的名字，它们是一群似乎凭空出现的暴虐生物，无论走到哪里都会带来痛苦和毁灭。#{normal}##LAST#
+#{italic}##ANTIQUE_WHITE#许多马基·埃亚尔的居民都曾听闻“恶魔”之名——这群残暴的生物仿佛凭空现身，所到之处只余痛苦与毁灭。#{normal}##LAST#
 
-#{bold}#扩展包特性#{normal}#:
-#LIGHT_UMBER#新职业：#WHITE# 毁灭使者。他们是恶魔毁灭力量的化身，手拿双手武器加入战斗，将敌人化为一片火海。他们的手中掌握着火焰的魔法和恶魔的力量，在与势不可挡的敌人战斗中寻求欢愉。
-#LIGHT_UMBER#新职业：#WHITE# 恶魔使者。这些近战施法者手拿盾牌，掌握魔法大爆炸本身的力量，可以从倒下的敌人身上培育出恶魔种子。将这些恶魔种子附魔到你的物品里，可以获得各种全新的技能和被动的能力，并召唤种子里的恶魔来加入战斗！
-#LIGHT_UMBER#新种族：#WHITE# 魔化精灵。那些对恶魔改造适应尤其良好的永恒精灵，他们的种族能力被腐化成了黑暗的形态。
-#LIGHT_UMBER#更多新神器、新手札、新地图、新事件……#WHITE# 体验恶魔的欢愉吧！
+#{bold}#扩展包特性#{normal}#：
+#LIGHT_UMBER#新职业：#WHITE# 毁灭使者。这些恶魔毁灭之力的化身挥舞着巨型双手武器冲锋陷阵，在敌群中劈开一片烈焰焦土。他们手握火焰魔法与恶魔之力，最乐于在以寡敌众的激战中纵情厮杀。
+#LIGHT_UMBER#新职业：#WHITE# 恶魔使者。这些近战施法者手持盾牌，驾驭魔法大爆炸本身的魔力，能从倒下的敌人身上培育恶魔种子。将种子附魔到装备上，即可获得丰富的新技能与被动加成，并召唤其中的恶魔为你而战！
+#LIGHT_UMBER#新种族：#WHITE# 魔化精灵。格外适应恶魔改造的永恒精灵，其原本的种族能力已腐化为更加黑暗的形态。
+#LIGHT_UMBER#更多新神器、新手札、新地图、新事件……#WHITE# 尽情享受恶魔的狂欢吧！
 
 ]], "_t")
 t("#LIGHT_GREEN#Installed", "#LIGHT_GREEN#已安装", "_t")
@@ -1833,16 +1833,16 @@ t([[#{bold}##GOLD#Forgotten Cults - Expansion#LAST##{normal}#
 #LIGHT_UMBER#A ton#WHITE# of artifacts, lore, events... 
 
 ]], [[#{bold}##GOLD#禁忌邪教 - 游戏扩展包#LAST##{normal}#
-#{italic}##ANTIQUE_WHITE#不是所有的冒险者都在寻求财富，也不是所有保卫世界的人都心存善念。最近，恐魔在大陆上出现的次数急剧增加。不断有人在偏僻的小路上失踪，有时几年后才被人发现，身体却遭受了恐怖的变异，神智也部分失常，也有时候再也无法寻到踪迹。很明显，在马基·埃亚尔的大地深处，有某种东西正在暗中活动。那种东西——就是你。#{normal}##LAST#
+#{italic}##ANTIQUE_WHITE#并非所有冒险者都在追逐财富，也并非所有守护世界之人都心存善念。近来，恐魔在大陆上的目击事件急剧增多。不断有人偏离常径而去，数年后才被人寻回——如果还能被找到的话——却早已身遭可怖异变，神智亦半陷癫狂。很明显，在马基·埃亚尔的大地深处，某种存在正蠢蠢欲动。而那，正是你。#{normal}##LAST#
 
 #{bold}#扩展包特性#{normal}#:
-#LIGHT_UMBER#新职业：#WHITE# 苦痛者。屈服于腐化的力量，让自己逐渐变成一只恐魔。你可以召唤恐魔在战斗中协助自己，褪去自己的皮肤，融化自己的脸庞，作为攻击的武器。当你的手臂也被转化成触手之后，还有什么敌人能阻挡你呢？
-#LIGHT_UMBER#新职业：#WHITE# 熵教徒。这种法师职业使用疯狂的能力，掌控了熵的力量，颠覆了传统的物理定律。他们可以将治疗转换成伤害，并召唤虚空的力量，将敌人粉碎为尘土。
-#LIGHT_UMBER#新种族：#WHITE# 德瑞姆。他们是矮人的一支腐化分支，但是因为某种原因，保持了一定程度的理性，而没有完全退化成无意识的恐魔。他们可以进入狂热状态，并学会召唤恐魔。
-#LIGHT_UMBER#新种族：#WHITE# 克罗格。他们是被本该杀死他们的力量所转化的食人魔。他们强大的攻击可以震慑敌人，而且他们力量强大，可以双持任何单手武器。
-#LIGHT_UMBER#大量全新地图：#WHITE# 探索天灾之穴，在一只巨大蠕虫的身体内杀出一条血路（不要问我你是怎么*进来*的），探索神秘的出口，以及更多奇异的，充满触手的地图！
-#LIGHT_UMBER#新的恐魔：#WHITE# 你喜欢光芒恐魔吗？你一定会喜欢上灼光恐魔的！还有彼世之门，还有熵之碎片，还有其他更多怪物！
-#LIGHT_UMBER#厌倦了你自己的头？#WHITE#  把它换成一个舒适惬意的恐魔吧！
+#LIGHT_UMBER#新职业：#WHITE# 苦痛者。屈服于腐化之力，让自己逐渐化身为恐魔。你可以召唤恐魔为你效命，蜕下皮囊、融化面庞来袭击敌人。当你的手臂都已化作触手，还有什么生灵能阻挡你？
+#LIGHT_UMBER#新职业：#WHITE# 熵教徒。这一施法者职业凭借自身癫狂与对熵之力的掌控，瓦解常规物理法则；他们能将治疗化作攻势，并呼唤虚空之力将敌人碾为齑粉。
+#LIGHT_UMBER#新种族：#WHITE# 德瑞姆。矮人的腐化亚种，却不知何故保留了一丝理智，没有彻底退化为毫无心智的恐魔。他们可以进入狂热状态，甚至学会召唤恐魔。
+#LIGHT_UMBER#新种族：#WHITE# 克罗格。本应夺去他们性命的力量，反倒将这群食人魔重塑新生。他们攻势凌厉，足以震慑敌人，且天生神力，能双持任意单手武器。
+#LIGHT_UMBER#大量全新地图：#WHITE# 探索天灾之穴，在巨型蠕虫的腹中杀出一条血路（别问你是怎么*进去*的），见识神秘的出口中的种种奇观，以及更多光怪陆离、布满触手的地图！
+#LIGHT_UMBER#新的恐魔：#WHITE# 你喜欢光芒恐魔？那你一定会爱上灼光恐魔！还有彼世之门、熵之碎片，以及……更多怪物！
+#LIGHT_UMBER#厌倦了自己的脑袋？#WHITE#  把它换成一个温馨舒适的恐魔吧！
 #LIGHT_UMBER#大量#WHITE# 全新神器、手札、事件……
 
 ]], "_t")
