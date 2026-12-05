@@ -48,7 +48,7 @@ t("__%s[%d] #ORANGE# maintenance ACTION FAILED:  %s", "__%s[%d] #ORANGE# mainten
 ------------------------------------------------
 section "mod-tome/ai/quests.lua"
 
-t("Protect Limmir from the demons coming from north-east. Hold them off!", "保护利米尔免受东北方向袭来的恶魔的袭击。守住阵线！", "_t")
+t("Protect Limmir from the demons coming from north-east. Hold them off!", "保护利米尔，抵御从东北方向袭来的恶魔。守住阵线！", "_t")
 t("This place is corrupted! I will cleanse it! Protect me while I do it!", "这个地方被污染了！我会净化它的！净化期间请保护我！", "_t")
 
 ------------------------------------------------
@@ -1049,7 +1049,7 @@ t("Switching control", "切换控制权", "_t")
 t("#MOCCASIN#Character control switched to %s.", "#MOCCASIN#角色切换至 %s。", "logPlayer")
 t("Can not give orders to this creature.", "无法对该生物发布指令。", "logPlayer")
 t("Set action radius: %s", "设置行动范围：%s", "tformat")
-t("Set the maximum distance this creature can go from the party master", "设置这个生物跟随队长的最大距离", "_t")
+t("Set the maximum distance this creature can go from the party master", "设置该生物可远离队长的最大距离", "_t")
 t("%s maximum action radius set to %d.", "%s的最大行动范围被设定为 %d。", "logPlayer")
 t("that location", "这个位置", "_t")
 t("%s will stay near %s.", "%s将会待在%s附近。", "logPlayer")
@@ -1410,11 +1410,11 @@ t(", by accident of course,", "，肯定是发生了什么意外", "_t")
 t(" in some sort of fetish experiment gone wrong", "，因为某种怪癖实验出了岔子", "_t")
 t(", providing a free meal to the wildlife", "，成为了野生动物的午餐", "_t")
 t(" (how embarrassing)", " （真令人尴尬）", "_t")
-t("%s the level %d %s %s was %s to death by %s%s%s on level %s of %s.", "玩家%s等级%d%s%s在%s第%s层%s而死，杀死他（她）的是%s%s%s。", "tformat", {1,2,3,4,10,9,5,6,7,8})
+t("%s the level %d %s %s was %s to death by %s%s%s on level %s of %s.", "玩家 %s（%d 级%s%s）在%s第%s层%s而死，杀死他（她）的是%s%s%s。", "tformat", {1,2,3,4,10,9,5,6,7,8})
 t("battered", "被猛击", "_t")
 t(" (yet again)", " （又来了）", "_t")
 t("%s(%d %s %s) was %s to death by %s%s on %s %s.", "%s(%d %s %s)在%s第%s层%s而死，杀死他（她）的是%s%s。", "tformat", {1,2,3,4,8,9,5,6,7})
-t("%s the level %d %s %s %s on level %s of %s.", "玩家%s等级%d%s%s在%s第%s层%s。", "tformat", {1,2,3,4,7,6,5})
+t("%s the level %d %s %s %s on level %s of %s.", "玩家 %s（%d 级%s%s）在%s第%s层%s。", "tformat", {1,2,3,4,7,6,5})
 t("%s(%d %s %s) %s on %s %s.", "%s(%d %s %s)在%s第%s层%s。", "tformat", {1,2,3,4,6,7,5})
 -- untranslated text
 --[==[
@@ -1496,24 +1496,24 @@ Normally, you will die if this drops below zero, though some effects will allow 
 Death is usually permanent so beware!
 It is increased by Constitution.
 ]], [[#GOLD#生命值#LAST#
-这是你的生命力量，每次你受到伤害都会减少。
-当生命值低于0时角色死亡，不过有些效果可以让你在生命值小于0的时候继续存活。
-注意死亡通常是永久的！
+这是你的生命力，每次受到伤害时都会减少。
+通常情况下，生命值低于0时角色会死亡，不过有些效果可以让你在生命值小于0时继续存活。
+注意，死亡通常是永久的！
 提升体质属性可以增加你的生命值。
 ]], "_t")
 t([[#GOLD#Damage shields#LAST#
 Various talents, items and powers can grant you a temporary damage shield.
 Each works in a distinct manner, but will usually intercept a certain amount of damage that would otherwise hit you before crumbling.
 ]], [[#GOLD#伤害护盾#LAST#
-不同的技能、物品和力量可以在有限时间内提供一个伤害护盾，为你吸收部分伤害。
-不同的护盾效果不同，但是一般来说，它们会吸收一定量本来会击中你的伤害，然后破碎。
+各种技能、物品和力量都可以为你提供临时伤害护盾。
+各类护盾的机制各不相同，但通常都会在破碎前为你吸收一定量的伤害。
 ]], "_t")
 t([[#GOLD#Unnatrual Body Regeneration#LAST#
 Your Unnatural Body talent allows you to feed off the life of your fallen foes.
 Each time you kill a creature your maximum regeneration pool increases and each turn some of it transfers into your own life.
 ]], [[#GOLD#诅咒回复#LAST#
 你的诅咒之体技能可以使你从倒下的敌人身上吸取生命。
-每次你杀死一个生物，你会累计回复值，每回合再部分转化为你的生命值。
+每次杀死生物时，你的回复池上限都会提高，每回合再将其中一部分转化为你的生命值。
 ]], "_t")
 t([[#GOLD#Life Regeneration#LAST#
 How much life you regenerate per turn.
@@ -1553,7 +1553,7 @@ t([[#GOLD#Mana#LAST#
 Mana represents your reserve of magical energies. Each spell cast consumes mana and each sustained spell reduces your maximum mana.
 It is increased by Willpower.
 ]], [[#GOLD#法力#LAST#
-法力值是你的剩余法术能量。施放法术将会消耗法力值，使用持续性法术会减少你的法力最大值。
+法力代表你储备的魔法能量。施放法术会消耗法力，开启持续性法术会降低你的法力上限。
 提升意志属性可以增加法力值。
 ]], "_t")
 t([[#GOLD#Positive Energy#LAST#
@@ -1583,17 +1583,17 @@ The closer it is to 0 the more in-balance you are.
 Being too far out of balance may cause your Wild Gifts to fail when called upon.
 ]], [[#GOLD#失衡值#LAST#
 失衡值反映了你在自然大平衡中所处的状态，以及你使用野性系技能的难易程度。
-失衡值越接近于0你破坏自然平衡的量越少。
-当你的失衡值过高时，你使用野性系技能时可能会失败。
+失衡值越接近0，你与自然的平衡状态就越稳定。
+当失衡值过高时，你使用野性系技能可能会失败。
 ]], "_t")
 t([[#GOLD#Hate#LAST#
 Hate represents your inner rage against all that lives and dares face you.
 It is replenished by killing creatures and through the application of your talents.
 All afflicted talents are based on Hate, and many are more effective at higher levels of hate.
 ]], [[#GOLD#仇恨值#LAST#
-仇恨值是你对目标生物的愤怒程度。
-杀死生物和使用某些技能都可以积累仇恨。
-所有的痛苦系技能都依靠仇恨来发挥力量，对于部分技能，仇恨值越高则越有效。
+仇恨值代表你内心对一切敢于与你为敌的生灵的怒火。
+杀死生物和使用特定技能都可以积累仇恨值。
+所有痛苦系技能都依靠仇恨值来发挥力量，其中许多技能在仇恨值越高时效果越强。
 ]], "_t")
 t([[#GOLD#Paradox#LAST#
 Paradox represents how stable the current timeline is. 
@@ -1667,18 +1667,18 @@ t([[#GOLD#Prodigies#LAST#
 Prodigies are special talents that only the most powerful of characters can acquire.
 All of them require at least 50 in a core stat and many also have other, very specific and/or demanding requirements to learn.
 Players can learn new prodigies at levels 30 and 42.]], [[#GOLD#觉醒技#LAST#
-觉醒技是那些只有非常强的角色才能得到的特殊能力。
-每项觉醒技都需要对应核心属性至少达到 50 点，并且许多觉醒技还需要一些特殊的解锁条件才能学习。
-玩家可以在 30 级和 42 级得到一个觉醒点。]], "_t")
+觉醒技是只有最为强大的角色才能习得的特殊能力。
+每项觉醒技都需要对应核心属性至少达到 50 点，并且许多觉醒技还需要满足特定或苛刻的解锁条件才能学习。
+玩家可以在 30 级和 42 级各获得一个觉醒点。]], "_t")
 t([[#GOLD#Item Talents#LAST#
 Some objects bestow additional talents on the wearer or holder.
 These talents work like normal, learned talents, but are lost if the object granting them is taken off or dropped, even for a moment.]], [[#GOLD#物品技能#LAST#
-有些物品会给装备者或携带者带来额外的技能。
-这些技能使用起来和学习得到的技能一样，但是如果给予这一技能的装备被脱下或丢下，这一技能就会被遗忘。]], "_t")
+有些物品会赋予装备者或携带者额外的技能。
+这些技能用起来与常规习得的技能无异，但如果提供该技能的物品被卸下或丢弃（哪怕只是一瞬间），你就会立刻失去这一技能。]], "_t")
 t([[#GOLD#Activated Talents#LAST#
 Most talents require activation (i.e. time) to use, and create a specific effect when called upon.
 Specific information on each talent appears its tooltip.]], [[#GOLD#主动技能#LAST#
-大部分技能都需要主动（花费时间）来使用，并且会在使用时产生特定的效果。
+大部分技能都需要主动激活（即消耗时间）才能使用，并在施放时产生特定效果。
 有关技能的详细信息，请参阅技能的提示框。]], "_t")
 t([[#GOLD#Instant Talents#LAST#
 Some activated talents take no time to use, being activated with but a thought.
@@ -1708,9 +1708,9 @@ Global speed represents how fast you are and affects everything you do.
 Higher is faster, so at 200% global speed you can performa twice as many actions as you would at 100% speed.
 Note that the amount of time to performa various actions like moving, casting spells, and attacking is also affected by their respective speeds.
 ]], [[#GOLD#整体速度#LAST#
-整体速度表示你的速度有多快，并影响你所做的一切。
-越高越快，所以在200%的整体速度下，你可以执行的操作数是在100%速度下的两倍。
-注意，移动、施法和攻击等各种动作的执行时间也会受到它们各自速度的影响。
+整体速度代表你行动的快慢，并影响你所做的一切。
+数值越高越快，因此在 200% 整体速度下，你能执行的行动次数是 100% 速度时的两倍。
+注意，移动、施法和攻击等动作所需的时间还会受到它们各自速度的影响。
 ]], "_t")
 t([[#GOLD#Movement Speed#LAST#
 How quickly you move compared to normal.
@@ -1753,12 +1753,12 @@ Minimum:  40%
 t([[#GOLD#Stats#LAST#
 Your character's primary attributes.  Base: the value inherent to your character, which may be increased by applying stat points (limited by character level). Current: the base value plus any bonuses from equipment, effects, certain talents, etc. that is used to determine the overall effectiveness of the stat.
 ]], [[#GOLD#属性#LAST#
-你的角色的主要属性。基础值：你的角色的基础属性，能通过升级加点增加，被等级制约。当前值：基础值加上来自装备、状态、技能等效果后的实际值。这一数值用来决定属性值的实际效果。
+角色的主要属性。基础值：角色固有的属性值，可通过分配属性点提升，受角色等级限制。当前值：基础值加上装备、状态和部分技能等提供的加成，用于决定该属性的综合效果。
 ]], "_t")
 t([[#GOLD#Strength#LAST#
 Strength defines your character's ability to apply physical force. It increases Physical Power, damage done with heavy weapons, Physical Save, and carrying capacity.
 ]], [[#GOLD#力量#LAST#
-力量属性影响你的角色的物理能力，提升力量可以提高物理强度，提高使用重型武器造成的伤害，提高物理豁免，同时提高你的负重量。
+力量属性决定角色运用物理力量的能力。提升力量可提高物理强度、重型武器造成的伤害、物理豁免以及最大负重量。
 ]], "_t")
 t([[#GOLD#Dexterity#LAST#
 Dexterity defines your character's ability to be agile and alert. It increases Accuracy, Defense, chance to shrug off critical hits and your damage with light weapons.
@@ -1800,9 +1800,9 @@ Determines your chance to hit your target as well as knock your target off-balan
 When you use Accuracy to inflict temporary physical effects on an enemy, every point your opponent's relevant saving throw exceeds your accuracy will reduce the duration of the effect by 5%.
 Many weapon types will have an additional "accuracy bonus" scaling per point of Accuracy greater than the targets Defense.
 ]], [[#GOLD#命中#LAST#
-命中值表示经目标闪避值校正后你击中目标和使目标失去平衡的几率。
-当造成基于命中的持续性物理效果的时候，敌人的相关豁免每超过命中一点减少5%持续时间。
-许多类型的武器还有额外的命中加值效果，你的命中每比目标的闪避高出一点，该效果就相应提升。
+命中值与目标的闪避值相对抗，决定你击中目标以及使其失去平衡的几率。
+当你基于命中对敌人施加临时物理效果时，敌人的相关豁免每超过你的命中 1 点，该效果的持续时间就会减少 5%。
+许多类型的武器还带有额外的“命中加值”效果，你的命中每比目标的闪避高出 1 点，该效果便会相应提升。
 ]], "_t")
 t([[#GOLD#Physical Power#LAST#
 Measures your ability to deal physical damage in combat.
@@ -1859,8 +1859,8 @@ t([[#GOLD#Archery range and speed#LAST#
 Archery attacks create projectiles with a maximum range, beyond which they will terminate.
 The projectiles travel at their own speed, measured as a percentage (higher, usually) of normal movement speed.
 ]], [[#GOLD#弓箭范围和速度#LAST#
-弓箭能射出的最大范围，超过范围攻击会消失。
-所有抛射物有独立的飞行速度，以百分比形式和移动速度比较。
+弓箭攻击发射的抛射物具有最大射程，超出射程后攻击便会消失。
+抛射物拥有各自的飞行速度，以正常移动速度的百分比（通常更高）来衡量。
 ]], "_t")
 t([[#GOLD#Ammo remaining#LAST#
 This is the amount of ammunition you have left.
@@ -1885,9 +1885,9 @@ Armour value is a damage reduction from all incoming melee and ranged weapon att
 Absorbs (hardiness)% of incoming weapon damage, up to a maximum of (armour) damage absorbed.
 This is countered by armour penetration and is applied before all kinds of critical damage increase, talent multipliers and damage multiplier, thus making even small amounts have greater effects.
 ]], [[#GOLD#护甲值#LAST#
-护甲值是受到近身或者远程武器伤害时伤害的减免量。
-护甲可以吸收（护甲强度）%武器伤害，但最多吸收相当于护甲值的伤害。
-此数值会因护甲穿透减少，并且这一判定作用发生在所有暴击伤害加成、技能加成和伤害加成之前。也就是说即使是很小的数值也会有更大的作用。
+护甲值代表你受到近战或远程武器攻击时的伤害减免量。
+护甲可以吸收（护甲强度）%的武器伤害，但最多吸收相当于护甲值的伤害。
+此效果会被护甲穿透抵消，且在所有暴击伤害加成、技能倍率和伤害加成之前生效，因此哪怕护甲值不高也能发挥显著作用。
 ]], "_t")
 t([[#GOLD#Armour Hardiness#LAST#
 Armour hardiness represents how much of each incoming blows the armour will affect.
@@ -1919,7 +1919,7 @@ Defense represents your chance to avoid ranged weapon attacks and reduces the ch
 t([[#GOLD#Saves#LAST#
 Saving throws represent your ability to shrug off, partially or fully, detrimental effects applied to you.  Most detrimental effects will check their power (physical, spell, mental) vs your corresponding save type to determine if they take effect or not.  The chance is usually ~50% when power and save are equal.
 ]], [[#GOLD#豁免#LAST#
-豁免代表你部分或完全摆脱异常状态的能力。大部分异常状态会将攻击者的（物理，法术，精神）强度和你对应的豁免类型进行对抗，来决定是否造成了异常状态。当强度和豁免值相等的时候，几率大约为50%。
+豁免代表你部分或完全摆脱异常状态的能力。大部分异常状态会将施加者的对应强度（物理、法术或精神）与你的相应豁免进行对抗，以此决定是否生效。当强度与豁免值相等时，生效几率约为 50%。
 ]], "_t")
 t([[#GOLD#Physical saving throw#LAST#
 Increases chance to shrug off physically-induced effects.  Also reduces duration of detrimental physical effects by up to 5% per point, depending on the power of the opponent's effect.
@@ -1979,8 +1979,8 @@ t([[#GOLD#Spellcooldown#LAST#
 Spell cooldown represents how fast your spells will come off of cooldown.
 The lower it is, the more often you'll be able to use your spell talents and runes.
 ]], [[#GOLD#法术冷却时间#LAST#
-法术冷却时间反映了你的法术需要多久才能脱离冷却。
-它的数值越低，你越可以频繁的使用法术和符文技能。
+法术冷却时间反映了你的法术需要多久才能结束冷却。
+它的数值越低，你就能越频繁地使用法术技能和符文。
 ]], "_t")
 t([[#GOLD#Mindpower#LAST#
 Your mindpower represents how powerful your mental abilities are.  It is opposed by your opponent's mental save.
@@ -2047,8 +2047,8 @@ t([[#GOLD#Damage resistance: absolute#LAST#
 All damage you receive, through any means, is decreased by this percentage.
 This is applied after normal damage resistance and is not affected by resistance penetration.
 ]], [[#GOLD#伤害抗性：绝对#LAST#
-所有类型任何方式对你造成的伤害按此值减免。
-该效果在常规伤害抗性后生效，不受抗性穿透影响。
+你以任何方式受到的所有伤害都会按此比例减免。
+该效果在常规伤害抗性之后生效，不受抗性穿透影响。
 ]], "_t")
 t([[#GOLD#Damage resistance: specific#LAST#
 All damage of this type that you receive, through any means, is reduced by this percentage.
@@ -2059,7 +2059,7 @@ t([[#GOLD#Damage resistance: by speed#LAST#
 All damage you receive, through any means, is decreased by this percentage, which increases as your total movement speed (global times movement) decreases.
 This is applied after normal damage type resistances.
 ]], [[#GOLD#伤害抗性：速度#LAST#
-所有类型任何方式对你造成的伤害按此值减免，随着你的总体移动速度（整体速度×移动速度）减少而增加。
+你以任何方式受到的所有伤害都会按此比例减免，且该减免比例会随着你的总体移动速度（整体速度×移动速度）降低而提高。
 该效果在常规伤害类型抗性之后生效。
 ]], "_t")
 t([[#GOLD#Damage resistance: creature type#LAST#
@@ -2086,7 +2086,7 @@ Important: Affinity healing happens after damage has been taken, it can not prev
 t([[#GOLD#Status resistance#LAST#
 Most bad status effects can be avoided by having an appropriate immunity, represented by a percent chance to completely avoid the effect in question.  This chance is applied in addition to any saving throws or other checks that may apply.
 ]], [[#GOLD#状态免疫#LAST#
-大部分负面状态效果可以被特定的免疫来抵消，以百分比表示你完全免疫该效果的几率。这一几率会与任何适用的豁免或其他判定叠加计算。
+大部分负面状态效果都可以通过对应的免疫来避免，免疫值以百分比表示你完全免疫该效果的几率。这一几率会与任何适用的豁免或其他判定叠加计算。
 ]], "_t")
 t([[#GOLD#Effect resistance chance#LAST#
 This represents your chance to completely resist this specific effect.
@@ -2116,17 +2116,17 @@ This represents your chance to completely avoid ANY persistent bad effects appli
 t([[#GOLD#Negative mental effect immunity chance#LAST#
 This represents your chance to completely avoid ANY persistent bad mental effects applied to you from others.
 ]], [[#GOLD#负面精神状态免疫几率#LAST#
-表示你免疫由其他人造成的任何负面精神状态的几率。
+表示你完全免疫其他目标对你施加的任何持续性负面精神状态的几率。
 ]], "_t")
 t([[#GOLD#Negative physical effect immunity chance#LAST#
 This represents your chance to completely avoid ANY persistent bad physical effects applied to you from others.
 ]], [[#GOLD#负面物理状态免疫几率#LAST#
-表示你免疫由其他人造成的任何负面物理状态的几率。
+表示你完全免疫其他目标对你施加的任何持续性负面物理状态的几率。
 ]], "_t")
 t([[#GOLD#Negative magical effect immunity chance#LAST#
 This represents your chance to completely avoid ANY persistent bad magical effects applied to you from others.
 ]], [[#GOLD#负面魔法状态免疫几率#LAST#
-表示你免疫由其他人造成的任何负面魔法状态的几率。
+表示你完全免疫其他目标对你施加的任何持续性负面魔法状态的几率。
 ]], "_t")
 t([[#GOLD#Damage when hit#LAST#
 Each time a creature hits you with a melee attack, it will suffer damage or other effects.
@@ -2165,9 +2165,9 @@ Reduces the effective resistance of your foes to all damage of this type you dea
 If you have 50% penetration against a creature with 50% resistance it will have an effective resistance of 25%.
 You can never have more than 70% penetration.
 ]], [[#GOLD#伤害穿透：指定#LAST#
-减少你造成指定类型伤害时目标对该类型伤害的抗性。
-如果你对某种生物有50%指定类型伤害穿透并且这个生物对该伤害类型有50%的伤害抗性，那这个生物对该类型伤害的实际抗性为25%。
-抗性穿透最高不超过70%。
+按此比例降低你造成该类型伤害时，目标对此类伤害的有效抗性。
+例如，若你拥有 50% 该类型伤害穿透，而目标拥有 50% 对应抗性，则其实际有效抗性为 25%。
+抗性穿透最高不超过 70%。
 ]], "_t")
 t([[#GOLD#Flat resistances#LAST#
 Reduces each hit of a certain damage type (or all) by this amount.
@@ -2202,7 +2202,7 @@ How far you can see. This only works within your lite radius, or in lit areas.
 t([[#GOLD#Heightened Senses#LAST#
 Special vision (including infravision) that works even in the dark, but only creatures can be seen this way.  Only the best ability is used.
 ]], [[#GOLD#强化感知#LAST#
-特殊的视觉范围（包括暗视），即使黑暗处也有效，只能发现生物。不同类型视觉取最大值。
+特殊的视觉能力（包括暗视），即使在黑暗中也有效，但只能借此看到生物。拥有多种此类视觉时，仅取最高者生效。
 ]], "_t")
 t([[#GOLD#Stealth#LAST#
 To use stealth one must possess the 'Stealth' talent.
@@ -2254,19 +2254,19 @@ It does not regenerate naturally; you need to drain it from yourself or your vic
 Each time you kill a creature you gain 50% of your Willpower + 1 as Vim.  This value is multiplied by the rank of the creature.
 If you can't pay for the Vim cost of a talent you may instead pay with life at a rate of 200% of the Vim cost.
 ]], [[#GOLD#活力#LAST#
-活力是你控制的生命能量。施放堕落系法术需要消耗活力值。
-活力值不会自动回复，你需要从你自身和你的目标身上吸取。
-每杀死一个生物可以吸收意志属性50%+1的活力值，该数值会乘以该生物的分级。
-如果你无法支付使用一个技能的活力值，你可以改为支付生命值，数额为活力值消耗的200%。
+活力是你掌控的生命能量，施放堕落系技能都需要消耗活力值。
+活力值不会自然回复，你需要从自身或目标身上吸取。
+每杀死一个生物可以吸收相当于你意志属性 50% + 1 的活力值，该数值会乘以该生物的分级。
+如果活力值不足以施放某个技能，你可以改为消耗生命值，消耗量为所需活力值的 200%。
 ]], "_t")
 t([[#GOLD#Global Speed#LAST#
 Global speed represents how fast you are and affects everything you do.
 Higher is faster, so at 200% global speed you can perform twice as many actions as you would at 100% speed.
 Note that the amount of time to perform various actions like moving, casting spells, and attacking is also affected by their respective speeds.
 ]], [[#GOLD#整体速度#LAST#
-整体速度表示你的速度有多快，并影响你所做的一切。
-越高越快，所以在200%的整体速度下，你可以执行的操作数是在100%速度下的两倍。
-注意，移动、施法和攻击等各种动作的执行时间也会受到它们各自速度的影响。
+整体速度代表你的行动快慢，并影响你的一切行动。
+数值越高速度越快，因此在200%整体速度下，你能进行的行动次数是100%速度下的两倍。
+注意，移动、施法和攻击等动作所需的时间，也会受到各自对应速度的影响。
 ]], "_t")
 t([[#GOLD#Shield Block Value#LAST#
 The base amount of damage a shield will block when actively used in defense.
@@ -2666,13 +2666,13 @@ t("Killed Harkor'Zun.", "杀死哈卡祖。", "_t")
 t("Kill Bill!", "杀死比尔！", "achievement name")
 t("Killed Bill in the Trollmire without leveling beyond your starting level.", "用初始级别的人物杀死巨魔沼泽的比尔。", "_t")
 t("Atamathoned!", "阿塔玛森！", "achievement name")
-t("Killed the giant golem Atamathon after foolishly reactivating it.", "在愚蠢地启动傀儡之王阿塔玛森后杀死它。", "_t")
+t("Killed the giant golem Atamathon after foolishly reactivating it.", "愚蠢地重新激活傀儡之王阿塔玛森后将其杀死。", "_t")
 t("Huge Appetite", "大胃王", "achievement name")
 t("Ate 20 bosses.", "吃掉20个BOSS。", "_t")
 t("Headbanger", "铁头功大师", "achievement name")
 t("Headbanged 20 bosses to death.", "用头槌撞死了20个BOSS。", "_t")
 t("Are you out of your mind?!", "你疯了吗？！", "achievement name")
-t("Caught the attention of overpowered greater multi-hued wyrms in Vor Armoury. Perhaps fleeing is in order.", "在沃尔军械库引起了超强的七彩龙精英的注意。也许，离开是最好的主意。", "_t")
+t("Caught the attention of overpowered greater multi-hued wyrms in Vor Armoury. Perhaps fleeing is in order.", "在沃尔军械库引起了超强七彩龙精英的注意。也许逃跑才是明智之举。", "_t")
 t("I cleared the room of death and all I got was this lousy achievement!", "我清完“死亡之屋”后发现我只得到了这个无聊的成就！", "achievement name")
 t("Killed the seven overpowered wyrms in the \"Room of Death\" in Vor Armoury.", "在沃尔军械库的“死亡之屋”杀死7只超强的七彩龙精英。", "_t")
 t("I'm a cool hero", "我是超级英雄！", "achievement name")
@@ -2702,7 +2702,7 @@ t("Learned the eight chapters of the Spellblaze Chronicles.", "阅读了有关�
 t("The Legend of Garkul", "加库尔的传说", "achievement name")
 t("Learned the five chapters of the Legend of Garkul.", "阅读了有关兽人传奇加库尔的5章文献。", "_t")
 t("A different point of view", "另一种立场", "achievement name")
-t("Learned the five chapters of Orc history through loremaster Hadak's tales.", "通过阅读5章哈达克撰写的故事了解兽人历史。", "_t")
+t("Learned the five chapters of Orc history through loremaster Hadak's tales.", "阅读哈达克撰写的5章故事，了解兽人历史。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/achievements/player.lua"
@@ -2724,7 +2724,7 @@ t("Died on the Eidolon Plane.", "在艾德隆位面死亡。", "_t")
 t("Fool of a Took!", "蠢货！", "achievement name")
 t("Killed oneself as a halfling.", "选择半身人种族并杀死自己。", "_t")
 t("Emancipation", "自由了！", "achievement name")
-t("Had the golem kill a boss while its master was already dead.", "当傀儡杀死BOSS时，炼金术士已死亡。", "_t")
+t("Had the golem kill a boss while its master was already dead.", "在炼金术士已死亡时，让傀儡杀死一个BOSS。", "_t")
 t("Take you with me", "同归于尽", "achievement name")
 t("Killed a boss while already dead.", "在已死亡的状态下杀死一个BOSS。", "_t")
 t("Look at me, I'm playing a roguelike!", "看！我正在玩Roguelike！", "achievement name")
@@ -2782,7 +2782,7 @@ t("Fought the two Sorcerers and closed one invocation portal.", "与两名巫师
 t("Portal reaver", "传送门收割者", "achievement name")
 t("Fought the two Sorcerers and closed two invocation portals.", "与两名巫师交战并关闭了2扇召唤传送门。", "_t")
 t("Portal ender", "传送门终结者", "achievement name")
-t("Fought the two Sorcerers and closed three invocation portals.", "在关闭3扇召唤传送门的情况下，与两名巫师交战。", "_t")
+t("Fought the two Sorcerers and closed three invocation portals.", "与两名巫师交战并关闭了3扇召唤传送门。", "_t")
 t("Portal master", "传送门主宰者", "achievement name")
 t("Fought the two Sorcerers and closed four invocation portals.", "与两名巫师交战并关闭了4扇召唤传送门。", "_t")
 t("Never Look Back And There Again", "从未回头", "achievement name")
@@ -2798,7 +2798,7 @@ t("Sided with the assassin lord.", "与刺客领主同流合污。", "_t")
 t("Destroyer of the creation", "造物终结者", "achievement name")
 t("Killed Slasul.", "杀死萨拉苏尔。", "_t")
 t("Treacherous Bastard", "阴险的背叛者", "achievement name")
-t("Killed Slasul even though you sided with him to learn the Legacy of the Naloren prodigy.", "杀死萨拉苏尔，尽管你曾为习得觉醒技“纳鲁精灵的馈赠”而与他结盟。", "_t")
+t("Killed Slasul even though you sided with him to learn the Legacy of the Naloren prodigy.", "尽管曾为习得觉醒技“纳鲁精灵的馈赠”而与萨拉苏尔结盟，你最终还是杀死了他。", "_t")
 t("Flooder", "倒戈", "achievement name")
 t("Defeated Ukllmswwik while doing his own quest.", "在做乌克勒姆斯维奇托付的任务时击败他。", "_t")
 t("Gem of the Moon", "月亮宝石", "achievement name")
@@ -2812,7 +2812,7 @@ t("Freed Derth from the onslaught of the mad Tempest, Urkis.", "从疯狂的风�
 t("Antimagic!", "反魔法训练", "achievement name")
 t("Completed antimagic training in the Ziguranth camp.", "在伊格兰斯训练营完成反魔法训练。", "_t")
 t("Anti-Antimagic!", "摧毁反魔法！", "achievement name")
-t("Destroyed the Ziguranth camp with your Rhaloren allies.", "和罗兰精灵的同盟队伍一起，摧毁伊格兰斯训练营。", "_t")
+t("Destroyed the Ziguranth camp with your Rhaloren allies.", "与你的罗兰精灵盟友一同摧毁伊格兰斯训练营。", "_t")
 t("There and back again", "穿越回来", "achievement name")
 t("Opened a portal to Maj'Eyal from the Far East.", "从远东打开回到马基·埃亚尔的传送门。", "_t")
 t("Back and there again", "归而复往", "achievement name")
@@ -2822,13 +2822,13 @@ t("Destroyed the spydric menace.", "清除蜘蛛威胁。", "_t")
 t("Clone War", "克隆战争", "achievement name")
 t("Destroyed your own Shade.", "击败你自己的影子。", "_t")
 t("Home sweet home", "家，甜蜜的家", "achievement name")
-t("Dispatched the Weirdling Beast and took possession of Yiilkgur, the Sher'Tul Fortress for your own usage.", "击败异形触手并占据了伊克格——夏·图尔堡垒，据为己用。", "_t")
+t("Dispatched the Weirdling Beast and took possession of Yiilkgur, the Sher'Tul Fortress for your own usage.", "击败异形触手，将夏·图尔堡垒伊克格据为己用。", "_t")
 t("Squadmate", "一路有你", "achievement name")
 t("Escaped from Reknor alive with your squadmate Norgan.", "你和同伴诺尔甘从瑞库纳死里逃生。", "_t")
 t("Genocide", "灭族之举", "achievement name")
 t("Killed the Orc Greatmother in the breeding pits, thus dealing a terrible blow to the orc race.", "在兽人育种棚中杀死巨型兽人母体，给兽人一族带来了沉重打击。", "_t")
 t("Savior of the damsels in distress", "落难少女拯救者", "achievement name")
-t("Saved Melinda from her terrible fate in the Crypt of Kryl-Feijan.", "在卡洛·斐济地窖中把梅琳达从可怕的命运中拯救出来。", "_t")
+t("Saved Melinda from her terrible fate in the Crypt of Kryl-Feijan.", "在卡洛·斐济地窖中救下梅琳达，使她免遭可怕的命运。", "_t")
 t("Impossible Death", "不可能的死亡", "achievement name")
 t("Got killed by your future self.", "被未来的自己杀死。", "_t")
 t("Self-killer", "自杀者", "achievement name")
@@ -2854,7 +2854,7 @@ t("Experienced and completed all the dreams in the Dogroth Caldera.", "经历并
 t("Oozemancer", "软泥使", "achievement name")
 t("Destroyed the corrupted oozemancer.", "杀死堕落的软泥使。", "_t")
 t("Lucky Girl", "幸运女孩", "achievement name")
-t("Saved Melinda again and invited her to the Fortress to cure her.", "再次拯救梅琳达，并邀请她到堡垒去治愈她。", "_t")
+t("Saved Melinda again and invited her to the Fortress to cure her.", "再次拯救梅琳达，并邀请她前往堡垒接受治疗。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/achievements/talents.lua"
@@ -6794,7 +6794,7 @@ DIE !]], [[传送门在爆炸前把我们随机传送到了某个地方。
 ------------------------------------------------
 section "mod-tome/data/damage_types.lua"
 
-t("%s(%d warded)#LAST#", "%s（%d 被守护）#LAST#", "tformat")
+t("%s(%d warded)#LAST#", "%s（%d 守护抵消）#LAST#", "tformat")
 t("#Source# strikes #Target# in the darkness (%+d%%%%%%%% damage).", "#Source#在黑暗中击中了#Target#(%+d%%%%%%%% 伤害)。", "delayedLogMessage")
 t("Something", "某物", "_t")
 t("%s forces the iceblock to shatter.", "%s将冰块打破。", "logSeen")
@@ -7188,7 +7188,7 @@ t("Novice mage", "法师学徒", "_t")
 t("Lost merchant", "迷路的商人", "entity name")
 t("hostile", "敌对", "entity type")
 t("Encounter", "遭遇", "_t")
-t("You find a hidden trap door, and hear cries for help from within...", "你发现了一个隐藏的活板门，并听到从里面传来呼救声……", "_t")
+t("You find a hidden trap door, and hear cries for help from within...", "你发现了一扇隐藏的活板门，听到里面传来呼救声……", "_t")
 t("#LIGHT_BLUE#You carefully get away without making a sound.", "#LIGHT_BLUE#你小心翼翼地悄悄离开了。", "logPlayer")
 t("#LIGHT_RED#You carefully open the trap door and enter the underground tunnels...", "#LIGHT_RED#你小心打开地板上的活门进入了地下通道……", "logPlayer")
 t("#LIGHT_RED#As you enter you notice the trap door has no visible handle on the inside. You are stuck here!", "#LIGHT_RED#进入地道后，你发现活门内侧看不到任何把手，你被关在这里了！", "logPlayer")
@@ -7196,8 +7196,8 @@ t("Enter the tunnels", "进入通道", "_t")
 t("Leave carefully", "悄悄离开", "_t")
 t("Sect of Kryl-Faijan", "卡洛·斐济教派", "entity name")
 t([[You find an entrance to an old crypt. An aura of terrible evil emanates from this place. You feel threatened just standing there.
-You hear the muffled cries of a woman coming from inside.]], [[你发现了一个古老地窖的入口，里面笼罩着恐怖的邪恶气息，仅仅站在门口你就已经感受到了它的威胁。
-你听到里面隐约传来一个女人沉闷的哭喊声。]], "_t")
+You hear the muffled cries of a woman coming from inside.]], [[你发现了一座古老地窖的入口，这里散发着恐怖的邪恶气息，仅仅站在门口就让你倍感威胁。
+你听到里面隐约传来一个女人低闷的哭喊声。]], "_t")
 t("#LIGHT_RED#You carefully open the door and enter the underground crypt...", "#LIGHT_RED#你小心翼翼地打开门，进入了地下的地窖……", "logPlayer")
 t("#LIGHT_RED#As you enter you notice the door has no visible handle on the inside. You are stuck here!", "#LIGHT_RED#进去后，你发现这扇门内侧没有任何把手，你被困在这里了！", "logPlayer")
 t("Enter the crypt", "进入地窖", "_t")
@@ -7517,7 +7517,7 @@ t("wall", "墙壁", "entity name")
 t("door", "门", "entity name")
 t("open door", "敞开的门", "entity name")
 t("sealed door", "被封印的门", "entity name")
-t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得你可以打开它。", "_t")
+t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得自己能打开它。", "_t")
 t("glass wall", "玻璃墙", "entity name")
 t("glass door", "玻璃门", "entity name")
 t("open glass door", "敞开的玻璃门", "entity name")
@@ -7540,7 +7540,7 @@ t("wall", "墙壁", "entity type")
 t("bone walls", "骨墙", "entity name")
 t("door", "门", "entity name")
 t("open door", "敞开的门", "entity name")
-t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得你可以打开它。", "_t")
+t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得自己能打开它。", "_t")
 t("sealed door", "被封印的门", "entity name")
 t("This door seems to have been sealed off. You need to find a way to open it.", "这扇门似乎被封住了，你需要设法打开它。", "_t")
 t("#VIOLET#You hear a door opening.", "#VIOLET#你听到一扇门被打开了。", "log")
@@ -7579,7 +7579,7 @@ t("wall", "墙壁", "entity type")
 t("cave walls", "山洞壁", "entity name")
 t("grass", "草地", "entity subtype")
 t("huge loose rock", "巨大的松动石头", "entity name")
-t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得你可以移开它。", "_t")
+t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得自己能移开它。", "_t")
 t("ladder to the next level", "通往下一层的梯子", "entity name")
 t("ladder to the previous level", "通往上一层的梯子", "entity name")
 t("ladder to worldmap", "通往世界地图的梯子", "entity name")
@@ -7617,7 +7617,7 @@ t("tree", "树", "entity name")
 t("tall thick tree", "高大粗壮的树", "entity name")
 t("flower", "花", "entity name")
 t("huge loose rock", "巨大的松动石头", "entity name")
-t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得你可以移开它。", "_t")
+t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得自己能移开它。", "_t")
 t("old road", "古老的路", "entity name")
 t("exit to the worldmap", "通往世界地图的出口", "entity name")
 t("way to the previous level", "通往上一层的路", "entity name")
@@ -7635,7 +7635,7 @@ t("door", "门", "entity name")
 t("open door", "敞开的门", "entity name")
 t("sealed door", "被封印的门", "entity name")
 t("This door seems to be sealed.", "这扇门似乎被封印了。", "_t")
-t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得你可以打开它。", "_t")
+t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得自己能打开它。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/general/grids/gothic.lua"
@@ -7653,7 +7653,7 @@ t("wall", "墙壁", "entity name")
 t("door", "门", "entity name")
 t("open door", "敞开的门", "entity name")
 t("sealed door", "被封印的门", "entity name")
-t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得你可以打开它。", "_t")
+t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得自己能打开它。", "_t")
 t("This door seems to have been sealed off. You need to find a way to open it.", "这扇门似乎被封住了，你需要设法打开它。", "_t")
 t("#VIOLET#You hear a door opening.", "#VIOLET#你听到一扇门被打开了。", "log")
 t("This door seems to have been sealed off. You need to find a way to close it.", "这扇门似乎被封住了，你需要设法关闭它。", "_t")
@@ -7781,7 +7781,7 @@ t("sand", "沙", "entity name")
 t("wall", "墙壁", "entity type")
 t("sandwall", "沙墙", "entity name")
 t("unstable sand tunnel", "不稳定的流沙通道", "_t")
-t("Loose sand is steadily filling this void, which could collapse suddenly and completely.", "松散的沙子正在不断填充这一空洞，而空洞随时可能突然彻底坍塌。", "_t")
+t("Loose sand is steadily filling this void, which could collapse suddenly and completely.", "松散的沙子正不断涌入这处空洞，这里随时可能突然彻底坍塌。", "_t")
 t("The unstable sand tunnel collapses!", "不稳定的流沙通道塌陷了！", "logSeen")
 t("You are crushed by the collapsing tunnel! You suffocate!", "你被压在了倒塌的通道中！你感到无法呼吸！", "logPlayer")
 t("was buried alive", "被活埋", "_t")
@@ -7837,7 +7837,7 @@ t("wall", "墙壁", "entity name")
 t("door", "门", "entity name")
 t("open door", "敞开的门", "entity name")
 t("sealed door", "被封印的门", "entity name")
-t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得你可以打开它。", "_t")
+t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得自己能打开它。", "_t")
 t("This door seems to have been sealed off. You need to find a way to open it.", "这扇门似乎被封住了，你需要设法打开它。", "_t")
 t("#VIOLET#You hear a door opening.", "#VIOLET#你听到一扇门被打开了。", "log")
 t("This door seems to have been sealed off. You need to find a way to close it.", "这扇门似乎被封住了，你需要设法关闭它。", "_t")
@@ -7872,7 +7872,7 @@ t("mushroom creep", "蘑菇菌毯", "entity name")
 t("wall", "墙壁", "entity type")
 t("underground thick vegetation", "地下茂密植被", "entity name")
 t("huge loose rock", "巨大的松动石头", "entity name")
-t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得你可以移开它。", "_t")
+t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得自己能移开它。", "_t")
 t("ladder to the next level", "通往下一层的梯子", "entity name")
 t("ladder to the previous level", "通往上一层的梯子", "entity name")
 t("ladder to worldmap", "通往世界地图的梯子", "entity name")
@@ -7888,7 +7888,7 @@ t("mushroom creep", "蘑菇菌毯", "entity name")
 t("wall", "墙壁", "entity type")
 t("underground thick vegetation", "地下茂密植被", "entity name")
 t("huge loose rock", "巨大的松动石头", "entity name")
-t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得你可以移开它。", "_t")
+t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得自己能移开它。", "_t")
 t("ladder to the next level", "通往下一层的梯子", "entity name")
 t("ladder to the previous level", "通往上一层的梯子", "entity name")
 t("ladder to worldmap", "通往世界地图的梯子", "entity name")
@@ -7904,7 +7904,7 @@ t("mushroom creep", "蘑菇菌毯", "entity name")
 t("wall", "墙壁", "entity type")
 t("underground thick vegetation", "地下茂密植被", "entity name")
 t("huge loose rock", "巨大的松动石头", "entity name")
-t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得你可以移开它。", "_t")
+t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得自己能移开它。", "_t")
 t("ladder to the next level", "通往下一层的梯子", "entity name")
 t("ladder to the previous level", "通往上一层的梯子", "entity name")
 t("ladder to worldmap", "通往世界地图的梯子", "entity name")
@@ -11033,7 +11033,7 @@ t("demon bile", "恶魔胆汁", "_t")
 t("A vial of greater demon bile. It hurts your sinuses even with the vial's stopper firmly in place.", "一瓶大恶魔的胆汁。即便瓶塞塞得严严实实，仍刺得你鼻窦发痛。", "_t")
 t("pouch of bone giant dust", "一袋骨巨人的骨灰", "entity name")
 t("bone giant dust", "骨巨人骨灰", "_t")
-t("Once the magics animating the bone giant fled, its remains crumbled to dust. It might be your imagination, but it looks like the dust occasionally stirs on its own.", "当操纵骨巨人的魔法力量消散后，它的遗骸化为了尘土。也许是你的幻觉，但这些尘土似乎偶尔会自行移动。", "_t")
+t("Once the magics animating the bone giant fled, its remains crumbled to dust. It might be your imagination, but it looks like the dust occasionally stirs on its own.", "驱动骨巨人的魔法消散后，它的遗骸便化作了尘土。也许只是你的错觉，但这些尘土偶尔似乎还会自己动弹。", "_t")
 t("ice ant stinger", "冰蚁的螫针", "entity name")
 t("stinger", "螫针", "_t")
 t("Wickedly sharp and still freezing cold.", "锋利得惊人，至今仍散发着刺骨寒气。", "_t")
@@ -11053,7 +11053,7 @@ t("honey tree root", "蜂蜜树的根", "entity name")
 t("dirty root", "脏兮兮的树根", "_t")
 t("The severed end of one of a honey tree's roots. It wriggles around occasionally, seemingly unwilling to admit that it's dead... and a *plant*.", "一截从蜂蜜树上切下来的根梢。它时不时扭动一下，似乎不愿承认自己已经死了……更不愿承认自己只是株*植物*。", "_t")
 t("bloated horror heart", "浮肿的恐魔心脏", "entity name")
-t("Diseased-looking and reeking. It seems to be decaying as you watch.", "病变且散发着恶臭的心脏，在你注视它时似乎仍在腐烂。", "_t")
+t("Diseased-looking and reeking. It seems to be decaying as you watch.", "病变且恶臭扑鼻的心脏，仿佛就在你眼前不断腐烂。", "_t")
 t("electric eel tail", "电鳗尾巴", "entity name")
 t("eel tail", "鳗鱼尾巴", "_t")
 t("Slimy, wriggling, and crackling with electricity.", "黏滑、蠕动的尾巴，还闪着噼啪作响的电火花。", "_t")
@@ -11098,7 +11098,7 @@ t("viscous slime", "黏稠的黏液", "_t")
 t("Cloudy and thick. Only by bottling it can you prevent it from evaporating within minutes.", "浑浊且粘稠的液体。只有把它装进瓶子里，才能防止它在几分钟内蒸发。", "_t")
 t("xorn fragment", "索尔石碎片", "entity name")
 t("chunk of stone", "一块石头", "_t")
-t("Looks much like any other rock, though this one was recently sentient and trying to murder you.", "它看起来和其他石头没什么两样，只不过这块不久前还具有意识，并且曾试图杀死你。", "_t")
+t("Looks much like any other rock, though this one was recently sentient and trying to murder you.", "它看起来和其他石头没什么两样，只不过不久前它还有意识，而且试图要你的命。", "_t")
 t("warg claw", "座狼爪", "entity name")
 t("Unpleasantly large and sharp for a canine's claw.", "这只爪子对于犬科动物而言大得反常，也锋利得吓人。", "_t")
 t("pouch of faeros ash", "一袋法罗灰烬", "entity name")
@@ -13434,16 +13434,16 @@ t("complex", "复杂", "entity type")
 t("trap", "陷阱", "_t")
 t("boulder", "巨石", "entity subtype")
 t("giant boulder trap", "滚石陷阱", "entity name")
-t("@Target@ walks on a trap, and there is a loud noise.", "@Target@踩上陷阱，发出了巨大的声音。", "_t")
+t("@Target@ walks on a trap, and there is a loud noise.", "@Target@踩上陷阱，发出一声巨响。", "_t")
 t("large pressure plate", "大型压力板", "_t")
 t(" (from %s)", " (来自 %s)", "tformat")
-t("Releases a large boulder%s that smashes into the target for %d physical damage and knocks it back.", "释放一块大石头%s，砸向目标，造成%d物理伤害并击退它。", "tformat")
+t("Releases a large boulder%s that smashes into the target for %d physical damage and knocks it back.", "释放一块巨石%s砸向目标，造成%d物理伤害并将其击退。", "tformat")
 t("huge boulder", "巨石", "_t")
 t("arcane", "奥术", "entity subtype")
 t("spinning beam trap", "旋转射线陷阱", "entity name")
-t("@Target@ activates a trap, and its magical energies change.", "@Target@激活了陷阱，魔法能量变化了。", "_t")
+t("@Target@ activates a trap, and its magical energies change.", "@Target@激活了陷阱，其中的魔法能量发生了变化。", "_t")
 t("magical emitter", "魔法发射器", "_t")
-t("Projects a rapidly spinning beam of magical energies (range %d), dealing %d damage (%s%s#WHITE#) to those struck.", "投射一束快速旋转的魔法能量（射程%d），对被击中的人造成%d点伤害（%s%s#WHITE#）。", "tformat")
+t("Projects a rapidly spinning beam of magical energies (range %d), dealing %d damage (%s%s#WHITE#) to those struck.", "投射一束高速旋转的魔法能量（射程%d），对命中的目标造成%d点伤害（%s%s#WHITE#）。", "tformat")
 t("nature", "自然", "entity subtype")
 t("poison spore", "毒性孢子陷阱", "entity name")
 t("@Target@ walks on a poison spore.", "@Target@踩到了毒性孢子。", "_t")
@@ -13453,7 +13453,7 @@ t("The poison spore looks somewhat drained.", "毒性孢子看起来有些枯竭
 t("delayed explosion trap", "延时爆炸陷阱", "entity name")
 t("Flames start to appear around @target@.", "@target@的周围出现了火焰。", "_t")
 t("hot spot", "灼热地点", "_t")
-t("Releases up to 4 delayed fuse fireballs within range %d that each explode for #LIGHT_RED#%d#LAST# fire damage after %d turns.", "在%d范围内释放最多4个延迟的引信火球，每个火球在%d回合后爆炸，造成#LIGHT_RED#%d#LAST#火焰伤害。", "tformat", {1,3,2})
+t("Releases up to 4 delayed fuse fireballs within range %d that each explode for #LIGHT_RED#%d#LAST# fire damage after %d turns.", "在%d范围内释放最多4颗延迟引爆的火球，每颗在%d回合后爆炸，造成#LIGHT_RED#%d#LAST#火焰伤害。", "tformat", {1,3,2})
 t("cold flames trap", "冷焰陷阱", "entity name")
 t("Cold flames start to appear around @target@.", "@target@的周围出现了冷焰。", "_t")
 t("cold spot", "寒冷地点", "_t")
@@ -13509,14 +13509,14 @@ t("natural", "自然", "entity type")
 t("forest", "森林", "entity subtype")
 t("trap", "陷阱", "_t")
 t("sliding rock", "光滑的石块", "entity name")
-t("@Target@ slides on a rock!", "@Target@滑倒在石头上！", "_t")
+t("@Target@ slides on a rock!", "@Target@在石头上滑倒了！", "_t")
 t("slippery rock", "湿滑的石块", "_t")
 t("Stuns for 4 turns.", "震慑4回合。", "_t")
 t("%s resists!", "%s抵抗了效果！", "logSeen")
 t("poison vine", "毒性藤蔓", "entity name")
 t("A poisonous vine strikes at @Target@!", "@Target@受到剧毒藤蔓的攻击！", "_t")
 t("venomous vine", "剧毒藤蔓", "_t")
-t("A motile vine that strikes out for %s%d#LAST# %s damage.", "一团活动的藤蔓，打击目标造成%s%d#LAST#%s伤害。", "tformat")
+t("A motile vine that strikes out for %s%d#LAST# %s damage.", "一条能自行活动的藤蔓，会抽击目标并造成%s%d#LAST#%s伤害。", "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/general/traps/store.lua"
@@ -13610,7 +13610,7 @@ t("pouch of luminous horror dust", "一袋金色恐魔的粉尘", "ingredient na
 t("organic", "有机", "entity type")
 t("length of troll intestine", "一截巨魔肠子", "entity name")
 t("A length of troll intestines. Fortunately, the troll appears to have eaten nothing in some time.", "一截巨魔肠子。幸运的是，这只巨魔似乎已经有一段时间没吃东西了。", "_t")
-t("Kindly empty it before returning.", "在把它带回来之前请把它清理干净。", "_t")
+t("Kindly empty it before returning.", "带回来之前请先把里面清理干净。", "_t")
 t("skeleton mage skull", "骷髅法师头骨", "entity name")
 t("The skull of a skeleton mage. The eyes have stopped glowing... for now.", "一颗骷髅法师的头骨。它的眼睛已经不再发光了……暂时如此。", "_t")
 t("If the eyes are still glowing, please bash it around a bit until they fade. I'll not have another one of those coming alive and wreaking havoc in my lab.", "如果它的眼睛还亮着，请狠狠敲打几下，直到光芒熄灭为止。我可不想再有这种东西突然活过来，把我的实验室搅得一团糟了。", "_t")
@@ -13627,17 +13627,17 @@ t("vial of greater demon bile", "一瓶大恶魔胆汁", "entity name")
 t("A vial of greater demon bile. It hurts your sinuses even with the vial's stopper firmly in place.", "一瓶大恶魔的胆汁。即便瓶塞塞得严严实实，仍刺得你鼻窦发痛。", "_t")
 t("Don't drink it, even if it tells you to.", "不要喝它，即使它开口叫你喝也不行。", "_t")
 t("pouch of bone giant dust", "一袋骨巨人的骨灰", "entity name")
-t("Once the magics animating the bone giant fled, its remains crumbled to dust. It might be your imagination, but it looks like the dust occasionally stirs on its own.", "当操纵骨巨人的魔法力量消散后，它的遗骸化为了尘土。也许是你的幻觉，但这些尘土似乎偶尔会自行移动。", "_t")
+t("Once the magics animating the bone giant fled, its remains crumbled to dust. It might be your imagination, but it looks like the dust occasionally stirs on its own.", "驱动骨巨人的魔法消散后，它的遗骸便化作了尘土。也许只是你的错觉，但这些尘土偶尔似乎还会自己动弹。", "_t")
 t("Never, ever to be confused with garlic powder. Trust me.", "绝对绝对不要和大蒜粉搞混，相信我……", "_t")
 t("ice ant stinger", "冰蚁的螫针", "entity name")
 t("Wickedly sharp and still freezing cold.", "锋利得惊人，至今仍散发着刺骨寒气。", "_t")
-t("If you've the means to eliminate the little venom problem, these make miraculous instant drink-chilling straws.", "如果你有办法解决那点小小的毒液问题，这些螫针就能充当神奇的吸管，瞬间把饮料冰镇。", "_t")
+t("If you've the means to eliminate the little venom problem, these make miraculous instant drink-chilling straws.", "如果你有办法解决那点小小的毒液问题，这些螫针就是神奇的吸管，能瞬间冰镇饮料。", "_t")
 t("minotaur nose", "米诺陶的鼻子", "entity name")
 t("The severed front half of a minotaur snout, ring and all.", "割下来的米诺陶前半截口鼻，连鼻环都还留在上面。", "_t")
-t("You'll need to find one with a ring, preferably an expensive one.", "你得找一个戴着鼻环的，最好是戴着贵重鼻环的。", "_t")
+t("You'll need to find one with a ring, preferably an expensive one.", "你得找个戴着鼻环的，最好还是贵重的那种。", "_t")
 t("vial of elder vampire blood", "一瓶吸血鬼长老的血液", "entity name")
 t("Thick, clotted, and foul. The vial is cold to the touch.", "粘稠、凝结而又污秽的液体。瓶身摸起来冰凉。", "_t")
-t("Once you've gotten it, cross some moving water on your way back.", "拿到之后，回来时记得渡过一处流水。", "_t")
+t("Once you've gotten it, cross some moving water on your way back.", "拿到之后，回来路上记得跨过一道活水。", "_t")
 t("multi-hued wyrm scale", "多彩的龙鳞", "entity name")
 t("Beautiful and nearly impregnable. Separating it from the dragon must have been hard work.", "美丽且异常坚固的龙鳞。把它从龙身上扒下来一定费了不少力气。", "_t")
 t("If you think collecting one of these is hard, try liquefying one.", "要是你觉得弄到一片龙鳞已经够难了，那你试试把它液化吧。", "_t")
@@ -13648,7 +13648,7 @@ t("honey tree root", "蜂蜜树的根", "entity name")
 t("The severed end of one of a honey tree's roots. It wriggles around occasionally, seemingly unwilling to admit that it's dead... and a *plant*.", "一截从蜂蜜树上切下来的根梢。它时不时扭动一下，似乎不愿承认自己已经死了……更不愿承认自己只是株*植物*。", "_t")
 t("Keep a firm grip on it. These things will dig themselves right back into the ground if you drop them.", "牢牢地抓住它，如果你不小心把它掉在地上，它会立刻挖地逃走。", "_t")
 t("bloated horror heart", "浮肿的恐魔心脏", "entity name")
-t("Diseased-looking and reeking. It seems to be decaying as you watch.", "病变且散发着恶臭的心脏，在你注视它时似乎仍在腐烂。", "_t")
+t("Diseased-looking and reeking. It seems to be decaying as you watch.", "病变且恶臭扑鼻的心脏，仿佛就在你眼前不断腐烂。", "_t")
 t("Don't worry if it dissolves. Just don't get any on you.", "别担心它会溶解，只要别让它沾到你身上。", "_t")
 t("electric eel tail", "电鳗尾巴", "entity name")
 t("Slimy, wriggling, and crackling with electricity.", "黏滑、蠕动的尾巴，还闪着噼啪作响的电火花。", "_t")
@@ -13667,7 +13667,7 @@ t("Tiny flames still dance ethereally inside this transparent crystal, though it
 t("I hear these can be found in a cave near Elvala. I also hear that they can cause you to spontaneously combust, so no need to explain if you come back hideously scarred.", "我听说这些东西可以在埃尔瓦拉附近的洞穴里找到。我还听说它们会使你自燃，所以要是你回来时遍体伤疤，也用不着解释了。", "_t")
 t("vial of fire wyrm saliva", "一瓶火龙涎", "entity name")
 t("Clear and slightly thicker than water. It froths when shaken.", "清澈，比水稍稠一些。摇晃时会起泡沫。", "_t")
-t("Keep this stuff well away from your campfire unless you want me to have to find a new, more alive adventurer.", "让这瓶东西远离你的篝火，除非你想让我再去找一个新的、活着的冒险家。", "_t")
+t("Keep this stuff well away from your campfire unless you want me to have to find a new, more alive adventurer.", "把这瓶东西放得离你的篝火远点，除非你想让我另找一个新冒险家——至少得是活的。", "_t")
 t("chunk of ghoul flesh", "腐烂的食尸鬼肉块", "entity name")
 t("Rotten and reeking. It still twitches occasionally.", "这块肉腐烂且散发着恶臭，偶尔还会抽搐。", "_t")
 t("Unfortunately for you, the chunks that regularly fall off ghouls won't do. I need one freshly carved off.", "告诉你一个不幸的消息，平时从食尸鬼身上掉下来的肉是不行的。我需要新鲜的，刚切下来的肉。", "_t")
@@ -13682,7 +13682,7 @@ t("Unlike the rest of the black mamba, the severed head isn't moving.", "与黑�
 t("If you get bitten, I can save your life if you still manage to bring back the head... and if it happens within about a minute from my door. Good luck.", "如果你被咬了，只要还能把头带回来，而且遇袭地点离我门口只有大约一分钟路程，我就能救你。祝你好运。", "_t")
 t("snow giant kidney", "雪巨人的肾脏", "entity name")
 t("As unpleasant-looking as any exposed organ.", "和任何外露的器官一样难看。", "_t")
-t("I suggest not killing the snow giant by impaling it through the kidneys. You'll just have to find another.", "我建议你不要从雪巨人的肾脏部位刺死它，否则你不得不寻找另外一个。", "_t")
+t("I suggest not killing the snow giant by impaling it through the kidneys. You'll just have to find another.", "我建议你杀雪巨人时别刺穿它的肾脏，不然你就只能再去另找一个了。", "_t")
 t("storm wyrm claw", "风暴巨龙的爪子", "entity name")
 t("Bluish and wickedly sharp. It makes your arm hair stand on end.", "这只爪子泛着蓝色光泽，锋利得吓人，让你不禁汗毛直立。", "_t")
 t("I recommend severing one of their dewclaws. They're smaller and easier to remove, but they've never been blunted by use, so be careful you don't poke yourself. Oh yes, and don't get eaten.", "我建议切下它们的一个悬爪。悬爪更小、更容易切下，但从未因使用而磨钝，所以小心别扎到自己。哦，对了，也别被吃掉。", "_t")
@@ -13691,9 +13691,9 @@ t("A dead green worm, painstakingly separated from its tangle of companions.", "
 t("Try to get any knots out before returning. Wear gloves.", "回来之前尽量把缠结都解开。记得戴手套。", "_t")
 t("vial of wight ectoplasm", "一瓶尸妖灵质", "entity name")
 t("Cloudy and thick. Only by bottling it can you prevent it from evaporating within minutes.", "浑浊且粘稠的液体。只有把它装进瓶子里，才能防止它在几分钟内蒸发。", "_t")
-t("If you ingest any of this, never mind coming back here. Please.", "如果你吞下了任何一点，就别再回来了。拜托。", "_t")
+t("If you ingest any of this, never mind coming back here. Please.", "要是你吞下哪怕一点，就别再回来了。拜托。", "_t")
 t("xorn fragment", "索尔石碎片", "entity name")
-t("Looks much like any other rock, though this one was recently sentient and trying to murder you.", "它看起来和其他石头没什么两样，只不过这块不久前还具有意识，并且曾试图杀死你。", "_t")
+t("Looks much like any other rock, though this one was recently sentient and trying to murder you.", "它看起来和其他石头没什么两样，只不过不久前它还有意识，而且试图要你的命。", "_t")
 t("Avoid fragments that contained the xorn's eyes. You've no idea how unpleasant it is being watched by your ingredients.", "别带回嵌着索尔石怪眼睛的碎片。你根本想象不到被手头的原料盯着看有多让人难受。", "_t")
 t("warg claw", "座狼爪", "entity name")
 t("Unpleasantly large and sharp for a canine's claw.", "这只爪子对于犬科动物而言大得反常，也锋利得吓人。", "_t")
@@ -13751,7 +13751,7 @@ t("Attack diagonally right and down", "攻击右下方目标", "_t")
 t("Toggle UI display", "切换UI显示", "_t")
 t("Locks tooltip in place", "锁定鼠标提示", "_t")
 t("Locks tooltip in place while comparing items", "比较物品时锁定鼠标提示", "_t")
-t("Toggle automatic talent usage", "切换自动技能使用", "_t")
+t("Toggle automatic talent usage", "切换自动使用技能", "_t")
 t("Toggle automatic accept target option", "切换自动确认目标选项", "_t")
 
 ------------------------------------------------
@@ -13779,20 +13779,20 @@ Third test confirms it - the orb allows transition between portal gates. This is
 ]], [[#{bold}#红帕兰的日志记录一#{normal}#
 #{italic}#厄流纪 4537年#{normal}#
 
-夏·图尔遗迹的发掘已近完成。其中的标记似乎与之前在南方遗迹中发现的相符。
-目前的推测是：这会是某种传送门吗？我们对夏·图尔所知的只有传言与神话，而它们都说夏·图尔能在眨眼间游遍埃亚尔。此处的法力读数高得根本令人无法理解。我上次派下去的占卜师仍昏迷不醒。必须继续研究。
+夏·图尔遗迹的发掘已近尾声。其中的标记似乎与之前在南方遗迹中发现的相符。
+目前的推测是：这会是某种传送门吗？我们对夏·图尔的了解仅限于传言与神话，而这些传说都说他们能在眨眼间游遍埃亚尔。此处的法力读数高得令人根本无法理解。我上次派下去的占卜师仍昏迷不醒。必须继续研究。
 
 
 #{bold}#红帕兰的日志记录二#{normal}#
 #{italic}#厄流纪 4541年#{normal}#
 
-用活体夺心魔进行的测试并不顺利。幸好我可以把清理工作都交给技术员……四年过去了，感觉我们根本还没开始理解这些遗迹。我担心研究经费很快就会被削减。但我仍心存希望：最近发掘出的某些物品也许能成为开启传送门的某种钥匙。又或者，它们只是夏·图尔进行某种运动时用的器具？走着瞧吧。
+用活体夺心魔进行的测试并不顺利。幸好我可以把善后清理都交给技术员……四年过去了，感觉我们连这些遗迹的皮毛都还没摸到。我担心研究经费很快就会被削减。但我仍心存希望：最近发掘出的一些器物或许能成为开启传送门的钥匙。又或者，它们只是夏·图尔人运动时用的器具？走着瞧吧。
 
 
 #{bold}#红帕兰的日志记录三#{normal}#
 #{italic}#厄流纪 4542年#{normal}#
 
-第三次测试证实了——这个球体能让人在传送门之间转移。这是我一生中最伟大的发现。我们是有史以来第一支从夏·图尔遗迹中解封如此力量的研究团队！只可惜之前送进去了那么多夺心魔。我越来越怀疑，那件带尖叉的器具其实是某种餐具……算了，反正愚蠢的夺心魔还有很多。
+第三次测试证实了——这枚球体能让人在传送门之间传送。这是我一生中最伟大的发现。我们是有史以来第一支从夏·图尔遗迹中解封如此力量的研究团队！只可惜之前白白送进去了那么多夺心魔。我越来越怀疑，那件带尖叉的器具其实是某种餐具……算了，反正愚蠢的夺心魔多的是。
 ]], "_t")
 t([[#{bold}#Hompalan's Log Entry 4#{normal}#
 #{italic}#Age of Allure 4544#{normal}#
@@ -13831,7 +13831,7 @@ We're really getting somewhere here... Just a shame humans are such messy creatu
 #{italic}#厄流纪 4545年#{normal}#
 
 好吧……看来这场战争并不只是空话。外面显然死了很多人。真麻烦——我只想继续工作，不要断了我的补给。不过倒有一个好处——人类试验品！接下来几个月就要开始在他们身上测试了。
-我必须说，能摆脱这些令人作呕的夺心魔真让我高兴。他们那大得过分的脑袋总让我感到不安。我们当初究竟为什么会决定让这些无用的生物当仆从……至少人类试验品能够说话，尽管他们并不具备真正的思考能力。
+说实话，能摆脱这些令人作呕的夺心魔真让人痛快。他们那大得过分的脑袋总让我感到不安。我真想不通，当初怎么会决定让这些无用的生物当仆从……至少人类试验品能够说话，尽管他们并不具备真正的思考能力。
 
 
 #{bold}#红帕兰的日志记录六#{normal}#
@@ -13847,7 +13847,7 @@ We're really getting somewhere here... Just a shame humans are such messy creatu
 实验体 M：在第一次传送中存活，2秒后向内爆裂，总算是有点进展了。
 实验体 N：在第一次传送中存活，但昏迷不醒，于4天后死亡。
 
-我们的实验真的有进展了……只可惜人类真是肮脏的生物！说真的，他们到底需要多少肠子？！明年初就开始测试下一批试验品。
+我们的实验真的有进展了……只可惜人类真是容易弄得一团糟的生物！说真的，他们到底需要多少肠子？！明年初就开始测试下一批试验品。
 ]], "_t")
 t([[#{bold}#Hompalan's Log Entry 7#{normal}#
 #{italic}#Age of Allure 4547#{normal}#
@@ -13876,25 +13876,25 @@ Subject Z currently raving, but I believe this is due to stressful conditions, n
 #{italic}#厄流纪 4547年#{normal}#
 
 实验体 O：在传送过程中向内爆裂。
-实验体 P：在第一次传送中存活，但疯了，不得不被处死。
-实验体 Q：在第一次传送中存活，在传送回来的过程中向内爆裂。
+实验体 P：在第一次传送中存活，但陷入疯癫，不得不将其处决。
+实验体 Q：在第一次传送中存活，在返程传送中向内爆裂。
 实验体 R：在第一次传送中死亡。
-实验体 S-T：在返回传送过程中向内爆裂。
-实验体 U：在返回传送中存活。他喃喃说自己听见了某个声音，便又跳进传送门——随后向内爆裂。真麻烦！
-实验体 V：在传送回来的过程中死亡。
+实验体 S-T：在返程传送中向内爆裂。
+实验体 U：在返程传送中存活。他喃喃说自己听见了某个声音，便又跳回传送门——随后向内爆裂。真麻烦！
+实验体 V：在返程传送中死亡。
 
-实验体编号的字母快用完了，眼下试验品也已耗尽。必须等待士兵们给我提供更多的人类。
+编号用的字母快不够了，眼下实验体也已耗尽。得等士兵们再给我弄来更多人类。
 
 
 #{bold}#红帕兰的日志记录八#{normal}#
 #{italic}#厄流纪 4548年#{normal}#
 
 实验体 W：在第一次传送中缩小，随后爆炸。（校准错误？）
-实验体 X：在传送回来时头没了，真古怪。
+实验体 X：在第二次传送返回时头没了，真古怪。
 实验体 Y：在传送过程中消失不见。
 实验体 Z：在两次传送中都存活了下来。了不起！
 
-实验体 Z 目前仍在胡言乱语，但我相信这是紧张环境所致，而非使用传送门直接侵蚀了他的心智。还需进一步研究。
+实验体 Z 目前仍在胡言乱语，但我相信这是高压环境所致，而非使用传送门直接侵蚀了他的心智。还需进一步研究。
 ]], "_t")
 t([[#{bold}#Hompalan's Log Entry 9#{normal}#
 #{italic}#Age of Allure 4549#{normal}#
@@ -13923,15 +13923,15 @@ The military are annoying me to no end. I told them to find me more test subject
 #{bold}#红帕兰的日志记录十#{normal}#
 #{italic}#厄流纪 4550年#{normal}#
 
-我开始怀疑实验体 Z 拥有潜在的魔法力量。我曾看见他的移动速度远超我原以为其种族所能达到的速度，还在没有任何明显修理手段的情况下修好损坏的物品。这些都是小事，但我相信传送门可能以某种方式增强了他的基础能力。还需要更多测试。不过他依然看起来相当愚蠢。他说上一次旅程花了 3 天，而明明只过了几秒。此后他便狼吞虎咽地吃了起来。我怀疑他只是贪吃。之前我看见他盯着远行传送门看了很久，但在他造成破坏之前，我就让助手把他拉开了。
+我开始怀疑实验体 Z 拥有潜在的魔法力量。我曾看见他移动得极快，远超我认知中人类的极限，还能在看不出任何修理手段的情况下把破损的物品修好。这些都是小事，但我相信传送门可能以某种方式增强了他的基础能力。还需要更多测试。不过他看起来依然相当愚蠢。他说上一次旅程花了 3 天，而明明只过了几秒。此后他便狼吞虎咽地吃了起来。我怀疑他只是贪吃。之前我看见他盯着远行传送门看了很久，但在他造成破坏之前，我就让助手把他拉开了。
 
 
 #{bold}#红帕兰的日志记录十一#{normal}#
 #{italic}#厄流纪 4551年#{normal}#
 
-实验体 Z 消失了！真糟糕！他消失时甚至没有在通过传送门。他看起来只是一步跨入自己的影子，然后就消失了。我的研究毁了！！再也不会有像他一样的试验品了！
+实验体 Z 消失了！真糟糕！他甚至不是在通过传送门时消失的。他看起来只是一步跨入自己的影子，然后就消失了。我的研究毁了！！再也不会有像他一样的试验品了！
 
-军方真是把我烦透了。我让他们立即给我找来更多试验品，他们却用附近有敌方巡逻队这种借口推脱。他们以为我会在乎这种琐事吗？！现在我又听见他们在走廊里练习战斗。他们甚至像蠢孩子一样哼哼哈哈，故意发出战斗时的吼叫声。他们难道不知道这座设施有多重要吗？他们难道不明白我这位天才是怎样被打扰的——
+军方真是把我烦透了。我让他们立即给我找来更多试验品，他们却用附近有敌方巡逻队这种借口推脱。他们以为我会在乎这种琐事吗？！现在我又听见他们在走廊里练习战斗。他们甚至像蠢孩子一样哼哼哈哈，故意发出战斗时的吼叫声。他们难道不知道这座设施有多重要吗？他们难道不明白，这有多打扰我这位天才——
 ]], "_t")
 t("order for director Hompalan", "给主管红帕兰的命令", "_t")
 t([[#{italic}#To: Research Director Hompalan - #{bold}#TOP PRIORITY#{normal}#
@@ -13973,15 +13973,15 @@ And three, that the war will soon be over, and with it we shall no longer have t
 
 After waging a war of trickery and deceit, those halflings think they can bluff us!  Once their military is broken, we can bring their citizens into our fold and enlighten them, and then the true healing can begin.]], [[在这样的医院工作，比我预想的更令人精疲力竭。我本以为，帮助伤员恢复健康定能让我始终充满动力；可看到这么多伤员，又知道有些人我无能为力……这令我心情沉重。若不是时刻记着几件事，我很难继续坚持。
 
-第一，我确实在尽全力减少世间的痛苦：既直接治疗病痛，也间接保证世界将在孔克雷夫明智而深思熟虑的统治下归于一统。随时可用的再生纹身确保即便最严重的伤势也能在几天内治愈，让士兵重返战场；此外，长老会还准许我们使用致人失忆的法术，让我们能够妥善治疗那些因战场上的恐怖景象而受到心理创伤的人。愿高等人类的眼睛在未来数千年间守望这个世界。
+第一，我确实在尽全力减少世间的痛苦：既直接治疗病痛，也间接保证世界将在孔克雷夫明智而周全的统治下归于一统。随时可用的再生纹身确保即便最严重的伤势也能在几天内治愈，让士兵重返战场；此外，长老会还准许我们使用致人失忆的法术，让我们能够妥善治疗那些因战场上的恐怖景象而受到心理创伤的人。愿高等人类的眼睛在未来数千年间守望这个世界。
 
-第二，长老会指派给我的那个“子计划”进展十分顺利。我们的试验性治疗将英勇纹身与护盾符文的实验性变体以独特方式组合使用。同意接受治疗的伤者，体力和耐力都有了轻微的提升，且尚无效果消退的迹象。不过，有一个轻微的副作用令我颇为担忧，只是我不敢向其他人吐露疑虑：一些接受治疗的人在战斗中过于“亢奋”，已经到了需要加以管教的地步。长老会向我保证，这种攻击性其实整体上有助于提高部队士气，因此我可以等到战争结束后再治疗这些攻击倾向。在此期间，我为我的工作深感骄傲。虽然这项工作不像创造高等人类种族那样光荣，但从长远来看，它将为我们的社会带来巨大的福音。
+第二，长老会指派给我的那个“子计划”进展十分顺利。我们的试验疗法将英勇纹身与护盾符文的实验变体巧妙结合。同意接受治疗的伤者，体力和耐力都有了轻微的提升，且尚无效果消退的迹象。不过，有一个轻微的副作用令我颇为担忧，只是我不敢向其他人吐露疑虑：一些接受治疗的人在战斗中过于“亢奋”，已经到了需要加以管教的地步。长老会向我保证，这种攻击性其实整体上有助于提高部队士气，因此我可以等到战争结束后再消除这些攻击倾向。在此期间，我为我的工作深感骄傲。虽然这项工作不像创造高等人类种族那样光荣，但从长远来看，它必将极大造福我们的社会。
 
 第三，战争很快就会结束，我们将不必再眼看那些令我们自豪的士兵伤残，也不必再忍受纳格尔的傲慢。最近几天，我们在领土扩张上取得了令人瞩目的成果，粉碎了多次伏击，在继续深入纳格尔领土时仍保持着推进势头。当然，没人能确定我们听到的消息有多少经过长老会“润色”，但纳格尔最近的一份声明让我相信战报属实：
 
 “这是你们退让的最后机会。如果你们继续向前推进，拒绝接受我们先前提出的和平解决条件，巨大的悲剧就会随之而来。不要逼我们这么做。”
 
-这些半身人打了一场充满阴谋与欺骗的战争，如今竟以为能吓住我们！等他们的军队被击垮，我们就能将他们的公民纳入自己的怀抱、启蒙他们，届时真正的治愈就会开始。]], "_t")
+这些半身人打了一场充满阴谋与欺骗的战争，如今竟以为能吓住我们！等他们的军队被击垮，我们就能将他们的民众纳入我们的庇护之下、加以教化，届时真正的治愈就会开始。]], "_t")
 t("healer Astelrid log 2", "治疗师亚斯特莉的日志 第二部分", "_t")
 t([[The Nargol were not bluffing, and what they did was worse than anything we could've imagined.  The details coming from the survivors - of which there are both far too many and far too few - are conflicting at times, but from what I can tell...
 
@@ -13991,13 +13991,13 @@ As our forces began their final push, the ground began to rumble and give way be
 
 No...  the real horrid creatures here are the halflings.  We've seen necromancy before, but mostly as a parlor trick by deranged cults; we never dreamed that any large organization would tolerate it, let alone hide necromantic charms on every one of its ranking officers.  They've been planning to do this since the start of the war, and only sprung the trap now...  Any misgivings I had about the aggression associated with our new treatment are gone forever; we cannot be ferocious enough in purging these fiends from Maj'Eyal.  I have requested an audience with the Overseers to broaden the scope of our experiments, setting our sights higher so we may crush this evil empire as swiftly as possible.  
 
-May the Conclave prevail, and may the Empire's fate serve as a warning to all who would defy our wisdom.]], [[纳格尔并非虚张声势，他们所做的事比我们能想象的任何情况都更糟。幸存者既多得过分，又少得过分；他们透露的细节有时互相矛盾，但依我看来……
+May the Conclave prevail, and may the Empire's fate serve as a warning to all who would defy our wisdom.]], [[纳格尔并非虚张声势，他们干下的事比我们所能想象的最坏情况还要可怕。幸存者既多得过分，又少得过分；他们透露的细节有时互相矛盾，但依我看来……
 
 当我们的部队开始最后推进时，他们身后的地面开始震动、塌陷，战死者的骸骨——无论属于半身人还是孔克雷夫——纷纷站了起来，拿起曾被丢弃的武器，疯狂地冲向我们的士兵。它们实在太多了……当时身处高地的人说，那景象就像一片白骨与腐肉之海。我军寡不敌众，队形溃散并试图撤退，但半身人挡在前面，那些憎恶之物又追在后面，我们伤亡惨重……这座简陋的医疗中心已挤满重伤者。许多人感染了纳格尔食尸鬼传播的可怕疾病；这种病无药可救，我已不得不“仁慈地”结束十多名男女的生命，免得他们在漫长的折磨中死去，最终变成那种可怕的生物……其中还包括——
 
-[上一段结尾的几行文字被狂怒地涂掉了。]
+[上一段结尾的几行文字被愤怒地用力涂抹掉了。]
 
-不……真正可怕的生物是这些半身人。我们以前也见过死灵法术，但大都只是疯狂邪教的小把戏；我们从未想过任何大型组织会容忍它，更别说在每一名高级军官身上暗藏死灵护符。他们从战争开始就布下了这个圈套，直到现在才收网……我对新治疗所引发的攻击性的任何疑虑都永远消失了；要把这些恶魔从马基·埃亚尔清除干净，我们再凶猛也不为过。我已申请觐见长老会，以扩大实验范围、提高目标，好尽快粉碎这个邪恶帝国。
+不……真正可怕的生物是这些半身人。我们以前也见过死灵法术，但大都只是疯狂邪教的小把戏；我们从未想过任何大型组织会容忍它，更别说在每一名高级军官身上暗藏死灵护符。他们从战争开始就布下了这个圈套，直到现在才收网……至于新疗法带来的攻击性，我此前的所有疑虑都已烟消云散；要把这些恶魔从马基·埃亚尔清除干净，我们再凶猛也不为过。我已申请觐见长老会，以扩大实验范围、确立更高的目标，好尽快粉碎这个邪恶帝国。
 
 愿孔克雷夫获胜，愿这个帝国的命运警示所有胆敢反抗我们智慧的人。]], "_t")
 t("healer Astelrid log 3", "治疗师亚斯特莉的日志 第三部分", "_t")
@@ -14010,15 +14010,15 @@ The Overseers have been working with us personally to make psychological changes
 These Ogres are integrating into our military very well!  The rank-and-file soldiers know better than to attract attention from the Overseers by asking too many questions about where their new, giant allies came from, and thus acceptance came rather swiftly once they saw these creations in action.  We received one report that an Ogre sergeant was seen eating a particularly insolent halfling alive, after he feigned surrender and attempted to cast a lightning spell; this spectacle was both highly motivating to our troops and demoralized the remnants of that halfling's squad into surrendering, so I shall be enhancing their digestive capabilities as well.  
 
 For the most part, though, our research work is done.  All that's left to do is get a response from the Overseers as to whether to increase their birth rate or not (currently set very low as a precaution against future overpopulation), and improve the training we give freshly-created Ogres for runic magic, given that regular maintenance of their runes is necessary to keep them alive.  This is not to say we have idle staff, however!  Some of us have made a project for after the war ends - a modification to our experimental growth-tanks, rendering them capable of holding a person of Ogric biology indefinitely in a "sleeping" state where they do not age or starve.  We can install tanks filled with these "sleeping" Ogres stationed near bridges that may need regular maintenance, stashed in reserve armories, or any other place where you'd need a batch of dependable workers or guards, without having to incur all the other costs associated with keeping extra citizens around.
-]], [[长老会对我的想法欣喜若狂！我们的人员已被迁往一个更安全的地方：深藏地下，几条广阔隧道分别从不同地点通往此处。这意味着我们再也无法外出采集制作纹身的草药，但长老会增加的预算足以补偿。仍有许多伤员经隧道被送到我这里，可我们如今的目标不再只是让他们恢复原有的强壮健康，而是让他们变得远比梦想中更强壮、更健康。他们被送来时都昏迷不醒，且已施过失忆法术，以确保不会抵抗实验；他们在被带到这里之前并未被告知将成为试验品，但我们确信，若是知道这些实验对孔克雷夫何等宝贵，他们定会同意。因此，这一过程虽违反了我们作为治疗师立下的几项誓言，我终究看不出它有什么道德问题，设施中的其他人也没向我表达过担忧。毕竟，加入孔克雷夫的士兵早已自愿为长老会的开明统治献出生命，而这显然比死在一枚纳格尔投石索弹丸下有用得多。
+]], [[长老会对我的想法欣喜若狂！我们的人员已被迁往一个更安全的地方：深藏地下，几条四通八达的隧道分别从不同地点通往此处。这意味着我们再也无法外出采集制作纹身的草药，但长老会增加的预算足以补偿。仍有许多伤员经隧道被送到我这里，可我们如今的目标不再只是让他们恢复原有的强壮健康，而是让他们变得远超想象地强壮与健康。他们被送来时都昏迷不醒，且已施过失忆法术，以确保不会抵抗实验；他们在被带到这里之前并未被告知将成为试验品，但我们确信，若是知道这些实验对孔克雷夫何等宝贵，他们定会同意。因此，这一过程虽违反了我们作为治疗师立下的几项誓言，我终究看不出它有什么道德问题，设施中的其他人也没向我表达过担忧。毕竟，加入孔克雷夫的士兵早已自愿为长老会的开明统治献出生命，比起白白死在纳格尔的投石索弹丸下，这样献身显然有价值得多。
 
-有了更好的材料，我们仍能像从前一样对他们的力量作出基础改良，但变化远不止此！有这么多试验品可供研究，加上长老会鼓励我们冒险，我们让他们的体型变得大得多（作战效能也随之成倍提升），还强化了他们的体质，使其能承载更多刻印而不会被负荷压垮。一位同事想出了一个绝妙主意：利用这种符文亲和力，既强化他们与魔法织网的联系，又让他们在生物和身体结构上依赖它；如今，我们的前线士兵稍加训练就能召出毁灭性火球，而若那些毛脚害虫企图让这些士兵死而复生，他们就会因失去生前维系躯体完整的魔力而崩溃。
+有了更好的材料，我们仍能像从前一样对他们的力量作出基础改良，但变化远不止此！有这么多试验品可供研究，加上长老会鼓励我们冒险，我们让他们的体型变得大得多（作战效能也随之成倍提升），还强化了他们的体质，使其能承载更多刻印而不会被负荷压垮。一位同事想出了一个绝妙主意：利用这种符文亲和力，既强化他们与魔法织网的联系，又让他们在生物和身体结构上依赖它；如今，我们的前线士兵稍加训练就能召出毁灭性火球，而若那些毛脚害虫企图让这些士兵死而复生，他们就会因失去生前维系躯体完整的魔力而瓦解。
 
-长老会还亲自与我们合作，对他们的心理作出改变；凭借失忆法术提供的空白心智，我们成功赋予他们一种既适合战争，又适合随后光荣统治的心态。他们在日常生活中无比尽职、乐于助人、追求卓越，却不贪图权力或个人荣耀，明白自己在世界中的位置，不轻易动怒……但在需要时却极其凶猛。高等人类被创造为学者与政策制定者，在这一职责上的成功远超孔克雷夫最大胆的梦想；同样，这些被工作人员昵称为“食人魔”的新人种将成为我们的劳工与士兵，以辛勤劳作和尽职执法作为社会的坚实基础。当然，未经改造的各个种族仍将有一席之地；它们天生的适应力正适合填补空缺，成为将其余部分凝聚在一起的粘合剂。
+长老会还亲自与我们合作，对他们的心理作出改变；凭借失忆法术提供的空白心智，我们成功赋予他们一种既适合战争，又适合随后光荣统治的心态。他们在日常生活中无比尽职、乐于助人、追求卓越，却不贪图权力或个人荣耀，明白自己在世界中的位置，不轻易动怒……但在需要时却极其凶猛。高等人类被创造出来充当学者与决策者，事实证明他们在这个位置上的成就远超孔克雷夫最大胆的设想；同样，这些被工作人员昵称为“食人魔”的新人种将成为我们的劳工与士兵，以辛勤劳作和尽职执法作为社会的坚实基础。当然，未经改造的各个种族仍将有一席之地；他们天生的适应力正适合查漏补缺，成为维系整个社会运转的黏合剂。
 
 这些食人魔正很好地融入我们的军队！普通士兵明白，过多追问新来的巨人盟友究竟从何而来，只会引起长老会的注意；因此一旦看到这些造物投入战斗，他们很快就接纳了对方。有份报告说，一名食人魔中士活吃了一个特别嚣张的半身人；那人佯装投降后又企图施放闪电法术。这一景象既极大鼓舞了我军士气，又令那名半身人所在小队的残部士气崩溃、举手投降，所以我还要增强食人魔的消化能力。
 
-不过总体而言，研究工作已经完成。剩下的只是等待长老会答复是否提高食人魔的出生率（目前出于防止未来人口过剩的考虑，被设得很低），并改进新生食人魔接受的符文魔法训练，因为定期维护他们的符文是维持生命的必要条件。这并不意味着工作人员无事可做！我们中的一些人为战后准备了一个项目——改造实验用生长槽，使其能让具有食人魔生理构造的人无限期地保持在不会衰老或饥饿的“沉睡”状态。我们可以把装满这些“沉睡”食人魔的槽置于可能需要定期维护的桥梁附近、藏在后备军械库里，或放在其他任何需要一批可靠工人或守卫的地方，而不必承担供养额外公民的其余费用。
+不过总体而言，研究工作已经完成。剩下的只是等待长老会答复是否提高食人魔的出生率（目前出于防止未来人口过剩的考虑，被设得很低），并改进新生食人魔接受的符文魔法训练，因为定期维护他们的符文是维持生命的必要条件。这并不意味着工作人员无事可做！我们中的一些人为战后准备了一个项目——改造实验用生长槽，使其能让具有食人魔体质的人无限期地保持在不会衰老或饥饿的“沉睡”状态。我们可以把装有这些“沉睡”食人魔的培养槽安置在可能需要定期维护的桥梁附近、藏在后备军械库里，或放在其他任何需要一批可靠工人或守卫的地方，而不必承担供养额外公民的其余费用。
 ]], "_t")
 t("healer Astelrid log 4", "治疗师亚斯特莉的日志 第四部分", "_t")
 t([[Announcement to All Staff:
@@ -14036,13 +14036,13 @@ It has been an honor working with such talented individuals, and an honor doing 
 Long live the Conclave!
 Healer Astelrid]], [[敬告所有工作人员：
 
-我相信你们都听过占卜师看到了什么的传言，也知道我们过去几天为何一直处于封锁状态；我必须沉痛地证实，传言属实。纳格尔已经占领我们设施上方的土地，正用傀儡搜遍周边地区，寻找入口。已有一处入口被预设的保险爆炸符文陷阱炸塌；如今他们也会试着拆除这些陷阱。简而言之，我们无路可逃；只要有足够时间，他们就会找到进来的路，杀死我们，夺走我们宝贵的研究成果。这个帝国在没有食人魔时就已经足够难以对付；我们绝不能冒险让他们发现我们，使局势向他们倾斜。
+我相信你们都听说了关于占卜师所见景象的传言，也知道我们过去几天为何一直处于封锁状态；我必须沉痛地证实，传言属实。纳格尔已经占领我们设施上方的土地，正用傀儡搜遍周边地区，寻找入口。已有一处入口被预设的保险爆炸符文陷阱炸塌；如今他们也会试着拆除这些陷阱。简而言之，我们无路可逃；只要有足够时间，他们就会找到进来的路，杀死我们，夺走我们宝贵的研究成果。这个帝国在没有食人魔时就已经足够难以对付；我们绝不能冒险让他们发现我们，使局势向他们倾斜。
 
-无论发生什么，我们都注定要死。长老会为这种情况下达的命令，是摧毁研究成果，然后把他们交给我的一瓶炼金药剂放进通风系统，让我们在没有痛苦的情况下窒息而死。我不打算照做，把我们应得的历史地位白白丢掉。相反，我已经提前引爆所有剩余爆炸陷阱，彻底封死了进入此处的道路。我们位于极深的地下，既然无隧道可循，纳格尔挖掘队可能要几十年才能到达这里。换句话说，我们已经与纳格尔彻底隔绝……也与孔克雷夫的其余部分隔绝。
+无论发生什么，我们都注定要死。长老会为这种情况下达的命令，是摧毁研究成果，然后把他们交给我的一瓶炼金药剂放进通风系统，让我们毫无痛苦地窒息而死。我不打算照做，把我们应得的历史地位白白丢掉。相反，我已经提前引爆所有剩余爆炸陷阱，彻底封死了进入此处的道路。我们位于极深的地下，既然无隧道可循，纳格尔挖掘队可能要几十年才能到达这里。换句话说，我们已经与纳格尔彻底隔绝……也与孔克雷夫的其他地方隔绝。
 
-我们储备了少量应急口粮，但最多只能维持几个月，我们不能假定孔克雷夫会在此期间收复这片领土。我们可以试着把用来栽种纹身草药的花园改种食用作物，但那也只能再争取一个月，之后生长灯就会失去魔力。不采取激烈手段，我们必将饿死；幸运的是，我们确实有激烈手段可用。
+我们储备了少量应急口粮，但最多只能维持几个月，我们不能假定孔克雷夫会在此期间收复这片领土。我们可以试着把用来栽种纹身草药的花园改种食用作物，但那也只能再争取一个月，之后生长灯就会失去魔力。不采取非常手段，我们必将饿死；幸运的是，我们确实有非常手段可用。
 
-这是我的最后一道命令：我已准备好手术傀儡，让它们将食人魔刻印施加在我们身上，并已更新所有记录，使之反映我们对这些刻印的效果与效能所掌握的最新知识。我还让傀儡把所有生长槽——包括正在使用的——升级为最新的“停滞舱”设计，并且通过……处理掉一些存活希望很低的试验品，腾出了足以让我们每人使用一座的空间（我已开始后悔这一行动）。等你看到这张字条时，我本人已经接受了这一过程，正在一座被搬进我办公室的舱中冬眠。如果你不想死，就从军械库取得一件武器，然后照我做的做。陷入沉睡后，我们将不受时间摧残，并准备好迎接终有一天挖到这里并发现我们的人。希望那会是孔克雷夫的援军；若果如此，我们就放下武器，把笔记交给他们，等待后续命令。若来的不是孔克雷夫……就让他们后悔。发出比任何“禁止入内”标志都更有力的警告，然后继续沉睡。
+这是我的最后一道命令：我已准备好手术傀儡，让它们将食人魔刻印施加在我们身上，并已更新所有记录，补全了目前关于这些刻印效果与效能的最新认知。我还让傀儡把所有生长槽——包括正在使用的——升级为最新的“停滞舱”设计，并且通过……处理掉一些存活希望很低的试验品，腾出了足以让我们每人使用一座的空间（我已开始后悔这一行动）。等你看到这张字条时，我本人已经完成了这一改造，正在移入我办公室的一座停滞舱中冬眠。如果你不想死，就从军械库取得一件武器，然后照我的样子做。陷入沉睡后，我们将不受时间摧残，并准备好迎接终有一天挖到这里并发现我们的人。希望那会是孔克雷夫的援军；若果如此，我们就放下武器，把笔记交给他们，等待后续命令。若来的不是孔克雷夫……就让他们后悔。发出比任何“禁止入内”标志都更有力的警告，然后继续沉睡。
 
 非常荣幸能和你们这些杰出的人才一起工作，也非常荣幸能为崇高的事业竭尽所能。或许我们的研究还有待推进，但总的来说，我为我们取得的成就感到自豪，也为食人魔种族将为整个马基·埃亚尔作出的贡献感到自豪。
 
@@ -14258,17 +14258,17 @@ Some believe that magic is inherently wrong, that the so-called twisting of the 
 ]], [[#{bold}#“魔法究竟是什么？”
 #{italic}#大法师塔兹玛·泰尔兰的研究报告#{normal}#
 
-这问题听起来多么粗俗平常，可它偏偏是我最常被问到的问题，甚至一些学识最渊博的学生也会询问。我们教授魔法技艺时，往往让学生实践、模仿，并专注于最终效果，却没有更详细地讲解底层原理。正如音乐家可以快乐地弹奏竖琴，却不知声音如何由琴弦震动产生，法师也可以运用魔法，却不了解其中真正起作用的力量。我希望通过这篇文章阐明魔法的本质，讲解其背后的原理如何造就我们所能创造的种种奇迹。
+这个问题听起来或许显得浅陋寻常，可它偏偏是我最常被问到的，甚至一些学识最渊博的学生也会询问。我们教授魔法技艺时，往往让学生实践、模仿，并专注于最终效果，却没有更深入地讲解其根本原理。正如音乐家可以快乐地弹奏竖琴，却不知声音如何由琴弦震动产生，法师也可以运用魔法，却不了解其中真正起作用的力量。我希望通过这篇文章阐明魔法的本质，讲解其背后的原理如何造就我们所能创造的种种奇迹。
 
 炼金师会告诉你这世界是由许多基本材料构成——铅、铜、铁、金等等。他们专注于将物品分解成这些基本成分，研究它们如何相互反应。但这只是世界的一面，这些成分虽然体现了世界的物质构成，却不能解释推动万物运动的力量与能量。火之力、冰之力、闪电之力、乃至生命之力都是真实存在的，而这些力量我们称之为埃亚尔元素。真正的大法师关注的是世间元素之力彼此间的相互作用，并操纵它们为己所用。
 
 元素之力天然存在于世界，交织在万物周围，构成一幅包罗万象的织锦。它们与世界中的物质一同移动、震动与共鸣，各自的效应又深刻地影响着彼此。所有生物都会自然地运用这些元素，但有些生物更能与这些丝线共鸣。通过大量训练与实践，我们也能加深自身与这些狂野力量的共鸣；如此一来，有些人就能拥有狼一般的速度、熊一般的力量、树人一般的坚韧，甚至匹敌巨龙的浩大自然之力。
 
-但还有另一种获得元素之力的方式——一种更直接、虽然有人会称之为不自然的方式。很久以前，人们发现，经过大量训练后，可以集中意志，直接拨动元素丝线。这能释放巨大能量，而这些能量又可被塑造成世界中真实存在的效果。受过适当训练的人可召出火柱、闪电之箭与寒冰爆流。真正的魔法大师还能走得更远，将多种共鸣力量结合起来，创造复杂的物质效果。
+但还有另一种获取元素之力的方式——它更为直接，尽管有人会斥其有违自然。很久以前，人们发现，经过大量训练后，可以集中意志，直接拨动元素丝线。这能释放巨大能量，而这些能量又可被塑造成世界中真实存在的效果。受过适当训练的人可召出火柱、闪电之箭与寒冰爆流。真正的魔法大师还能走得更远，将多种共鸣力量结合起来，创造复杂的物质效果。
 
-拨动丝线会带来巨大的消耗，需要付出大量意志力来维持。我们精通奥术之人将这种专门用于与世界元素互动的精神耐力称为“法力”。持续使用魔法就像不断举起并托住重物，最终会发现自己的能力已被耗尽。练习能让人积累更庞大的法力储备，某些符文与法术也能逐渐积累额外储备，以供需要时调用。
+拨动丝线会带来巨大的消耗，需要付出大量意志力来维持。我们精通奥术之人将这种专门用于与世界元素互动的精神耐力称为“法力”。持续使用魔法就像不断举起并托住重物，最终会发现自己的气力已被耗尽。练习能让人积累更庞大的法力储备，某些符文与法术也能逐渐积累额外储备，以供需要时调用。
 
-魔法符文和物品都被赋予了与某些元素丝线的联系。这需要经验丰富、天赋过人的附魔师进行精巧作业。最精密的魔法神器需要多年制作，以强大精神力将核心材料永久调谐到正确的元素能量。宝石尤其容易用于这种技艺，炼金师常用它们引发元素效应。
+魔法符文和物品都被赋予了与某些元素丝线的联系。这需要经验丰富、天赋过人的附魔师精细施作。最精密的魔法神器需要多年制作，以强大精神力使核心材料与恰当的元素能量永久共鸣。宝石尤其适合用于这门技艺，炼金师常用它们引发元素效应。
 
 一些人笃信魔法本身就是错误的，认为所谓以意志扭曲元素之力，只会带来可怕的后果。作为安格利文的学生，我想你们都不会认同这种说法！魔法只是自然之力的延伸，我们不也正是运用它的自然生物吗？但你们要谨记，魔法仍是一股强大的力量，既可用于行善，也可用于作恶。作为工具它确实有着极大的价值——明智地使用它。
 ]], "_t")
@@ -14297,15 +14297,15 @@ MAY WE HAVE THE WISDOM TO ONE DAY REUNITE THE WORLD IN SAFETY AND ENLIGHTENMENT
 
 ALL ARE WELCOME WHO PREVENT THE THREATS OF THE FUTURE
 
-GATHER HERE IN PEACE TO DISCOVER AND PERFECT THE KNOWLEDGE OF HOW, AND WHEN, TO WEAVE THE WORLD'S FABRIC]], [[#{italic}#（你在此看到一座庞大而精致的喷泉。莱娜尼尔的雕像站在中央，她伸展双臂，欢迎所有人；喷泉外缘周围站着几座雕像：一名操纵大地符文的矮人，一名手持简朴牧杖的人类治疗师，一名持高大精巧法杖的精灵，以及一名一手握着权杖、另一手上方悬浮火球的半身人。那些符文与火球未与任何东西相连，却保持在空中的固定位置。你看见喷泉边缘反复雕着一行细小字样。）#{normal}#
+GATHER HERE IN PEACE TO DISCOVER AND PERFECT THE KNOWLEDGE OF HOW, AND WHEN, TO WEAVE THE WORLD'S FABRIC]], [[#{italic}#（你在此看到一座庞大而精致的喷泉。莱娜尼尔的雕像矗立中央，双臂舒展，迎候众人；喷泉外缘环立着几座雕像：一名操纵大地符文的矮人，一名手持简朴牧杖的人类治疗师，一名执高大精巧法杖的精灵，以及一名一手握着权杖、另一手上方悬浮着火球的半身人。那些符文与火球未与任何物体相连，却稳稳悬浮在半空之中。你看见喷泉边缘反复铭刻着一行细小字样。）#{normal}#
 
-欢迎所有从过去的错误中吸取教训之人
+欢迎所有从过往错误中汲取教训之人
 
-愿奥术再度成为马基·埃亚尔的助益，而非灾祸
+愿奥术再度成为马基·埃亚尔的福祉，而非灾祸
 
 欢迎所有缓解当下苦难之人
 
-愿我们拥有智慧，终有一日在安全与启蒙中使世界重新团结
+愿我们拥有智慧，终有一日使世界在安宁与启蒙中重归统一
 
 欢迎所有阻止未来威胁之人
 
@@ -14325,11 +14325,11 @@ It's been some time since High Sun Paladin Aeryn sent me out on an assignment. A
 I spoke with the border patrols tonight. There seem to have been several sightings of orcs and other wild beasts roaming throughout the wilderness, yet strangely enough, none seem to have been anywhere near Ardhungol. Perhaps the subterranean cavern was simply a natural phenomenon with unfortunate timing. It's either that, or an unknown force powerful enough to alter the very foundation of the land upon its arrival. I shudder at the latter thought, but for now this is all merely speculation. If all goes well, I'll be ready to depart by dawn.
 ]], [[#{bold}#第一篇#{normal}#
 
-高阶太阳骑士艾琳派我外出执行任务已有一段时间。根据最近的情报，我们的前哨晨曦之门附近似乎神秘地出现了一座洞穴。人们将这座新发现的洞穴命名为“阿尔德胡格”。资深战士们似乎对这片新地下区域的来源忧心忡忡；他们可能担心兽人正把阿尔德胡格当作进一步侵犯晨曦之门的前进基地。我必须确保自己为此行配备齐全；我们所有人的命运都可能取决于此。
+高阶太阳骑士艾琳已经有一段时间没派我外出执行任务了。根据最近的情报，我们的前哨晨曦之门附近似乎神秘地出现了一座洞穴。人们将这座新发现的洞穴命名为“阿尔德胡格”。资深战士们似乎对这片新地下区域的来历忧心忡忡；他们大概担心兽人正把阿尔德胡格当作进一步侵犯晨曦之门的前进基地。我必须为此行备齐装备；我们所有人的命运或许都系于此。
 
 #{bold}#第二篇#{normal}#
 
-今晚我与边境巡逻队交谈过。荒野中似乎数次有人目击兽人与其他野兽四处游荡，但奇怪的是，它们似乎都没有靠近阿尔德胡格。也许这座地下洞穴只是出现得不是时候的自然现象。要么如此，要么有一股未知力量到来，而它强大得足以改变大地的根基。想到后一种可能，我不寒而栗，但目前这一切都只是推测。如果一切顺利，到黎明时我就能做好出发准备。
+今晚我与边境巡逻队交谈过。荒野中似乎已多次有人目击兽人与其他野兽出没游荡，可奇怪的是，它们似乎都没有靠近阿尔德胡格。也许这座地下洞穴只是出现得不凑巧的自然现象；若非如此，那便是有一股未知力量降临此地，强大得足以改变大地的根基。一想到后一种可能，我就不寒而栗，但目前这一切终究只是推测。如果一切顺利，黎明时我就能整装出发。
 ]], "_t")
 t("Rashim Journal (2)", "拉希姆的日记（2）", "_t")
 t([[#{bold}#Journal Entry III#{normal}#
@@ -14345,15 +14345,15 @@ A thick green veil of mist permeates the air within this cavern; I'm uncertain i
 Impossible; how could spiders have grown to such an immense size? Not only that, but the markings and physical traits are unlike any arachnid I have previously encountered. The first one I encountered nearly took my left arm during its initial assault, if my reflexes had been a split second slower, I fear the worst may have transpired. If the Gates of Morning are assaulted by not only the orcs, but also this new –found species of arachnids, I fear all hope will be lost. For the sake of all Eyal, I must venture further into this spider infested cavern and destroy the source of this incursion.
 ]], [[#{bold}#第三篇#{normal}#
 
-从晨曦之门到阿尔德胡格走了半天，我终于到达。我决定在一棵大橡树的树荫下休息，享用妻子梅涅拉为我准备的一只甜面包卷。我不明白原因，但越接近阿尔德胡格，空气就越沉重，仿佛有一股外来能量正在侵染我呼吸的空气。这广阔世界的许多地方我都去过，却从未感受过这样的气息；要向艾琳交上完整报告，我必须先查清这股能量的源头。
+从晨曦之门到阿尔德胡格走了半天，我终于抵达。我决定在一棵大橡树的树荫下歇脚，享用妻子梅涅拉为我准备的一个甜面包卷。不知为何，越接近阿尔德胡格，周遭的氛围就越发沉闷，仿佛有一股外来能量正侵染着我呼吸的空气。这广阔世界的许多地方我都去过，却从未感受过这样的气息；在向艾琳呈交完整报告之前，我必须先查清这股能量的源头。
 
 #{bold}#第四篇#{normal}#
 
-浓厚的绿色迷雾如帷幕般笼罩着洞穴；我不确定它是如今栖息此处的某种生物所产生的副产物，还是直接来自另一个源头。洞穴中的不同位置似乎还有奥术裂隙不断出现，但我不敢靠近；等我确保这片区域安全后，就留给我们的星月术士评估。我必须承认，我并不期待遭遇这种严重威胁的源头，然而作为太阳骑士，面对前方的一切是我立誓承担的职责；即便那将成为我的末日。
+浓厚的绿色迷雾如帷幕般弥漫在洞穴中；我不确定这是如今栖息此处的生物所产生的副产物，还是直接来自别的源头。洞穴各处似乎还有奥术裂隙不断浮现，但我不敢贸然靠近；等我肃清这片区域后，再留给我们的星月术士去评估。我必须承认，我绝不愿直面如此严峻威胁的源头，但作为太阳骑士，迎难而上是我立誓恪守的职责——即便前方等待我的是末日。
 
 #{bold}#第五篇#{normal}#
 
-不可能；蜘蛛怎么会长到如此巨大？不仅如此，它们的斑纹和身体特征与我以前遇到过的任何蛛形动物都不同。我遇到的第一只在初次攻击时几乎夺走我的左臂；要是我的反应再慢片刻，恐怕最糟的情况就会发生。如果晨曦之门不仅遭受兽人进攻，还要遭受这个新发现的蛛形物种攻击，我担心一切希望都将破灭。为了整个埃亚尔，我必须继续深入这座爬满蜘蛛的洞穴，摧毁这场入侵的源头。
+不可能；蜘蛛怎么会长到如此巨大？不仅如此，它们的斑纹和身体特征也与我先前见过的任何蛛形生物截然不同。我遇到的第一只在初轮扑击时就险些夺走我的左臂；要是反应再慢半拍，恐怕后果不堪设想。如果晨曦之门不仅要面对兽人的进攻，还要抵御这种新发现的蛛形生物，我担心一切希望都将破灭。为了整个埃亚尔，我必须继续深入这座蛛群盘踞的洞穴，摧毁这场入侵的源头。
 ]], "_t")
 t("Rashim Journal (3)", "拉希姆的日记（3）", "_t")
 t([[#{bold}#Journal Entry VI#{normal}#
@@ -14379,9 +14379,9 @@ Incredible, the size of that arachnid is unimaginable; there is no doubt about i
 难以置信，那只蛛形生物的体型庞大得超乎想象；毫无疑问，它就是此地的族母。我身受重伤，但此刻已无路可退；为了所有期盼我归来的人，我必须完成未竟的使命。如果我没能回去，无论读到这本日记的人是谁，请务必将这严峻局势告知晨曦之门的高阶太阳骑士艾琳……并转告梅涅拉，我很抱歉。]], "_t")
 t("scrap of paper", "破纸片", "_t")
 t([[#{italic}#A few tattered scraps of paper lie on the ground, ruined from your fight with the creature carrying it.  It's almost completely illegible, but you can piece some of it together to read:#{normal}#
-"...pheromone signals effective on much Eyalite wildlife ineffective on species 'sun paladin.'  at current planetary core cooling rates, passive study would lead to great loss - next step of emigration program should be cleaning of local 'sun paladin' nest and establishment of..."]], [[#{italic}#地上有一些破烂的纸片，它们在你与携带这些纸片的生物搏斗时被撕破了。纸片上的文字几乎完全无法辨认，你只能依稀拼凑出一些文字：#{normal}#
-“…对大部分埃亚尔野生生命体有效的信息素信号，对‘太阳骑士’这一物种无效。在当前的行星核心冷却速率下，被动的研究会导致巨大的损失——移民计划的下一步应当是清理本地的‘太阳骑士’巢穴并建立…”]], "_t")
-t("#{italic}#This pile of tattered paper could theoretically be assembled into something legible, but without more text to draw back on, it'd still be in a language you could never interpret.  If only you had more Spydric text to help translate this...#{normal}#", "#{italic}#理论上，这堆破烂的纸片可以拼成可辨认的文字，但没有更多文字可供参考，你仍然无法解读这种语言。要是能找到更多蜘蛛语文本来帮助翻译这些文字就好了……#{normal}#", "_t")
+"...pheromone signals effective on much Eyalite wildlife ineffective on species 'sun paladin.'  at current planetary core cooling rates, passive study would lead to great loss - next step of emigration program should be cleaning of local 'sun paladin' nest and establishment of..."]], [[#{italic}#地上散落着几张破烂的纸片，是在你与携带它们的生物搏斗时损毁的。上面的字迹几乎完全无法辨认，你只能依稀拼凑出一些内容：#{normal}#
+“…对大部分埃亚尔野生生命体有效的信息素信号，对‘太阳骑士’这一物种无效。在当前的行星核心冷却速率下，被动研究将导致巨大损失——移民计划的下一步应当是清理本地的‘太阳骑士’巢穴并建立…”]], "_t")
+t("#{italic}#This pile of tattered paper could theoretically be assembled into something legible, but without more text to draw back on, it'd still be in a language you could never interpret.  If only you had more Spydric text to help translate this...#{normal}#", "#{italic}#理论上，这堆破烂的纸片可以拼凑出可辨认的内容，但缺少更多可供参照的语料，你仍然无法解读这种语言。要是能找到更多蜘蛛语文本来协助翻译就好了……#{normal}#", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/lore/arena.lua"
@@ -14404,21 +14404,21 @@ Every few rounds, a miniboss round will come. After two miniboss rounds, one out
 #YELLOW#Kill enemies fast to get better scores!
 #YELLOW#Take advantage of the trap at the center of the arena!
 Good luck!
-]], [[#{italic}#你发现了一张标出了若干重点词语的便条……
+]], [[#{italic}#你发现了一张标有几处重点的便条……
 #{bold}#竞技场计分
 
 #{normal}#竞技场的规则很简单。
-在每一波里，大门将打开，并放出一些敌人。当大门关上时，你将得到一些奖励分。
-奖励分将会#YELLOW#每回合减少#LAST#，
-但#YELLOW#此时被你杀死的敌人#LAST#会提高奖励分。
-当你击败所有敌人时，你将获得奖励分乘以奖励倍率所得的分数。
+每一波开始时，大门都会打开并放出敌人。大门关闭时，你将获得一笔奖励分。
+奖励分会#YELLOW#每回合减少#LAST#，
+但#YELLOW#在此期间击杀敌人#LAST#会提高奖励分。
+击败所有敌人后，你将获得奖励分乘以奖励倍率所得的分数。
 
-每隔几轮就会有一轮小头目战。经过两轮小头目战后，四名头目之一将会出现。
-#YELLOW#在大门关上前击杀敌人#LAST#以提高分数倍率！
-#YELLOW#一次击杀多个敌人或非常强大的敌人#LAST#以取悦观众并提升你的分级！
-#YELLOW#收集金币#LAST#以在每轮结束时提高分数并获得更多资源。
+每隔几轮就会迎来一轮小头目战。经过两轮小头目战后，四名头目中会有一名登场。
+#YELLOW#在大门关闭前击杀敌人#LAST#，可提高分数倍率！
+#YELLOW#一次击杀多个敌人或强敌#LAST#，可取悦观众并提升你的评级！
+#YELLOW#收集金币#LAST#，可在每轮结束时提高分数并获得更多资源。
 #YELLOW#迅速击杀敌人以获得更高分数！
-#YELLOW#好好利用场地中心的陷阱！
+#YELLOW#善加利用竞技场中央的陷阱！
 祝君好运！
 ]], "_t")
 
@@ -14445,15 +14445,15 @@ Can't believe I agreed to this expedition. I suppose it's because I've known Rel
 真不敢相信我居然答应参加这次远征。大概是因为我和瑞丽相识已久吧。我们曾多次在德斯镇的贸易站碰面，我甚至还给她算了友情价。真是个念旧的蠢货！结果只换来满靴子的雪和空瘪的钱袋。我还是不明白联合王国那些人为什么如此迷恋飞龙皮……他们说能制成上好的护甲。呸！连金属护甲都穿不动，还有什么资格穿护甲？皮革的用处就跟半身人被绑在……前面有动静，得停笔了。]], "_t")
 t([[#{bold}#Gorran, Cornac Archer#{normal}#
 That snake. That addlepated beardling. That coin-hounding, blackhearted, stump-kneed dwarf! A scout he calls himself! The finest eyes of the Iron Throne, able to read the sign of the tavern in Last Hope from the tavern in Derth! Surely someone with such grandiose praise for his own eyesight would have spotted that cold drake waiting in ambush for us! Damnable thing, I'll be lucky if I can ever use my left arm again. I can't use my bow now ... I'm effectively dead wood to the team. I'm beginning to think that Sodelost has ulterior motives... I wouldn't put it past a dwarf to lead us up this forsaken mountain to die just so he could rifle through our pockets! I keep telling Relle, but she won't listen. The fool...]], [[#{bold}#科纳克人弓箭手，高岚#{normal}#
-那条毒蛇。那个没脑子的毛脸小子。那个追着钱跑、心肠漆黑、两腿短粗的矮人！还自称斥候！还说自己是钢铁王座眼力最好的家伙，坐在德斯镇的酒馆里就能看清最后的希望城酒馆的招牌！如此夸耀自己视力的人，理应发现那条等着伏击我们的冰龙才对！该死的东西，我这辈子还能用左臂就算走运了。现在我拉不了弓……对队伍而言简直成了废物。我开始怀疑苏达罗斯特另有所图……矮人为了翻我们的口袋，故意把我们领上这座鬼山送死，也不是做不出来！我一再提醒瑞丽，她却听不进去。这个蠢货……]], "_t")
+那条毒蛇。那个没脑子的胡子小子。那个见钱眼开、黑心肠、两腿短粗的矮人！还自称斥候！还说自己是钢铁王座眼力最好的家伙，坐在德斯镇的酒馆里就能看清最后的希望城酒馆的招牌！把自己的眼力吹得天花乱坠，按理早该发现那条埋伏我们的冰龙才对！该死的东西，我这辈子左臂还能用就算走运了。现在我拉不了弓……在队伍里简直成了累赘。我开始怀疑苏达罗斯特另有所图……矮人为了搜刮我们的口袋，故意把我们领上这座鬼山送死，也不是干不出来！我一再提醒瑞丽，她却听不进去。这个蠢货……]], "_t")
 t([[#{bold}#Relle, Cornac Fighter & Expedition Captain#{normal}#
 Sodelost is dead, and so is Gorran. The former by Gorran's hand, the latter by my hand. Even in these wastes I cannot abide such an act of mutiny. I was aware of Gorran's anger ever since the drake attack, but I never dreamed he would turn on Sodelost like he did. He had taken my longsword as I slept the previous night, strode up to Sodelost, unheeding of I and Xann watching him, ran him through and laughed. Simply laughed. There was nothing for it; I wrenched my sword from his hand and brought it down on his neck. The commotion seems to have stirred up a nearby drake's nest, and now I fear we don't have the strength to repel a concentrated attack. We may have to abandon this expedition.]], [[#{bold}#探险队队长，科纳克人战士瑞丽#{normal}#
 苏达罗斯特死了，高岚也死了。前者死于高岚之手，后者死于我手。即便身处这片荒野，我也不能容忍这种叛乱行为。自从飞龙袭击后，我就知道高岚心怀愤怒，却从未想到他会那样袭击苏达罗斯特。前一晚我熟睡时，他拿走了我的长剑，径直走到苏达罗斯特面前，丝毫不顾我和希安就在一旁看着，一剑将他刺穿，然后放声大笑。只是笑个不停。我别无选择，只得从他手中夺回长剑，挥剑斩向他的脖颈。这场骚乱似乎惊动了附近的飞龙巢，如今我担心我们已无力抵挡它们的集中进攻。我们或许只能放弃这次远征。]], "_t")
 t([[#{bold}#Xann, Shaloren Wyrmic#{normal}# (This entry was scrawled by an unsteady hand)
 #{italic}#impudent fools treading upon dragon's ground. slaying my dear kin just for their skin they will pay they will pay. i called the drake, told it to be cunning, avoid the dwarf's gaze. i laughed as it bit into that ranger's arm ahaahaa. they're killing each other now, simple creatures, simple soft skinned creatures. not like dragons, so perfect, symbols of power, perfection... their captain still lives, but not for long. i will bring her to you to feast.
 
-rantha i will see you soon#{normal}#]], [[#{bold}#永恒精灵龙战士，希安#{normal}#（这篇日记是用颤抖的手潦草写下的）
-#{italic}#狂妄的蠢货踏上龙族的土地。只为取皮便杀害我亲爱的同族，他们会付出代价，他们会付出代价。我召来那条飞龙，叫它机灵些，避开矮人的目光。当它咬住那个巡林客的手臂时，我笑了，啊哈哈。他们现在正自相残杀，简单的生物，简单的软皮生物。不像龙，龙如此完美，是力量与完美的象征……他们的队长还活着，但活不了多久。我会把她带给你享用。
+rantha i will see you soon#{normal}#]], [[#{bold}#永恒精灵龙战士，希安#{normal}#（这段日记字迹颤抖潦草）
+#{italic}#狂妄的蠢货竟敢踏足龙族的领地。只为剥皮就杀害我亲爱的同族，他们会付出代价，他们会付出代价。我召来那条飞龙，叫它机灵些，避开矮人的视线。它咬住那个巡林客手臂的时候，我笑了，啊哈哈。他们现在自相残杀起来了，愚蠢的生灵，愚蠢的软皮生灵。哪像龙，龙如此完美，是力量与完美的化身……他们的队长还活着，但活不了多久了。我会把她带给你享用。
 
 兰莎，我很快就会见到你#{normal}#]], "_t")
 t("Dragonsfire Trap", "龙火陷阱", "_t")
@@ -14500,21 +14500,21 @@ t([[MINIONS: Be aware, I your great Master have found an item. It is of extreme 
 
 All hail your brilliant Master. Would you like to walk in the sun? Would you like to be free to roam green meadows and crush innocent children? Such are my wishes also. The reward to anyone who brings me any item that will help me bend this sta... item to my will shall be stupendous.
 
-Also, any new minions who have magical research skills are wanted. Recruit them and you shall be rewarded. Though if they steal my secrets, your blood will be my wine and your heart my appetizer.]], [[奴才们，听好了：吾，汝等伟大的主人，找到了一件物品。它拥有无比强大的力量，但至少对吾的目的而言，还不完整。
+Also, any new minions who have magical research skills are wanted. Recruit them and you shall be rewarded. Though if they steal my secrets, your blood will be my wine and your heart my appetizer.]], [[奴才们，听好了：吾，汝等伟大的主人，寻得了一件物品。它蕴含着无比强大的力量，只是就吾的目的而言，尚不完整。
 
-向汝等英明的主人欢呼吧。汝等想在阳光下行走吗？想自由漫步于青翠草原、碾碎无辜孩童吗？吾亦有此愿。无论是谁，只要带来能帮助吾使这根法……这件物品屈从于吾之意志的东西，便可获得惊人的奖赏。
+向汝等英明的主人欢呼吧。汝等想在阳光下行走吗？想自由漫步于青翠草原、碾碎无辜孩童吗？吾亦有此愿。无论是谁，只要献上宝物，助吾令这根法……这件物品屈从于吾之意志，必有惊人重赏。
 
-此外，吾还需要任何具备魔法研究本领的新仆从。招募他们，汝便会得到奖赏。不过，倘若他们偷走吾的秘密，汝之鲜血将成为吾的美酒，汝之心脏将成为吾的开胃菜。]], "_t")
+此外，凡具备魔法研究本领的新仆从，吾一概需要。招募他们，汝便会得到奖赏。不过，倘若他们偷走吾的秘密，汝之鲜血将成为吾的美酒，汝之心脏将成为吾的开胃菜。]], "_t")
 t([[MINIONS: Perhaps you are minor dens of foulness because you have nothing to aspire to? Perhaps you could be greater if you had a worse example before you? Consider Me! I began my long unlife as a foolish pipsqueak such as yourself. Why, there was a time before I had conquered even a pit let alone a level or a dungeon. Now, behold all that is Mine.
 
-You must have aspirations. I am not content with just the rule of Dreadfell. No, soon I shall have more. Much more. My boots shall tread the surface of the earth! I shall explore and destroy the most beautiful mountains. All shall be mine once I can walk in the sun once more. Where will you be? Do you wish to be more than the wight I stepped on yesterday? I shall need great leaders to guide my armies across the land.]], [[奴才们：汝等之所以只是微不足道的污秽巢穴，莫非是因为没有可追求的目标？若眼前有个更恶劣的榜样，汝等或许便能更加伟大？看看吾！吾开始这漫长的不死生涯时，也曾是汝等这般愚蠢的小角色。吾甚至有过连一个坑洞都未征服的时期，更不必说一层区域或整座地城。如今，看看吾拥有的一切。
+You must have aspirations. I am not content with just the rule of Dreadfell. No, soon I shall have more. Much more. My boots shall tread the surface of the earth! I shall explore and destroy the most beautiful mountains. All shall be mine once I can walk in the sun once more. Where will you be? Do you wish to be more than the wight I stepped on yesterday? I shall need great leaders to guide my armies across the land.]], [[奴才们：汝等之所以只配做微不足道的污秽之辈，莫非是因为毫无追求？若眼前立个更恶劣的榜样，汝等或许便能有所长进？看看吾！吾初入这漫长的不死生涯时，也曾是汝等这般愚蠢的小角色。想当年，吾甚至连一个坑洞都未曾征服，更不必说一层地窟或整座地城。如今，看看吾拥有的一切。
 
-汝等必须心怀抱负。吾绝不满足于仅仅统治恐惧王座。不，吾很快还会拥有更多，多得多。吾之长靴将踏上地表！吾将探索并摧毁最美丽的群山。待吾能再次行走于阳光下，一切都将归吾所有。那时汝等又会身在何处？汝等是否想比吾昨日踩过的那只尸妖更有出息？吾需要伟大的统帅率领大军横越这片土地。]], "_t")
+汝等必须心怀抱负。吾绝不满足于仅仅统治恐惧王座。不，吾很快还会拥有更多，多得多。吾之长靴将踏上地表！吾将踏遍并摧毁最壮丽的群山。待吾能再次行走于阳光下，一切都将归吾所有。那时汝等又会身在何处？汝等难道不想比吾昨日踩在脚下的那只尸妖更有出息？吾需要伟大的统帅，率领大军横扫这片大地。]], "_t")
 t([[MINIONS: You are foolish sods. Have you heard of the great Kor'Pul? Perhaps not, because you know very little and he died long before you were so stupid as to be born. However, he was great and had the chance to be greater still. He let himself be cooped into a small hellhole and was destroyed when the right hero invaded it and destroyed his plaything. Now he is but a mere shade of his former glory.
 
-I shall not make this mistake. Be ready, for soon we shall march out upon the lands. Soon we shall conquer as even he could not. Pity the fool who thinks he can keep me stuck in even the grandest of pits, Dreadfell.]], [[奴才们：汝等这些蠢货可曾听说过伟大的卡·普尔？或许没有，因为汝等所知甚少，而且早在汝等蠢到降生之前，他便已死去。然而，他的确伟大，并且本有机会变得更加伟大。他任由自己困在一个小小的鬼地方；待合适的英雄闯入其中、毁掉他的玩物，他也随之覆灭。如今，他不过是昔日荣光的一抹残影。
+I shall not make this mistake. Be ready, for soon we shall march out upon the lands. Soon we shall conquer as even he could not. Pity the fool who thinks he can keep me stuck in even the grandest of pits, Dreadfell.]], [[奴才们：汝等这些蠢货可曾听说过伟大的卡·普尔？或许没有，因为汝等孤陋寡闻，而且早在汝等愚蠢地降生于世之前，他便已死去。然而，他的确伟大，本也有机会变得更加伟大。他却任由自己蜗居在一个小小的鬼地方；待合适的英雄闯入其中、毁掉他的玩物，他也随之覆灭。如今，他不过是昔日荣光的一抹残影。
 
-吾绝不会犯下同样的错误。做好准备，我们很快就将进军地表。我们很快就会完成连他都未能做到的征服。竟有蠢货以为即便是恐惧王座这般宏伟的深坑也能困住吾，真是可悲。]], "_t")
+吾绝不会重蹈覆辙。做好准备，吾等很快就将进军地表，很快便会完成连他都未能企及的征服。竟有蠢货以为能将吾困死于此——哪怕这是最宏伟的深坑恐惧王座——真是可悲。]], "_t")
 t([[MINIONS: To my newest vampire: burn, foolish adventurer, burn! I bet you are sorry for that flame spell now, aren't you? Suffer as I revisit it upon you.
 
 To the rest of you, there will be punishment. An adventurer got down to my bedroom and surprised me. I, Myself, was hurt and almost had to use My special power. All is well now and I am as dangerous as ever, but you shall suffer for letting him get so low. The next minion I see shall be toasted with my marshmallows. Where then were the special pits of doom I organized? Where were the poisons of my wights or the diseases of my ghouls? Indeed, I should slaughter all of you, and I would, but those who were most foully remiss were already slaughtered by the adventurer. The rest of you? Beware My wrath.]], [[奴才们，致吾最新的吸血鬼：燃烧吧，愚蠢的冒险者，燃烧吧！如今汝定然后悔施放那道火焰法术了，是不是？吾将那火焰还施于汝，好好受苦吧。
@@ -14581,7 +14581,7 @@ Death will catch thee up]], [[没有法杖能救汝
 摆脱傲慢的蒙蔽
 死亡终将追上汝]], "_t")
 t("a note about undead poetry from the Master", "领主关于不死诗歌的笔记", "_t")
-t("As an aside, I notice one of my skeletons has amused himself by writing a poem about me. Whilst my first reaction was to have his bones crunched into dust and what remained of his undead soul sent to the darkest depths of the abyss, I do now realise that there is some merit to this. Every great leader needs tales penned of his brilliant conquest. Therefore I now command you all to write more poetry in my honour, praising my amazing powers, unrivalled leadership, unconquerable strength, etc etc. Any that fail to produce works of sufficient standard shall be annihilated.", "说些题外话，吾发现手下的一只骷髅以写诗歌咏吾为乐。吾的第一反应是将它挫骨扬灰，再把它残存的不死灵魂打入深渊最黑暗之处；但吾现在意识到，此事也有可取之处。每个伟大的领导者都需要有人书写其辉煌征服的传奇。故吾现在命令汝等多作诗歌来歌颂吾，赞美吾惊人的法力、无双的领导力、不可战胜的力量，诸如此类。作品不合标准者一律消灭。", "_t")
+t("As an aside, I notice one of my skeletons has amused himself by writing a poem about me. Whilst my first reaction was to have his bones crunched into dust and what remained of his undead soul sent to the darkest depths of the abyss, I do now realise that there is some merit to this. Every great leader needs tales penned of his brilliant conquest. Therefore I now command you all to write more poetry in my honour, praising my amazing powers, unrivalled leadership, unconquerable strength, etc etc. Any that fail to produce works of sufficient standard shall be annihilated.", "说些题外话，吾发现手下的一只骷髅以写诗歌咏吾为乐。吾的第一反应是将它挫骨扬灰，再将它残存的不死灵魂打入深渊最黑暗之处；但吾如今意识到，此事颇有可取之处。凡伟大的领袖，皆需有人为其辉煌征途著书立传。故吾现下令汝等多作诗歌歌颂吾，赞美吾惊世的威能、无双的统御之才、不可战胜的力量，诸如此类。作品未能达标者，一律抹杀。", "_t")
 t("slain master", "被杀的领主", "_t")
 t("A powerful staff is grabbed from the Master's dead hands.", "从领主僵死的双手中夺走了一根强大的法杖。", "_t")
 t("a letter to Borfast from the Master", "领主写给波法斯特的信", "_t")
@@ -14593,13 +14593,13 @@ I hope you enjoy your new work. Approach it with gusto, that sort of thing. I kn
 
 Until then, do enjoy the work, try to keep the place clean, and remember - I own you forever.
 
-- The Master]], [[啊，吾亲爱的波法斯特，欢迎汝开始荣耀的不死新生！汝的护甲成了牢笼，汝的希望化作绝望，汝的斧头受吾意志奴役，汝的灵魂则归吾享用。感觉如何？想必相当美妙！汝曾是英勇的对手，虽然对吾构不成多少威胁，吾仍愿以这番特殊待遇来向汝致敬。汝的确喜欢荣誉，不是吗？吾知道汝曾想通过击败吾、摧毁吾的高塔来荣耀自己的人民；不过如今汝想必明白，那不过是徒劳之举。
+- The Master]], [[啊，吾亲爱的波法斯特，欢迎汝开始荣耀的不死新生！汝的护甲成了牢笼，汝的希望化作绝望，汝的斧头受吾意志奴役，汝的灵魂则归吾享用。感觉如何？想必相当美妙！汝曾是英勇的对手，虽然对吾构不成多少威胁，吾仍愿以这番特殊待遇来向汝致敬。汝的确喜欢荣誉，不是吗？吾知道汝曾想借击败吾、摧毁吾的高塔来为族人争光；不过如今汝想必明白，那不过是徒劳之举。
 
-吾对那套可爱的板甲所遭遇的事深表歉意。吾知道它在处置过程中有一点……磨损……但吾实在需要查出汝同伴的下落，只得施加一定的压力。汝当时不太健谈，是不是？可吾很快就让汝开口高歌了，没错。当然，吾大可以用一点占卜魔法得到想要的答案，但吾实在太喜欢痛快地拷问一番了……而且，每当酸液溅上汝的胡须，汝的尖叫何等悦耳！呵，我们当时笑得很开心，不是吗？不过无妨，吾已命最优秀的骷髅铁匠修好汝的护甲，让吾的新勇士穿上它。
+吾对那套精美板甲的遭遇深表歉意。吾知道它在处置过程中有一点……磨损……但吾实在需要查出汝同伴的下落，只得施加一定的压力。汝当时不太健谈，是不是？可吾很快就撬开了汝的嘴，让汝一五一十全招了，没错。当然，吾大可以用一点占卜魔法得到想要的答案，但吾实在太喜欢痛快地拷问一番了……而且，每当酸液溅上汝的胡须，汝的尖叫何等悦耳！呵，我们当时笑得很开心，不是吗？不过无妨，吾已命最优秀的骷髅铁匠修好汝的护甲，让吾的新勇士穿上它。
 
 吾希望汝能享受这份新差事。拿出些干劲来，诸如此类。吾知道汝生前总梦想成为传说中的强大英雄。不过，还有什么能比这更加荣耀？汝将作为吾的仆从永远活下去，注定永世守卫吾的王座！那些在吾厅堂里蹒跚游荡的低等食尸鬼都会嫉妒汝。嗯，当然，这也只能持续到汝被某个闯进来的蠢冒险者杀掉为止……但这正是汝等英雄的妙处：一个英雄闯进来，搞得一团糟，然后吾又有了一个新玩物。下一个取代汝的会是谁呢？
 
-在那之前，好好享受差事，尽力保持此处整洁，并且记住——吾永远拥有汝。
+在那之前，好好享受差事，尽力保持此处整洁，并且记住——汝永生永世皆属吾所有。
 
 ——领主]], "_t")
 t("a letter to Aletta from the Master", "领主写给阿蕾塔的信", "_t")
@@ -14629,9 +14629,9 @@ I have let you keep your little sling, since I know you like to play with it. Su
 
 - The Master]], [[哦，菲里奥，吾与汝这场猫鼠游戏玩得多么愉快！好吧，对汝而言或许是一场生死挣扎；但对吾来说，过去三周耐心地在吾的厅堂中追猎汝，乃是最有趣的消遣。吾很享受这般延长游戏，在认为适当的时候任汝逃出吾的掌心，看着汝日渐绝望。可惜汝如今已落魄到这般地步，眼看汝为了活命而吞食自己的粪便，实在令人难堪。吾只得让游戏结束——汝想必能够理解。
 
-不过，这并非真正的终结，因为汝将体验被奴役为不死生物的奇妙！岂不令人激动？汝的骨头难道没有因喜悦而颤抖？如今汝只剩下骨头了，因为吾格外偏爱骷髅仆从；但吾已仁慈地在汝的脚跟垫上皮革，让汝依然可以悄无声息地潜行。汝过去多么喜爱潜行！如今汝可以永远做下去，确保今后每个在吾宏伟要塞中游荡的闯入者都大吃一惊。
+不过，这并非真正的终结，因为汝将体验沦为不死奴仆的奇妙滋味！岂不令人激动？汝的骨头难道没有因喜悦而颤抖？如今汝只剩下骨头了，因为吾格外偏爱骷髅仆从；但吾已仁慈地在汝的脚跟垫上皮革，让汝依然可以悄无声息地潜行。汝过去多么喜爱潜行！如今汝便可永生永世潜行下去，确保今后每个在吾宏伟要塞中游荡的闯入者都大吃一惊。
 
-吾让汝保留那把小投石索，因为吾知道汝喜欢把玩它。多么古朴的武器……不过，吾在汝身上发现的这根法杖——天哪，汝为吾带来了何等珍宝！吾不知道汝从哪里偷来这件神器，但汝显然完全不知其价值与力量。它的历史远超汝的理解，而在吾手中，它将改变未来！多谢了，吾的仆从；汝已经尽心侍奉了自己的主人。吾确信，未来许多年里，吾与汝将共享一段伟大的友谊。好吧，倒也不完全是友谊——更多的是汝承受永恒痛苦，而吾获得至高的力量与威严。这便是弱者与强者的命运，也是汝已牢牢记住的教训。吾真是位伟大的老师……
+吾让汝保留那把小投石索，因为吾知道汝喜欢把玩它。多么古朴的武器……不过，吾在汝身上发现的这根法杖——天哪，汝为吾带来了何等珍宝！吾不知道汝从哪里偷来这件神器，但汝显然完全不知其价值与力量。它的历史远超汝的理解，而在吾手中，它将改变未来！多谢了，吾的仆从；汝已经尽心侍奉了自己的主人。吾确信，未来许多年里，吾与汝将共享一段伟大的友谊。好吧，倒也不完全是友谊——更多的是汝承受永恒痛苦，而吾获得至高的力量与威严。这便是弱者与强者的命运，也是汝已牢牢记住的教训。吾真是位伟大的导师……
 
 ——领主]], "_t")
 t("#0080FF#On the back of the letter you can just make out a coarsely scrawled and badly faded diagram.#LAST#", "#0080FF#在信件背面，你勉强能辨认出一幅笔触粗糙、严重褪色的示意图。#LAST#", "log")
@@ -14927,7 +14927,7 @@ Yet my hand strayed across the hilt of Mooncutter, and my heart still murmured w
 
 “我是个战士，”我终于开口，利落地起身下床，捡起长袍，“我习惯与敌人正面交锋来决一胜负，而不是在远处摆弄什么遗物。一想到必须用这种怯懦的方式对付敌人，我就心里窝火。”
 
-“可动用这些夏·图尔遗迹，难道不让你觉得兴奋吗？”她说道，依旧慵懒地躺在我的床上，床单紧贴着寸缕未着的肌肤，一根手指轻抵着下唇。她显然因自己的念头而情动不已。“如此强大的力量沉睡了这么久，如今随时都能唤起，为我们所掌控……要是能由我来主持这等伟业，那该多好！”
+“可动用这些夏·图尔遗迹，难道不让你觉得兴奋吗？”她说道，依旧慵懒地躺在我的床上，床单紧贴着赤裸的肌肤，一根手指轻抵着下唇。她显然因自己的念头而情动不已。“如此强大的力量沉睡了这么久，如今随时都能唤起，为我们所掌控……要是能由我来主持这等伟业，那该多好！”
 
 我扣好上衣的扣子，无奈地摇了摇头。“我信不过那些遗迹。我们永恒精灵虽然强大，却还远未达到夏·图尔人的高度，也并未真正参透他们遗留下来的装置。在这件事上，我的想法更接近你的姐妹尼耶拉。我们应当恪守自己已经掌握的力量，而不该不自量力去尝试如此宏大的实验。”
 
@@ -14957,7 +14957,7 @@ Yet my hand strayed across the hilt of Mooncutter, and my heart still murmured w
 
 她凝视了我的眼睛片刻，随后转过头去望着窗外。“总之，我已经提醒过你了……”她轻声答道，语气里带着一抹怅然。
 
-莫非是出于嫉妒，她才突然说出这样的话？可她究竟是在吃她姐妹的醋，还是在吃我的醋？我终究没有弄明白。余下的路程里，我们一直闷声不响。夕阳在马车身后缓缓西沉，在前方的道路上投下长长的影子，将四周的大地沐浴在一片绯红的暮光中。恍惚间，我们仿佛正驶入某个恶魔位面，漆黑的暗影融进血红的泥土，而冰冷的白色星辰已开始刺破头顶的苍穹。当遗迹映入眼帘时，我不禁打了个寒颤。
+莫非是出于嫉妒，她才突然说出这样的话？可她究竟是在嫉妒她的姐妹，还是在嫉妒我？我终究没有弄明白。余下的路程里，我们一直闷声不响。夕阳在马车身后缓缓西沉，在前方的道路上投下长长的影子，让四周的大地沐浴在一片绯红的暮光中。恍惚间，我们仿佛正驶入某个恶魔位面，漆黑的暗影融进血红的泥土，而冰冷的白色星辰已开始刺破头顶的苍穹。当遗迹映入眼帘时，我不禁打了个寒颤。
 
 在已发现的夏·图尔遗迹中，鲜有哪一处在规模与气势上能与埃尔瓦拉附近的这座相提并论。我的族人耗费了数个世纪向地底深处发掘，始终小心翼翼，生怕损毁或惊动其中的遗物。遗迹的核心是水晶塔。从地表望去，只能看见一个宽阔的正方形平面，清理掉覆土后，显露出一种比大理石还要光滑的白色石材。然而考古学者向下深挖时，却发现它笔直地深入地底，深达半英里。那浑然一体的白石表面不带一丝印记或雕纹，直到尽头处才戛然而止，下方竟没有任何地基。整座高塔宛如与大地隔绝，像是一件从天而降的星辰异物，静静地沉睡在泥土之下。
 
@@ -15057,9 +15057,9 @@ Was it a dream?  Some strange foretelling?  Or could it have been a true apparit
 
 侍从猛地在马鞍上坐直身子，死死攥紧了旗杆。“是，大人！”他惊慌地应道，“全听您的，大人！”他依然面朝前方，但我能看到他的眼神不时瞟向我，急切地渴望得到认可。当真全听我的么……我以前就注意过他投向我的目光，那里面饱含着年轻士兵对指挥官的崇拜，或许还不仅如此。若非我已有莱娜尼尔相伴之乐，这样一个俊俏少年的倾慕倒也颇为受用。但眼下不是想这些的时候。
 
-就是今天了，今天就是魔法大爆炸之日，这孩子完全有理由感到紧张。此时已过午夜数个小时，我们的斥候应该已经与其他种族一同交上了火，将兽人从藏身处引诱出来。我们正穿行在主攻阵线之中，准备在那场焚天烈焰降临之前将他们合围于此。四周列满了长矛、刀剑与锁甲，在星光下熠熠生辉。一队又一队身着紫袍的战斗法师高举着发光的法杖。这景象蔚为壮观。然而我们也清楚，在开阔地带与倾巢而出的兽人大军正面交锋有多么冒险。一旦魔法大爆炸失败，我们将遭受惨重的损失。
+就是今天了，今天就是魔法大爆炸之日，这孩子完全有理由感到紧张。此时已过午夜数个小时，我们的斥候应该已与其他种族的部队并肩接敌，将兽人从藏身处引诱出来。我们正穿行在主攻阵线之中，准备在那场焚天烈焰降临之前将他们合围于此。四周列满了长矛、刀剑与锁甲，在星光下熠熠生辉。一队又一队身着紫袍的战斗法师高举着发光的法杖。这景象蔚为壮观。然而我们也清楚，在开阔地带与倾巢而出的兽人大军正面交锋有多么冒险。一旦魔法大爆炸失败，我们将遭受惨重的损失。
 
-我在一座俯瞰战场的小山丘上扎下营寨，随后离开我的亲随部队，前往北方寻访卡库罗尔大军。我骑着骏马朝他们的驻地奔去，途中看见东方升起了浓烟。四股粗大的灰色烟柱在黎明前的微光映衬下格外醒目。那定是兽人在狂暴反扑我们的佯攻时，沿途洗劫并焚毁的村庄。那些村落虽已空无一人，但此战过后，那里的居民也将无家可归。在这场横跨大陆的战争棋局中，这不过是微不足道的牺牲。
+我在一座俯瞰战场的小山丘上扎下营寨，随后离开我的亲随部队，前往北方寻访卡库罗尔大军。我骑着骏马朝他们的驻地奔去，途中看见东方升起了浓烟。四股粗大的灰色烟柱在黎明前的微光映衬下格外醒目。那定是兽人在遭我军佯攻而狂暴反扑时，沿途洗劫并焚毁的村庄。那些村落虽已空无一人，但此战过后，那里的居民也将无家可归。在这场横跨大陆的战争棋局中，这不过是微不足道的牺牲。
 
 第五道烟柱开始升起，在清晨泛绿的薄霭中，那几道烟柱骤然间宛如一只笼罩世界的恶魔巨手，随时准备将利爪刺入大地，撕扯出其下的血肉。我知道，这就是兽人给我们所有人带来的威胁，是对整个文明的祸患。为了阻止他们，无论我们付出怎样的代价都算不上高昂。当时我是这么想的。当时我们所有人都是这么想的。
 
@@ -15077,9 +15077,9 @@ Was it a dream?  Some strange foretelling?  Or could it have been a true apparit
 
 “我告诉你们，那绝非普通的梦境。那是一则启示，一个警告——一段早已被人遗忘的传说，警示着我们正在摆弄何等危险的事物。我们必须停下这一切！”
 
-她的姐妹激动地胡言乱语时，莱娜尼尔正不耐烦地用脚轻叩地面，但我能看出其他几位领袖已面露忧色。我知道必须让尼耶拉安静下来，于是走上前去，双手按在她的肩头，平静地注视着她的双眼，将脸凑近。
+尼耶拉激动地高声疾呼时，莱娜尼尔正不耐烦地用脚轻叩地面，但我能看出其他几位领袖已面露忧色。我知道必须让尼耶拉安静下来，于是走上前去，双手按在她的肩头，平静地注视着她的双眼，将脸凑近。
 
-“这或许确实不是一场梦。因为今天绝非寻常之日，纵观往昔诸纪元的全部传说，今天也必将作为清算之日而格外醒目。我们的文明正岌岌可危，我们的生活方式正受到兽人天灾的威胁。我们正立于刀锋之上，整个世界悬于支点，稍有偏斜，便可能将我们永远推入黑暗与绝望的深渊。而我们今天的行动将决定这一切。所以没错，你得到了一个警告，收到了一则启示，而这则启示正是要你坚强起来。因为今天，我们所有人都将命运的缰绳握在掌心，唯有沉稳之手，方能引领我们避开那即将降临的毁灭威胁。尼耶拉，你能成为那只沉稳的手吗？”
+“这或许确实不是一场梦。因为今天绝非寻常之日，纵观往昔诸纪元的所有传说，今天也必将作为清算之日而尤为瞩目。我们的文明正岌岌可危，我们的生活方式正受到兽人天灾的威胁。我们正立于刀锋之上，整个世界悬于支点，稍有偏斜，便可能将我们永远推入黑暗与绝望的深渊。而我们今天的行动将决定这一切。所以没错，你得到了一个警告，收到了一则启示，而这则启示正是要你坚强起来。因为今天，我们所有人都将命运的缰绳握在掌心，唯有沉稳之手，方能引领我们渡过即将降临的灭顶之灾。尼耶拉，你能稳稳执掌这一切吗？”
 
 她用坦诚而充满希冀的目光注视着我，手指紧紧扣住我的手腕，仿佛想要从我身上汲取力量。随后她缓缓点了点头。“对不起，艾伦尼恩。我只是……我会坚强的。”
 
@@ -15093,7 +15093,7 @@ Was it a dream?  Some strange foretelling?  Or could it have been a true apparit
 
 随后她靠上前来，脸上忽然掠过一丝忧虑。“那只是个梦，对吧？”这时我才看出来，在所有的逞强与风趣背后，她其实恐惧到了极点；她凝视着我的双眼，手指微微颤抖，渴望得到宽慰。
 
-“那只是个梦，”我撒了谎，而为了这个谎言，我付出了自己全部的心血与灵魂。“一切都会好起来的。”我将她拉近，双臂环抱住她纤细的身躯；她紧紧依偎着我，身体仍在微微发抖。
+“那只是个梦，”我撒了谎，而为了这个谎言，我以整颗心与灵魂付出了代价。“一切都会好起来的。”我将她拉近，双臂环抱住她纤细的身躯；她紧紧依偎着我，身体仍在微微发抖。
 
 “谢谢你，艾伦尼恩，”她低声说道。她仰起脸吻了我，那是她给过我的最轻柔、最细腻的一个吻。也是最后一个。
 
@@ -15174,7 +15174,7 @@ But mine was just one voice, one torment, a single note in the great cacophony t
 我开始竭尽所能地对莱娜尼尔施放治疗法术，但我很清楚这远远不够，凭我如今衰弱的力量根本无望救回她的性命。想到自己今日失去的一切，想到所有这一切竟会落得如此惨烈的结局，我再也抑制不住，失声痛哭起来。希望已然化作绝境，命运的残酷远非我所能承受。我将垂死爱人的头轻轻揽在膝上，仰面朝天，放声嘶吼。我嘶哑的嗓音里满是煎熬，在四面八方的鲜血、枯骨与灰烬包围之下，我对着世间的一切不公与战争的徒劳愤怒咆哮。他们也曾是怀揣希望与梦想的鲜活生命与灵魂，如今却尽数如风中尘埃般被抛却；我哀恸于他们的消逝，也悲叹着自己的绝望。
 
 然而，我的声音不过是万千悲鸣中的一缕，我的煎熬也只是万千痛楚中的一粟，只是席卷整片大陆的巨大哀音中的一个小小音符。数以百万计的生命陨落、破碎，数以百万计的嗓音在悲痛、折磨与苦难中哭嚎，而那终极的毁灭之力——魔法大爆炸——所引发的浩劫，仍在整个马基·埃亚尔持续肆虐。]], "_t")
-t("The Spellblaze Chronicles(6): A Changed Eyal", "魔法大爆炸纪事(6)：被改变的埃亚尔", "_t")
+t("The Spellblaze Chronicles(6): A Changed Eyal", "魔法大爆炸纪事(6)：巨变的埃亚尔", "_t")
 t([[#{italic}#From the memoirs of Aranion Gawaeil, leader of the Grand Council of Elvala#{normal}#
 
 #{bold}#Chapter Six: A Changed Eyal#{normal}#
@@ -15306,7 +15306,7 @@ The Shroud of Elvala was begun, as our whole city was wreathed in cloud and smok
 
 埃尔瓦拉的帷幕升起了，整座城市被迷雾所覆盖。这是我们的盾牌，我们的面纱，我们的藏身之所。这持续了几个世纪，在此期间，与外界的一切往来都在隐秘中进行。
 ]], "_t")
-t("The Spellblaze Chronicles(7): Into Darkness", "魔法大爆炸纪事(7)：进入黑暗", "_t")
+t("The Spellblaze Chronicles(7): Into Darkness", "魔法大爆炸纪事(7)：步入黑暗", "_t")
 t([[#{italic}#From the memoirs of Aranion Gawaeil, leader of the Grand Council of Elvala#{normal}#
 
 #{bold}#Chapter Seven: Into Darkness#{normal}#
@@ -15357,19 +15357,19 @@ I took a deep breath and stepped forwards.]], [[#{italic}#摘自埃尔瓦拉最�
 
 漫长的十五年过去了。直到一天夜里，我在议会厅的卧房中醒来，霜华之月的一弯新月柔柔地照亮了床尾附近的一道身影。那身影高挑修长，紧裹着合身的毛纺与皮草衣物。她背对着我站立，深红的秀发轻轻拂动。记忆不禁涌上心头——那是许久以前的一个夜晚，在那个更为纯真的年代，年轻的我与年轻的她初次走近彼此。
 
-我几乎不敢低声唤出她的名字，生怕她只是一抹幻影或一场梦境，一旦出声便会惊碎消散。“莱娜尼尔，”我用口型轻柔地吐出这个名字。她转过身面向我，我看见了那双记忆中未曾改变的深色眼眸。只是眼周已添了操劳的细纹，长年的重压与责任在她脸上刻下了清晰的印记。
+我几乎不敢低声唤出她的名字，生怕她只是一抹幻影或一场梦境，一旦出声便会惊碎消散。“莱娜尼尔，”我轻启双唇，无声地唤出她的名字。她转过身面向我，我看见了那双记忆中未曾改变的深色眼眸。只是眼周已添了操劳的细纹，长年的重压与责任在她脸上刻下了清晰的印记。
 
-我起身下床，揽过一件长袍披在身上。我朝她迈出几步，却又停住，再也无法往前挪动分毫。我多想靠近她，将她拥入怀中，却觉得她我之间仿佛隔着一道宽阔的深渊，那是时间与苦痛划出的鸿沟。
+我起身下床，揽过一件长袍披在身上。我朝她迈出几步，却又停住，再也无法往前挪动分毫。我多想靠近她，将她拥入怀中，却觉得她与我之间仿佛隔着一道宽阔的深渊，那是时间与苦痛划出的鸿沟。
 
-“我是来寻求帮助的，艾伦尼恩，”她低声说道，目光有些闪躲，没有完全迎上我的视线，“我正在追寻一样东西，你必须助我达成此事。”我并不明白她的意思，但还是点头应允。“那就穿戴整齐，做好准备吧。咱们前头还有一段漫长的旅途。”
+“我是来寻求帮助的，艾伦尼恩，”她低声说道，目光有些闪躲，没有完全迎上我的视线，“我正在追寻一样东西，你必须助我达成此事。”我并不明白她的意思，但还是点头应允。“那就穿戴整齐，做好准备吧。我们前方还有一段漫长的旅途。”
 
 她迈步走向窗边，再次背对着我，静候我穿好蓝锆石锁甲、拿起佩剑。察觉到我已准备就绪，她便凌空飘出窗外，我也紧随其后。
 
-我们破空疾驰，向北高速飞掠。大地在脚下飞速退去，随着我们一路向北深入，气候也愈发寒冷。数个小时在无畏的静默中流逝，直至我们飞临白雪皑皑的冻原上空。我们翱翔着越过一片片灰白交织的平原，终于抵达一处低矮的丘陵地带。莱娜尼尔在此放慢速度，向下落去，我也伴在她身侧降落。最终，我们在山脚下一处幽暗的洞口前停稳。
+我们破空疾驰，向北高速飞掠。大地在脚下飞速退去，随着我们一路向北深入，气候也愈发寒冷。我们在无畏的静默中度过了数个小时，直至我们飞临白雪皑皑的冻原上空。我们翱翔着越过一片片灰白交织的平原，终于抵达一处低矮的丘陵地带。莱娜尼尔在此放慢速度，向下落去，我也伴在她身侧降落。最终，我们在山脚下一处幽暗的洞口前停稳。
 
 莱娜尼尔伫立片刻，凝视着那座漆黑的洞穴。她的神情透出恐惧，目光却冷峻而坚决。“就在这里，”她轻声说道，嗓音沉稳。我顺着她的视线望去，试图揣测这偏远之地暗藏着怎样的秘密，却感知不到任何异样。
 
-她迈步向前，我紧随其后，直到我们径直来到阴影笼罩的洞口跟前。莱娜尼尔凝望着那片黑暗，迟疑了一瞬，终究还是迈步走了进去，身影被黑暗吞没。就在那一刻，我也感觉到了——某种古老的存在正盘踞于此。我的皮肤阵阵发麻，自身的奥术调谐更是如同烧灼一般。这座幽暗的洞穴蕴藏着某种神秘的力量，自埃亚尔最古老的岁月起便一直隐匿于世人所知之外。这里存在着某样足以改变世界命运的东西。
+她迈步向前，我紧随其后，直到我们径直来到阴影笼罩的洞口跟前。莱娜尼尔凝望着那片黑暗，迟疑了一瞬，终究还是迈步走了进去，身影被黑暗吞没。就在那一刻，我也感觉到了——某种古老的存在正盘踞于此。我的皮肤阵阵发麻，自身的奥术调谐更是如同烧灼一般。这座幽暗的洞穴蕴藏着某种神秘的力量，自埃亚尔最古老的岁月起便一直隐匿在世人的认知之外。这里潜藏着足以改变世界命运的事物。
 
 我深吸一口气，迈步上前。]], "_t")
 t("The Spellblaze Chronicles(8): Forbidden", "魔法大爆炸纪事(8)：禁忌", "_t")
@@ -15477,7 +15477,7 @@ But ah, that is another tale, one indeed of many tales, in the long and rich his
 
 “这下面有什么？”我按捺不住满心的好奇，开口问道。
 
-“力量，”莱娜尼尔答道，说话时并没有看我，只顾顺着通道往前走，“而我所追寻的正是力量。我为我的族人忧心，却没有足够的力量随心护他们周全。或许借由这里的东西，我便能拥有建立一处安全避风港的力量。此地在我族中是一处传说之地，我已探寻了多年。今天，我终于要见到藏在最中心的东西了。”
+“力量，”莱娜尼尔答道，说话时并没有看我，只顾顺着通道往前走，“而我所追寻的正是力量。我为我的族人忧心，却没有足够的力量如愿护他们周全。或许借由这里的东西，我便能拥有建立一处安全避风港的力量。此地在我族中是一处传说之地，我已探寻了多年。今天，我终于要见到藏在最中心的东西了。”
 
 “那你为什么需要我？”
 
@@ -15519,7 +15519,7 @@ But ah, that is another tale, one indeed of many tales, in the long and rich his
 
 我转过身去，心想她究竟要我看什么。我看了片刻才分辨出来，但看清的那一刻，我不由得震惊地倒吸了一口冷气。这座巨大洞窟尽头的岩壁并不仅仅是一面墙。上面覆盖着厚厚的冰层，但在冰层之下、岩壁中央，我能辨认出一只巨大的黄色眼睛。顺着那只眼睛往外看，我勾勒出了一个庞然大物的轮廓。深灰色的皮肤包裹着隆起的头颅，头顶生着三支硕大的弯角，下方连着一具修长粗壮、长有六肢的躯体。它死寂不动，透着令人胆寒的古老气息，看起来更像是岩石的一部分，而不像任何曾经活过的生灵。我不敢相信自己的眼睛，却能真切地感知到它。那具躯骸中依然蕴藏着力量，一股浩瀚无匹、我生平仅见的力量。
 
-“就是它了，”莱娜尼尔说道，“这是马基·埃亚尔尚存的、还能找到的少数几具神明遗骸之一。我要将它的力量据为己有。”
+“就是它了，”莱娜尼尔说道，“这是马基·埃亚尔寥寥无几、仍可寻见的神明遗骸之一。我要将它的力量据为己有。”
 
 “这太疯狂了！”我大喊道，“你根本不知道这样做安不安全，更不知道它会对你造成什么影响！”
 
@@ -15531,7 +15531,7 @@ But ah, that is another tale, one indeed of many tales, in the long and rich his
 
 “不！”她猛然惊呼一声，一把将我推开，“绝不能这样！”她迅速转过身去背对我，我看见一滴泪水顺着她的脸颊滑落。“世界已经变了，艾伦尼恩。我面前自有使命，这条路没有人能与我同行。”话音未落，她便手握法杖，朝冰墙后那只凝滞着死寂目光的巨眼奔去。我拔腿疾追，但她的速度更快；她在奔跑中一跃而起，将法杖底端刺穿冰层，狠狠捅进了神明巨眼的正中央。
 
-冰层在震耳欲聋的雷鸣声中碎裂，那只巨大的黄眼剧烈搏动了一下，随即炸成一团光球。刺目的白光瞬间淹没了整个石室，碎冰在空中四处飞溅，我只得停下脚步遮住双眼。我勉强能辨认出沐浴在强光中的莱娜尼尔——她单手抓着法杖悬在半空，长发与法袍向后飞扬，另一只手臂则向前探出。缓慢而无畏地，她将手伸进原先巨眼所在的光球中心；她五指合拢，扣住那颗发光的球体，洞窟内重重暗影随之摇曳舞动，紧接着她猛地一把攥紧。
+冰层在震耳欲聋的雷鸣声中碎裂，那只巨大的黄眼剧烈搏动了一下，随即炸成一团光球。刺目的白光瞬间淹没了整个石室，碎冰在空中四处飞溅，我只得停下脚步遮住双眼。我勉强能辨认出沐浴在强光中的莱娜尼尔——她单手抓着法杖悬在半空，长发与法袍向后飞扬，另一只手臂则向前探出。她缓缓而无畏地将手伸入原先巨眼所在的光球中心；她五指合拢，扣住那颗发光的球体，洞窟内重重暗影随之摇曳舞动，紧接着她猛地一把攥紧。
 
 洞窟剧烈震颤，她的法杖寸寸碎裂，岩壁嘎吱作响地裂开，随即彻底炸裂。死去神明的遗骸坍缩成一道银色洪流，伴着震耳欲聋的轰鸣冲向莱娜尼尔，撕碎了她的法袍，钻入她的肌肤之中。她四肢舒展地悬浮在半空，浩瀚的能量源源不断地涌入她的血肉。她张开嘴似要尖叫，光芒却从中喷薄而出，连双眼与双耳也溢出了强光。洞窟摇晃得岌岌可危，石块从岩壁和洞顶不断砸落。但短短数秒之后，一切便结束了——神明的遗骸已被彻底吸收，莱娜尼尔眼中的光芒随之熄灭，她像块石头般坠落在地。
 
@@ -15561,11 +15561,11 @@ But ah, that is another tale, one indeed of many tales, in the long and rich his
 
 就在这时，我脑海中浮现出了一个关乎我族的想法。在过去的岁月里，我们也曾追寻过永生。我们先辈的领袖曾对此痴迷不已，但那出于虚荣、傲慢以及对死亡的恐惧。如果将这份恩赐赋予我们整个族群，真正的结果又会如何？拥有了不朽的生命，我们或许便能超然于世间的纷争与战火之外。那将赋予我们一种全新的眼界，让我们得以超越其他种族那些渺小的争执与傲慢的角逐。
 
-我在碎冰与乱石间翻找挖掘，发现死去的神明奎科加仍留有一丝痕迹，尽管已十分微弱。我将仅存的残余悉数收集起来，踏上了返回埃尔瓦拉的漫长旅途。回到那里后，我闭门在实验室中潜心研究了数年，终于解开了其中的奥秘。我族的永生便由此诞生，而它也从此改变了我们看待这个世界的眼光。
+我在碎冰与乱石间翻找挖掘，发现死去的神明奎科加仍留有一丝微弱的痕迹。我将仅存的残余悉数收集起来，踏上了返回埃尔瓦拉的漫长旅途。回到那里后，我闭门在实验室中潜心研究了数年，终于解开了其中的奥秘。我族的永生便由此诞生，而它也从此改变了我们看待这个世界的眼光。
 
 自那以后，我们便独立于其他种族之外，不再卷入战争，并对生命怀有了全新的敬畏。直到烈火纪时，吞噬者加库尔进犯我们的城门，我们才再次有理由掀起大规模的战争，而我也披挂出征，在战场上与他正面对决。
 
-不过啊，那就是另一个故事了——在《马基·埃亚尔的传说》那漫长而又丰富多彩的历史中，诸多故事里的一个……]], "_t")
+不过啊，那就是另一个故事了——在《马基·埃亚尔的传说》漫长而丰富的历史中，那也只是诸多故事之一……]], "_t")
 
 ------------------------------------------------
 section "mod-tome/data/lore/fearscape.lua"
@@ -15576,7 +15576,7 @@ t([[You stand in a field of fire, the flames dancing back and forth like blaze-s
 
 In the distance you see looming, demonic shapes of absolute darkness, towering above the blazing land like wardens of doom. The sky is black, but above your head hangs a round world that you recognise as Eyal. Across the burning plains gather armies of fiendish figures, and glowing eyes turn up with hateful glowers to your home world. Suddenly both you and it and seem small and frail. As the flames fill your body with pain your only thought is of escape.]], [[你置身于一片火海，烈焰来回摇曳，仿佛由火焰孕育的禾苗随风起伏。火舌舔舐着你的双脚、肌肤与脸庞，扭曲成细小的形体，撕扯你的血肉，爬入你的喉咙。它在你体内熊熊燃烧，疯狂的念头充斥脑海。它们告诉你，这里是高达勒斯——恶魔空间，而你本不该出现在这里。
 
-远方，一些由纯粹黑暗构成的恶魔轮廓高高耸立，俯瞰着燃烧的大地，如同末日守卫。天空漆黑，但你的头顶悬着一颗球形世界，你认出那就是埃亚尔。恶魔大军集结于燃烧的平原，一双双发光的眼睛仰望你的故乡世界，投去充满仇恨的目光。顿时，你与它都显得如此渺小而脆弱。当烈焰灼得你浑身疼痛时，你唯一的念头就是逃离。]], "_t")
+远方，数道纯粹漆黑的恶魔巨影高高耸立，宛如末日守卫般俯瞰着燃烧的大地。天空漆黑，你的头顶却悬着一个浑圆的世界，你认出那就是埃亚尔。燃烧的平原上集结着恶魔大军，一双双发光的眼睛纷纷抬起，向你的家园投去充满仇恨的目光。刹那间，无论你还是那个世界，都显得如此渺小而脆弱。烈焰带来的剧痛充斥全身，此刻你唯一的念头便是逃离。]], "_t")
 t("sacrificial altar", "献祭坛", "_t")
 t([[You see a female human lying unconscious on a black altar, twisted sigils scored into her naked flesh.
 Around her are several figures in dark robes.
@@ -15719,15 +15719,15 @@ Also important is the upkeep of the bodies themselves. True, this is not strictl
 
 Still not sure what to do? Then suffer and perish. Necromancy does not abide the inept.]], [[#{bold}#光荣之术#{normal}#
 
-你是否已经抛弃社会软弱虚伪的矫饰？你的灵魂是否渴望品尝真正的力量？你是否希望获得足以抗拒世间最普遍之力——死亡本身——的力量？光荣的死灵法术将以你根本无法想象的方式满足这些愿望。
+你是否已经抛弃社会软弱虚伪的矫饰？你的灵魂是否渴望品尝真正的力量？你是否想拥有足够强大的本领，去抗拒死亡本身——这世间最无处不在的伟力？光荣的死灵法术将以你根本无法想象的方式满足这些愿望。
 
 #{italic}#1. 初试身手#{normal}#
 
-要明白，死灵法术并不全是编织强大的亡灵法术、身披飘逸黑袍，再让雄壮的亡灵大军把整个国家踏在脚下；你同样得亲自动手干些脏活。最初几具尸体必须亲自偷来，因为很少有人愿意协助死灵法师，即使愿意，也极少能胜任。小镇和村庄的墓地很适合作为最初的取材地点；若时间紧迫，也别怕用锋利的刀或沉重的钝器亲手“制作”几具样本。一旦第一批仆从开始替你办事，就再也不必为素材发愁；练习这门艺术的机会很快便会名副其实地堆积起来。
+要明白，死灵法术并不全是施展强大的亡灵咒法、身披飘逸黑袍，再让浩荡的亡灵大军把整个国家踏在脚下；你同样得亲自动手干些苦活。最初几具尸体必须亲自偷来，因为很少有人愿意协助死灵法师，即使愿意，也极少能胜任。小镇和村庄的墓地很适合作为最初的取材地点；若时间紧迫，也别怕用锋利的刀或沉重的钝器亲手“制作”几具样本。一旦第一批仆从开始替你办事，就再也不必为素材发愁；练习这门艺术的机会很快便会名副其实地堆积如山。
 
 尸体本身的养护同样重要。严格来说，这并非必需，因为足够强的附魔甚至能让最残破不全的遗骸活动起来；然而，确保未来仆从的关节和各处连接能够顺畅活动，会大幅减少令其复生所需的意志力。若你日后想展开更庞大、更大胆的计划，这也能提供坚固可靠的基础（参见第 46 章《骨巨人与您》）。
 
-还是不知该怎么办？那便受苦并死去吧。死灵法术容不下无能之辈。]], "_t")
+还是不知该怎么办？那便在痛苦中死去吧。死灵法术容不下无能之辈。]], "_t")
 t("how to be a necromancer, part 2", "怎样成为死灵法师　第二章", "_t")
 t([[#{italic}#2. Domination Of The Deceased#{normal}#
 
@@ -15735,9 +15735,9 @@ A contentious issue arises when it comes time to breathe life into your gathered
 
 Remember, when utilising a runic circle to bend your new minions to your will, make sure beforehand that every rune in the circle is enchanted properly and in no danger of fizzling out. If the unthinkable happens and one of your thralls is freed from your control, offer them goods or equipment in exchange for your life. Few undead will kill their creators after receiving such an act of generosity.]], [[#{italic}#2. 支配亡者#{normal}#
 
-到了为你搜集来的样本注入生机之时，一个颇具争议的问题便随之浮现——你是将它们唤起为毫无生气的傀儡，还是将亡者的灵魂重新束缚在它们的躯壳之中？各个死灵法术流派对此分歧颇深。贝纳格雷德派的死灵术极力推崇对灵魂施以折磨性的囚禁，并视之为根本；他们声称，受困亡魂所产生的痛苦能够造就出远为得力的亡灵奴仆。然而，新近创立的崔恩派却持不同意见，他们声称赋予灵魂自由不仅能造就更加顺从、不那么容易暴起屠戮主人的奴隶，还能让你的研究稍微更能为那些愚昧的大众所接受。当然，只要逮着机会，他们还是会把你痛揍一顿、拖过城镇，再绑上火刑柱烧死，但雷霆在上，他们动手时心里头肯定会矛盾不已！
+到了为你搜集来的样本注入生机之时，一个颇具争议的问题便随之浮现——你是将它们复生为毫无生气的傀儡，还是把亡者的灵魂重新束缚在躯壳之中？各个死灵法术流派对此分歧颇深。贝纳格雷德派极力推崇折磨并囚禁灵魂，视之为死灵术的根本；他们声称，受困亡魂的痛苦能够造就出远为得力的亡灵奴仆。然而，新近创立的崔恩派却持不同意见，他们声称赋予灵魂自由不仅能造就更加顺从、不易暴起噬主的奴隶，还能让你的研究稍微容易被愚昧的大众接受。当然，只要逮着机会，他们还是会把你痛揍一顿、拖过城镇，再绑上火刑柱烧死，但雷霆在上，他们动手时心里头肯定会矛盾不已！
 
-切记，在利用符文阵迫使新仆从屈从于你的意志时，务必事先确认阵中的每一道符文都已妥善附魔，绝无中途熄灭失效之虞。万一发生了难以设想的意外，有某个奴仆挣脱了你的控制，不妨奉上财物或装备来换取自己的性命。很少有不死生物会在受到如此慷慨的礼遇之后，还动手杀死自己的创造者。]], "_t")
+切记，用符文阵迫使新仆从屈从于你的意志时，务必事先确认阵中的每一道符文都已妥善附魔，绝无中途熄灭失效之虞。万一发生难以设想的变故，有某个奴仆挣脱了你的控制，不妨奉上财物或装备来换取自己的性命。很少有不死生物会在受到如此慷慨的礼遇之后，还动手杀死自己的创造者。]], "_t")
 t("how to be a necromancer, part 3", "怎样成为死灵法师　第三章", "_t")
 t([[#{italic}#3. Unwanted Attention#{normal}#
 
@@ -15769,29 +15769,29 @@ The greatest enemy of the necromancer is other necromancers. Well, apart from th
 
 No further aid awaits you, for we do not tolerate the dependent. All that remains is for you to prove yourself worthy of practising this glorious art...]], [[#{italic}#4. 马基·埃亚尔的死灵法师#{normal}#
 
-死灵法师最大的敌人，是其他死灵法师。当然，伊格兰斯、联合王国、永恒精灵、自然精灵、钢铁王座、普通城镇居民、亡灵猎手、冒险者、失控的亡灵，还有莱娜尼尔也都算敌人。不过撇开这些不谈，死灵法师最大的敌人确实是其他死灵法师。下文列出了许多著名死灵法师的所在地、不死生物活动异常活跃的区域，以及其他不适合我们施展宏图的地方。初窥此道者最好远离这些地区开展工作，以免被视为威胁或祸患，继而遭到铲除。
+死灵法师最大的敌人，是其他死灵法师。当然，伊格兰斯、联合王国、永恒精灵、自然精灵、钢铁王座、普通城镇居民、亡灵猎手、冒险者、失控的亡灵，还有莱娜尼尔也都算敌人。不过撇开这些不谈，死灵法师最大的敌人确实是其他死灵法师。下文列出了许多著名死灵法师的所在地、不死生物异常活跃的区域，以及其他不适合我们施展宏图的地方。初窥此道者最好远离这些地区行事，以免被视为威胁或祸患，继而遭到铲除。
 
 #{italic}#卡·普尔废墟#{normal}#：这位古老的死灵法师或许早已殒命，他的幽影也早已失去一切理智，但其巢穴仍是黑暗能量汇聚之地，麾下仆从依旧成军。
 
-#{italic}#荒芜废墟#{normal}#：一名野心勃勃的业余者在这片废墟中建立了巢穴，据说正梦想着召起一支所向无敌的亡者大军。众所周知，他的手法粗糙而且极易失败；我料定一年之内便会听到他死在自己造物手中的消息。
+#{italic}#荒芜废墟#{normal}#：一名野心勃勃的半吊子在这片废墟中筑起了巢穴，据说正梦想着召起一支所向无敌的亡者大军。众所周知，他的手法粗糙而且极易失败；我料定一年之内便会听到他死在自己造物手中的消息。
 
 #{italic}#恐惧王座#{normal}#：史无前例的大批亡灵正聚集在这座废弃高塔。显然，最近有位强者把这里当成了家。不管怎样，我们尚未获得有关这位所谓塔主身份的任何线索。
 
-#{italic}#德斯镇#{normal}#：这座沉寂的乡间村庄虽然没有正式的死灵法师势力，却也从未有修习我道者能在附近顺利开展工作。个中缘由众说纷纭：有人称几乎所有居民都是披着欺诈斗篷的亡灵仆从，也有人说这里是崔恩派死灵法术创始人的秘密基地。不论真相如何，务必当心。
+#{italic}#德斯镇#{normal}#：这座沉寂的乡间村庄虽然没有正式的死灵法师势力，却也从未有修习我道者能在附近顺利行事。个中缘由众说纷纭：有人称几乎所有居民都是披着欺诈斗篷的亡灵仆从，也有人说这里是崔恩派死灵法术创始人的秘密基地。不论真相如何，务必当心。
 
 #{italic}#伊格#{normal}#：在这里，敌人的敌人并非我们的朋友。仅仅是所谓的“正常”魔法，就足以让盘踞于此的教团陷入狂躁失控的状态；若有死灵法师现身，恐怕足以引发第二个烈火纪！
 
-不会再有任何帮助等着你，因为我们绝不容忍依赖他人者。如今只剩下一件事：证明自己有资格修习这门光荣之术……]], "_t")
+此后不会再有任何援手，因为我们绝不容忍依赖他人之辈。如今只剩下一件事：证明自己有资格修习这门光荣之术……]], "_t")
 t("of halfling feet", "半身人的脚", "_t")
 t([[Some men have said that the feet of halflings can nay be harmed, not by fire, blade nor magic. And they do say that this is a truly astounding thing. And some men consider the foot of a halfling to be an item of great luck and protection, and many have one hung above their door or mantle. Though these days 'tis frowned upon to go hunt for one, so 'tis considered a prized heirloom to be passed from father to son.
 
 But women do look upon men and declare them fools. "For how," say they, "Can the foot of a halfling be a lucky thing, when with their large uncomely feet they are not able to wear shoes and footwear of elegant crafts and beauteous materials? And especially 'tis a great misfortune unto them, as with their short stature they could really do with a decent pair of heels..."
 
-And lo, 'tis little mystery why halflings do look upon humans and say "The Big Folk really are very dumb."]], [[有人说半身人的脚不会受伤，火焰、刀剑和魔法都伤不了它。他们觉得此事着实惊人。于是一些人认为半身人的脚是能带来极大好运与庇护的物品，许多人将它挂在门楣上方或壁炉架上。由于目前大家并不赞成为此捕杀半身人，所以半身人的脚被视为贵重的传家宝，由父亲传给儿子。
+And lo, 'tis little mystery why halflings do look upon humans and say "The Big Folk really are very dumb."]], [[有些男人说，半身人的脚不会受伤，火焰、刀剑和魔法都伤不了分毫，还觉得此事着实惊人。于是一些人将半身人的脚视作能带来极大好运与庇护的宝物，许多人都会在门楣上方或壁炉架上挂上一只。如今世人已不齿于为此猎杀半身人，因此半身人的脚便成了贵重的传家宝，父子相传。
 
-但女人们却看着男人们，直说他们是傻瓜：“这些半身人的脚怎么可能象征幸运？瞧他们那双难看的大脚，根本穿不了以精湛工艺和美丽材料制成的鞋履。尤其不幸的是，他们身材矮小，着实很需要一双像样的高跟鞋……”
+可女人们却看着男人们，直斥他们愚蠢：“半身人的脚怎么可能象征幸运？瞧他们那双难看的大脚，根本穿不了工艺精湛、用料华美的鞋履。尤其倒霉的是，他们个头矮小，明明最需要一双像样的高跟鞋……”
 
-所以，半身人为何看着人类说“这些大个子真蠢”，也就不难理解了。]], "_t")
+所以，半身人为何会看着人类说“这些大个子真蠢”，也就不难理解了。]], "_t")
 t("Rogues do it from behind", "盗贼总爱从背后来", "_t")
 t([[An archer from the northern lands
 Claimed of his great renown
@@ -15843,7 +15843,7 @@ But by the names they kill]], [[北境来了一名弓箭手，
 
 他谈起直面吸血鬼领主，
 对方扬言叫他长年煎熬；
-射手给出了严厉的回敬：
+射手的回敬冷峻无比：
 一箭径直射穿对方大脑。
 
 南境来了一名战士，
@@ -15867,9 +15867,9 @@ But by the names they kill]], [[北境来了一名弓箭手，
 能让一整个帝国战栗惶恐。
 
 未知之地来了一名盗贼，
-毫无任何事迹为人所知；
+全无半点事迹为人所知；
 一跃、一闪，一柄暗藏的利刃，
-三位英雄皆尝到它那一刺。
+三位英雄齐尝刃尖一刺。
 
 射手倒下，弓弦尚未拨动，
 战士也同样一命呜呼；
@@ -16056,13 +16056,13 @@ I have my theories, unsettling as they are, as to what's coming over me - what I
 
 [……]
 
-埃兰达俯身看着我；我的肋骨伤势让他没法拥抱我。他说我本该已经死了。他找到了一样他认为是传说中生命之血的东西，把它灌进我的喉咙、倒进我的伤口。他说我正在愈合，可是……如果他猜错了，我们就不能回到他们那里。不能回到#{italic}#她#{normal}#身边——上次那件事之后不行。无论他们分析瓶中剩余物时会发现什么，我都不能让他们把我从埃兰达身边夺走，尤其是在他为我做了这一切之后。
+埃兰达俯身看着我；我的肋骨伤势让他没法拥抱我。他说我本该已经死了。他找到了一样以为是传说中生命之血的东西，把它灌进我的喉咙、倒进我的伤口。他说我正在愈合，可是……如果他猜错了，我们就不能回到他们那里。不能回到#{italic}#她#{normal}#身边——上次那件事之后不行。无论他们分析瓶中残留的东西会发现什么，我都不能让他们把我从埃兰达身边夺走，尤其是在他为我做了这一切之后。
 
-疼痛正在一点点消退，肋骨每分钟都在愈合。现在我能把气吸得稍深一些，之后才#FIREBRICK#撞上#LAST#那堵突如其来的#FIREBRICK#剧痛#LAST#之墙。感觉……很健康，甚至充满力量。不管我的爱人找到了什么，他的馈赠无疑能够滋养生灵……但我也感到了别的东西。受困。迷失。孤独。躺在家中，却仍在思乡。
+疼痛正一点点消退，肋骨也在分分秒秒地愈合。现在我能把气吸得稍深一些，之后才#FIREBRICK#撞上#LAST#那堵突如其来的#FIREBRICK#剧痛#LAST#之墙。感觉……很健康，甚至充满力量。不管我的爱人找到了什么，他的馈赠无疑能够滋养生灵……但我也感到了别的东西。受困。迷失。孤独。躺在家中，却仍在思乡。
 
 [……]
 
-我对侵袭我的东西已有猜测，尽管这些猜测令人不安——我怀疑它已经悄无声息地取代了我的潜意识；只要不集中精神，我就不断感觉有意识的思绪向它飘去；而我将注意力维持在其他任何事物上的能力，仿佛每分钟都在进一步衰退。自杀，或把自己送进安格利文的疯人院（如果他们肯这么仁慈），都行不通——听来或许自负，但我知道，我给埃兰达悲惨人生带来的幸福，是他活下去的唯一支撑。我相信，我能善加利用这份联结，以及随之而来的那些#FIREBRICK#反常得令人痛苦#LAST#的冲动……既不让爱人心碎，也不留下一个更加糟糕的世界。我会幸福，埃兰达会幸福，#FIREBRICK#他#LAST#也会幸福。]], "_t")
+我对侵袭我的东西已有猜测，尽管这些猜测令人不安——我怀疑它已经悄无声息地取代了我的潜意识；只要稍一分神，我就觉得清醒的思绪不断向它滑去；而把注意力留在别处的能力，仿佛正一刻不停地流逝。自杀，或把自己送进安格利文的疯人院（如果他们肯这么仁慈），都行不通——听来或许自负，但我知道，我给埃兰达悲惨人生带来的幸福，是他活下去的唯一支撑。我相信，我能善加利用这份联结，以及随之而来的那些#FIREBRICK#反常得令人痛苦#LAST#的冲动……既不让爱人心碎，也不留下一个更加糟糕的世界。我会幸福，埃兰达会幸福，#FIREBRICK#他#LAST#也会幸福。]], "_t")
 t("Elandar's journal (1)", "埃兰达的笔记 (1)", "_t")
 t([[I am increasingly certain that what I gave my love was not the Blood of Life.
 
@@ -16070,7 +16070,7 @@ Her demeanor has...  changed, but not in the way one would expect.  If I had giv
 
 She is terrified of losing me, losing this world, losing #{italic}#herself#{normal}# - but to what, I have no idea.  Ultimately, it does not matter what is running through her mind; I will study the texts in this ruin for summoning rituals, farportal schematics, or something else that would fulfill her plan for her.  She will get to see this "Gerlyk" once, for herself - and then his magic will be absorbed and it will be over.  Whatever this creature is, it can't give orders when it's dead.]], [[我越来越确信，我给爱人的并非生命之血。
 
-她的举止……变了，却不是预想中的变化。假如我给她的是某位被夏·图尔击伤、放干鲜血作为战利品的神祇精华，或者某个浑身枯萎之力的恶魔精华，又或者任何会影响心智的东西，我本以为她会开始举止反常——变得更加残忍、更加傲慢、少几分#{italic}#人性#{normal}#。然而……她的表现就像知道世界即将毁灭，却不能告诉任何人。她不断喃喃，说必须利用那座遗迹里的东西——我们甚至还不能告诉安格利文这座遗迹#{italic}#存在#{normal}#——建立一种新的魔法统治秩序，就像泰恩所希望的那样，“趁一切还来得及”。有什么东西正啃噬着她，她害怕我会查明真相；可除此之外……她几乎#{italic}#理智得过了头#{normal}#。
+她的举止……变了，却不是预想中的变化。假如我给她的是某位被夏·图尔击伤、放干鲜血作为战利品的神祇精华，或是某个饱受枯萎侵蚀的恶魔精华，又或是任何会影响心智的东西，我本以为她会开始举止反常——变得更加残忍、更加傲慢、少几分#{italic}#人性#{normal}#。然而……她的表现就像知道世界即将毁灭，却不能告诉任何人。她不断喃喃自语，说必须“趁一切还来得及”，利用那座遗迹里的东西——我们甚至还不能告诉安格利文这座遗迹#{italic}#存在#{normal}#——像泰恩所愿的那样建立一种新的魔法统治秩序。有什么东西正啃噬着她，她害怕我会查明真相；可除此之外……她几乎#{italic}#理智得过了头#{normal}#。
 
 她害怕失去我，失去这个世界，失去#{italic}#她自己#{normal}#——可会被什么夺走，我毫无头绪。说到底，她脑中究竟有何念头并不重要；我会研究遗迹里的典籍，寻找召唤仪式、远行传送门图纸，或任何能替她完成计划的东西。她将亲眼见到这个“盖里克”一次；随后他的魔力会被吸收，一切便会结束。不管这个生物是什么，死后就不能再发号施令。]], "_t")
 t("Argoniel's blood-runed athame", "艾格尼尔的血符仪式匕首", "_t")
@@ -16090,9 +16090,9 @@ it will be
 
 ]], [[#{italic}#触碰这把滴血的刀时，记忆汹涌灌入你的脑海——这一次，强烈得难以置信。你立刻扔下刀，庆幸自己只碰了朴素的刀柄，没碰泛着符文光芒的刀刃，也没碰刀下的血泊。片刻之后，你的思维开始解析、理解刚刚吸收的内容：#{normal}#
 
-痛。痛，孤独，还有寒冷，好冷，寒意还在不断加剧。梦里，我被这座#{italic}##FIREBRICK#[无法翻译的恶毒咒骂]#LAST##{normal}#牢笼困得一根手指也动不了。他从未得到机会。本可以照自己的意愿塑造世界。本可以创造一个安宁的世界，遍布草甸和起伏平缓的山丘，只怪其他诸神为了这个世界与他交战。也许人类正是他创造的——不管怎样，他一直守护着我们，保护我们免受那些#{italic}##FIREBRICK#[无法翻译的古老咒骂]#LAST##{normal}#乌贼的侵害，直到它们把他逼入虚空。
+痛。痛，孤独，还有寒冷，好冷，寒意还在不断加剧。梦里，我被这座#{italic}##FIREBRICK#[无法翻译的恶毒咒骂]#LAST##{normal}#牢笼困得一根手指也动不了。他从未得到机会。本可以照自己的模样塑造世界。本可以创造一个安宁的世界，遍布草甸和起伏平缓的山丘，只怪其他诸神为了这个世界与他交战。也许人类正是他创造的——不管怎样，他一直守护着我们，护着我们不受那些#{italic}##FIREBRICK#[无法翻译的古老咒骂]#LAST##{normal}#乌贼欺凌，直到它们把他逼入虚空。
 
-他在遥远的世界受苦，从未谋面的恶徒不曾告诉他缘由，便一点点抽走他的力量。不该这样。他必须获得自由。我必须获得自由。他必须来到埃亚尔，唯有如此，我们对埃亚尔的愿景才能最终实现。
+他在遥远的世界受苦，被从未谋面的恶徒一点点抽走力量，甚至没人告诉他缘由。不该这样。他必须获得自由。我必须获得自由。他必须来到埃亚尔，这样我们对埃亚尔的憧憬才能终于成真。
 
 那一切会
 
@@ -16157,12 +16157,12 @@ And so the chase continues. Over centuries beyond count Branzir has never stoppe
 
 This passage seems to point to the passage there, it seems to indicate there are no possible exits.
 You should not enter it.]], [[这里有一段铭文：
-面对弑神者布兰伊尔与其暗刃玛卓斯的怒火，欺诈之神瑞尔克仓皇逃窜。他逃入地城深处，却仍走到了尽头。走投无路的瑞尔克动用了自己的力量，深深潜入地下，设置陷阱，召唤怪物企图挫败他的对手。但布兰伊尔绝不会跟丢猎物。他紧追猎物，向地城更深处追去。无论瑞尔克逃得多快多远，甚至远远越过了认知的边界，弑神者总是跟在他身后，进行无尽的猎杀。
+面对弑神者布兰伊尔与其暗刃玛卓斯的怒火，欺诈之神瑞尔克仓皇逃窜。他逃入地城深处，却仍走到了尽头。走投无路的瑞尔克动用了自己的力量，深深潜入地下，设置陷阱、召唤怪物，企图挫败对手。但布兰伊尔绝不会跟丢猎物。他紧咬猎物不放，一路追入地城更深处。无论瑞尔克逃得多快多远，甚至远远越过了认知的边界，弑神者总是紧随其后，不死不休地猎杀。
 
-追击就这样延续至今。数不清的世纪以来，布兰伊尔穿行于无尽之境的重重险阻，追逐猎物，从未停下来休息或睡眠。即便死亡会是可喜的解脱，他心中仍只有狩猎，只有消灭那个懦弱的神。瑞尔克继续逃亡，每一次呼吸都是喘息，每一步都在奔逃；他那背叛者的心脏每次跳动都充满恐惧，只能越逃越深，直至时间的尽头。
+追击就这样延续至今。历经无数世纪，布兰伊尔穿行于无尽之境的重重险阻，追逐猎物，从未歇息片刻。哪怕死亡已是求之不得的解脱，他心中仍只有狩猎，只有消灭那个懦弱的神。瑞尔克继续逃亡，每一次呼吸都是喘息，每一步都在奔逃；他那背叛者的心脏每次跳动都充满恐惧，只能越逃越深，直至时间的尽头。
 
-这段文字似乎指向那边的通道，似乎表明那里没有任何出口。
-你不应该进入此地。]], "_t")
+这段铭文似乎指向那边的通道，意在表明那里没有任何出口。
+你不该踏入其中。]], "_t")
 t("infinite dungeon", "无尽地下城", "newLore category")
 t("The Hunter and the Hunted chapter 1", "猎人与猎物　第一章", "_t")
 t([[Branzir was the mightiest of the Sher'Tul hunters, and his fame was known at every Farportal. He could run for days without rest, cross terrain no others would dare to pass, and had senses more keen than all the wildest animals of Eyal. It was for this reason that Caldizar came to him at his forest keep and beseeched him to join in the Godhunt. At first Branzir refused, for he said he was not one to meddle in such mighty affairs, and he wanted but peace to hunt and fend for his family. But Caldizar convinced him that this life of peace was not possible whilst the schemes and machinations of the gods continued. And so reluctantly Branzir accepted, and took in his hands the great sword Madrath, and upon his shoulders was laid the title "Godslayer".
@@ -16179,7 +16179,7 @@ But Ralkur, in a last desperate effort, took on a pathetic and piteous form, and
 
 最后，他们抵达塔·埃亚尔的遥远彼岸，瑞尔克力竭坠落在沙滩上。他耗尽力量，变回矮小敦实的本来形貌，踉跄走过沙地，终于精疲力竭地倒下。布兰伊尔从后方水中起身；虽历尽磨难，他仍高大而威猛，径直走向瑟缩的神。布兰伊尔从鞘中拔出凶刃玛卓斯，抵住猎物的咽喉。
 
-瑞尔克作最后的垂死挣扎，化作卑微可怜的模样，哀号哭泣着恳求布兰伊尔饶命，许诺离开埃亚尔、永不归来。布兰伊尔看着神明之躯竟沦落至此，心有所动，答应了他，却以庄严的语调说道：“那便离开这个世界吧，如今我们凡人已宣称它归我们所有。断绝你对埃亚尔的一切影响，再也不得归来。若你辜负我的信任，便当恐惧：届时你每一次呼吸都必是喘息，每一步都必在奔逃，你那背叛之心每一次跳动都必因恐惧而剧烈搏动。因为我必来寻你，必将找到你；哪怕追至无尽之境的最深处，我也绝不停歇，直至双手扼住你的咽喉，将你的生命碾作尘埃。”他话音落下，风息天黑；因为夏·图尔如此发言时，其话语便成为力量之言，足以永远改变世界。瑞尔克听罢，心中涌起无法想象的恐惧；他忘却一切疲惫，立刻化作燕子，飞上高天，消失在视野之外。]], "_t")
+瑞尔克作最后的垂死挣扎，化作卑微可怜的模样，哀号哭泣着恳求布兰伊尔饶命，许诺离开埃亚尔、永不归来。布兰伊尔看着神明之躯竟沦落至此，心有所动，答应了他，却以庄严的语调说道：“那便离开这个世界吧，如今这世界已归我们凡人所有。断绝你对埃亚尔的一切影响，再也不得归来。若你辜负我的信任，便当恐惧：届时你每一次呼吸都必是喘息，每一步都必在奔逃，你那背叛之心的每一次跳动，都必在恐惧中狂震不止。因为我必来寻你，必将找到你；哪怕追至无尽之境的最深处，我也绝不停歇，直至双手扼住你的咽喉，将你的生命碾作尘埃。”他话音落下，风息天黑；因为夏·图尔如此出言时，其话语便化为力量之言，足以永远改变世界。瑞尔克听罢，心中涌起无法想象的恐惧；他忘却一切疲惫，立刻化作燕子，飞上高天，消失在视野之外。]], "_t")
 t("The Hunter and the Hunted chapter 3", "猎人与猎物　第三章", "_t")
 t([[Branzir returned to his people, and continued the hunt for the other gods, till but one god remained: Amakthel. Then the last great Godhunt began, as the Sher'Tul fought to overcome their maker and master. And this was no easy feat, for Amakthel was by far the strongest of all the gods, and many Sher'Tul were still loyal to their creator. Much blood was spilled before ever the assault on his throne could begin, and much blood would spill still after.
 
@@ -16188,9 +16188,9 @@ Now Ralkur had fled into the heavens with the full intent of passing beyond all 
 He watched with joy as he saw the Sher'Tul armies fall before the forces of Amakthel's fortress. He watched with anxiety as he saw the Sher'Tul finally break through the defences and come upon the great god himself. He watched with awe as he saw the nine Godslayers do battle with their creator, and several broken before his almighty wrath. And then he watched with utter terror as he saw the mightiest of all gods felled, and maimed and mutilated and bound, and cast into the darkest depths of the world.
 ]], [[布兰伊尔回归族人之中，继续狩猎其他神明，直至只剩最后一位神：阿马克泰尔。随后，最后一次伟大的猎神行动开始了，夏·图尔为战胜自己的创造者与主人而战。这绝非易事，因为阿马克泰尔远比其他所有神明强大，许多夏·图尔也依旧效忠于他们的创造者。在进攻其王座之前便已血流成河，而此后还将流下更多鲜血。
 
-布兰伊尔庄严的话语令瑞尔克深陷恐惧，他逃上天界，一心要永远去往凡人无法触及之处。但他飞得越高，恐惧便越发消退，心意也随之改变；因为他是骄傲的神，更是怀恨的神。他开始盘算如何报复令自己蒙羞的夏·图尔。于是瑞尔克化作雄鹰，飞到埃亚尔最高的火山上空，舒展双翼，借上升的热流高高滑翔，俯瞰下方大地发生的一切，静候复仇之机。
+布兰伊尔庄严的话语令瑞尔克深陷恐惧，他逃上天界，一心要永远去往凡人无法触及之处。但他飞得越高，恐惧便渐渐消退，心意也随之改变；因为他是骄傲的神，更是睚眦必报的神。他开始盘算如何报复令自己蒙羞的夏·图尔。于是瑞尔克化作雄鹰，飞到埃亚尔最高的火山上空，舒展双翼，借上升的热流高高滑翔，俯瞰下方大地发生的一切，静候复仇之机。
 
-他欣喜地看着夏·图尔军队倒在阿马克泰尔要塞的守军面前；他焦虑地看着夏·图尔终于突破防御，杀到大神本人面前；他敬畏地看着九位弑神者与创造者交战，其中数人被其无上神威击溃；最后，他惊恐万状地看着诸神中最强者被击倒、致残、毁伤并束缚，抛入世界最幽暗的深处。
+他欣喜地看着夏·图尔军队倒在阿马克泰尔要塞的守军面前；他焦虑地看着夏·图尔终于突破防御，杀到那位大神真身面前；他敬畏地看着九位弑神者与创造者交战，其中数人被其无上神威击溃；最后，他惊恐万状地看着诸神中最强者被击倒、致残、肢解并捆缚，抛入世界最幽暗的深处。
 ]], "_t")
 t("The Hunter and the Hunted chapter 4", "猎人与猎物　第四章", "_t")
 t([[Seeing the full powers of the Sher'Tul Ralkur felt paralysed with fear, and thought his quest for vengeance hopeless. But he bided his time still, and his patience was rewarded as he saw dissention begin to arise in the great race. When Caldizar disappeared and the Godslayers separated he felt his time was ripe, and he came upon the forest keep of Branzir under a storm of wrath. He flew down screeching, and spreading his wings he let loose spikes of steel that rained down on the keep, cutting through wood and stone and flesh. All who were in the keep were killed, and the air was filled with Ralkur's cackling laughter as he flew away.
@@ -16201,9 +16201,9 @@ But the vengeful god had been hasty at the last, for Branzir was out hunting at 
 t("The Hunter and the Hunted chapter 5", "猎人与猎物　第五章", "_t")
 t([[So Branzir set out alone, with Madrath in his sheath. It did not take long to find his prey, who had now stopped all attempts at hiding. He came upon the god in a settlement of lesser creatures who worshipped him, and he ruthlessly cut down the pathetic wretches that tried to protect their new deity. Ralkur fled at the sight of Branzir and his dark blade, filled with all-encompassing fright. But Branzir was not to be lost, and chased him into some nearby ruins. There Ralkur laid traps and summoned enemies and fled deeper into the darkness. But Branzir overcame them all and came on faster, till they reached the depths of the dungeons. And being out of space the god created new space and fled further, and kept on fleeing. And Branzir carried on chasing, not letting up for a second as the pursued god continued to delve deeper into the ground.
 
-And so the chase continues. Over centuries beyond count Branzir has never stopped to rest or sleep as he pursues his prey through the ravages of infinity. And though death would be a welcome reprieve he thinks only of the hunt and of vanquishing the cowardly god. Ralkur continues to run, and he does not take a breath that it is not a gasp, and he does not take a step that it is not in flight, and every beat of his traitorous heart is a pounding of terror as he flees deeper and deeper till the ends of time.]], [[于是布兰伊尔独自出发，玛卓斯收在鞘中。没过多久，他就找到了不再试图躲藏的猎物。瑞尔克身处一个崇拜他的弱小生灵聚落，布兰伊尔无情地砍倒了那些试图保护新神的可怜人。瑞尔克一见布兰伊尔和他的暗刃，便在无边的恐惧中逃走。布兰伊尔绝不会跟丢猎物，一路将他追入附近的遗迹。瑞尔克在那里布置陷阱、召唤敌人，逃向更深的黑暗；布兰伊尔克服一切阻碍，越追越快，直至二者抵达地城最深处。无路可逃的神创造出新的空间，继续向远方逃窜；布兰伊尔一刻也不放松追赶，而被追逐的神不断钻向大地深处。
+And so the chase continues. Over centuries beyond count Branzir has never stopped to rest or sleep as he pursues his prey through the ravages of infinity. And though death would be a welcome reprieve he thinks only of the hunt and of vanquishing the cowardly god. Ralkur continues to run, and he does not take a breath that it is not a gasp, and he does not take a step that it is not in flight, and every beat of his traitorous heart is a pounding of terror as he flees deeper and deeper till the ends of time.]], [[于是布兰伊尔独自出发，玛卓斯收在鞘中。没过多久，他便找到了猎物——对方此时已不再试图躲藏。瑞尔克身处一个崇拜他的弱小生灵聚落，布兰伊尔无情地砍倒了那些试图保护新神的可怜人。瑞尔克一见布兰伊尔和他的暗刃，便在无边的恐惧中逃走。布兰伊尔绝不会跟丢猎物，一路将他追入附近的遗迹。瑞尔克在那里布置陷阱、召唤敌人，逃向更深的黑暗；布兰伊尔克服一切阻碍，越追越快，直至二者抵达地城最深处。无路可逃的神创造出新的空间，继续向远方逃窜；布兰伊尔一刻也不放松追赶，那逃亡之神则不断向地底深处遁去。
 
-追击就这样延续至今。数不清的世纪以来，布兰伊尔穿行于无尽之境的重重险阻，追逐猎物，从未停下来休息或睡眠。即便死亡会是可喜的解脱，他心中仍只有狩猎，只有消灭那个懦弱的神。瑞尔克继续逃亡，每一次呼吸都是喘息，每一步都在奔逃；他那背叛者的心脏每次跳动都充满恐惧，只能越逃越深，直至时间的尽头。]], "_t")
+追击就这样延续至今。历经无数世纪，布兰伊尔穿行于无尽之境的重重险阻，追逐猎物，从未歇息片刻。哪怕死亡已是求之不得的解脱，他心中仍只有狩猎，只有消灭那个懦弱的神。瑞尔克继续逃亡，每一次呼吸都是喘息，每一步都在奔逃；他那背叛者的心脏每次跳动都充满恐惧，只能越逃越深，直至时间的尽头。]], "_t")
 
 ------------------------------------------------
 section "mod-tome/data/lore/iron-throne.lua"
@@ -16262,9 +16262,9 @@ The rumours you have heard are true. It is with a heavy heart that I confirm one
 
 This is a grave and unprecedented issue, so I decree an oath of silence to be laid upon all citizens of the Iron Throne, regardless of class and station: NO NEWS OF THIS INVASION MUST REACH FOREIGN EARS. We must maintain an image of stability and strength with the Allied Kingdom, as any signs of weakness or internal strife would be catastrophic to our alliance and future trade agreements. Any citizen found divulging this information to any outside party will be punished with exile. Rest assured, I will personally send messages to those outside the Throne who can be trusted with this information, and I trust this orcish intrusion shall be dealt with swiftly and decisively. So speaks the ruler of the Iron Throne, long may our empire endure.]], [[#{bold}#致钢铁王座全体市民的布告。愿帝国长存。#{normal}#
 
-你们听到的传言属实。我怀着沉痛之心确认，我们的一处矿井瑞库纳已被一支规模庞大、组织严密的兽人部队占领。我们在阻止这场威胁时为何会遭遇如此彻底的失败，至今仍是个谜——兽人入侵的源头尚不明确。在集结起足以夺回矿井、消灭兽人的部队之前，一个营的士兵将在瑞库纳周围建立防线。所有居住在周边大厅的平民均须撤离。
+你们听到的传言属实。我怀着沉痛之心确认，我们的一处矿井瑞库纳已被一支规模庞大、组织严密的兽人部队占领。我们在抵御这场威胁时为何会遭遇如此彻底的失败，至今仍是个谜——兽人入侵的源头尚不明确。在集结起足以夺回矿井、消灭兽人的部队之前，一个营的士兵将在瑞库纳周围建立防线。所有居住在周边大厅的平民均须撤离。
 
-这是一起严重且前所未有的事件，因此我下令钢铁王座全体市民，无论阶级与地位，皆须立下缄默誓言：绝不能让外国人听到任何入侵消息。我们必须在联合王国面前维持稳定强盛的形象，因为任何软弱或内乱的迹象，都会给我们的联盟和未来贸易协定带来灾难。任何向外界泄露这一消息的市民都将被放逐。请放心，我会亲自向王座之外可信任的人传递消息；我相信这次兽人入侵会得到迅速而果断的处置。钢铁王座的统治者如是说：愿帝国长存。]], "_t")
+这是一起严重且前所未有的事件，因此我下令钢铁王座全体市民，无论阶级与地位，皆须立下缄默誓言：绝不能让任何外邦之人听到此次入侵的风声。我们必须在联合王国面前维持稳定强盛的形象，因为任何软弱或内乱的迹象，都会给我们的联盟和未来贸易协定带来灾难。任何向外界泄露这一消息的市民都将被放逐。请放心，我会亲自向王座之外可信任的人传递消息；我相信这次兽人入侵会得到迅速而果断的处置。钢铁王座的统治者亲谕：愿帝国长存。]], "_t")
 t("Iron Throne trade ledger", "钢铁王座交易总账", "_t")
 t([[#{bold}#IRON THRONE TRADE LEDGER - Allied Kingdom#{normal}#
 #{italic}#Age of Ascendancy, 121#{normal}#
@@ -16356,7 +16356,7 @@ I can feel in my dreams, the dark depths. Bound, buried, forgotten. My mouth wan
 
 Must stay down here to be close to the dreams, yes yes. Must plant my mouth in the soil and watch it grow! It will devour me, and grow and grow, hmm hmm. It will call from the dark place, and bring back Him from the deepest below, oh yes.
 
--- Ta...moth... The mouth... yes yes!]], [[哈，我的嘴，它在品尝，它在感觉，嗯嗯。它在生长，是的是的！其他人正在变化，飞翔，尖叫，湿黏作响，扭曲变形。对利润不好，嗯嗯。我的牙齿，它们在生长，它们饥饿，是的。它们想逃出去！
+-- Ta...moth... The mouth... yes yes!]], [[哈，我的嘴，它在品尝，它在感知，嗯嗯。它在生长，是的是的！其他人正在变异，飞翔，尖叫，湿黏作响，扭曲变形。这可影响利润，嗯嗯。我的牙齿，它们在生长，它们饥渴难耐，是的。它们想逃出去！
 
 我能在梦中感觉到那黑暗深处。被束缚，被埋葬，被遗忘。我的嘴想要张开，想要尖叫，想要毁灭！嗯嗯，在地下深处，是的……想要出去！
 
@@ -16377,12 +16377,12 @@ This place makes you wonder if there is a way to end the curse.
 And if you can't overcome it you might be able to master it and take back a part of your life.
 Either way, you feel the time has come to do something more about this curse.
 ]], [[映入眼帘的，是一片宁静的草地。这里似乎有什么令你感到熟悉，但你并不十分确定。
-唯一可以确定的是，它让你从受诅咒的人生所带来的漫长苦难中得到了片刻喘息。
+唯一可以确定的是，它让你从受诅咒人生的漫长苦难中得到了片刻喘息。
 你感到体内的仇恨渐渐消融，仿佛连诅咒也暂时消退了。
 
-在这片宁静的草地中，你萌发出一个念头。是否有什么方法能结束诅咒？
-即使你无法消除诅咒，你也有可能掌控它，并且夺回自己的一部分人生。
-不管怎样，你感到是时候进一步应对这道诅咒了。
+这片地方让你不禁生出一个念头：是否有什么方法能终结这道诅咒？
+即便无法克服它，你或许也能将其掌控，夺回一部分属于自己的人生。
+不管怎样，你感到是时候对这道诅咒采取进一步行动了。
 ]], "_t")
 t("A Haunting Dream", "噩梦", "_t")
 t([[As you wander the meadow you grow more relaxed. You lie down for a moment and close your eyes...
@@ -16390,11 +16390,11 @@ t([[As you wander the meadow you grow more relaxed. You lie down for a moment an
 You wake up (if you can call it that) in a vivid dream. A small trail winds through the dense forest.
 The branches of the trees seem to close in around you. The tranquil feeling of the meadow is gone.
 Instead you feel the rising fear and hatred that rule your waking life. Further down the trail you hear voices.
-]], [[当你徜徉在这片草地上时，你感到身心更放松了一些。你惬意地躺下一会儿，闭上双眼……
+]], [[徜徉在这片草地上，你感到身心渐渐放松下来。你躺下小憩片刻，闭上双眼……
 
-你在清晰逼真的梦境中醒来（如果那也算醒来）。正前方有一条小径蜿蜒穿过茂密的森林。
-树枝似乎从四周向你合拢。草地带给你的宁静已荡然无存。
-取而代之的是渐渐涌起的恐惧与仇恨，那正是支配着你清醒时生活的情绪。沿着小径再往前，你听到了人声。
+你在清晰逼真的梦境中醒来（如果这也能算醒来）。正前方有一条小径蜿蜒穿过茂密的森林。
+树枝仿佛从四周向你合拢，草地带来的宁静已荡然无存。
+取而代之的是渐渐涌起的恐惧与仇恨——正是它们主宰着你清醒时的生活。沿着小径再往前，你听到了人声。
 ]], "_t")
 t("Bander's Notes", "班德的笔记", "_t")
 t([[#{italic}#You find a folded up piece of paper with some notes on it...#{normal}#
@@ -16502,11 +16502,11 @@ Suddenly you catch movement in the corner. One of the dogs appears to be alive. 
 That's when you notice shadows move across the floor towards the dog. The animal lifts its head as if listening to something.
 Together the dog and the shadows rise up to face you.
 ]], [[你走进洞穴，停下来让双眼适应黑暗。
-这里留有昔日战斗的痕迹。地上躺着两个穿着手工制护甲的骷髅，它们的手里仍握着简单但做工精良的武器。
-这两具尸体看起来还没死多久，本不该已经分解，却像遭到了严重啃噬。旁边还躺着几只大型犬的遗骸。
-突然间，你看到角落里有什么东西动了一下。其中一只狗似乎还活着。它又脏又瘦，动作也很不自然。
-你注意到一些阴影沿着地面向那条狗移动。这只狗抬起头，似乎在倾听着什么。
-那条狗站起身，阴影也从地面升起，一同面对着你。
+这里留有昔日战斗的痕迹。地上躺着两具身穿手工护甲的骸骨，手里仍握着朴素却做工精良的武器。
+这两具尸体看起来还没死多久，本不该已经腐朽，倒像是遭到了严重啃噬。旁边还躺着几只大型犬的遗骸。
+突然间，你看到角落里有什么东西动了一下。其中一只狗似乎还活着，它又瘦又脏，动作十分怪异。
+就在这时，你注意到几道阴影正沿着地面朝那只狗聚拢过去。那只狗抬起头，仿佛在倾听着什么。
+那只狗站起身，阴影也随之升起，一同面向你。
 ]], "_t")
 t("Kyless' Journal: First Entry", "凯勒斯的日记：第一篇", "_t")
 t([[#{italic}#This is a page from what you assume is Kyless' journal.#{normal}#
@@ -16521,12 +16521,12 @@ I'll have to learn to defend myself or let others do it for me. Still, this is b
 ]], [[#{italic}#你感觉这应该是凯勒斯日记中的一页。#{normal}#
 
 我终于离开了。我可没法在那个农场再待上一年。
-爸爸一点志气都没有。每次我和他去卖我们的庄稼时，商贩出多少价，他就接受多少。
-所以当商队过来招人时，我又怎能不去？我相信，我会很快回去看望父母。
-迄今为止，商队的工作都很无聊。但是我一直注意着那些商贩。
-他们让我跟着他们一起去城里。我学到了很多，假以时日，也许我能成为他们中的一员。
-商队也雇佣了另外两名搬运工。他们不肯透露，但我感觉之前的搬运工是在某场袭击中丧命。
-我必须学会保护自己，或者请其他人帮忙保护我。不过，这总比当农民强。
+爸爸一点志气都没有。每次我跟他去卖庄稼，商人出多少价，他就收多少。
+所以当商队过来招人时，我又怎能不去？我相信自己很快就能回去看望父母。
+到目前为止，商队的活计都很无聊，但我一直在留意那些商人。
+他们会让我跟着一起进城。我学到了很多，假以时日，也许我也能成为他们中的一员。
+商队还雇了另外两名搬运工。他们不肯明说，但我猜之前的搬运工是在某场袭击中丧命的。
+我必须学会保护自己，或者让别人代劳。不过，这总比当农民强。
 ]], "_t")
 t("Kyless' Journal: Second Entry", "凯勒斯的日记：第二篇", "_t")
 t([[#{italic}#This is a page from what you assume is Kyless' journal.#{normal}#
@@ -16542,15 +16542,15 @@ My mind can reach out. Control things. Control people. But there's more. Somethi
 Once I've mastered this I may be able to use it to advance in the caravan. I'm tired of just being a porter.
 ]], [[#{italic}#你感觉这应该是凯勒斯日记中的一页。#{normal}#
 
-贝里斯在森林中发现了什么——一具男尸和几具巨魔尸体。
-一开始我们以为他们同归于尽，身上却看不出任何外伤。可他们显然遭遇了什么可怕的事，从他们脸上就看得出来。
-贝里斯只是想离开。他不喜欢这种诡异的气氛。但这种白捡的便宜，我怎么可能错过。
-他们身上有一些钱和其他东西，我们瓜分了它们。那人身上还有一本书，我拿走了它。
-我一直钻研着那本书。那看起来似乎是某种魔法，但是却不像任何传说中所述的魔法体系。
-这更像是某种语言。一种用心灵思考或呼唤的方式。我正在学习这种语言。
-我听见脑海中传来窃窃私语般的声音。我发现自己也能以低语回应。
-我的心灵能够向外探触。我可以控制物体，控制别人。但还不止如此。外面还有某种存在。我必须把心灵探得更远。
-一旦我掌握了它，也许就能靠它来帮我在商队中获得晋升。我已经厌倦了只当搬运工的日子。
+贝里斯在林子里发现了些东西——一具男尸和几具巨魔尸体。
+一开始我们以为他们同归于尽，可身上却看不出任何外伤。不过他们显然遭遇了什么可怕的事，从他们脸上就看得出来。
+贝里斯只想离开，他不喜欢那种诡异的感觉。但这种白捡的便宜，我怎么可能错过。
+他们身上带着些钱和杂物，都被我们瓜分了。那人身上还有一本书，我拿走了。
+我一直在钻研那本书。它看起来像是某种魔法，却与故事里听过的任何魔法都不一样。
+这更像是某种语言，一种用心灵思考或呼唤的方式。我现在正在学。
+我听见脑海中传来窃窃私语般的声音，还发现自己也能低语回应。
+我的心灵能够向外探触，控制物体，控制他人。但还不止如此，外面还有某种存在，我必须向外探寻。
+一旦掌握了这门本事，也许就能借此在商队里谋得晋升。我已经厌倦了只当搬运工的日子。
 ]], "_t")
 t("Kyless' Journal: Third Entry", "凯勒斯的日记：第三篇", "_t")
 t([[#{italic}#This is a page from what you assume is Kyless' journal.#{normal}#
@@ -16632,13 +16632,13 @@ The cold iron hardens your resolve. Whether the curse consumes you or not, you w
 As the iron cuts your flesh, you slowly become aware of a sound coming from the direction of the meadow.
 Dogs barking. Following that come the voices of men. These must be Berethh's companions. Arriving too late.
 You rise and prepare to kill again.
-]], [[贝里斯已经死了。凯勒斯也被杀死了。商队全军覆没了。你过去的一切都不复存在。
-你曾以为能在这里找到想要的答案，但是却只找到了一个真相——你被诅咒了。
-当你试图将这些想法从头脑里赶出时，你发现自己正转动手中的那个铁质橡果。
-冰冷的铁质橡果让你的意志变得坚定。不管诅咒是否会吞噬你，你都要继续前行。
-当铁质橡果划破你的皮肤时，你才慢慢注意到从草原方向传来的声音。
-那是狗吠声。紧跟着传来的，是人的声音。他们肯定是贝里斯的同伴。他们来得太迟了。
-你起身准备再次杀人。
+]], [[贝里斯死了，凯勒斯也已丧命，商队全军覆没。你过去的一切都不复存在。
+你曾以为能在这里找到答案，却只得到了一个确凿的真相——你被诅咒了。
+试图将这些念头从脑海中驱散时，你发现自己正转动着手中的铁质橡果。
+冰冷的铁坚定了你的决心。不管诅咒是否会吞噬你，你都要继续前行。
+当金属划破你的皮肤时，你才慢慢注意到从草地方向传来的声响。
+那是狗吠声，紧随其后的还有人声。他们定是贝里斯的同伴，只是来得太迟了。
+你站起身，准备再次杀戮。
 ]], "_t")
 t([[Berethh lies dead. Kyless has been destroyed. The merchant caravan wiped out. Nothing of your past remains.
 You thought you might find answers in this place but you have been left with only one certainty. You are cursed.
@@ -16647,13 +16647,13 @@ The acorn now serves as a focus for your anger. Though the curse may consume you
 As the iron cuts your flesh, you slowly become aware of a sound coming from the direction of the meadow.
 Dogs barking. Following that come the voices of men. These must be Berethh's companions. Arriving too late.
 You rise and prepare to kill again.
-]], [[贝里斯死了。凯勒斯也被杀死了。商队全军覆没了。你过去的一切都不复存在。
-你曾以为能在这里找到想要的答案，但是却只找到了一个真相——你被诅咒了。
-当你试图将这些想法从头脑里赶出时，你发现自己正转动手中的那个铁质橡果。
-如今，这颗橡果承载着你所有的愤怒。尽管诅咒可能会吞噬你，但仍然有许多人理应承受你的怒火。他们会尝到这怒火的滋味。
-当铁质橡果划破你的皮肤时，你才慢慢注意到从草原方向传来的声音。
-那是狗吠声。紧跟着传来的，是人的声音。他们肯定是贝里斯的同伴。他们来得太迟了。
-你起身准备再次杀人。
+]], [[贝里斯死了，凯勒斯也已丧命，商队全军覆没。你过去的一切都不复存在。
+你曾以为能在这里找到答案，却只得到了一个确凿的真相——你被诅咒了。
+试图将这些念头从脑海中驱散时，你发现自己正转动着手中的铁质橡果。
+如今，这颗橡果凝聚着你所有的愤怒。尽管诅咒可能会吞噬你，但仍有许多人活该承受你的怒火——他们终将尝到这怒火的滋味。
+当金属划破你的皮肤时，你才慢慢注意到从草地方向传来的声响。
+那是狗吠声，紧随其后的还有人声。他们定是贝里斯的同伴，只是来得太迟了。
+你站起身，准备再次杀戮。
 ]], "_t")
 
 ------------------------------------------------
@@ -16696,9 +16696,9 @@ It's not fleeing, it's just tactical repositioning...
 ]], "_t")
 t([[Kor'Pul, Kor'Pul... When the farmer told me what this place was called it reminded me of something, and I think it's coming back to me now. My mother used to tell me a story about our ancestors, how they fled by ship to escape the grasp of an evil sorcerer who dominated the lands. The sorcerer was a vile necromancer who took advantage of the destruction from the Spellblaze and the Cataclysm to create huge armies of undead. The people fought against him time and time again, but though he would be defeated he would still come back, sometimes after hundreds of years. And that sorcerer's name was.... Kor'Pul.
 
-Probably just a coincidence.]], [[卡·普尔，卡·普尔……农夫告诉我这里的名字时，我觉得有些耳熟，现在好像渐渐想起来了。妈妈曾给我讲过我们祖先如何乘船逃离一名称霸大陆的邪恶巫师之手的故事。这名卑鄙的死灵法师利用魔法大爆炸和大灾变造成的毁灭，建立了庞大的不死军团。人们无数次地与他斗争，但即使他被打败了，仍会卷土重来，有时甚至隔了数百年。那个巫师的名字就是……卡·普尔。
+Probably just a coincidence.]], [[卡·普尔，卡·普尔……农夫告诉我这里的名字时，我觉得有些耳熟，现在好像渐渐想起来了。妈妈曾给我讲过一个关于我们祖先的故事——他们曾乘船远逃，只为摆脱一名称霸大陆的邪恶巫师的魔爪。这名卑鄙的死灵法师趁着魔法大爆炸与大灾变带来的浩劫，组建起庞大的不死军团。人们一次次与他抗争，可即便将他击溃，他仍会卷土重来，有时甚至隔上数百年。而那名巫师的名字正是……卡·普尔。
 
-——大概是个巧合吧。]], "_t")
+大概只是巧合吧。]], "_t")
 t([[It's quiet down here. And dark... very dark. I suppose I should have brought a lantern. Our motto is to bring light into dark places, but I guess I should have thought about that in practical terms. I've cleared out pretty much all of this area, and there's not much left to explore beyond this last room.
 
 This adventuring stuff is quite lonely, I must say. I guess keeping this journal helps a bit. I miss home a lot now. I miss... I miss Falia. Maybe I should have said something to her about how I feel... but I guess running away on an adventure seemed easier. Pah, how brave of me...
@@ -16766,13 +16766,13 @@ Mirvenia has been key to the discussions and the plans. She is a tactical genius
 She is a remarkable force for good, Mirvenia, popular with all the troops. I feel my normal iron rule smoothed by her presence. Too long have I led the cold life of a soldier... alone...
 
 Ah, the beating of my heart cannot be silenced. I must speak to Mirvenia, and tell her how I feel... I only hope she shares some inkling of my emotion.]], [[#{italic}#烈火纪711年，厄流月2日#{normal}#
-我们巩固了最后的希望的防御工事，也得到了各王国派来的更多援军。这里濒临大海，战略位置优越，正可作为进一步进攻兽人的基地。我希望能够在这里进一步扩建我们的设施。我正在和其他领导人起草一个盟约，只有大家团结合作，才能消灭这个威胁所有王国的可怕敌人。
+我们巩固了最后的希望的城防，也得到了各王国派来的更多援军。这里濒临大海，战略位置优越，正可作为继续向兽人进军的基地。我希望能大幅扩建此地的设施。眼下我正在与其他诸位领袖拟定盟约，唯有齐心协力，才能击退这个威胁各王国的可怕强敌。
 
-米雯尼雅在商议和规划中起到了关键作用。她是一个战术天才，我完全被她的博学多才震惊了。然而有个奇怪的女人始终陪伴在她左右，那个女人留着一头火红长发、穿着丝质长袍——她的名字叫莱娜尼尔。我的一个部下发誓说他看到这个女人踏着一团火焰切入了战场，将她面前所有的兽人化为灰烬。这样一位织法者身处我们之中，实在令人不安，但是米雯尼雅说我应当信任她。既然米雯尼雅这么说，我便必须相信她。
+米雯尼雅在商议与谋划中居功至伟。她是个战术天才，她的博学与才干屡屡令我惊叹。不过，她身边总跟着一个奇怪的女子，留着一头火红长发，身着丝质长袍——名叫莱娜尼尔。我的一名部下发誓说，他亲眼见到她乘着熊熊烈焰冲入战场，将面前的兽人尽数化为灰烬。有这样一位织法者在军中，实在令人不安，但米雯尼雅说我应当信任她。既然米雯尼雅这么说，我便必须相信她。
 
-米雯尼雅是一股了不起的正义力量，深受全军爱戴。她的存在让我一贯的铁腕作风也柔和了几分。我作为将领度过了太久太久冰冷孤独的岁月……
+米雯尼雅身上有股非凡的向善之力，深受全军爱戴。她的存在让我一贯的铁腕作风也柔和了几分。身为将领，我独自度过了太久太久冰冷的岁月……
 
-啊，我无法让这颗心停止悸动。我必须去找米雯尼雅，告诉她我的感受……只希望她对我也怀有一丝同样的情意。]], "_t")
+啊，我无法让这颗心停止悸动。我必须去找米雯尼雅，告诉她我的心意……只希望她对我也怀有一丝同样的情意。]], "_t")
 t([[#{italic}#6th of Flare, Year of Pyre 713#{normal}#
 Why is it only in times of darkness I turn to my journal? Today has been the darkest day in over two years, but it could have been darker still.
 
@@ -16800,20 +16800,20 @@ Died the 2th Summertide, Year of Ascendancy 108
 
 King of Kings, Founder of Last Hope, Purger of Orcs, Father of the Age of Ascendancy. Great is the memory of the warrior who fought for peace, and won.
 Quoth King Toknor: "I have lived for the future, a future of peace and prosperity, a future free for all. How happy I am to see that future now... Aye, and it is brighter than any sword, and stronger than any armour, and more enduring than any war. Though warrior I am in flesh and mind, my heart belongs to peace."]], [[生于烈火纪682年，厄流月23日
-死于卓越纪108年，炎华月2日
+逝于卓越纪108年，炎华月2日
 
-万王之王，最后的希望创始人，兽人清剿者，卓越纪的缔造者。这位为和平而战并赢得胜利的战士，值得世人永远铭记。
-图库纳国王曾言：“我为未来而活——一个和平繁荣、人人自由的未来。如今能亲眼见到这个未来，我何其欣慰……是啊，它比任何刀剑更明亮，比任何护甲更坚固，比任何战争更长久。纵然我在肉体与思想上都是一名战士，我的心却属于和平。”]], "_t")
+万王之王，最后的希望创建者，兽人清剿者，卓越纪的缔造者。这位为和平而战并赢得胜利的战士，值得世人永远铭记。
+图库纳国王曾言：“我为未来而活——一个和平繁荣、人人自由的未来。如今能亲眼见到这个未来，我何其欣慰……是啊，它比任何刀剑更明亮，比任何护甲更坚固，比任何战争更长久。纵然我身躯与意志皆为战士，我的心却属于和平。”]], "_t")
 t("All Hail Queen Mirvenia the Inspirer!", "启迪者米雯尼雅女王万岁！", "_t")
 t([[Born the 5th Flare, Year of Pyre 688
 Died the 2th Summertide, Year of Ascendancy 113
 
 Saviour of the Battle of Last Hope, Bringer of Unity, Soother of Hearts and Minds. Greatly is missed the alchemist that could change sorrow to joy, despair to hope, defeat to victory.
 Quoth Queen Mirvenia: "Nothing moves me more than seeing the sun set over Last Hope, seeing all the joy and beauty we have brought here bathed in glorious light. At moments like this I still feel him next to me, and I know I have lived a good life. Today has been a good day... Today I think I shall die."]], [[生于烈火纪688年，辉耀月5日
-死于卓越纪113年，炎华月2日
+逝于卓越纪113年，炎华月2日
 
-最后的希望战役的救世主，团结的缔造者，心灵的抚慰者。人们深切怀念这位能化悲伤为喜悦、化绝望为希望、化失败为胜利的炼金术士。
-米雯尼雅女王曾言：“没有什么比这一幕更令我动容：夕阳落在最后的希望之上，我们带到此地的一切欢乐与美好都沐浴在灿烂光辉中。每逢此刻，我依然觉得他就在身旁，也明白自己此生无憾。今天是个好日子……我想，今天我将死去。”]], "_t")
+最后的希望之战的拯救者，团结的缔造者，心灵的抚慰者。人们深切怀念这位能化悲伤为喜悦、化绝望为希望、化失败为胜利的炼金术士。
+米雯尼雅女王曾言：“没有什么比这一幕更令我动容：夕阳落在最后的希望之上，我们带到此地的一切欢乐与美好都沐浴在灿烂光辉中。每逢此刻，我依然觉得他就在身旁，也明白自己此生无憾。今天是个好日子……我想，我将在今日离世。”]], "_t")
 t("southspar", "南晶岛", "newLore category")
 t("The Pale King, part one", "苍白之王，第一章", "_t")
 t([[#{italic}#A study into Southspar's most unusual ruler.#{normal}#
@@ -16845,21 +16845,21 @@ To say the Dwarves scoffed at this would be an understatement; open, derisive la
 Drake held the small, drakeskin pouch high, opened it and emptied its contents onto the floor: Stralite, ground to dust, muddied with dirt and base metals, made unusable and worthless. The Dwarves of the Council gasped in horror at this waste, one (if rumours are to be believed) even fainting on the spot. Drake went on to say that, if his demands were not met, the entirety of the stralite beneath his island would meet the same fate as the stralite cast upon the chamber's floor.
 
 By the time Drake left the Iron Council, the Dwarves had agreed to pay thirty times the previous amount.
-]], [[#{italic}#对南晶岛不同寻常统治者的研究报告#{normal}#
+]], [[#{italic}#南晶岛最奇特统治者考述#{normal}#
 
 你可能从未听说过南晶岛。
 
-为什么你从未听说过呢？因为这是一个穷乡僻壤的岛国，在厄流纪和黄昏纪时，它坐落于塔·埃亚尔的海岸边。人人都说，南晶岛是一个适宜居住的地方：温和的气候，与大陆上的人类王国保持着良好的贸易关系，最幸运的是，整个王国坐落的这个岛屿拥有丰富的蓝锆石矿脉。
+你又怎会听说过呢？它不过是厄流纪与黄昏纪时期，坐落于塔·埃亚尔近海的一座偏远小岛国。据各方记载，南晶岛是个宜居之地：气候温和，与大陆上的人类王国贸易往来兴盛；最幸运的是，王国所在的岛屿蕴藏着丰富的珍贵金属——蓝锆石矿脉。
 
-尽管有此好运，南晶岛仍注定难有作为。为什么？一切都要归咎于它的统治者。据说，那是一个行事笨拙、年逾八旬且老糊涂的国王，他的名字早已被时间掩盖，他腐朽的统治几乎葬送了整个南晶岛。钢铁王座的矮人们听说岛下蕴藏着丰富的蓝锆石矿，便操纵国王，让他开采矿石并以远低于实际价值的价格卖给他们。同时，尽管南晶岛只有微不足道的军事力量，老国王仍执意把能召集到的军队派去援助大陆上的人类王国，参与他们与半身人的多场战争；在此之前，半身人甚至几乎不知道南晶岛的存在。这些莽撞的进攻，不但让训练不足、装备落后的部队在强大的半身人军队面前如害虫般被碾碎，还让半身人注意到了这座偏僻的岛屿。袭击几乎随即开始。
+尽管有此好运，南晶岛仍注定难有作为。为什么？一切都要归咎于它的统治者。据说，那是一个行事笨拙、年逾八旬且老糊涂的国王，他的名字早已湮没在时间的迷雾中，他腐朽的统治几乎葬送了整个南晶岛。钢铁王座的矮人们听说岛下蕴藏着丰富的蓝锆石矿，便操纵国王，让他开采矿石并以远低于实际价值的价格卖给他们。同时，尽管南晶岛只有微不足道的军事力量，老国王仍执意把能召集到的军队派去援助大陆上的人类王国，参与他们与半身人的多场战争；在此之前，半身人甚至几乎不知道南晶岛的存在。这些莽撞的进攻，不但让训练不足、装备落后的部队在强大的半身人军队面前如害虫般被碾碎，还让半身人注意到了这座偏僻的岛屿。袭击几乎随即开始。
 
-从现存的记录来看，国王对国家的衰落困惑不已，直到最后仍坚信自己的每一步都是正确的。在半身人开始袭击后不久，他便去世了。不管这是自杀、暗杀或者老死，都成了一个谜。老国王从未结婚，没有子女，他的家族剩下的只有他的远房表亲——一位叫德瑞克的少年人。
+从现存的记录来看，国王对国家的衰落困惑不已，直到最后仍坚信自己的每一步都是正确的。在半身人开始袭击后不久，他便去世了。至于是自杀、遇刺还是寿终正寝，都已成谜。老国王终生未娶、膝下无子，王族中仅存的血脉只有一位远房表亲——名叫德瑞克的年轻人。
 
-所以德瑞克继承了王位，南晶岛也由此进入了黄金时代。
+于是德瑞克登上王位，南晶岛也由此步入了黄金时代。
 
 #{bold}#1、德瑞克和半身人部落。#{normal}#
 
-对于新加冕的德瑞克，最大也最明显的威胁来自半身人日益频繁的袭击和出击。为此，他下令彻底重建南晶岛的军队，将一群乌合之众般的民兵改造成规模虽小却极其高效的战争机器。德瑞克知道，己方对半身人唯一的优势就是熟悉岛上地形。因此，他命令部队隐秘行动，携带小巧而能破甲的蓝锆石匕首，不用长矛和刀剑，并且只在对己方有利的条件下与半身人交战。南晶岛新建的“游荡者军”取得了成功。半身人虽人数众多，德瑞克的军队一次次精准打击却沉重挫伤了他们的士气；最后，半身人恼怒地宣称南晶岛“不值得费事”，撤军而去。
+对于新加冕的德瑞克，最大也最明显的威胁来自半身人日益频繁的劫掠与突袭。为此，他下令彻底重建南晶岛的军队，将一群乌合之众般的民兵改造成规模虽小却极其高效的战争机器。德瑞克知道，己方对半身人唯一的优势就是熟悉岛上地形。因此，他命令部队隐秘行动，携带小巧而能破甲的蓝锆石匕首，不用长矛和刀剑，并且只在对己方有利的条件下与半身人交战。南晶岛新建的“游荡者军”取得了成功。半身人虽人数众多，德瑞克的军队一次次精准打击却沉重挫伤了他们的士气；最后，半身人恼怒地宣称南晶岛“不值得费事”，撤军而去。
 
 南晶岛欢庆来之不易的和平与新获得的军事实力。但是对德瑞克来说，这番庆祝没有持续多久。他用于打造游荡者军匕首和护甲的蓝锆石没有落入矮人的口袋，他们为此十分不满。德瑞克已经拟定了一个计划——等计划完成，矮人们会更加恼火。
 
@@ -16871,9 +16871,9 @@ By the time Drake left the Iron Council, the Dwarves had agreed to pay thirty ti
 
 说矮人对此嗤之以鼻都算轻了；他们分明是在放声讥笑。尽管南晶岛不久前才击退半身人，钢铁王座的矮人仍认为以武力夺取岛上的蓝锆石毫无困难。德瑞克心里清楚他们确实做得到，正为威慑他们，他才把颈间的小口袋带到了议会。
 
-德瑞克高举着这只龙皮口袋并打开了它，里面的物品掉落了一地：磨成粉并掺杂了杂质和其他金属的蓝锆石——这种蓝锆石无法使用且毫无价值。议会的矮人们震惊于这种恐怖的浪费，某个矮人（如果传闻是真的）甚至晕了过去。德瑞克继续说，如果不满足他的要求，整个南晶岛蕴藏的蓝锆石矿都会变成这样。
+德瑞克高举着这只龙皮口袋并打开了它，将里面的东西尽数倒在地上：磨成粉末、掺杂着泥土与贱金属的蓝锆石——彻底无法使用，一文不值。议会的矮人们见此暴殄天物之举，惊骇得倒吸一口凉气，某个矮人（如果传闻是真的）甚至晕了过去。德瑞克继续说，如果不满足他的要求，整个南晶岛蕴藏的蓝锆石矿都会变成这样。
 
-当德瑞克离开钢铁议会时，矮人们以30倍的价钱签订了协议。
+当德瑞克离开钢铁议会时，矮人们已同意支付以往三十倍的价格。
 ]], "_t")
 t("The Pale King, part two", "苍白之王，第二章", "_t")
 t([[#{bold}#3. Drake and the Conclave Mages.#{normal}#
@@ -16910,13 +16910,13 @@ I leave you with a copy of one of the last pieces of Southspar's history, a part
 
 边境已无战事，矮人的金币迅速填满国库，许多人认为南晶岛的好运已经无以复加。然而，德瑞克还有最后一项任务要完成——处理孔克雷夫的事。
 
-一直以来，南晶岛都存在着一批定居于此的孔克雷夫法师。偏远的位置与老国王的昏聩，使他们能够进行大陆上不允许的实验、修习大陆上禁用的魔法。这些法师生性离群索居，只有少数人听说了新国王即位的消息，而且谁也没太在意。直到德瑞克的禁卫军踹开了孔克雷夫法师们的书房大门，国王本人随后走了进来，他们才终于重视起来。德瑞克给他们下达了最后通牒：
+一直以来，都有一小批孔克雷夫法师定居在南晶岛上。偏远的位置与老国王的昏聩，使他们能够进行大陆上不允许的实验、修习大陆上禁用的魔法。这些法师生性离群索居，只有少数人听说了新国王即位的消息，而且谁也没太在意。直到德瑞克的禁卫军踹开了孔克雷夫法师们的书房大门，国王本人随后走了进来，他们才终于重视起来。德瑞克给他们下达了最后通牒：
 
-“这里是南晶岛，我的国家，所以她疆界之内的一切都必须在我的掌控之中。包括她的人民，她的土地，她的资源以及她的魔法。我可以允许你们留在这里，但有一个条件：成为我的宫廷法师，遵守我的命令，并使用你们的魔法来改善王国。没有任务时，你们可以随意处理自己的事务，但你们必须首先忠于我。你们接受吗？”
+“这里是南晶岛，我的国家，所以她疆界之内的一切都必须在我的掌控之中。包括她的人民，她的土地，她的资源以及她的魔法。我可以允许你们留在这里，但有一个条件：成为我的宫廷法师，遵守我的命令，并用你们的魔法造福王国。没有任务时，你们可以随意处理自己的事务，但你们必须首先忠于我。你们接受吗？”
 
-孔克雷夫法师们的回应？大笑。但是这笑声并不是矮人们那样嘲笑的声音，而是难以置信的笑声。据说，法师们是这样回答的：
+孔克雷夫法师们的回应？大笑。但这并非矮人那般轻蔑的讥笑，而是出于难以置信的大笑。据说，法师们是这样回答的：
 
-“德瑞克国王！您何必拿如此严厉的最后通牒来打扰我们？只需提一个简单的请求就够了。不错，过去我们选择住在这里，或许只是为了避世，但南晶岛这颗冉冉升起的新星实在不容忽视。这个王国将愈发辉煌，我们也愿置身其中。我们接受。”
+“德瑞克国王！您何必兴师动众，下达如此严厉的最后通牒呢？只需简单提个请求就够了。不错，过去我们选择住在这里，或许只是为了避世，但南晶岛这颗冉冉升起的新星实在不容忽视。这个王国将愈发辉煌，我们也愿置身其中。我们接受。”
 
 摆脱了半身人的袭击，得到了矮人带来的财富，如今又有孔克雷夫的魔法赐福南晶岛。百姓不禁猜想，接下来还会发生什么呢？
 
@@ -16932,7 +16932,7 @@ I leave you with a copy of one of the last pieces of Southspar's history, a part
 
 #{bold}#5、德瑞克和苍白王国#{normal}#
 
-遗憾的是，从这里开始，关于南晶岛和德瑞克命运的确切史实便湮灭了。有人说，德瑞克的复活大获成功；当化为骷髅的德瑞克重登王座时，空洞头骨中的目光与生前毫无二致，南晶岛的国势也继续蒸蒸日上。另一些人则认为，他被从墓中归来者常有的疯狂攫住，并借助孔克雷夫赋予的新力量开始了将南晶岛淹没在鲜血中的恐怖统治。唯一可以确定的事实，是臣民在他死后给他的新称号：苍白之王德瑞克、苍白之王，或干脆叫苍白德瑞克。
+遗憾的是，从这里开始，关于南晶岛和德瑞克命运的确切史实便湮灭了。有人说，德瑞克的复活大获成功；当化为骷髅的德瑞克重登王座时，空洞头骨中的目光与生前毫无二致，南晶岛的国势也继续蒸蒸日上。另一些人则认为，他未能逃脱亡者复生常伴的疯狂，并借助孔克雷夫赋予的新力量推行恐怖统治，让南晶岛血流成河。唯一可以确定的事实，是臣民在他死后给他的新称号：苍白之王德瑞克、苍白之王，或干脆叫苍白德瑞克。
 
 最后，我为你附上一份南晶岛末期史料的抄本：一张残缺的羊皮纸，据称写于大灾变爆发、南晶岛随塔·埃亚尔其余地区一同沉入波涛之下的前一刻。
 
@@ -17006,13 +17006,13 @@ I must live. For you, my love, I will live.]], [[哦，塞西尔，你会怎么�
 
 我必须向你坦白一件事，亲爱的。你病入膏肓时，我为你炼制的那些药剂，让你能在我怀中多留几个星期的那些药剂，并非用我惯常的炼金术炼成。在拯救你的执念中，我绝望地转向了更黑暗的技艺。可它们虽让你多清醒了一阵，却无法让你继续留在我身边。
 
-我是多么渴望你……每到夜里，病痛几乎将我撕裂；只要你还在身边，我便能忍受这一切。可孤身一人的我没有那份力量，黑暗的念头又回来了。我的执念仍在。
+我多么思念你……每到夜里，病痛几乎将我撕裂；只要你还在身边，我便能忍受这一切。可孤身一人的我没有那份力量，黑暗的念头又回来了。我的执念仍在。
 
-如果你看到我所做的事情，你肯定会不赞成。你会感到恶心！每当想到你若看见现在的我会有何反应，我便畏缩不已。但是请理解我，亲爱的，请原谅我。因为我必须活下去！虽然每个早晨我都更加虚弱，但是我的意志却更加坚定。并且这也不仅仅是为了我自己……
+你若看到我所做的事，定会眉头紧锁。你会感到恶心！每当想到你若看见现在的我会有何反应，我便畏缩不已。但是请理解我，亲爱的，请原谅我。因为我必须活下去！虽然每个清晨我都愈发虚弱，但求生的意志却愈发坚定。而且，这不仅仅是为了我自己……
 
 在这片黑暗中，我有一个好消息要告诉你，亲爱的。我怀孕了。虽然你已经去世，你的血脉仍在我体内延续；即使我自己的肉体日渐枯萎，我仍能感觉到我们的孩子正在腹中成长。正因如此，我才继续进行这些实验，无论它们多么可怕。为了我们的孩子，我必须硬起心肠挣扎求生，不断延长自己的生命。
 
-在这寒冷的地宫中我又冷又孤单，我一直思念着和你一起度过的温暖时光。墙外潜伏着畸形怪物，它们疯狂的尖叫声折磨着我的耳朵，提醒我曾犯下的黑暗行径。但偶尔，我会感到腹中轻轻一踢，意志也随之更加坚定，随后便重新投入实验。
+我独自置身于这座阴冷的地宫中，寒意蚀骨、孤苦无依，总忍不住回想起与你共度的温暖时光。墙外潜伏着畸形怪物，它们疯狂的尖叫声折磨着我的耳朵，提醒我曾犯下的黑暗行径。但偶尔，我会感到腹中轻轻一踢，意志也随之更加坚定，随后便重新投入实验。
 
 我必须活下去。为了你，亲爱的。我将活下去。]], "_t")
 t("last hope graveyard", "最后的希望墓地", "newLore category")
@@ -17109,8 +17109,8 @@ Rest in peace
 #{normal}#]], [[#{bold}#
 这里躺着玛拉
 #{normal}#70 - 109#{italic}#
-你已预见自己的末日
-并面对了它
+你早知自己的末日
+却毅然直面
 安息吧
 #{normal}#]], "_t")
 t([[#{bold}#
@@ -17120,7 +17120,7 @@ Killed by a friend's untimely death dance
 #{normal}#]], [[#{bold}#
 信徒波顿
 #{normal}#86 - 117#{italic}#
-被一友人不合时宜的死亡之舞所杀
+死于友人一场不合时宜的死亡之舞
 #{normal}#]], "_t")
 t([[#{bold}#
 Tania Pure-Hearted
@@ -17184,7 +17184,7 @@ May you quickly be forgotten
 这里躺着败家子奥匹亚斯
 #{normal}#89 - 117#{italic}#
 死亡太便宜你了
-希望你能被迅速遗忘
+愿你早日被人遗忘
 #{normal}#]], "_t")
 t([[#{bold}#
 Wichman Toy
@@ -17248,7 +17248,7 @@ Death to the spellweavers!
 #{normal}#]], [[#{bold}#
 法师杀手法希拉
 #{normal}#78 - 104#{italic}#
-被她所对抗的黑暗魔法杀害
+死于她所对抗的黑暗魔法
 我们将永不遗忘
 织法者都去死吧！
 #{normal}#]], "_t")
@@ -17528,12 +17528,12 @@ No, NO! I have - I --- acci--- pain, such pa--______
 
 这装置精巧而简单，配方却耗费了我数月才臻于完美。两个小瓶连在一起：一瓶装着磨得极细的毒芹，另一瓶装着精心调制的锌化合物。瓶子一破，两种物质便与空气反应，喷出一大团剧毒气体！这个毒气陷阱效力绝佳，几分钟内便能置猎物于死地。我只需把小瓶藏在一片薄石板下，等猎物踩上去——砰，死定了！
 
-我备下了许多小瓶，足够用上整个狩猎季。到明年这个时候，我的战利品收藏就能与诸王的收藏相媲美了！
+我备下了许多小瓶，足够用上整个狩猎季。到明年这个时候，我的战利品收藏就能与诸王相媲美了！
 
 不过有一瓶好像不见了……我敢肯定它就在附近。
 
 
-不，不！我——我——意---好痛，好---______
+不，不！我——我——不小---好痛，好痛---______
 
 
 #{italic}#你找到一只落满灰尘的匣子，里面装着许多盛有粉末的小瓶。它们似乎还能使用。#{normal}#]], "_t")
@@ -17636,11 +17636,11 @@ Weisman]], [[亲爱的弑蚁者罗尔夫，
 
 哈！你克服了何等的艰难险阻！先别提巨龙与恶魔，这下我们有了一位从蚂蚁手下活下来的英雄！我这就以最快速度将这喜讯传到最后的希望——也许那里的人会为你举行一场庆祝游行！
 
-我希望你听懂了我之前话语中的讽刺，不过对一个连虫子都对付不了的人，我显然也指望不了太多。请允许在下向你介绍一种更值得真正冒险家一见的野兽吧。我一路向南。一天晚上，我走在一条废弃的山道上，正想着第二天可能遇到什么宝藏与考验，突然眼前满是耀眼的光芒！我站在这光芒之中，周围被照得几乎亮如白昼，就在这时，我看见了它。
+希望你听出了我方才话里的讽刺，不过对一个连虫子都对付不了的人，我显然也指望不了太多。容我向你介绍一种更配得上真正冒险家一见的野兽吧。我一路南行，有天晚上走在一条废弃的山道上，正想着次日会遇上什么宝藏与考验，突然眼前满是耀眼的光芒！我站在光芒之中，周遭被照得几乎亮如白昼，就在这时，我看见了它。
 
-真是难以言喻的壮丽景象！它扇动着烈焰之翼，所过之处空气本身都嘶嘶作响、余烟袅袅。我惊讶地看到它停在几码之外的岩石上。它立足的岩石亦在那灼人的高热下扭曲变形。就在那一刻，罗尔夫，我总算明白了成为一名冒险家的真正意义——我们这个世界上，总还有更多令人惊叹、令人震撼的事物。
+真是难以言喻的壮丽景象！它扇动着烈焰之翼，所过之处连空气都嘶嘶作响、余烟袅袅。我屏息惊叹，看着它落在几码外的一块凸岩上，利爪下的石头在灼人的高热中扭曲变形。就在那一刻，罗尔夫，我总算明白了成为一名冒险家的真正意义——我们这个世界上，总还有更多令人惊叹、令人震撼的事物。
 
-希望你能从我的经验里学到些什么。
+希望你能从我的经历中学到些什么，
 威斯曼]], "_t")
 t("letter to Weisman (2)", "写给威斯曼的信 (2)", "_t")
 t([[Dearest Weisman,
@@ -17687,7 +17687,7 @@ Wishing you and your ale a hearty good-bye,
 
 Weisman.]], [[罗尔夫，
 
-那场战斗我什么都不记得了，唯一记得的就是靠近那个恐怖而强大的东西时的纯粹恐惧。在根本不可能战胜的敌人面前逃跑，不丢人吧？去客栈喝麦酒也许是个好主意，但也许彻底战胜自己的恐惧才是更好的选择……希望你能原谅我，但我必须打倒这个怪物，哪怕穷尽余生。
+那场战斗我什么都不记得了，只记得靠近那恐怖而强大的存在时，心头涌起的纯粹恐惧。在根本不可能战胜的敌人面前逃跑，不丢人吧？去酒馆喝麦酒也许是个好主意，但或许彻底战胜自己的恐惧才是更好的选择……希望你能原谅我，但我必须打倒这个怪物，哪怕穷尽余生。
 
 衷心祝你和你的麦酒一切安好，就此别过，
 
@@ -17701,7 +17701,7 @@ Your friend,
 
 Rolf.]], [[威斯曼，
 
-愿祖先的财运保佑你收到信时身体安康。老朋友，你没必要向我证明你的勇武，我已完全了解你是多么的勇敢。请千万不要回去和那东西战斗！如果非得我亲自把你拖走，那我就这么做。但我还是求你，换个战斗的对手吧！
+愿祖先的财运保佑你收到信时安康无恙、精神饱满。求你了，老朋友——你没必要向我证明你的勇武，我再清楚不过你有多勇敢。千万别再去追杀那……那东西了！如果非得我亲手把你拖走，我可真会这么干。但我还是求你，另找个对手去打吧！
 
 你的朋友，
 
@@ -17712,7 +17712,7 @@ t([[Last Will and Testament of Rolf Two-Axes
 I have failed. Oh by the great wyrm's maw, I have failed! The beast Weisman set out to slay was dead already by another's hand, but its corruption remained still. When I arrived in its chamber, Weisman was already half-gone; he was hacking away at foes only he could see. When I tried to stop him, he turned his axe on me... I am beaten and broken, hiding in some crevasse away from... from my own friend, who through the corruption in this place has been perverted into a monstrosity my axes were unable to fell. I hold no doubt that this is the last time I shall put quill to parchment, as even now I can hear my old friend's perverted voice.. calling to me. I bequeathe my belongings to any who slay ...
 #{italic}#(the ink blotch seems to indicate Weisman had caught up to his old friend, one-half of that abomination)#{normal}#]], [[双斧罗尔夫的遗嘱
 
-我失败了。啊，以巨龙之口起誓，我失败了！威斯曼此行本要猎杀的那头野兽，早已死在他人之手，但它的腐化仍然残留于此。当我赶到它的巢穴时，威斯曼已经迷失了大半心智；他正朝着只有他自己看得见的敌人挥斧乱砍。我想要阻止他，可他把斧头转向了我……我遍体鳞伤、心力交瘁，只能躲进某道裂隙中，躲开……躲开我自己的朋友，他已被此地的腐化扭曲成我的双斧无法放倒的骇人怪物。我毫不怀疑这是我最后一次提笔，因为此刻我已能听见老友那扭曲的声音……在呼唤着我……我之财物将赠予任何能杀死…
+我失败了。啊，以巨龙之口起誓，我失败了！威斯曼此行本要猎杀的那头野兽，早已死在他人之手，但它的腐化仍残留于此。当我赶到它的巢穴时，威斯曼已经迷失了大半心智；他正朝着只有自己能看见的敌人挥斧乱砍。我试图阻止他，可他把斧头转向了我……我遍体鳞伤、心力交瘁，只能躲进一道裂隙中，躲开……躲开我自己的朋友，他已被此地的腐化扭曲成了连我双斧也无法斩倒的骇人怪物。我毫不怀疑这是我最后一次提笔，因为此刻我已能听见老友那扭曲的声音……在呼唤着我……我将全部财物遗赠给能杀死……
 #{italic}#（这块墨渍似乎表明，威斯曼追上了他的老友，而老友成了那怪物的另一半）#{normal}#]], "_t")
 t("myths of creation", "创世神话", "newLore category")
 t("memories of Artelia Firstborn", "首生者亚特莱的记忆", "_t")
@@ -17732,11 +17732,11 @@ In all those centuries I still searched for the woman and found no trace. I know
 
 我依稀记得自己第一次醒来，第一次呼吸，这个世界新鲜的空气使我充满了活力。我睁开双眼，只见一个光辉夺目的身影立在我上方。她高挑而纤瘦，一头及地的银色秀发如丝般柔顺。她雪白的肌肤似乎散发着莹莹的光芒，双眸比群星更加明亮。
 
-我凝视着她，仿佛过了一个世纪，她也望着我，我看见泪水渐渐盈满她的双眼。虽然这时的我还没有办法发出声音，但是我在想为何她看起来如此悲伤，随后我在脑海中感知到了她的回答，“你是这么的美丽，比世上任何东西都要美丽。但这世界却充满了痛苦和悲伤，我不忍想到我所创造的生命受到伤害。我将赐予你力量，让你能度过漫长岁月，赋予你声音来表达自身的所有欲望，但沉重的悲伤却将伴随你到永远，我为此哭泣……”
+我凝视着她，仿佛过了一个世纪，她也望着我，我看见泪水渐渐盈满她的双眼。虽然这时的我还没有办法发出声音，但是我在想为何她看起来如此悲伤，随后我在脑海中感知到了她的回答，“你是如此美丽，远胜世间万物。但这世界却充满了痛苦和悲伤，我不忍想到我所创造的生命受到伤害。我将赐予你力量，让你能度过漫长岁月，赋予你声音来倾诉心中所愿，但沉重的悲伤将永远伴随你，我为此哭泣……”
 
-我感到力量涌入了四肢，声音从喉咙中涌出。我站起来环顾四周，惊叹于周围的世界与头顶的群星，欢喜地放声歌唱。那女人听到我的歌声，便露出笑容，止住了泪水，我便又唱了一会儿，想让她开心。但随后我说，“只有我一个人吗？” 她点了点头，说：“没有其它的人像你一样了。” 听到这句话，我感到很悲伤，而她似乎看穿了我心中的孤寂。女人犹豫了一会，说：“虽然这会让我痛苦，但我无法拒绝你的愿望。你现在将要沉睡，当你醒来时，身边会有和你一样的人，而你将走进这个破碎的世界，尝试修复它。”
+我感到力量涌入四肢，嗓音在喉间升起。我站起来环顾四周，惊叹于周围的世界与头顶的群星，欢喜地放声歌唱。那女人听到我的歌声，便露出笑容，止住了泪水，我便又唱了一会儿，想让她开心。但随后我问道：“只有我一个人吗？”她点了点头，说道：“世上再无与你相同之人了。”听到这句话，我感到很悲伤，而她似乎看穿了我心中的孤寂。女人犹豫了一会，说：“虽然这会让我痛苦，但我无法拒绝你的愿望。你现在将要沉睡，当你醒来时，身边会有和你一样的人，而你将走进这个破碎的世界，尝试修复它。”
 
-她一说完我便立刻再次陷入沉睡，当我醒来时发现世界变了，空中燃起了一道耀眼的光芒——这就是新生的太阳。接着我看到周围许许多多和我一样的人们，还有一些人虽然长相相似，却有着迥异的能力与个性。我将他们唤醒并聚集起来，我们都为有同伴而感到高兴，并决定称呼自己为阿洛。但那个女人已经离去，其他人都对她一无所知；我四处寻觅，却始终找不到她的踪迹。
+她一说完我便立刻再次陷入沉睡，当我醒来时发现世界变了，空中燃起了一道耀眼的光芒——这就是新生的太阳。接着我看到周围还有许许多多与我一样的人，还有一些人虽然长相相似，却有着迥异的能力与个性。我将他们唤醒并聚集起来，我们都为有同伴而感到高兴，并决定称呼自己为阿洛。但那个女人已经离去，其他人都对她一无所知；我四处寻觅，却始终找不到她的踪迹。
 
 时光如水，岁月如梭，我们发现了其它生物，但它们往往邪恶而凶残，于是我们对其发动了战争。接着我们发现了夏·图尔，他们倾慕于我们的美丽，并传授了我们魔法技艺。随后战争爆发，我们中的一些人帮助他们作战，但很快我们便发现，自己无力与这些大师并肩作战。于是我们退回丛林，而战争仍在激烈进行，最终以灾难告终。
 
@@ -17757,18 +17757,18 @@ And Gerlyk was sad, and looked at Human and said, "I am sorry, but this is not a
 And Gerlyk walked into the Darkness.
 But Human did not cry, for the coal in his heart burned hot, and he knew he was not truly alone.]], [[在日月初生之时，埃亚尔亦从黑暗中诞生。
 那时盖里克与他的三个兄弟一起漫步在埃亚尔之上。
-但有天当盖里克独行时，他感到了寂寞，他的内心渴望着同伴。
-于是盖里克拿来一块燃烧的煤炭，在它周围放上石头，裹上泥土，再用清水浸润，把自身的气息灌注其中，它便有了生命——盖里克将他命名为人类。
+但有一天，盖里克独行时感到了寂寞，内心渴望着同伴。
+于是盖里克取来一块燃烧的煤炭，在它周围放上石头，裹上泥土，再用清水浸润，将自身的气息灌注其中，它便有了生命——盖里克将其命名为人类。
 随后盖里克将人类带去给他的兄弟们看。
-但盖里克的兄弟们心生嫉妒，将人类撕裂开来。他的一名兄弟夺取了石头，一名兄弟夺取了泥土，另一名兄弟夺取了清水。
+但盖里克的兄弟们心生嫉妒，将人类撕裂开来。一名兄弟夺走了石头，一名兄弟夺走了泥土，另一名兄弟夺走了清水。
 盖里克很悲伤，但他用剩下的炽热煤炭又造了一个人类。
-随后，拿着泥土的兄弟也学着他创造生命，但做出来的生物比较矮小，他将这种生物命名为半身人。
-同时另一名掌握石头的兄弟用石头做出了一种厚实的生物，这种生物被命名为矮人。
-拿着清水的兄弟也造出了一种清瘦的生物，并将其命名为精灵。
-但盖里克的兄弟们又因彼此的造物心生嫉妒，他们争斗起来，最终全都死去。精灵、矮人和半身人见自己的创造者倒下，都哭了起来。
+随后，夺得泥土的兄弟学着他创造生命，却造出了矮小的生灵，他称之为半身人。
+夺得石头的兄弟造出了敦实的生灵，称之为矮人。
+夺得清水的兄弟造出了纤瘦的生灵，称之为精灵。
+但盖里克的兄弟们又因彼此的造物心生嫉妒，彼此厮杀，最终全都死去。精灵、矮人和半身人见自己的创造者倒下，都哭了起来。
 盖里克十分难过，他看着人类说：“对不起，现在已不是创世者的时代了，我也必须离开。”
 于是盖里克缓缓步入了黑暗。
-人类并未因此哭泣，因为他胸中的煤炭炽热地燃烧着，而他知道自己并非真正孤单。]], "_t")
+人类并未因此哭泣，因为他胸中的煤炭炽热地燃烧着，他知道自己并非真正孤单。]], "_t")
 t("a logical analysis of creation, by philosopher Smythen", "创世的逻辑分析，哲学家斯迈森著", "_t")
 t([[Many are the tales of how our world was made, from the absurd to the romantic to the horrific. But they are all mere myths, with no more than seeds of truth to even the most reliable. The history of our race goes back far, but it is tantalisingly scant in details from before we met the other races. Indeed, it is only through our battles with the others that we halflings have any ancient records at all.
 
@@ -17788,11 +17788,11 @@ However there remains the matter of the Sher'Tul. Clearly these were of greater 
 
 So what happened to these gods after they had made the races which we see today? One must presume strife between them, and that they killed themselves, or took their battle away from the world. Our creator, seeing the other gods killed or left, must have then entrusted the world to us halflings, knowing that we would rule over it in his stead. This is why at every point in history we have played a pivotal role in the shaping of our world. It is our rightful inheritance, and it is our duty to rule it well.]], [[关于世界如何诞生，有许多故事，有的荒诞不经，有的浪漫无比，有的则令人恐惧。但它们都只不过是神话而已，即使其中最可信的也只包含些许真相的种子。我们的种族历史悠久，但是与其它种族有交集前的历史记载较为稀少。事实上，唯有通过与其它种族的战争，我们才留下了这些古老的记载。
 
-精灵们可能拥有关于古代历史最多的知识，但他们对此沉默寡言。由此只能判断，他们要么并不知情，要么就是真相令他们蒙羞。后者当然一点都不会让我感到意外。
+人们或许以为精灵最了解远古历史，但他们对此沉默寡言。由此只能判断，他们要么并不知情，要么就是真相令他们蒙羞。后者当然一点都不会让我感到意外。
 
-人类的神话比他们的脑细胞还多。似乎每个村庄都有好几个版本的当地传说，通常是历经世代口口相传。很明显，他们的任何神话都不可能被解读为含有丝毫真相。
+人类的神话比他们的脑细胞还多。似乎每个村庄都有好几个版本的当地传说，通常是历经世代口口相传。很明显，他们的神话里绝不可能藏有丝毫真相。
 
-矮人们对自身的起源不愿多谈。他们说，谈论这种事“不能盈利”。但在进一步施压（与贿赂）后，这些家伙也是会透露一点细节的。他们的种族内普遍认为自身是马基·埃亚尔里最后被创造出的——被称为“最终之作”。在他们的语言中其他的种族被称为“原型”。这个观点真是荒诞，而且我们只需看看矮人社会的其他方面，就知道他们本就是个怀有可笑观念的荒诞种族。如果他们这副模样就算完美，那无论创造我的是哪位神明，我都得感谢他让我存有缺陷！
+矮人们对自身的起源不愿多谈。他们说，谈论这种事“无利可图”。但在进一步施压（与贿赂）后，这些家伙也是会透露一点细节的。他们举族笃信自己是马基·埃亚尔最后被创造出来的种族，自诩为“最终之作”。在他们的语言中其他的种族被称为“原型”。这个观点真是荒诞，而且我们只需看看矮人社会的其他方面，就知道他们本就是个怀有可笑观念的荒诞种族。如果他们这副模样就算完美，那无论创造我的是哪位神明，我都得感谢他让我存有缺陷！
 
 神明的话题当然是道难题。显然，如今世上没有神圣力量在发挥作用。可是我们所知的世界并非凭空而来，就算是伟大的夏·图尔也显然只是操纵世界而已——他们并没有创造它。
 
@@ -17863,7 +17863,7 @@ Aye, and Gerlyk did walk abroad that night, into Darkness beyond, and has ne'er 
 t("ancient elven ruins", "古代精灵废墟", "newLore category")
 t("ancient papyrus scroll", "古老的莎草卷轴", "_t")
 t([[Death is nearing. I can feel her chilling breath down the back of my neck. So many of us firstborn have passed on already. I cannot allow it... I will not let myself rot into dirt like the others. I am the mightiest of the Shaloren - I have a right to life!
-]], "死亡正在逼近。我能感到她在我脖子后面冰冷的呼吸。我们这些首生者中已有许多人逝去。我不能容忍……我不会让自己像其他人一样化为尘土。我是最强大的永恒精灵——我有权活下去！\n", "_t")
+]], "死亡正在逼近。我能感到她冰冷的气息拂过我的后颈。我们这些首生者中已有许多人逝去。我不能容忍……我不会让自己像其他人一样化为尘土。我是最强大的永恒精灵——我有权活下去！\n", "_t")
 t([[Death mocks my experiments. I can preserve the flesh of my servants, tightly wrapped and salted, treated with the correct chemicals. I can animate them, make them shuffle about the empty halls of my mausoleum. But they are but empty shells, devoid of any soul. Is this how my majesty is to end? I demand a greater fate...
 
 My days are numbered. Each night that passes saps strength from me. I must find the way to preserve my soul within my flesh. My greatness cannot be allowed to fade.]], [[死亡嘲弄着我的实验。我可以保存侍从们的血肉，将他们紧紧包裹、以盐腌渍，并用正确的化学药剂加以处理。我可以驱动他们，让他们在我陵寝空荡的厅堂间蹒跚游荡。但他们不过是没有任何灵魂的容器。难道我的威严就要这样终结？我的命运理应更加伟大……
@@ -17894,11 +17894,11 @@ t([[Oh, what terrible horrors! Demons, clawed creatures, dark smog, clouds of ac
 
 It was when I was studying the moonstone, and as the red star was rising again before the dawn. The stone glowed blood-red and suddenly portals awakened in the rock of the valley. From them poured forth all manner of demonic creatures! I put my ring of invisibility on and fled into the caves. But now the creatures are everywhere! The caves are infested with them, prowling about like hungry animals.
 
-And there is something... something terrible. In the shadows, in the darkness, I can sense it looking for me. It stalks me, an invisible hunter after invisible prey. Now and then I hear the cracking of a terrible whip. I must stay hidden...]], [[啊，真是可怕极了！一群恶魔，长着利爪的生物，黑暗的烟雾，酸性的毒云，熔岩覆盖的肌肤！这群家伙到底是从哪里来的？！
+And there is something... something terrible. In the shadows, in the darkness, I can sense it looking for me. It stalks me, an invisible hunter after invisible prey. Now and then I hear the cracking of a terrible whip. I must stay hidden...]], [[啊，真是可怕极了！恶魔、长着利爪的怪物、漆黑的浓烟、酸蚀的毒云、覆满熔岩的身躯！这些东西到底是从哪里来的？！
 
-那时我正在研究月亮石，那颗红色的星星正在黎明前的夜空升起。月亮石泛起血红的光芒，山谷的岩石中突然开启了许多传送门。各种各样的恶魔从中涌出！我连忙戴上隐形戒指逃进山洞，但现在那些生物到处都是！山洞里满是这些家伙，像饥饿的动物一样四处游荡。
+那时我正在研究月亮石，那颗红星正在黎明前的夜空升起。月亮石泛起血红的光芒，山谷的岩石中突然开启了许多传送门。各种各样的恶魔从中涌出！我连忙戴上隐形戒指逃进山洞，但现在那些怪物到处都是！山洞里满是这些家伙，像饥饿的野兽一样四处游荡。
 
-而且，还有某种东西……某种可怕的存在。在阴影里，在黑暗中，我能感觉到它在寻找我。它正悄悄追踪着我，一个隐形的猎人，追踪着同样隐形的猎物——我。我时不时能听到可怕的鞭子抽响声，我必须赶紧藏起来……]], "_t")
+而且，还有某种东西……某种可怕的存在。在阴影里，在黑暗中，我能感觉到它在寻找我。它正悄悄追踪着我——一个隐形的猎人，盯上了同样隐形的猎物。我时不时能听到骇人的长鞭抽击声，我必须赶紧藏起来……]], "_t")
 t("Rassir's journal part 3", "拉希尔的旅行日记 第三部分", "_t")
 t([[I fell asleep in a dark hollow, but my sleep was troubled by terrible dreams. The dreams are so vivid in my mind!
 
@@ -17912,15 +17912,15 @@ Am I going mad? The name “Urh'Rok” still rebounds through my skull and my vi
 
 Yes, yes, this is all clearly an illusion! A strange nightmare that I shall wake up from. I shall take the ring off, and go visit the lovely moonstone again. Once I see the stars all shall be well...]], [[我在一处阴暗的洼地里睡着了，但可怕的梦境搅得我睡不安稳。那些梦境在我脑海中是如此清晰鲜明！
 
-我看见了那颗红星，它化作一片漂浮在夜空中的火焰之地，到处都是长着黄眼睛和饥渴红嘴的黑色生物。而在那颗红星彼端，极其遥远的地方，有一个黯淡的世界，但它的地表四处崩裂、支离破碎。随着那个世界旋转，分裂的大陆彼此猛烈挤压，熔岩向上喷涌，大片陆地沉入地底。一张张恶魔的巨口仰天发出惨叫，随即消失在烈焰的死亡之中。那个世界仿佛正在将自己撕成碎片，却有某种意志的力量正拼命想要将它维系在一起。
+我看见了那颗红星，它化作一片漂浮在夜空中的火焰之地，到处都是长着黄眼睛和饥渴红嘴的黑色生物。而在那颗红星彼端，极其遥远的地方，有一个黯淡的世界，但它的地表四处崩裂、支离破碎。随着那个世界旋转，分裂的大陆彼此猛烈挤压，熔岩向上喷涌，大片陆地沉入地底。一张张恶魔的巨口仰天惨嚎，随即被烈焰吞噬殆尽。那个世界仿佛正在将自己撕成碎片，却有某种意志的力量正拼命想要将它维系在一起。
 
 接着，随着那个世界不断旋转、坍缩、发出碾碎般的巨响，我看见在世界中心有一个庞大的身影，它头上长角，四肢伸展，双眼闪耀着白光。它死死抓着世界的内部，将它维系在一起，对抗着那些眼看要把整颗星球撕裂的力量。那张巨大的面孔扭曲着，在痛苦与狂怒中发出嘶吼。
 
 “乌鲁洛克，”一个低沉的声音在我脑海中说道，“我们的神明，我们的救世主，我们世界的维系者。以乌鲁洛克之名，我们要向阿马克泰尔和夏·图尔复仇。渺小的埃亚尔世界必将覆灭！”随后我醒了过来，而且确信有什么东西就在附近，正在寻找我。我立刻逃走了。
 
-我是要疯了吗？“乌鲁洛克”这个名字仍在我的颅骨间回荡，我的视线也变得昏暗。或许这枚戒指我戴得太久了……
+我是要疯了吗？“乌鲁洛克”这个名字仍在我的颅内回荡，我的视线也变得昏暗。或许这枚戒指我戴得太久了……
 
-对，对，这一切显然都只是幻觉！一场我终将从中醒来的怪异噩梦。我要把戒指摘下来，再去看看那块迷人的月亮石。一旦我看见群星，一切都会好起来的……]], "_t")
+对，对，这一切显然都只是幻觉！一场怪异的噩梦，我终将从中醒来。我要把戒指摘下来，再去看看那块迷人的月亮石。一旦我看见群星，一切都会好起来的……]], "_t")
 t("races", "种族", "newLore category")
 t("Loremaster Greynot's Analysis of the Races - Introduction", "博学者格雷诺特关于种族的调查——引言", "_t")
 t([[I set out here to give a full and complete analysis of all the intelligent races in Maj'Eyal. This is an ambitious project to say the least, but it is put together from a great many years labour, including travels across all the kingdoms and direct meetings with many of the highest rulers and most learned sages. I have drawn my findings from common knowledge, exclusive interviews, and studies of many thousands of pages of texts and histories, some going back dozens of centuries.
@@ -17990,11 +17990,11 @@ The Nargols once had many strong fortifications in the south of Maj'Eyal, but th
 The most famous of all halflings is Queen Mirvenia, most famed for her saving of King Toknor in Last Hope from a siege of orcs. Mystery still surrounds how she managed to bypass the winter's icy floes with her army to reach the citadel in time to rescue Toknor. Some have hypothesised that she enlisted the aid of sorcerers, but none of her troops would talk about the journey afterwards. She wed King Toknor in the second year of the Age of Ascendancy, and gave birth to the first known mixed race child - Tolak the Fair.
 ]], [[半身人主要有两个王国，艾德瑞尔和纳格尔，不过两国的半身人经常混居。所有的半身人身高都略低于4英尺，并且以他们的大脚板和卷曲的头发而闻名。艾德瑞尔人通常有着浅色的头发和蓝色的眼睛。纳格尔人则有着颜色较深的头发和皮肤以及褐色的眼睛，通常比艾德瑞尔人要稍矮一些。半身人以聪明机智而闻名，但在与其他种族打交道时也十分傲慢——他们并不否认，因为他们认为这份傲慢理所当然。
 
-半身人曾经是马基·埃亚尔最具统治地位的种族，他们控制着许多具有战略价值的夏·图尔废墟，并统治着广袤的土地。史书上记载，人类和半身人之间曾发生过许多次交锋，半身人通常是最后的赢家。然而，烈火纪给他们带来了巨大的灾难，兽人对他们的攻势似乎比对其他任何种族都更猛烈，许多半身人聚居地被彻底摧毁。这使得他们在现代更加依赖与其他种族的贸易往来，尤其是与人类。
+半身人曾经是马基·埃亚尔最具统治地位的种族，他们控制着许多具有战略价值的夏·图尔废墟，并统治着广袤的土地。史书上记载，人类和半身人之间曾发生过许多次交锋，半身人通常是最后的赢家。然而，烈火纪给他们带来了巨大的灾难，兽人对他们的攻势似乎比对其他任何种族都更猛烈，许多半身人聚居地被彻底摧毁。这使得他们如今更加依赖与其他种族的贸易往来，尤其是与人类。
 
-艾德瑞尔人曾在大陆北部建立王国，但其大部分在与兽人的战争中被毁，至今也没重建多少。不过他们仍拥有许多如德斯镇这样的农业聚居地，尽管是与其他种族共居。艾德瑞尔人以出色的治疗师和农夫著称，并且他们的投石者被认为是世界上最优秀的。
+艾德瑞尔人曾在大陆北部建立王国，但其大部分在与兽人的战争中被毁，至今也没重建多少。不过他们仍拥有许多如德斯镇这样的农业聚居地，尽管是与其他种族共居。艾德瑞尔人中不乏出色的治疗师与农夫，他们的投石者也被公认为世间最强。
 
-纳格尔人曾经在马基·埃亚尔的南部建造了坚固的防御工事，虽然他们在烈火纪遭受的苦难比艾德瑞尔人少，他们仍然失去了很多人，大量人口聚居区就此凋敝。最后的希望的崛起加速了这一进程，许多聚居区被并入了这座城市的近郊。纳格尔人以出色的珠宝匠、炼金术士和符文师著称，并且在所有种族中拥有最出色的战术头脑。许多将军和军事顾问都出自他们的王国。
+纳格尔人曾经在马基·埃亚尔的南部建造了坚固的防御工事，虽然他们在烈火纪遭受的苦难比艾德瑞尔人少，但仍损失了大批族人，大量人口聚居区就此凋敝。最后的希望的崛起加速了这一进程，许多聚居区被并入了这座城市的近郊。纳格尔人的珠宝匠、炼金术士和符文师素负盛名，并且在所有种族中拥有最出色的战术头脑。许多将军和军事顾问都出自他们的王国。
 
 半身人中最著名的是米雯尼雅女王，她最为人称道的事迹是在最后的希望的兽人围城之战中救出了勇者图库纳国王。她如何带领军队穿越凛冬的浮冰，及时抵达要塞救下图库纳，始终是个未解之谜。有人猜想她请来了一些术士，但是她的军队之后从未有人透露过关于那次援救的详细情况。她在卓越纪的第二年嫁给了勇者图库纳国王，并生下了有记载以来的第一个混血孩子——公正之王托拉克。
 ]], "_t")
@@ -18009,13 +18009,13 @@ Their skill with metal is renowned above all else. Dwarven steel is considered t
 
 As well as the many merchant dwarves one may meet there are also a great deal of young dwarves who venture beyond their halls of stone. These are generally of adventuring fare, and it is encouraged in dwarven society to experience something of the wider world in one's younger years. This is known to them as being "smithed upon the anvil of the world". In private though some senior dwarves admit that this activity is promoted to help with their "market research strategy".]], [[矮人是非常神秘且低调的种族，一般来说，除非付出重金贿赂，否则他们不会谈论任何与己有关的事。历史上，他们曾多次因不为人知的缘由切断与外界的联系，落下的钢铁大门隔绝了外界的交易通道以及通往他们矿井和地下城市的道路。不过，近来他们对外界越来越开放，我甚至获得了进入他们首都——钢铁王座的殊荣，并有幸与他们的几位公会首领交谈。
 
-矮人的身高一般在5英尺左右，有着棕色或灰色的头发。他们通常身材敦实、肌肉结实，并以极强的忍受肉体痛苦的能力而闻名于世。矮人女性与男性通常较难区分，但一般可以通过编入她们胡须的珠饰来辨认。所有的矮人都以自己的大胡子为荣，并且十分爱护胡子。对于矮人来说，贬低他的胡子就是最大的侮辱，而矮人极度痛苦时会撕扯自己的胡子。
+矮人的身高一般在5英尺左右，有着棕色或灰色的头发。他们通常身材敦实、肌肉结实，以极能忍受肉体痛苦而闻名于世。矮人女性与男性通常较难区分，但一般可以通过编入她们胡须的珠饰来辨认。所有的矮人都以自己的大胡子为荣，并且十分爱护胡子。对于矮人来说，贬低他的胡子就是最大的侮辱，而矮人极度痛苦时会撕扯自己的胡子。
 
-矮人擅长锻造和精工，这一点在所有种族中都是无与伦比的。他们同时精于商业，擅长讨价还价。他们的社会有着相当严格的等级制度，家庭通常会隶属于矿业公会、冶炼公会、工匠公会等等，脱离出身公会另谋生计的事几乎闻所未闻。不过，在公会之间并无地位不平等之说，各公会在统领众公会的公会委员会中拥有平等的代表权。谁实际担任名义领袖，外人不得而知，再多的贿赂也不能使任何矮人就此开口。当话题偶然被提及时，他们对那位领袖的暗示几乎总带着一种近乎信仰的敬畏。
+矮人擅长锻造和精工，这一点在所有种族中都是无与伦比的。他们同时精于商业，擅长讨价还价。他们的社会有着相当严格的等级制度，家庭通常会隶属于矿业公会、冶炼公会、工匠公会等等，脱离出身公会另谋生计的事几乎闻所未闻。不过，在公会之间并无地位不平等之说，各公会在统领众公会的公会委员会中拥有平等的代表权。究竟由谁担任名义上的领袖，外人不得而知，再多的贿赂也撬不开任何矮人的嘴。偶尔提及此事时，他们对那位领袖若隐若现的暗示，几乎总带着近乎信仰般的敬畏。
 
 他们尤以金属加工技艺闻名。矮人钢被认为是建筑中最耐久的材料，而矮人也是加工蓝锆石和沃瑞钽这两种价值连城的贵金属的最佳工匠。他们以首都钢铁王座为据点，大量贩卖自己的工艺品，却不允许任何外人入城——相反，他们会派出无数商队前往各个城市兜售货物。
 
-除了人们可能遇到的众多矮人商人，也有许多年轻矮人走出他们的石砌厅堂去冒险。他们一般以探险为业，在矮人社会中，一个人在年轻的时候出去闯荡是值得鼓励和赞扬的。矮人称这种经历为在“世界之砧”上锤炼自己。不过私下里，一些年长的矮人承认推广这项活动是为了配合他们的“市场调查策略”。]], "_t")
+除了人们在各地常能遇见的众多矮人商人外，还有许多年轻矮人走出石砌厅堂去冒险。他们一般以探险为业，在矮人社会中，一个人在年轻的时候出去闯荡是值得鼓励和赞扬的。矮人称这种经历为在“世界之砧”上锤炼自己。不过私下里，一些年长的矮人承认推广这项活动是为了配合他们的“市场调查策略”。]], "_t")
 t("Loremaster Greynot's Analysis of the Races - Chapter 4 - Shaloren", "博学者格雷诺特关于种族的调查——第四章——永恒精灵", "_t")
 t([[Though the elven races look very similar in appearance, they are extremely distinct in history, culture, mindset and many subtle physical traits, so I shall write of each of them separately. All elves are marked by their long, pointed ears and high cheek-bones, but other features can vary greatly. It should be noted that they call themselves as a whole "Elore", which means "siblings", yet the interactions between these brothers and sisters are oft strained.
 
@@ -18027,13 +18027,13 @@ Their capital city is Elvala, in the south-west peninsula, and they have very fe
 
 They deal with other races seldom, preferring to keep a low profile, and most of their trade is done through halfling intermediaries. A few rune-crafters and enchanters sometimes travel to other major cities to do business, and some brash youths are known to explore further afield.]], [[精灵各族虽然外貌十分相似，但在历史、文化、观念和许多细微的生理特征上却截然不同，所以我将分别介绍他们。所有精灵都有长而尖的耳朵和高颧骨，至于其他特征则差异极大。需要说明的是，他们将自己统称为“Elore”，意即“兄弟姐妹”，然而这些兄弟姐妹间的关系通常比较紧张。
 
-永恒精灵（又称 Shalore，字面意为“优雅的兄弟姐妹”）通常身高6英尺2英寸左右，发色浅亮，眼睛呈蓝色或紫色。他们身材苗条，体格轻盈，更以精神智慧而非体格强健著称。他们以迅捷的移动速度和轻快的步伐而闻名。但是最值得注意的是他们的魔法亲和力，其他任何种族都无法与之相比，同时他们还拥有强大的意志。
+永恒精灵（又称 Shalore，字面意为“优雅的兄弟姐妹”）通常身高6英尺2英寸左右，发色浅亮，眼睛呈蓝色或紫色。他们身材苗条，体格轻盈，更以精神智慧而非体格强健著称。不过，他们仍以动作迅捷、步履轻盈而闻名。但是最值得注意的是他们的魔法亲和力，其他任何种族都无法与之相比，同时他们还拥有强大的意志。
 
-很久以前，永恒精灵们便学会了魔法的运用，而这点也一直延续至今。其他种族大多回避魔法的危险，永恒精灵却欣然接受魔法，至今仍在整个社会中广泛使用。不过，在他们与其他种族交流时，他们仍小心地隐藏魔法。永恒精灵正是发动魔法大爆炸的元凶，虽然他们巴不得此事早被遗忘，但是许多人仍深深记得他们应负的责任。在黄昏纪的魔法狩猎期间，他们紧闭城门并用一层薄雾笼罩着整片区域，偶尔悄悄地溜出来。许多世纪后他们才为世人所接受，但是大家对他们仍心存猜忌。
+很久以前，永恒精灵们便学会了魔法的运用，而这点也一直延续至今。其他种族大多回避魔法的危险，永恒精灵却欣然接受魔法，至今仍在整个社会中广泛使用。不过，在与其他种族打交道时，他们仍会小心翼翼地掩饰这一点。永恒精灵正是发动魔法大爆炸的元凶，虽然他们巴不得此事早被遗忘，但是许多人仍深深记得他们应负的责任。在黄昏纪的魔法狩猎期间，他们紧闭城门并用一层薄雾笼罩着整片区域，只在暗中秘密外出。许多世纪后他们才重新为世人所接受，但外界对他们仍深怀猜忌。
 
 他们的首都埃尔瓦拉位于西南半岛，其他地方则很少见到他们居住。他们天生长寿，魔法上的造诣又让他们能够无限延长寿命。其中最年长的那些永生者组成了由精灵王艾伦尼恩·加威尔为首的长老会。永恒精灵对死亡尤为痴迷，相传过去的国王为自己建造了奢华的坟墓并在里面研究肉身保存与亡灵法术。当然，永恒精灵们是矢口否认的。
 
-他们很少与其他种族直接往来，一直过着低调的生活，大部分的贸易是通过半身人中间人来完成的。少数符文师和附魔师有时会前往其他主要城市做生意，另外还有一些莽撞的年轻人去更远的地方闯荡。]], "_t")
+他们很少与其他种族直接往来，一直过着低调的生活，大部分贸易都是经由半身人中间商完成的。少数符文师和附魔师有时会前往其他主要城市做生意，另外还有一些莽撞的年轻人去更远的地方闯荡。]], "_t")
 t("Loremaster Greynot's Analysis of the Races - Chapter 5 - Thaloren", "博学者格雷诺特关于种族的调查——第五章——自然精灵", "_t")
 t([[The Thaloren (or Thalore - lit "siblings of wrath") are on average 6'4", with dark brown hair and hazel or green eyes. They are generally of muscular build, and known for their physical prowess. They are renowned to be of a fey mindset - as quick to furious violence as they are to joyous song. Their relations with the Shaloren are particularly strained, as they strongly oppose their brethren's use of magic.
 
@@ -18043,11 +18043,11 @@ Those who choose to leave the fastness of the forest tend to be of unique dispos
 
 The Thaloren do business very rarely with the outside world, but when they do it is normally for metals and certain foodstuffs that they cannot get themselves. Usually in trade they sell woodcraft and fine silks. This is the only legal source of elven-wood, a rare commodity that is often sought after for fletchwork. Black market sources rely on poachers to cut trees from the Shatur forest - an immensely risky business, but also very profitable for the high prices paid by Shaloren mages for an elven-wood staff.]], [[自然精灵（又称 Thalore，字面意为“愤怒的兄弟姐妹”）平均身高约 6 英尺 4 英寸，有着深棕色的头发和淡褐色或绿色的眼睛。他们大多体格健硕，以强悍的体魄闻名。他们以喜怒无常的性情著称——既会骤然陷入狂暴的杀戮，也会骤然欢快地放声高歌。他们与永恒精灵的关系尤为紧张，因为他们强烈反对同族对魔法的使用。
 
-他们的首都是夏特尔，深藏于北方的丛林之中；他们厌恶任何外来者，甚至不容外人接近周围的森林。弓箭手与战士小心地巡守边界，随时准备从树上向任何入侵者倾泻死亡。他们的领袖是女王奈希拉·坦泰兰，据说他们居住在雕凿于巨树之中的宽敞居所里，但外界对他们的社会所知甚少。
+他们的首都是夏特尔，深藏于北方的丛林之中；他们厌恶任何外来者，甚至不容外人接近周围的森林。弓箭手与战士小心地巡守边界，随时准备从树上向任何入侵者降下致命打击。他们的领袖是女王奈希拉·坦泰兰，据说他们居住在雕凿于巨树之中的宽敞居所里，但外界对他们的社会所知甚少。
 
 那些选择离开这片森林堡垒的精灵，往往性情独特、态度与秉性异于常人。他们常是乐师、弓术大师或身手不凡的战士。不过他们有时也备受猜忌，因为传言说许多离开夏特尔的人其实是因最恶劣的罪行而被放逐的罪犯。无论如何，他们大多是天生的独行者，独自浪迹世界，追寻各自的目标。
 
-自然精灵极少与外界通商，一旦通商，通常是为了换取他们无法自给的金属和某些食物。他们通常出售木制品和上等丝绸。这是精灵木的唯一合法来源——那是一种珍稀商品，常被用于制箭。黑市货源则依赖偷猎者从夏特尔森林中盗伐树木——这是一桩极其危险的营生，但也利润丰厚，因为永恒精灵法师愿为一根精灵木法杖付出高价。]], "_t")
+自然精灵极少与外界通商，一旦通商，通常是为了换取他们无法自给的金属和某些食物。他们通常出售木制品和上等丝绸。这是精灵木的唯一合法来源——那是一种珍稀商品，常被用于制箭。黑市货源则依赖不法之徒从夏特尔森林中盗伐树木——这是一桩极其危险的营生，但也利润丰厚，因为永恒精灵法师愿为一根精灵木法杖付出高价。]], "_t")
 t("Loremaster Greynot's Analysis of the Races - Chapter 6 - Naloren (extinct)", "博学者格雷诺特关于种族的调查——第六章——纳鲁精灵（灭绝）", "_t")
 t([[The Naloren (or Nalore - lit "siblings of spirit") are now an extinct race, as their homeland was swept into the sea by the Cataclysm. However as a separate elf race they are worth studying, scant though the records be. Much of what is now said about the Naloren is traced with myth, but one can deduce certain facts.
 
@@ -18071,15 +18071,15 @@ Although they excel at physical tasks for obvious reasons, and the necessity of 
 
 While Shalore use of magic is (arguably) a choice, Ogres have no such luxury.  Their inscriptions are as crucial to their well-being and structural integrity as any internal organ, and attempts by Ziguranth to "cleanse" captured Ogres of their runes invariably lead to them first collapsing under their own weight, then their organs shutting down one by one; one can assume that their natural infusions are just as vital.  As such, Ogre reproduction is a careful task; a newborn can live for a few months unaltered, but after this the parents must give their child a thorough regimen of runic inscription and herbal infusions.  The parents typically perform this task together, using each others' runes as a reference, and any mistakes made in the transcription will affect the child's health and development (usually adversely, though it is believed that transcription errors are responsible for mitigating Ogres' once-uncontrollable tempers).  As such, the inscribed patterns are as much of an influence on the child's development as the physical and mental traits of his or her parents.	
 
-Due to the safety and comfort of Elvala, and their mistrust of much of the outside world, most Ogres who leave their home do so for trade purposes; no longer using Shaloren as couriers, some have begun to enter the growing market of runes and infusions, and have proven very successful thanks to their natural talent in this area.  Those few who could be considered "adventurers" tend to pack up their things and leave abruptly, not for glory or riches, but because they see a recurring source of misery in the world and wish to dispose of it themselves as a public service.  It is not uncommon for an Ogre to sigh in frustration after hearing about a hijacked shipment of grain, head out, return a few days later with the blood of a once-persistent bandit clan stuck to his club, and go right back to tending his crops.]], [[食人魔从来都不是一个兴盛的种族，自他们在厄流纪战争期间作为孔克雷夫的士兵与劳工突然现身起便是如此（除了孔克雷夫的监督者讲过一个关于失落山地部落、极不可信的故事外，其来历再无其他解释）。战争结束后，他们既无家园，也未受过正规的符文训练，只能被迫建立起自己的部落，自行重新摸索符文与纹身的制作领域；尽管人口急剧减少，他们还是作为游牧的符文商人在短暂的一段时期里过得颇为顺遂，几乎没有受到魔法大爆炸的影响。然而，魔法狩猎险些给他们带来灭顶之灾，因为庞大骇人的体型和布满符文的皮肤使他们成了众矢之的；世人曾以为他们已经灭绝，直到近几年，埃尔瓦拉城才透露当年曾有一些食人魔在那里避难。他们的后代延续至今，虽然仍惧怕遭受迫害，但无数岁月以来首次开始渐渐走出埃尔瓦拉，探索外界。
+Due to the safety and comfort of Elvala, and their mistrust of much of the outside world, most Ogres who leave their home do so for trade purposes; no longer using Shaloren as couriers, some have begun to enter the growing market of runes and infusions, and have proven very successful thanks to their natural talent in this area.  Those few who could be considered "adventurers" tend to pack up their things and leave abruptly, not for glory or riches, but because they see a recurring source of misery in the world and wish to dispose of it themselves as a public service.  It is not uncommon for an Ogre to sigh in frustration after hearing about a hijacked shipment of grain, head out, return a few days later with the blood of a once-persistent bandit clan stuck to his club, and go right back to tending his crops.]], [[食人魔从来都不是一个兴盛的种族，自他们在厄流纪战争期间作为孔克雷夫的士兵与劳工突然现身起便是如此（除了孔克雷夫的监督者讲过一个关于失落山地部落、极不可信的故事外，其来历再无其他解释）。战争结束后，他们既无家园，也未受过正规的符文训练，只能被迫建立起自己的部落，自行重新摸索符文与纹身的制作领域；尽管人口急剧减少，他们还是作为游牧的符文商人在短暂的一段时期里过得颇为顺遂，几乎没有受到魔法大爆炸的影响。然而，魔法狩猎险些给他们带来灭顶之灾，因为庞大骇人的体型和布满符文的皮肤使他们成了众矢之的；世人曾以为他们已经灭绝，直到近几年，埃尔瓦拉城才透露当年曾有一些食人魔在那里避难。他们的后代延续至今，虽然仍惧怕遭受迫害，但无数岁月以来还是首次渐渐走出埃尔瓦拉，探索外界。
 
-食人魔最引人注目的特征是他们的体型，远超其他任何智慧种族；他们平均身高约为8英尺4英寸，而且大多肌肉虬结，身宽几乎达到身高的一半。他们的肤色范围与人类相近，只是整体略偏灰暗；毛发多为深褐色或黑色，眼睛的颜色则从黑色、亮蓝色到紫色都有，想来是符文转录出错所引起的副作用。他们棱角分明的面部特征——强健的下颌线条、大得不成比例的嘴与牙齿，以及方正的头颅——常招来一些与兽人相提并论的无礼比较，但除此之外，他们的相貌与人类颇为相似。描述食人魔的外貌时，若不提及他们从头到脚遍布全身皮肤的繁复发光符文图案，那就是我的疏忽了，尽管这些图案的具体样式与颜色因人而异。
+食人魔最引人注目的特征是他们的体型，远超其他任何智慧种族；他们平均身高约为8英尺4英寸，而且大多肌肉虬结，身宽几乎达到身高的一半。他们的肤色范围与人类相近，只是整体略偏灰暗；毛发多为深褐色或黑色，眼睛的颜色则从黑色、亮蓝色到紫色都有，想来是符文转录出错所引起的副作用。他们棱角分明的面部特征——强健的下颌线条、大得不成比例的嘴与牙齿，以及方正的头颅——常令人无礼地将他们与兽人相提并论，但除此之外，他们的相貌与人类颇为相似。描述食人魔的外貌时，若不提及他们遍布全身皮肤、繁复而发光的符文图案，那就是我的疏忽了，尽管这些图案的具体样式与颜色因人而异。
 
 尽管出于显而易见的原因，他们很擅长体力活，而且精细铭刻的需要也造就了他们相当惊人的手指灵巧度（以及书写功底），但受庞大的体型所限，他们的四肢动作往往迟缓而笨拙，在繁重的劳作中一旦用力过猛，很快就会疲惫不堪。他们说话慢条斯理、食量惊人，加上对艺术和大多数学术问题缺乏兴趣，导致人们误以为他们头脑迟钝；然而，被迫从事钻研性工作的食人魔都有着令人赞叹的表现，而且只需看看他们身上的符文图案，便能知晓只要有恰当的动力，他们完全能够展现出耐心的钻研精神与艺术眼光。这或许与该种族仿佛与生俱来的谦逊、尽责的心态有关——大多数食人魔对领导他人或博取他人赞赏毫无兴趣，只求以最稳妥可靠的方式完成任务，而这类策略往往相当简单。
 
-虽然永恒精灵对魔法的使用（或许可以说）是一种选择，但食人魔并没有这样奢侈的余地。他们身上的铭文对于自身的健康与身体结构完整性而言，其重要程度不亚于任何内脏器官；伊格兰斯曾试图“净化”被俘食人魔身上的符文，结果无一例外地导致他们先是在自身重量的压迫下瘫倒，随后体内器官逐一衰竭；由此可以推断，他们身上的自然纹身也同样至关重要。因此，食人魔繁衍后代是一项需要小心谨慎的工作；新生儿在未经改造的状态下可以存活几个月，但在此之后，父母必须为孩子实施一整套周密的符文铭刻与草药纹身疗程。父母通常会以彼此的符文为参照，共同完成这项工作，而转录过程中出现的任何差错都会影响孩子的健康与发育（通常是不良影响，不过据信也正是转录差错缓和了食人魔曾经无法抑制的暴躁脾气）。因此，所铭刻的图案对孩子成长发育的影响，丝毫不亚于其父母的身心特质。
+永恒精灵使用魔法（姑且可以说）尚属自愿选择，但食人魔却没有这般奢侈的余地。他们身上的铭文对于自身的健康与身体结构完整性而言，其重要程度不亚于任何内脏器官；伊格兰斯曾试图“净化”被俘食人魔身上的符文，结果无一例外地导致他们先是在自身重量的压迫下瘫倒，随后体内器官逐一衰竭；由此可以推断，他们身上的自然纹身也同样至关重要。因此，食人魔繁衍后代是一项需要小心谨慎的工作；新生儿在未经改造的状态下可以存活几个月，但在此之后，父母必须为孩子实施一整套周密的符文铭刻与草药纹身疗程。父母通常会以彼此的符文为参照，共同完成这项工作，而转录过程中出现的任何差错都会影响孩子的健康与发育（通常是不良影响，不过据信也正是转录差错缓和了食人魔曾经无法抑制的暴躁脾气）。因此，所铭刻的图案对孩子成长发育的影响，丝毫不亚于其父母的身心特质。
 
-由于埃尔瓦拉安全而舒适，再加上他们对外界大部分地区心存戒备，大多数离开家园的食人魔都是为了经商；他们不再使用永恒精灵作为信使，一些食人魔已开始进入日益扩大的符文与纹身市场，并凭借自身在这一领域的天赋取得了巨大的成功。那少数几个称得上“冒险者”的食人魔，往往会收拾行囊突然离去，这并非为了荣耀或财富，而是因为他们看到世间某处反复滋生苦难的根源，希望亲手将其铲除，以此造福大众。这样的事并不少见：一个食人魔听说某批运送的粮食被劫后，懊恼地叹上一口气，随即动身出发；几天后归来时，他的大棒上已沾满某个曾长期为患的强盗氏族的鲜血，而他则径直回去继续照料自己的庄稼。]], "_t")
+由于埃尔瓦拉安全而舒适，再加上他们对外界大部分地区心存戒备，大多数离开家园的食人魔都是为了经商；他们不再借助永恒精灵充当信使，一些食人魔已开始进入日益扩大的符文与纹身市场，并凭借自身在这一领域的天赋取得了巨大的成功。那少数几个称得上“冒险者”的食人魔，往往会收拾行囊突然离去，这并非为了荣耀或财富，而是因为他们看到世间某处反复滋生苦难的根源，希望亲手将其铲除，以此造福大众。这样的事并不少见：一个食人魔听说某批运送的粮食被劫后，懊恼地叹上一口气，随即动身出发；几天后归来时，他的大棒上已沾满某个曾长期为患的强盗氏族的鲜血，而他则径直回去继续照料自己的庄稼。]], "_t")
 t("Loremaster Greynot's Analysis of the Races - Chapter 8 - Orcs (extinct)", "博学者格雷诺特关于种族的调查——第八章——兽人（灭绝）", "_t")
 t([[The orcs are, joyfully, extinct from Maj'Eyal, following the purge instigated by King Toknor the Brave at the start of the Age of Ascendancy. But an academic study of their previous culture and civilisation is still of interest, primitive though it may have been.
 
@@ -18095,7 +18095,7 @@ There have been no substantiated reports of orcs for over 100 years. What report
 
 最早与兽人接触的是艾德瑞尔半身人，他们本想把这些头脑简单的生物用作仆役，但发现兽人过于凶残后便放弃了。在此后的数个世纪里，人们几乎从未间断地与这些野兽征战厮杀。他们往往占据数量优势，一度威胁要压垮整个文明，甚至迫使各族采取了魔法大爆炸这样极端的防御手段。而最可怕的时期是在烈火纪，兽人掌握了奥术能力，在吞噬者加库尔的率领下横扫大陆，无情地屠戮面前的一切。最终，一万名半身人在纳格尔之战中献出了生命，击败了他们那恶魔般的领袖，并遏止了兽人军队的推进。此后各文明种族逐渐恢复，最终图库纳国王与米雯尼雅女王成功统一了人类与半身人的王国，集结起一支力量将兽人击退，并最终将他们彻底消灭。
 
-近来对兽人废墟的调查揭示出数量惊人的文化遗存，甚至还有以生育与战斗为主题的粗糙艺术品。也有证据表明他们的文化中带有强烈的群体色彩，尤其重视体育活动与彰显民族自豪的活动。然而这些显然仍缺乏我们更先进文化所具有的精妙与美感，任何将他们与我们相提并论的尝试，都必然会被他们的野蛮、领地争夺中的暴力和对战争的痴迷所掩盖。
+近来对兽人废墟的调查揭示出数量惊人的文化遗存，甚至还有以生育与战斗为主题的粗糙艺术品。也有证据表明他们的文化中带有强烈的群体色彩，尤其重视竞技活动与彰显种族自豪的集会。然而这些显然仍缺乏我们更先进文化所具有的精妙与美感，任何将他们与我们相提并论的尝试，在他们的野蛮行径、领地争夺中的暴力以及对战争的痴迷面前，都必然黯然失色。
 
 100多年来，再没有关于兽人的确切报告。现有的所谓目击，多半出自冒险者和隐士这类不可靠的来源，也从未得到证实。我们理应庆幸这些可怕的生物已被逐入历史的册页，只作为讲给顽劣孩童的故事而留存。]], "_t")
 t("Loremaster Greynot's Analysis of the Races - Chapter 9 - Sher'Tul (extinct)", "博学者格雷诺特关于种族的调查——第九章——夏·图尔人（灭绝）", "_t")
@@ -18107,13 +18107,13 @@ The farportals were first discovered by the halflings during the Age of Allure, 
 
 Of their physical appearance we know almost nothing, as there is no surviving artwork or records which depict themselves. However they must have been of similar form to other common races, as their ruins contain stairs, doorways and rooms not unfit for humans. Oakton estimates from his studies of their tools and artifacts that they would have stood around 5'4" tall, with uncommonly long limbs and fingers.
 
-What caused them to become extinct is unknown, though many theories abound. The most popular in academic circles at the moment is that their mighty magics were their undoing, turned upon their own people during some great civil strife. Other theories hold weight though - Archiman Garybald, Professor of Demonic Studies, believes that the extensive uses of arcane energies by the Sher'Tul may have attracted twisted forces from other worlds which wiped out the ancient race. Some even believe that they are not truly extinct, but are in hiding, or have left this world for elsewhere. I fear the truth may never be fully known, but the ongoing study and examination of the relics they have left behind continues to provide immense value and inspiration.]], [[啊，传奇的夏·图尔！学者们是多么爱研究他们啊。事实上，相关的文献很多，但确凿的事实很少，因为人们对这个堪称文明熔炉的古老种族所知甚少。这一领域最博学、最求实的学者是知名探险家和考古学家达沃德·欧卡顿，但遗憾的是，截至本文写就之时，他已失踪好几个月了。在此，我将总结下他关键性的几个发现。
+What caused them to become extinct is unknown, though many theories abound. The most popular in academic circles at the moment is that their mighty magics were their undoing, turned upon their own people during some great civil strife. Other theories hold weight though - Archiman Garybald, Professor of Demonic Studies, believes that the extensive uses of arcane energies by the Sher'Tul may have attracted twisted forces from other worlds which wiped out the ancient race. Some even believe that they are not truly extinct, but are in hiding, or have left this world for elsewhere. I fear the truth may never be fully known, but the ongoing study and examination of the relics they have left behind continues to provide immense value and inspiration.]], [[啊，传奇的夏·图尔！学者们是多么爱研究他们啊。事实上，相关的文献很多，但确凿的事实很少，因为人们对这个堪称文明熔炉的古老种族所知甚少。这一领域最博学、最求实的学者是知名探险家和考古学家达沃德·欧卡顿，但遗憾的是，截至本文写就之时，他已失踪好几个月了。在此，我将简要总结他的几项关键发现。
 
-夏·图尔生活在距今一万多年前，被称为混沌纪的时代。这个种族的名字来源于精灵族，他们以敬畏之情述说着古代种族，即便如此，他们也对其知之甚少。在马基·埃亚尔各地都发现了夏·图尔奇幻建筑的废墟，有的废墟甚至位于近海沉没的陆地上，暗示着夏·图尔曾经一度无可匹敌地统治过整个世界。
+夏·图尔生活在距今一万多年前，被称为混沌纪的时代。这个种族的名字来源于精灵族，精灵们怀着敬畏之情谈起这些远古存在，但除此之外也知之甚少。在马基·埃亚尔各地都发现了夏·图尔奇幻建筑的废墟，有的废墟甚至位于近海沉没的陆地上，表明夏·图尔曾一度毫无敌手地统治着整个世界。
 
-厄流纪时，半身人首次发现了远行传送门，经过大量实验，他们发现这些传送门可以将物品和生物传送到很远的地方。这些奇迹背后的奥术原理仍远远超出当代最伟大的头脑所能理解的范围。唯一一次真正尝试利用这些力量的行为以灾难告终——永恒精灵将所有已知的远行传送门搬到了靠近他们首都的偏僻之处，他们最强大的法师在释放魔法大爆炸时被力量所吞噬，瞬间死亡，大陆也因此分崩离析。那些在大陆上剩下的远行传送门，至今无人触碰。
+厄流纪时，半身人首次发现了远行传送门，经过大量实验，他们发现这些传送门可以将物品和生物传送到很远的地方。这些奇迹背后的奥术原理，仍远远超出当代最杰出智者所能理解的范畴。唯一一次真正尝试利用这些力量的行为以灾难告终——永恒精灵将所有已知的远行传送门搬到了靠近他们首都的偏僻之处，他们最强大的法师在释放魔法大爆炸时被力量所吞噬，瞬间死亡，大陆也因此分崩离析。那些在大陆上剩下的远行传送门，至今无人触碰。
 
-关于他们的长相几乎没有人说得清，因为没有任何留存的艺术作品或记录来描述他们的外貌。然而他们肯定与其他种族有着类似的特征，因为他们的废墟中存在着适合人类的楼梯、门廊和房间。欧卡顿根据对他们工具和器物的研究估计，他们身高约5英尺4英寸，四肢和手指异常修长。
+关于他们的长相几乎没有人说得清，因为没有任何留存的艺术作品或记录来描述他们的外貌。然而他们肯定与其他种族有着类似的特征，因为他们的遗迹中有着适合人类使用的楼梯、门廊和房间。欧卡顿根据对他们工具和器物的研究估计，他们身高约5英尺4英寸，四肢和手指异常修长。
 
 他们绝迹的原因始终是个未解之谜，尽管有着各种猜想。目前在学界最流行的说法是，他们强大的魔法毁了他们自己：在某场大规模内乱中，这些魔法被用来对付本族人。其他理论也有其分量——恶魔研究教授阿奇曼·加里伯德则相信，夏·图尔大量使用奥术能量，可能因此引来了异界的扭曲力量，最终导致整个种族的毁灭。有的人则更相信他们不是真的绝迹了，而是隐匿了起来，或者离开了这个世界。恐怕真相永远无法为人完全知晓，但对他们所留遗物的持续研究与考察，仍在不断带来巨大的价值与启发。]], "_t")
 t("Loremaster Greynot's Analysis of the Races - Chapter 10 - Monstrous Races", "博学者格雷诺特关于种族的调查——第十章——怪物种族", "_t")
@@ -18145,15 +18145,15 @@ Attacks from dragons on humans and halfling settlements are fairly rare, but whe
 
 Dragons are regularly hunted for their thick scales and their elementally imbued bones. Dragonskin leather is prized amongst armour-workers, as when properly treated it is both light and tough, and oft retains some inkling of the original wyrm's power. Dragon-bone is highly favoured by staff-crafters for its natural attunement to elemental forces, and is sometimes used by fletchers in the crafting of the most delicate yet resilient bows and arrows. However the hunting of dragons for their skin and bones is greatly opposed by many wyrmics, and there is an increasing market for "naturally harvested" drake materials - those taken from dragons which have died of natural causes. Still, demand for all dragon materials is strong with exceptionally high prices paid, and many are the greedy souls that lose their lives each year at the fangs and claws of these magnificent creatures.]], [[常人或许会对将龙归为智慧种族的想法嗤之以鼻，但经验丰富的龙战士深知事实并非如此。龙是极其长寿的生物，已知有些龙能存活数千年之久。尽管它们在生命早期天性近乎野兽，但随着岁月推移、历经数个世纪的成长，它们的心智会变得愈发敏锐、成熟。最年长的古龙有时被视为马基·埃亚尔最为深沉睿智的生物，具备心灵感应交流与高阶精神能力，龙战士谈及它们时总是怀着最崇高的敬意。
 
-龙的形态与体型多种多样，通常从5英尺长的幼龙成长为20英尺长的成年龙，而一些最庞大的巨龙体长甚至超过40英尺。它们通常生有双翼，长着蜥蜴般的巨口，前后肢都生有锋利的爪子。它们往往因鳞片亮丽的色泽而引人注目，这通常代表着它们与埃亚尔某一种主要元素的亲和。这种亲和力在任何其他种族身上都未曾得见，一些学者认为龙先于其他所有种族存在，是在世界之初作为自然元素的原初具现而形成的。然而，这一理论或许纯粹源于某些研究这种生物太久的龙战士的狂热妄想。
+龙的形态与体型多种多样，通常从5英尺长的幼龙成长为20英尺长的成年龙，而一些最庞大的巨龙体长甚至超过40英尺。它们通常生有双翼，长着蜥蜴般的巨口，前后肢都生有锋利的爪子。它们往往因鳞片亮丽的色泽而引人注目，这通常代表着它们与埃亚尔某一种主要元素的亲和。这种亲和力在任何其他种族身上都未曾得见，一些学者认为龙先于其他所有种族存在，是在世界之初作为自然元素的原初具现而形成的。然而，这一理论或许纯粹是某些钻研龙类过久的龙战士生出的狂热妄想。
 
 马基·埃亚尔的各个角落都能见到不同种类龙族的踪迹。岱卡拉隘口及周边山脉栖息着大量的冰龙与风暴龙。西部沙漠与丘陵地带分布着许多沙龙与红龙，此外还有诸多报告称最深邃的大洋中存在着体型巨大的海龙，尤其是在南方海域。
 
 龙袭击人类与半身人聚居地的事件相当罕见，但一旦发生，往往会带来毁灭性的灾难。它们来袭通常是为了捕食牲畜，但时不时也会有刚成年的龙发动袭击，搜寻贵金属与宝石来积攒自己的宝藏。龙族宝藏已成为一桩传奇，传闻最强大的巨龙守护着真正堆积如山的黄金，但在如今，真正规模庞大的宝藏已十分罕见。矮人在厄流纪大肆猎捕有囤宝习性的龙，使其几乎灭绝，如今大多数龙在巢穴里只留有少量的财宝。
 
-龙经常因为厚实的鳞片和蕴含元素之力的骨骼而遭到猎杀。龙皮皮革备受制甲师珍视，因为经过妥善处理后，它既轻便又坚韧，而且往往还保留着那头巨龙生前的一丝力量。龙骨因天生与元素力量高度亲和而深得法杖工匠喜爱，有时也会被制箭师用来打造最为精巧而又坚韧耐用的弓箭。然而，为了获取皮骨而猎龙的行为遭到许多龙战士的强烈反对，市面上对“自然采集”的龙类材料——即取自自然死亡之龙的材料——的需求也日益增长。尽管如此，各类龙族材料的需求依旧旺盛，价格也高得惊人，每年都有许多贪婪之徒丧生于这些壮丽生物的尖牙利爪之下。]], "_t")
+龙经常因为厚实的鳞片和蕴含元素之力的骨骼而遭到猎杀。龙皮皮革备受制甲师珍视，因为经过妥善处理后，它既轻便又坚韧，而且往往还保留着那头巨龙生前的一丝力量。龙骨因天生与元素力量高度亲和而深得法杖工匠喜爱，有时也会被制箭师用来打造最为精巧而又坚韧耐用的弓箭。然而，为了获取皮骨而猎龙的行为遭到许多龙战士的强烈反对，市面上对“自然采集”龙类材料的需求也日益增长，即取自自然死亡之龙的材料。尽管如此，各类龙族材料的需求依旧旺盛，价格也高得惊人，每年都有许多贪婪之徒丧生于这些雄伟生物的尖牙利爪之下。]], "_t")
 t("shatur", "夏特尔", "newLore category")
-t("Lament for Lands now Lost", "失去的大陆的挽歌", "_t")
+t("Lament for Lands now Lost", "失落故土的挽歌", "_t")
 t([[You see a moss covered statue of a Thalore reciting a poem, over and over.
 #{italic}#"Where bright and berried yews did stand,
 Where the eldest oaks grew so grand,
@@ -18170,20 +18170,20 @@ Yet spells of fiery rages born,
 Our lands of bygone ages torn,
 Gone is trust, wrath is red.#{normal}#
 ]], [[你看见一座长满青苔的自然精灵雕像，正一遍又一遍地吟诵一首诗。
-#{italic}#“鲜亮紫杉挂满浆果之地
-古老橡木生长之地
-欢唱鸟儿飞落之地
-皆为尘土，生机尽绝
+#{italic}#“鲜亮紫杉曾缀满浆果之处，
+最古老的橡木曾巍然矗立之处，
+欢唱的鸟儿曾飞来栖落之处，
+如今皆化尘土，万物死寂。
 
-曾经鲜花高耸，直抵天际
-曾经花朵自高高的山毛榉上飘落
-曾经鸫鸟与猫头鹰尖啸哀鸣
-如今一切尽失，一切消逝
+昔日繁花盛放，昂首向天，
+昔日花瓣自高耸的山毛榉飘落，
+昔日鸫鸟与猫头鹰肆意啼鸣，
+如今一切尽失，尽数远逝。
 
-尽管永恒精灵法师们誓言在先
-但法术的怒火仍撕裂尘世
-我们曾经的故土化为废墟
-信任不再，愤怒赤红#{normal}#
+永恒精灵法师曾立下誓言，
+炽烈狂怒的法术却随之而生，
+我们往昔的故土被无情撕裂，
+信任荡然无存，唯余血红怒火。#{normal}#
 ]], "_t")
 t("artifacts", "神器", "newLore category")
 t("Running man", "逃跑者", "_t")
@@ -18200,20 +18200,20 @@ You know your fate is grim
 Running man, running man
 Now's the time to choose
 Running man, running man
-Your honour or your shoes!]], [[逃跑者，逃跑者
+Your honour or your shoes!]], [[逃跑的人，逃跑的人
 你的时间不多了
-逃跑者，逃跑者
-你救不下日与月
+逃跑的人，逃跑的人
+你救不了日与月
 
-逃跑者，逃跑者
+逃跑的人，逃跑的人
 生机越来越渺茫
-逃跑者，逃跑者
+逃跑的人，逃跑的人
 你深知命运残酷
 
-逃跑者，逃跑者
-现在该作出选择
-逃跑者，逃跑者
-你的名誉或你的鞋！]], "_t")
+逃跑的人，逃跑的人
+现在该做出抉择了
+逃跑的人，逃跑的人
+要你的名誉，还是要你的鞋！]], "_t")
 t("Gifts of Nature", "自然的恩赐", "_t")
 t([[In Age of Allure rose an archmage high
 With power beyond compare
@@ -18319,10 +18319,10 @@ As you begin to come to grips with this strange environment, you realize with ho
 They all seem to be focused on something in particular, but what? Just as soon as you set your mind to discerning what your dreamselves are focusing on, you feel it. With horror, you realize that you are not alone here. 
 Somehow, your foe has invaded your very subconcious and is attacking you in your dreams. Still unable to move, your lucid mind races on how to handle such an insane and horrible situation. On a whim you concentrate on one of your projections and you find that you can control it. 
 Free now to face this nightmare, you turn to find your foe. While you have a sense that having one of your dreamselves destroyed may not by itself be catastrophic, what would happen if several or many are cut down? Unwilling to find out, you resolve yourself to end this offensive intrustion into your mind.]], [[你从突如其来的沉睡中骤然醒来，试图尽快辨明自己身在何处。然而，你对眼前离奇的场景毫无准备：没有陆地，没有天空，只有模糊不成形的轮廓和明暗不一的光线。迷幻的烟雾弥漫在空气中，异界般的色彩和阴影在你的余光中忽隐忽现。
-当你开始适应这陌生的环境时，你惊恐地发觉你动不了了！你的身体似乎完全没有重量，任你如何挣扎也移动不了一寸。你想起过去那些无法动弹的噩梦，心中升起一种似曾相识的感觉。就在这时，你忽然意识到：自己根本没有醒来，仍处于沉睡之中！你注意到一个奇怪的现象，更加确信了这一点：你自己的镜像正从你站立的位置缓缓投射出来，并自行活动。
-他们似乎都在关注某个东西，但究竟是什么？你刚开始琢磨这些梦中自我在关注什么，就感觉到了它。你惊恐地意识到，这里不止你一个人。
-你的敌人侵入了你的潜意识，开始在梦境中攻击你。虽然依旧不能动，你清醒的头脑却在飞速思索该如何应对这疯狂而恐怖的处境。你一时心血来潮，把注意力集中在一个梦中投影上，你发现你能够控制它。
-如今终于能借助投影面对这场噩梦，你便操纵它转身寻找敌人。你隐约觉得，单个梦中自我被摧毁或许还不至于酿成灾难，但如果有数个乃至许多个梦中自我相继被摧毁呢？你不愿知道那会发生什么，于是下定决心终结这场对你心灵的侵犯。]], "_t")
+当你开始适应这陌生的环境时，却惊恐地发觉自己动弹不得！你的身体仿佛完全失去了重量，任凭如何挣扎也挪不动分毫。你想起过去那些无法动弹的噩梦，心中升起一种似曾相识的感觉。就在这时，你忽然意识到：自己根本没有醒来，仍处于沉睡之中！随后你注意到一个奇怪的现象，更加印证了这一点：你自己的镜像正从你站立的位置缓缓投射出来，并自行活动。
+他们似乎都在关注某个东西，但究竟是什么？你刚开始琢磨这些梦中自我在关注什么，便感觉到了它。你惊恐地意识到，这里不止你一个人。
+你的敌人不知怎地侵入了你的潜意识，开始在梦境中攻击你。虽然依旧动弹不得，但你清醒的头脑仍在飞速思索该如何应对这疯狂而恐怖的处境。你灵机一动，将注意力集中在一个梦中投影上，竟发现自己能够操控它。
+如今终于能借助投影面对这场噩梦，你便操纵它转身寻找敌人。你隐约觉得，单个梦中自我被毁或许还不至于酿成灾难，但若有数个乃至许多个接连被毁呢？你不愿知道那会发生什么，于是下定决心终结这场对你心灵的侵犯。]], "_t")
 t("vault", "宝库", "newLore category")
 t("Mocking Note", "嘲弄字条", "_t")
 t([[Dear graverobber,
@@ -18380,13 +18380,13 @@ Take 2 vials fire wyrm saliva and dissolve 2 pouches faeros ash in each. Be sure
 	  1个骷髅法师头骨
 	  一小撮金色恐魔的粉尘
 
-这是一个漫长而复杂的仪式，如果你想要成功的话，就必须严格遵循所有的步骤。要记住，贸然承担自己无法完成之事的蠢材，必将付出代价。玩火、试图驾驭火焰时，如果高估自己的力量，就会面临风险。
+这是一场漫长而复杂的仪式，若想成功，必须严格遵循每一个步骤。切记，贸然涉足力所不及之事的蠢材，必将付出代价。玩火并试图驾驭火焰时，一旦高估自身力量，便会招致风险。
 
-仪式首先需要一个容器，随便哪个人都可以充当。用耐火的束缚物把他绑住，塞住他的嘴巴。虽然塞住嘴巴这一步不是必须的，但是那个人痛苦的惨叫会让人相当分心，几天下来容易让你在仪式中出错。
+仪式首先需要一具容器，随便哪个人都可以。用耐火绳索将其牢牢绑住，再堵住他的嘴。堵嘴这一步虽非必需，但那人痛苦的惨叫相当令人分心，几天下来很容易让你在仪式中出错。
 
-取2瓶火龙涎，每瓶各溶入2袋法罗的灰烬。一定要充分溶解。如果难以溶解，朝瓶子打几发火球就能解决。取其中一瓶配好的火龙涎，在作为容器的那个人皮肤上蚀刻，同时加热，烙出的形状应为——
+取2瓶火龙涎，每瓶各溶入2袋法罗的灰烬，务必使其充分溶解。如果难以溶解，朝瓶子打几发火球就能解决。取其中一瓶配好的火龙涎，在充当容器之人的皮肤上蚀刻，同时加热，烙出的形状应为——
 
-#{italic}#卷轴的剩余部分已经被烧焦了，无法辨认。当你抓到这份卷轴的时候，那些残存的纸页就化为了灰烬#{normal}#
+#{italic}#卷轴的其余部分已烧成一堆焦炭，字迹难辨，你一握住它，残存的纸页便散作一蓬飞灰#{normal}#
 	]], "_t")
 t("magic", "魔法", "newLore category")
 t("Nature vs Magic", "自然与魔法的对抗", "_t")
@@ -18409,17 +18409,17 @@ What does reach us then, are not people, but objects. Artifacts of great power, 
 
 It is important to remember, that every artifact has a meaning, beings of great power and importance behind them. Stories, that now slowly wane into nothing. This is why it is not artifacts that make an adventurer. It is his great deeds, the will to dare where nobody did before. It is not important if you get known in the process or not, after all, if you were truly great, maybe you will leave behind a legacy of your own.
 
--#{italic}#Kestin Highfin#{normal}#]], [[我必须说，随着时间推移，我越来越想远离“冒险家”这一行当，乡间游荡的许多人都以此为业。我觉得，流浪英雄的神话以轻易获取名利的承诺蒙蔽了太多人，使他们忽视了另一种财富。
+-#{italic}#Kestin Highfin#{normal}#]], [[我必须说，随着时间推移，我越来越想远离“冒险家”这一行当，乡间游荡的许多人都以此为业。我觉得，流浪英雄的传说许以唾手可得的名利，蒙蔽了太多人，叫他们对另一种财富视而不见。
 
-诸君啊，敬请听我一言。
+请听我把话说完。
 
-现在，大多数人根本无法理解，我们身处的这个世界究竟有多么奇妙。它辽阔无边，远超你的想象。亲爱的读者，我可以放心地向你保证：无论你能想出多么狂野的事物，都远不及真实世界。世间的奇迹就是如此广博。若非我亲身在场，我多半会把自己亲眼所见的大半都当作神话；纵然亲历，有时我仍不免怀疑自己的眼睛。
+现在，大多数人根本无法理解，我们身处的这个世界究竟有多么奇妙。它辽阔无边，远超你的想象。亲爱的读者，我可以放心地向你保证：无论你能想出多么离奇大胆的念头，都远不及真实世界。世间的奇迹就是如此广博。若非我亲身在场，我多半会把自己亲眼所见的大半都当作神话；纵然亲历，有时我仍不免怀疑自己的眼睛。
 
 或许，我的描述有些过于模糊，或许，这些保证还远远不够。毕竟，冒险并不总是充满了探索未知的喜悦——冒险首先意味着危险，意味着始终伴随的死亡威胁，甚至更糟。所以，如果你希望我说得更具体些——请想象一下，废弃而崩塌的墓穴、邪教与恶魔、遍布怪物的饥饿森林，以及超越时间与空间的力量。诚然，这一切令人无比敬畏，甚至激动不已；但你听到的细节之所以寥寥无几，正是因为能活着回来讲述的人太少。
 
 那么，最终传到我们手上的并不是人，而是物：那是身怀强大力量的神器，是往昔留下的遗产。当然，任何一个醉鬼喝上一两杯后，都可能乐于讲些故事；然而，一把魔法剑本身就是证据，却不会诉说自己的见闻。所以说，一个伟大的英雄往往很容易辨认，简直就是一本行走的历史书。他身上的装备承载着半个时代的重大事件，而他本人恐怕对此一无所知。
 
-重要的是要记住，每一件神器都有其意义，背后都有强大而重要的存在。然而他们的故事如今正渐渐被人淡忘。这就是为什么说，成就一个冒险家的并不是神器，而是他的伟大事迹，是敢为天下先的勇气。你的功绩是否为人所知并不重要——毕竟，如果你真的足够伟大，或许你也会留下属于自己的传奇。
+切记，每一件神器都有其意义，背后都站着强大而举足轻重的存在。然而他们的故事如今正渐渐被人淡忘。正因如此，成就一名冒险家的从来不是神器，而是他的伟大事迹，以及敢为天下先的勇气。你的功绩是否为人所知并不重要——毕竟，如果你真的足够伟大，或许你也会留下属于自己的传奇。
 
 ——#{italic}#科斯汀·赫菲因#{normal}#]], "_t")
 t("point zero", "零点圣域", "newLore category")
@@ -18440,19 +18440,19 @@ Welcome to Point Zero, agent. Enclosed are timespace coordinates to what is, qui
 
 PS: You might encounter a... benefactor of sorts in your travels. You'll know it when you see it, ham-fistedly yanking its puppets back from the brink of death; if you see it for yourself, we regret to inform you that you've taken a one-way trip off prime Timeline-E4-RL territory for a doomed offshoot unless "he" feels like weaving you back in - and it tends to only do that to people who narrowly avert its engineered apocalypses through incredible power or luck. If you have been chosen by its schemes, play along and you might get brought back from the temporal graveyard that is the Timeline-E4-EXPADV subnetwork. We do not know what it is - a runaway creation of our own, a competing culture's weapon, or something far above ourselves - but if it has hostile intent, it has already won. So far it's been... mostly cooperative. Just make a point not to remind it that we're its competition.]], [[先生或女士，恭喜你。无论你是受到邀请，自己发现了秘密，还是让我们头疼到宁愿招揽你也不愿除掉你，总之，你已经获得了时空魔法的奥秘。我们掌握有关时间的终极力量——能够在失败时重置时间、再来一次，能够在调查进行之前预见其结果、从而节省时间。尽管我们的能力被限制在魔法大爆炸后的埃亚尔，只要你有足够的耐心，我们将近乎无所不能。
 
-不过，相信我——“足够的耐心”已经是足够令人讨厌的限制了。如果你曾经花费整整一周的时间，试图拆解黄昏纪那套由因果相互依存的暴政搭成的纸牌屋体系，同时还不能让矮人一族因此灭绝；结果就在一切眼看近乎完美的时候，一场瘟疫偏偏爆发了，毁掉你满盘的计划——而且这已经是第六次了——很快你也会丧失耐心的。
+不过，相信我——“足够的耐心”本身就是个讨厌至极的瓶颈。如果你曾经花费整整一周的时间，试图拆解黄昏纪那套由因果相互依存的暴政搭成的纸牌屋体系，同时还不能让矮人一族因此灭绝；结果就在一切眼看近乎完美的时候，一场瘟疫偏偏爆发了，毁掉你满盘的计划——而且这已经是第六次了——很快你也会丧失耐心的。
 
-听着。关键在于，那些任务说明和邀请之所以不是由一线人员撰写的，是有原因的——而你很幸运，你的上司懂得你需要的灵活性远超理想主义所能容许的程度。我们小队明白，想保持理智，就得知道什么时候“时间以每秒一秒的速度向前流逝”并不是我们唯一需要打破的规则。而且，如果你已经预见到有罪判决，通常可以跳过审判，按你认为合适的方式处置那个危害时间线的混蛋——只要你真正着手调查时证据确凿就行（你也确实得偶尔亲自干活，否则你只会看到自己在拖延）。另外，如果你只是想要一个不被监视的地方，你知道，黄昏纪中的几十年被我们和其他几个小队视为可以随意下手、不受约束的时段——无论你想要做什么样的实验，或者想要给其他人带来怎样的恐怖，只要把这些事限于那个充斥着无尽邪恶、却早已被遗忘的时段，就不会影响大局。相信我，我们已经确认了——这段时间发生的一切事情都无足轻重，除非你真有本事引发第二次魔法大爆炸。
+听着。关键在于，撰写邀请函和任务说明的人从来不出一线，这可不是没有原因的——而你很幸运，你的上司懂得你需要的灵活性远超理想主义所能容许的程度。我们小队明白，想保持理智，就得知道什么时候“时间以每秒一秒的速度向前流逝”并不是我们唯一需要打破的规则。而且，如果你已经预见到有罪判决，通常可以跳过审判，按你认为合适的方式处置那个危害时间线的混蛋——只要你真正着手调查时证据确凿就行（你也确实得偶尔亲自干活，否则你只会看到自己在拖延）。另外，如果你只是想要一个不被监视的地方，你知道，黄昏纪中的几十年被我们和其他几个小队视为可以随意下手、不受约束的时段——无论你想要做什么样的实验，或者想要给其他人带来怎样的恐怖，只要把这些事限于那个充斥着无尽邪恶、却早已被遗忘的时段，就不会影响大局。相信我，我们已经确认了——这段时间发生的一切事情都无足轻重，除非你真有本事引发第二次魔法大爆炸。
 
-不过你还是要知道一些最重要的事情：虽然泽梅基斯比我还懒，但他得维护自己的威望。如果你不停违抗他的意志，总有一天，你会被告知，你已经被抓到了，请你停止抵抗。接受他为你安排的命运。如果你仍不收手，终有一天他会不得不拿你杀一儆百，严厉到整个宇宙都会注意到你的不复存在。显然，我们没法确定他对我们中多少人这样做过（如果真有的话），也不知道这是怎么做到的，不过，我们相当肯定，你的命运会和某个以“W-”开头的东西差不多。
+但最重要的是，你必须明白：泽梅基斯虽然比我还懒，可他得维护自己的威望。如果你一再违抗他的意志，迟早会有人通知你：你已经落网，别再抵抗了。接受他为你安排的命运。如果你仍不收手，终有一天他会不得不拿你杀一儆百，严厉到整个宇宙都会注意到你的不复存在。显然，我们没法确定他对我们中多少人这样做过（如果真有的话），也不知道这是怎么做到的，不过，我们相当肯定，你的命运会和某个以“W-”开头的东西差不多。
 
-这里的所有人都有一致的目标——保持时空稳定，享受自己的力量，在几次彩票抽奖中作弊——但是我们得维持掩护身份，并且，理论上来说，一旦有什么东西让夏·图尔防护罩出现裂缝，或者格雷古人找到了绕过传送门过滤器的方法，我们是真的有正事要做的。别人帮了你的忙，你也要记得还回去；但别把动静弄得太大，免得整个系统在你头顶崩塌。如此这般的话，你就能享受这份永恒。
+这里的所有人都有一致的目标——保持时空稳定，享受自己的力量，在几次彩票抽奖中作弊——但是我们得维持掩护身份，并且，理论上来说，一旦有什么东西让夏·图尔防护罩出现裂缝，或者格雷古人找到了绕过传送门过滤器的方法，我们是真的有正事要做的。别人帮了你的忙，你也要记得还回去；但别把动静弄得太大，免得整个系统在你头顶崩塌。照这么做，你在永恒中的日子就能过得舒舒服服。
 
 欢迎来到零点圣域，特工。随附的时空坐标指向一家烤雪人餐厅，它确实是所有可能存在的餐厅中最好的——我会让小队在指定的时间和地点与你会合。回头再谢我吧。
 
 [i]-加尔萨麦[/i]
 
-注：你可能会在旅途中遇到一位……某种意义上的恩人。当你看见它时就会认出它——它正笨拙地把它的傀儡从死亡边缘拽回来。如果你亲眼见证了这一切，我们很遗憾地通知你，你已经踏上一条单程旅途，离开了作为主时间线的E4-RL辖域，落入一条注定灭亡的支线——除非“他”愿意把你重新编织回来。而它往往只会对那些凭借惊人的力量或运气、勉强阻止了它一手策划的末日的人这么做。如果你已被它的算计选中，那就顺着演下去，你或许能从E4-EXPADV时间轴子网络那座时间坟场里被带回来。我们不知道它是什么——是我们自己失控的创造物，是某个与我们竞争的文明的武器，还是远远凌驾于我们之上的某种存在——但如果它有敌意，它已经赢了。到目前为止，它……大体上还算合作。请注意不要提醒它我们是它的竞争对手。]], "_t")
+注：你可能会在旅途中遇到一位……某种意义上的恩人。你一见到它就能认出来——它正笨手笨脚地把自己的傀儡从死亡边缘拽回来。如果你亲眼见证了这一切，我们很遗憾地通知你，你已经踏上一条单程旅途，离开了作为主时间线的E4-RL辖域，落入一条注定灭亡的支线——除非“他”愿意把你重新编织回来。而它往往只对一种人网开一面：靠惊人的力量或运气，勉强挫败了它一手策划的末日之人。如果你已被它的算计选中，那就顺着演下去，你或许能从E4-EXPADV时间轴子网络那座时间坟场里被带回来。我们不知道它是什么——是我们自己失控的创造物，是某个与我们竞争的文明的武器，还是远远凌驾于我们之上的某种存在——但如果它有敌意，它已经赢了。到目前为止，它……大体上还算合作。请注意不要提醒它我们是它的竞争对手。]], "_t")
 t("spydrë", "斯派德", "newLore category")
 t("Mantra of a Shiiak", "希阿克真言", "_t")
 t([[Each morning I wake, happy I'm alive;
@@ -18474,7 +18474,7 @@ Our wit, strength, and teamwork outweigh cosmic powers;
 they've done what they could but Spydrë is [b]ours.[/b] ]], [[每个清晨醒来都庆幸自己还活着
 这座墓穴的陷阱今天休想索我的命
 尽管它饥饿的诅咒啃噬着我的脏腑
-我却以活得比它更久回敬了这道诅咒
+我偏要活得比它更久，以此狠狠回敬
 
 诅咒哥布林留下的那些酷刑
 诅咒窃走半个世界的神祇
@@ -18484,7 +18484,7 @@ they've done what they could but Spydrë is [b]ours.[/b] ]], [[每个清晨醒�
 但最要紧的是记住
 纵使命运偏私，唯有我们幸存
 尽情诅咒亡者吧，我们却依然屹立
-唯有我们被赋予了兴盛的本事
+唯有我们天生具备在此兴盛的本领
 
 我们的智慧、力量与协作胜过宇宙伟力
 它们已尽其所能，但斯派德[b]属于我们[/b]。 ]], "_t")
@@ -18635,7 +18635,7 @@ t([[#{italic}#From the notes of Darwood Oakton, explorer:
 #{normal}#Before I continue, I must make one thing clear: I am no great friend to the mages. Some powers simply were not meant for mortal hands or minds. As history has taught us time and again, from the sudden disappearance of the Sher'Tul to the Spellblaze and the plagues it brought in its wake, magic is wont to cause more harm than good. But I fear it is a necessity for my current task. During my stay in Derth a fellow traveller and I have become fast friends, often drinking together in the local tavern. I can't put my finger on it, but I believe him to be a mage; he has an unexplainable feeling of power surrounding him, not to mention a rather ostentatious hat. I wonder what his thoughts would be on the art of water-breathing...?]], [[#{italic}#摘自探险家达沃德·欧卡顿的笔记：
 #{bold}#第四章：情势所迫……
 
-#{normal}#继续之前，我必须说明一点：我向来对法师没什么好感。有些力量原本就不该落入凡人的双手或心智。历史一次又一次给出教训——从夏·图尔的突然消失，到魔法大爆炸及其随后带来的瘟疫，魔法往往弊大于利。可为了眼下的任务，恐怕非借助魔法不可。我住在德斯期间，很快便与另一位旅人成了好友，我们常在当地酒馆对饮。我说不清缘由，却相信他是一名法师；他周身萦绕着一种难以解释的力量感，更不用说还戴着一顶颇为招摇的帽子。不知他对水下呼吸术有何见解……？]], "_t")
+#{normal}#继续之前，我必须说明一点：我向来对法师没什么好感。有些力量原本就不该落入凡人之手，也不该为凡人心智所染指。历史一次又一次给出教训——从夏·图尔的突然消失，到魔法大爆炸及其随后带来的瘟疫，魔法往往弊大于利。可为了眼下的任务，恐怕非借助魔法不可。我住在德斯期间，很快便与另一位旅人成了好友，我们常在当地酒馆对饮。我说不清缘由，却相信他是一名法师；他周身萦绕着一种难以解释的力量感，更不用说还戴着一顶颇为招摇的帽子。不知他对水下呼吸术有何见解……？]], "_t")
 t([[#{italic}#From the notes of Darwood Oakton, explorer:
 #{bold}#CHAPTER FIVE: HORR...
 
@@ -18698,25 +18698,25 @@ But this is foolishness compared to my current trials. Gorbat remains as obstina
 t("Gorbat's Note", "加伯特的笔记", "_t")
 t([[My dragons bring news. They witnessed humans upon the High Peak, speaking of their mastery over our prides. They did not heed my dragons, unwitting of their ability to communicate with me. Now I possess this information, I must think deeply on how to proceed regarding our "masters". Many of my finest wyrmics wish to rise up against our deceivers, see them consumed in wyrmfire. Even some of my dragons have divulged this wish to me. Sadly, this must wait.
 
-Vor's insolence will be tolerated no longer! His claims that his pride's mastery over the elements surpasses that of the dragons is insult enough, but this...! Some of my finest dragons, my glorious multi-hued wyrms, have been captured and held within their armouries in the hopes that they can further their twisted mockeries of fire and ice! This will not stand! I must ignore the plots of our human deceivers for the moment, for Vor requires my full attention.]], [[我的巨龙带来了消息。它们在巅峰上目睹了人类，正谈论着对我们各个兽人部落的统治。他们没有防备我的巨龙，根本不知道它们能与我沟通。如今掌握了这情报，我必须深思该如何应对我们那些“主人”。我手下许多最精锐的龙战士都渴望起事反抗那些骗子，亲眼看着他们被龙火吞噬。甚至连我的一些巨龙也向我吐露过这一愿望。遗憾的是，这必须暂缓。
+Vor's insolence will be tolerated no longer! His claims that his pride's mastery over the elements surpasses that of the dragons is insult enough, but this...! Some of my finest dragons, my glorious multi-hued wyrms, have been captured and held within their armouries in the hopes that they can further their twisted mockeries of fire and ice! This will not stand! I must ignore the plots of our human deceivers for the moment, for Vor requires my full attention.]], [[我的巨龙带来了消息。它们在巅峰上看见人类正谈论着如何统治我们各个兽人部落。他们没有防备我的巨龙，根本不知道它们能与我沟通。如今掌握了这情报，我必须深思该如何应对我们那些“主人”。我手下许多最精锐的龙战士都渴望起事反抗那些骗子，亲眼看着他们被龙火吞噬。甚至连我麾下的几头巨龙也向我吐露过同样的心愿。遗憾的是，这必须暂缓。
 
-沃尔的傲慢无礼绝不能再容忍了！他声称自己的部落对元素的掌控超越了巨龙，这已是奇耻大辱，但现在竟然……！我的一些最顶尖的巨龙，那些光辉灿烂的七彩巨龙，竟被他们捕获并关押在军械库中，妄图借此进一步扭曲、亵渎冰火之力！这绝不能容忍！我必须暂时将人类骗子的阴谋放到一边，因为沃尔需要我全力应对。]], "_t")
+沃尔的傲慢无礼绝不能再容忍了！他声称自己的部落对元素的掌控超越了巨龙，这已是奇耻大辱，但现在竟然……！我麾下几头最顶尖的巨龙，那些光辉灿烂的七彩巨龙，竟被他们捕获并关押在军械库中，妄图借此精进他们那套扭曲亵渎冰火之力的拙劣伎俩！我绝不会坐视不管！我必须暂时将人类骗子的阴谋放到一边，眼下必须全力对付沃尔。]], "_t")
 t("Vor's Note", "沃尔的笔记", "_t")
 t([[Strange lights play atop the High Peak. Torches? Nay. The fire of dragons? Not so. A volcanic eruption, perchance? Alas, no. It is unmistakably the fire of the arcane, the fire of mages, and seeing as every pyromancer within our pride is under my dominion, I can only assume that these lights come from one not affiliated with us. The lights are fascinating, I wish to study them; they put me in mind of the fires of the Spellblaze, burning so very long ago...
 
-Sadly, such desires are denied to me at this moment. Plans are in motion, and we are scant weeks away from finally crushing the accursed sun paladins and their tin-plated harlot ruler. Even once the Sunwall lies in ruins I must be careful - the horde of sub-orc savages Grushnak calls a pride are ever at my door, claiming we do not follow Garkul's "true path". He is a fool, but dangerous, and I must be vigilant.]], [[巅峰顶上闪烁着奇异的光芒。是火把？不是。是巨龙的烈焰？也不是。难道是火山喷发？唉，都不是。这无疑是奥术之火，是法师的烈焰；既然我们部落里的所有烈焰术士都在我的掌控之下，我只能推断这些光芒来自与我们无关之人。那些光芒令人着迷，我很想加以研究；它们让我想起了很久以前燃烧的魔法大爆炸烈焰……
+Sadly, such desires are denied to me at this moment. Plans are in motion, and we are scant weeks away from finally crushing the accursed sun paladins and their tin-plated harlot ruler. Even once the Sunwall lies in ruins I must be careful - the horde of sub-orc savages Grushnak calls a pride are ever at my door, claiming we do not follow Garkul's "true path". He is a fool, but dangerous, and I must be vigilant.]], [[巅峰顶上闪烁着奇异的光芒。是火把？不是。是巨龙的烈焰？也不是。难道是火山喷发？唉，都不是。这无疑是奥术之火，是法师的烈焰；既然我们部落里的所有烈焰术士都在我的掌控之下，我只能推断这些光芒来自与我们无关之人。那些光芒令人着迷，我很想加以研究；它们让我想起了遥远往昔魔法大爆炸中燃烧的烈焰……
 
-遗憾的是，我眼下却无暇满足这般渴望。计划正在推进，只需区区数周，我们就能彻底粉碎那些该死的太阳骑士和他们披着铁皮的荡妇统治者。即便太阳堡垒化为废墟，我也必须小心谨慎——格鲁希纳克口中称为部落的那群劣等兽人野蛮狂徒一直堵在我的门口，声称我们没有遵循加库尔的“真正道路”。他是个蠢货，却很危险，我必须保持警惕。]], "_t")
+遗憾的是，我眼下却无暇满足这般渴望。计划正在推进，只需区区数周，我们就能彻底粉碎那些该死的太阳骑士和他们那个身披铁皮的荡妇统治者。即便太阳堡垒化为废墟，我也必须小心谨慎——格鲁希纳克口中所谓的“部落”，那群野蛮的劣等兽人狂徒，一直堵在我门外，声称我们没有遵循加库尔的“真正道路”。他是个蠢货，却很危险，我必须保持警惕。]], "_t")
 t("Records of Lorekeeper Hadak part one", "博学者哈达克的记录，第一部分", "_t")
 t([[Our history is a history of battles, a history of wars. We orcs have always been under attack from the other races, always having to defend ourselves against their ruthless advances. The other races paint us as evil, they think of us as purely beasts. Not so! If we are cruel, it is because they made us cruel. If we are heartless, it is because they ripped our beating hearts from our chests and stamped them beneath their feet!
 
 It was the halflings we first did war with, in the Age of Allure. We were weak then, and disorganised, and in their arrogance they sought to enslave us. But we fought back! And we have been fighting back ever since. They used magic on us, though we had never come in touch with the arts before. They used whips and chains and tried to beat us down. They used us for labour, butchering any young that were not strong enough for them, burning any constructions we tried to make for ourselves.
 
-At first we escaped and fled, and hid in dark caves. Our numbers grew, though we had to endure squalor and hardship. After many years we could hide no longer, as starvation and disease threatened to kill us all. And so seeing our enemy weak we rose upon them in wrath. We were not organised, but we were determined. The elves and the humans and the dwarves tried to oppose us too, but we would not allow ourselves to be beaten! They tried to use their magics against us, but we overcame them with numbers, five of us dying for every mage we managed to kill. With blood we paid and finally we had lands for our own!]], [[我们的历史是一部征战史，一部战争史。我们兽人一直遭受其他种族的攻击，不得不时刻抵御他们无情的进犯。其他种族将我们描绘为邪恶，认为我们纯粹是野兽。事实绝非如此！若说我们残忍，那是因为他们逼我们残忍。若说我们无情，那是因为他们从我们的胸膛中掏出跳动的心脏，踩在他们的脚下！
+At first we escaped and fled, and hid in dark caves. Our numbers grew, though we had to endure squalor and hardship. After many years we could hide no longer, as starvation and disease threatened to kill us all. And so seeing our enemy weak we rose upon them in wrath. We were not organised, but we were determined. The elves and the humans and the dwarves tried to oppose us too, but we would not allow ourselves to be beaten! They tried to use their magics against us, but we overcame them with numbers, five of us dying for every mage we managed to kill. With blood we paid and finally we had lands for our own!]], [[我们的历史是一部征战史，一部战争史。我们兽人一直遭受其他种族的攻击，不得不时刻抵御他们无情的进犯。其他种族将我们描绘成邪恶之辈，把我们纯粹当成野兽。事实绝非如此！若说我们残忍，那是因为他们逼我们残忍。若说我们无情，那是因为他们从我们的胸膛中掏出跳动的心脏，踩在脚下！
 
-我们最初交战的对手是半身人，那是在厄流纪。当时我们弱小而散乱无序，而他们傲慢地妄图奴役我们。但我们奋起反抗！自那时起我们便从未停止过抵抗。他们对我们施展魔法，尽管此前我们从未接触过魔法技艺。他们用皮鞭和锁链试图将我们打垮。他们把我们当作苦力，屠杀任何不够强壮的幼年兽人，烧毁我们试图为自己建造的任何居所。
+我们最初交战的对手是半身人，那是在厄流纪。当时我们弱小而散乱无序，而他们傲慢地妄图奴役我们。但我们奋起反抗！自那时起我们便从未停止过抵抗。他们对我们施展魔法，尽管此前我们从未接触过魔法技艺。他们用皮鞭和锁链试图将我们打垮。他们把我们当作苦力，凡是不够强壮的幼年兽人一律屠杀，凡是我们试图为自己建造的居所一律烧毁。
 
-起初我们四处逃亡，躲藏在黑暗的洞穴中。尽管不得不忍受肮脏与苦难，我们的数量依然在增长。许多年后我们再也无法躲藏，因为饥饿与疾病威胁着我们所有人的性命。于是，看准敌人的虚弱，我们满怀怒火向他们发起了反击。我们缺乏严密的组织，但我们意志坚定。精灵、人类和矮人也都试图阻击我们，但我们决不允许自己被击垮！他们试图用魔法对抗我们，但我们用数量压倒了他们——每杀死一名法师，我们就有五人阵亡。我们付出了血的代价，终于拥有了自己的土地！]], "_t")
+起初我们四处逃亡，躲藏在黑暗的洞穴中。尽管不得不忍受肮脏与苦难，我们的族人依然在不断增多。许多年后我们再也无法躲藏，因为饥饿与疾病威胁着我们所有人的性命。于是，见敌人势弱，我们满怀怒火向他们发起了反击。我们缺乏严密的组织，但我们意志坚定。精灵、人类和矮人也都试图阻击我们，但我们决不允许自己被击垮！他们试图用魔法对抗我们，但我们用数量压倒了他们——每杀死一名法师，我们就有五人阵亡。我们付出了血的代价，终于拥有了自己的土地！]], "_t")
 t("Records of Lorekeeper Hadak part two", "博学者哈达克的记录，第二部分", "_t")
 t([[After fighting back the other races we began to build and prosper. Finally we had our own towns and cities, and we began to advance our own abilities. Though battles were still ongoing at our borders we were free to thrive and prosper.
 
@@ -18734,7 +18734,7 @@ The effects of magic left a grave impression on us then, and we knew we must lea
 
 The Age of Pyre was our age, the time when we showed ourselves the strongest of the races, standing alone and unbeatable.]], [[在黄昏纪，我们潜伏隐匿，舔舐伤口并谋划复仇。但这却反而害了我们——在魔法大爆炸将我族撕裂数个世纪之后，大灾变再次降临，给我们带来了毁灭。当我们的族人数量终于开始恢复时，地震席卷了我们所有的定居点。滚落的巨石砸碎并掩埋了我们，数以千计的族人被困在地底等死。所剩无几的幸存者走出来时，面对的是一个面目全非的世界。
 
-当时魔法的威力给我们留下了极其深刻的印象，我们明白必须掌握它的奥秘才能与敌人抗衡。几个世纪以来，我们一直在研究魔法大爆炸的影响，并俘虏敌方法师进行实验。最终我们成功掌握了魔法技艺，并将其化为己用。我们秘密积蓄实力，等待着发动决定性复仇的最佳时机。吞噬者加库尔，我族最伟大的领袖，让这些计划开花结果。在他令人肃然起敬的统领下，我们向半身人诸王国进军，将眼前的一切付之一炬。那是多么辉煌的复仇！一座座城市在我们的怒火下倾覆坍塌。无论走到哪里，我们都将受害者的尸体堆成高高的火葬柴堆，点燃后让烈焰熊熊燃烧，作为我们不可战胜之力量的象征。
+当时魔法的威力给我们留下了极其深刻的印象，我们明白必须掌握它的奥秘才能与敌人抗衡。数个世纪里，我们一直在研究魔法大爆炸的影响，并俘虏敌方法师进行实验。最终我们成功掌握了魔法技艺，并将其化为己用。我们秘密积蓄实力，等待着发动决定性复仇的最佳时机。吞噬者加库尔，我族最伟大的领袖，终于将这些谋划化为现实。在他令人肃然起敬的统领下，我们向半身人诸王国进军，将眼前的一切付之一炬。那是多么辉煌的复仇！一座座城市在我们的怒火下倾覆坍塌。无论走到哪里，我们都将敌人的尸体高高堆作火葬柴堆，点燃熊熊烈焰，作为我族不屈力量的象征。
 
 烈火纪属于我们，那是我们向世人展现自己乃是最强种族、傲立世间无可匹敌的时代。]], "_t")
 t("Records of Lorekeeper Hadak part four", "博学者哈达克的记录，第四部分", "_t")
@@ -18742,9 +18742,9 @@ t([[How greatly our race advanced during the Age of Pyre! Truly none of the weak
 
 During the Age of Pyre we discovered the farportal, deep beneath the dwarven cities. We were more cautious than the foolish elves before us, and managed to harness the portal's power to open a gateway to the lost east. We sent military forces over, and easily beat back the puny elves and humans that were hoveling there already. We established the Prides there - training camps for our soldiers where they could hone their battle skills before returning to fight the wars in the west.
 
-But all in the west did not go well. We conquered many lands, and came close to wiping out many races, but we became spread thin. As the other races began to fight back our Age of Pyre was to dwindle.]], [[在烈火纪期间，我族取得了多么巨大的飞跃！那些弱小的种族确实无一能与我们相比。因为驱使着我们的是复仇之火；只要想到能对那些长久以来惩戒和殴打我们的种族施加正义的报复，我们便无比狂热地追逐目标。
+But all in the west did not go well. We conquered many lands, and came close to wiping out many races, but we became spread thin. As the other races began to fight back our Age of Pyre was to dwindle.]], [[在烈火纪，我族取得了多么巨大的飞跃！那些弱小的种族确实无一能与我们相比。因为驱使着我们的是复仇之火；只要想到能对那些长久以来责罚、欺凌我们的种族施以正义的复仇，我们便无比狂热地践行大业。
 
-在烈火纪期间，我们在矮人城市的深处发现了远行传送门。我们比此前愚蠢的精灵更加谨慎，成功驾驭了传送门的力量，打开了通往失落远东的通道。我们派出了军队，轻易击退了早已缩在简陋棚屋里的弱小精灵和人类。我们在那里建立了各个兽人部落——作为我们战士的训练营，让他们在返回西部参加战争之前在那里磨练战斗技巧。
+烈火纪期间，我们在矮人城市的深处发现了远行传送门。我们比此前愚蠢的精灵更加谨慎，成功驾驭了传送门的力量，打开了通往失落远东的通道。我们派出了军队，轻易击退了早已缩在简陋棚屋里的弱小精灵和人类。我们在那里建立了各个兽人部落，作为战士们的训练营，好让他们在重返西方征战前磨砺战技。
 
 但西部的一切并非一帆风顺。我们征服了许多土地，几乎将许多种族赶尽杀绝，但我们的兵力也因分散而变得薄弱。随着其他种族开始反击，我们的烈火纪也逐渐走向衰亡。]], "_t")
 t("Records of Lorekeeper Hadak part five", "博学者哈达克的记录，第五部分", "_t")
@@ -18756,15 +18756,15 @@ What forces we could muster we sent east, leaving behind token troops who bravel
 
 But what was left of our people in the east was a broken picture. Gone were the majority of our women and children, gone were our centres of culture, gone was all softness that ever lived in us. Our military forces were all that were left, consolidated in the Prides. By arcane experimentation we found ways to breed again, but we are left a hollow people. Until we are free from the threats of the other races we can focus on only one thing - revenge.
 
-We still have a secret presence in the west, in our rightful lands across which we have spilled rivers of our own blood. We are building up our military force at an accelerating rate, and when the time comes we shall sweep across Maj'Eyal with a vengeance that cannot be held back. The other races will suffer as they have made us suffer, and all that they have built will be brought to ruin.]], [[人类与半身人结成了同盟来保卫他们的王国，不久精灵和矮人也加入了进来，我们被迫节节败退。随着他们向我们的领土不断推进，我们的战术变得越来越偏向防守。
+We still have a secret presence in the west, in our rightful lands across which we have spilled rivers of our own blood. We are building up our military force at an accelerating rate, and when the time comes we shall sweep across Maj'Eyal with a vengeance that cannot be held back. The other races will suffer as they have made us suffer, and all that they have built will be brought to ruin.]], [[人类与半身人结成了同盟来保卫他们的王国，不久精灵和矮人也加入了进来，我们被迫节节败退。随着他们向我们的领土不断推进，我们的战术愈发转为守势。
 
-我们浴血奋战，但万万没有预料到他们会使出如此卑劣可怖的手段。他们没有进攻我们的军事基地，而是直扑我们的城镇和城市，屠杀了我们所有的平民。婴儿在母亲的怀抱中被屠戮，所有妇孺都被搜捕并残杀。这是最彻底的种族灭绝。
+我们浴血奋战，但万万没有预料到他们会使出如此卑劣可怖的手段。他们没有进攻我们的军事基地，而是直扑我们的大小城镇，屠杀了我们所有的平民。婴儿在母亲的怀抱中被屠戮，所有妇孺都被搜捕并残杀。这是最彻底的种族灭绝。
 
-我们集结了所能调集的所有兵力送往远东，只留下象征性的部队在敌人的攻势前英勇牺牲，好让他们确信种族灭绝已经彻底完成。
+我们将所能调动的全部兵力送往远东，只留下象征性的部队在敌人的攻势前英勇牺牲，好让他们确信种族灭绝已经彻底完成。
 
 但远东残存的族群已支离破碎。绝大多数妇孺已不复存在，我们的文化中心不复存在，我们身上曾有过的一切温情也荡然无存。幸存下来的唯有军队，集结在各个兽人部落之中。通过奥术实验，我们找到了重新繁衍的方法，但我们已沦为一个内心空洞的民族。在彻底摆脱其他种族的威胁之前，我们只能专注于一件事——复仇。
 
-我们在西方依然保有一股秘密势力，活动在那片理应属于我们的土地上，我们曾在那里流血成河。我们正以更快的速度积聚军事力量，待到时机成熟，我们必将带着势不可挡的复仇怒火横扫马基·埃亚尔。其他种族必将承受我们曾承受过的痛苦，而他们所建立的一切都将化为废墟。]], "_t")
+我们在西方依然保有一股秘密势力，活动在那片理应属于我们的土地上，我们曾在那里流血成河。我们正加速积蓄军事力量，待到时机成熟，我们必将带着势不可挡的复仇怒火横扫马基·埃亚尔。其他种族必将承受我们曾承受过的痛苦，而他们所建立的一切都将化为废墟。]], "_t")
 t("The Legend of Garkul", "加库尔的传说", "_t")
 t([[#{bold}#Chapter One: A Young Warrior#{normal}#
 
@@ -18841,19 +18841,19 @@ So ended the name Garkul One-Eye, for a new name was born: Garkul the Devourer. 
 
 加库尔耐心地倾听，直到西部的一个部族汇报了半身人袭击其据点的情况；听到己方战士倒在艾德瑞尔投石手和法师手下时，他怒火中烧，但威瑞克示意他保持镇静。其他一些部族领袖也在窃窃私语，但令加库尔震惊的是，竟然无人要求发起复仇打击。
 
-沃根始终保持沉默与沉思，待私语声渐歇，他才提高声音：“这些固然是惨痛的变故，但我们能做的事微乎其微。发起反击只会引火烧身，招致更彻底的毁灭。我们必须保持隐忍，也许——”
+沃根一直默然沉思，待私语声渐歇，他才提高声音：“这些固然是惨痛的变故，但我们能做的事微乎其微。发起反击只会引火烧身，招致更彻底的毁灭。我们必须保持隐忍，也许——”
 
 “没牙的蠢狗！”加库尔再也按捺不住，猛地站起身来大吼道，“你连牙齿都没了！我们应当奋起反击，叫他们为胆敢进犯我们的部族付出血的代价！”
 
 沃根因这番侮辱而怒不可遏，示意几名卫兵去砍倒这名年轻战士。加库尔看到卫兵伸手拔刀，浑身肌肉紧绷，做好了在必要时力敌全场的准备；但威瑞克迅速起身阻拦：“长老，请饶恕这个年轻人；他少不更事、求战心切。带他来是我的过失，我愿承担全责。”
 
-沃根眯起眼睛看着这位铸法者：“你想替这小子抵罪？”威瑞克神色凝重地点头，长老嘴角泛起一丝冷笑。长久以来他一直怀疑这名法师在暗中积蓄秘密势力，如今他看到了除掉潜在对手的良机。他向最近的卫兵示意，卫兵走上前去，割开了毫无反抗的法师的喉咙。
+沃根眯起眼睛看着这位铸法者：“你想替这小子抵罪？”威瑞克神色凝重地点头，长老嘴角泛起一丝冷笑。长久以来他一直怀疑这名法师在暗中培植势力，如今他看到了除掉潜在对手的良机。他向最近的卫兵示意，卫兵走上前去，割断了法师的喉咙，他丝毫没有反抗。
 
-加库尔一动不动，死死盯着长老。沃根眯起的眼睛在他身上停留了片刻，但加库尔的目光令他感到不安。他转向一名卫兵说：“我不喜欢这家伙眼神里的杀气。剜出他的右眼，然后放他走。”卫兵持刀刺向加库尔的面门时，加库尔连眼皮都没眨一下；当右眼被生生割开、鲜血淌满面孔时，他的左眼依然死死盯在沃根身上。
+加库尔一动不动，死死盯着长老。沃根眯起眼盯了他片刻，但加库尔的目光令他感到不安。他转向一名卫兵说：“我不喜欢这家伙眼神里的杀气。剜出他的右眼，然后放他走。”卫兵持刀刺向加库尔的面门时，加库尔连眼皮都没眨一下；当右眼被生生割开、鲜血淌满面孔时，他的左眼依然死死盯在沃根身上。
 
 他回到部族处理了伤口，却拒绝佩戴任何眼罩遮掩，众人便唤他“独眼加库尔”。有人问：“你如今只剩下一半视力，还打算如何争夺部族的领袖之位？”加库尔回答：“我看得比所有人都更远，我不仅要统领这个部族，还要统领更多部族。”
 
-他静待复仇时机成熟。在下一次部族议会上，他带着二十名追随者赫然现身。当被卫兵阻拦入内时，他挥拳一扫便将守卫拍飞一旁。他径直走向沃根，麾下战士则将各部族领袖团团包围。“怎么，没牙的老狼，”他低沉地吼道，“现在你敢与我一战了吗？”
+他静待复仇时机成熟。在下一次部族议会上，他带着二十名追随者赫然现身。被卫兵拦住去路时，他挥拳一扫便将守卫拍飞到一旁。他径直走向沃根，麾下战士则将各部族领袖团团包围。“怎么，没牙的老狼，”他低沉地吼道，“现在你敢与我一战了吗？”
 
 沃根咬紧牙关，不甘示弱地拔出匕首朝挑战者扑去。但加库尔一把钳住他的双臂，迅速将双臂生生从关节窝中撕扯了下来。随后他按住哀嚎不已的长老头颅，指甲深陷血肉之中，将长老的脸扯近自己。他张开大口猛地咬向沃根的右眼，咔嚓一声将眼球从眼眶中硬生生咬下，随后一仰脖将眼球吞入腹中。接着他又转向另一只眼睛如法炮制，他咀嚼着黏湿的血肉，黑血顺着他的下巴流淌而下。
 
@@ -18886,15 +18886,15 @@ Within three months the Eldoral kingdom was broken, and refugees flooded south t
 
 他在兽人领地周围设立了防卫战队，任何异族的侵犯都会被迅速扑灭。然而半身人察觉到了我们日益严密的组织，开始扩大侦察队伍并加强巡逻。加库尔看出这种对峙不能再拖延下去，让全盘计划开花结果的时机已经成熟。他开始策划进攻巴顿——该地区最大的艾德瑞尔城市。
 
-袭击在夜深人静之时发起。大军在夜色的掩护下逼近城墙，直到几乎兵临城下才被察觉。守军发出惊呼警报并试图关闭城门时，兽人法师倾泻出一连串法术风暴，将防御彻底撕裂。巴顿守军终于集结完毕，如潮水般涌出城门迎击进攻者；加库尔却下令向敌阵正中发射烈焰火球，将敌军阵型直接炸裂，使麾下斗士得以轻松斩杀少数冲出城门的残兵，同时弓箭手将受阻于火海之后的敌人悉数射杀。烈焰术士继续将烈火投过城墙、倾泻入城，当城内的半身人试图逃离燃烧的家园时，新的混乱骤然爆发——原来加库尔早已命死灵法师借助奥术幻象伪装、穿过下水道潜入城中，此刻他们开始唤起死去的半身人充当不死仆从。当人们看到死去的亲人突然化作妖鬼与尸妖扑向自己时，尖叫声响彻全城。守军之中群龙无首，因为加库尔事先派刺客潜入城中，在进攻发起的瞬间刺杀了敌军将领。随着一切抵抗土崩瓦解，这位伟大的领袖放手让麾下的狂战士与自然师杀入城中，席卷街道，杀尽了所有抵抗者。短短数小时内，全城无一半身人幸免，城中每一块鹅卵石都被猩红的鲜血浸透。加库尔取得了一场真正无与伦比的完胜，整场战役中无一兽人伤亡。
+袭击在夜深人静之时发起。大军在夜色的掩护下逼近城墙，直到几乎兵临城下才被察觉。守军惊呼示警并试图关闭城门时，兽人法师倾泻出密集的法术轰击，将防御彻底撕裂。巴顿守军终于集结完毕，如潮水般涌出城门迎击进攻者；加库尔却下令向敌阵正中发射烈焰火球，将敌军阵型直接炸裂，使麾下斗士得以轻松斩杀少数冲出城门的残兵，同时弓箭手将受阻于火海之后的敌人悉数射杀。烈焰术士继续将烈火投过城墙、倾泻入城，当城内的半身人试图逃离燃烧的家园时，新的混乱骤然爆发——原来加库尔早已命死灵法师借助奥术幻象伪装、穿过下水道潜入城中，此刻他们开始唤起死去的半身人充当不死仆从。当人们看到死去的亲人突然化作妖鬼与尸妖扑向自己时，尖叫声响彻全城。守军之中群龙无首，因为加库尔事先派刺客潜入城中，在进攻发起的瞬间刺杀了敌军将领。随着一切抵抗土崩瓦解，这位伟大的领袖放手让麾下的狂战士与自然师杀入城中，席卷街道，杀尽了所有抵抗者。短短数小时内，全城无一半身人幸免，城中每一块鹅卵石都被猩红的鲜血浸透。加库尔取得了一场真正无与伦比的完胜，整场战役中无一兽人伤亡。
 
-当部下询问下一步行动时，他凝视着城南的一座山丘，沉默了片刻。随后他说道：“砍下附近森林中的树木，运到那座山顶上去。然后收集城中所有的尸体——无论男女老幼，将每一具残骸尽数运去——在山顶构筑一座巨大的火葬柴堆。”大军依令而行，动作迅捷无比，因为在他们的心中加库尔的号令如今高过一切。柴堆筑成时高达八十余英尺，塞满了数以千计受害者的尸体。当黎明的红光开始在东方地平线泛起时，他们点燃了柴堆，烈焰冲天而起化作一座巨大的焚尸熔炉，将倒下的残躯尽数化为灰烬。
+当部下询问下一步行动时，他凝视着城南的一座山丘，沉默了片刻。随后他说道：“砍下附近森林中的树木，运到那座山顶上去。然后收集城中所有的尸体——无论男女老幼，将每一具残骸尽数运去——在山顶构筑一座巨大的火葬柴堆。”大军依令而行，动作迅捷无比，因为如今在他们心中，加库尔的号令高于一切。柴堆筑成时高达八十余英尺，塞满了数以千计受害者的尸体。当黎明的红光开始在东方地平线泛起时，他们点燃了柴堆，烈焰冲天而起化作一座巨大的焚尸熔炉，将倒下的残躯尽数化为灰烬。
 
-柴堆的烈火方圆数英里内皆清晰可见，其他种族纷纷派出斥候探查究竟。加库尔下令军队不得阻拦，斥候带回给各族领袖的报告描述了一场超乎一切想象的惨烈屠杀。起初有些领袖几乎不敢相信斥候的汇报，但在次日夜里，另一座艾德瑞尔城市也遭遇了同样的厄运；再过一夜，该地区的数座城镇尽数被焚为焦土。加库尔的大军带着滔天的怒火横扫四方，其他种族安宁的世界骤然分崩离析。
+柴堆的烈火方圆数英里内皆清晰可见，其他种族纷纷派出斥候探查究竟。加库尔下令军队不得阻拦，斥候们向各族领袖汇报了这场超乎想象的惨烈屠杀。起初有些领袖几乎不敢相信斥候的汇报，但在次日夜里，另一座艾德瑞尔城市也遭遇了同样的厄运；再过一夜，该地区的数座城镇尽数被焚为焦土。加库尔的大军带着滔天的怒火横扫四方，其他种族安宁的世界骤然分崩离析。
 
-这些初期的胜利来得十分轻易，但随着大军继续推进，他们遭遇了更顽强的抵抗，因为各族对袭击有了更多防备。但加库尔始终能掌控任何战局，他的战略与战术攻破了一切防线。而在每一次胜利之后，总会有熊熊燃烧的巨大柴堆，当烈焰直插冰冷的夜空时，我们的军队便高唱胜利的战歌。这些战役后来被称为“烈火战争”，而征服的烈火也席卷了整个马基·埃亚尔。
+这些初期的胜利来得十分轻易，但随着各族对袭击有了更多防备，大军继续推进时遭遇了更顽强的抵抗。但加库尔始终能掌控任何战局，他的战略与战术攻破了一切防线。而在每一次胜利之后，总会有熊熊燃烧的巨大柴堆，当烈焰直插冰冷的夜空时，我们的军队便高唱胜利的战歌。这些战役后来被称为“烈火战争”，而征服的烈火也席卷了整个马基·埃亚尔。
 
-短短三个月内，艾德瑞尔王国便告覆灭，难民们为了逃脱致命的火葬柴堆，如潮水般向南涌入半身人的纳格尔王国。加库尔随后在征服的土地上修建新据点、整固军力，而后才向其他种族发起进军。面对长久以来饱受异族进犯之苦的民族所爆发出的滔天怒火，无人能够幸免。数百年的压迫已将我们锤炼得坚不可摧，如今在我们心中燃起的复仇烈焰再也无法被扑灭。]], "_t")
+短短三个月内，艾德瑞尔王国便告覆灭，难民们为了逃脱致命的火葬柴堆，如潮水般向南涌入半身人的纳格尔王国。加库尔随后在征服的土地上修建新据点、整固军力，而后才向其他种族发起进军。我族长久以来饱受异族进犯之苦，如今怒火滔天，无人能够幸免。数百年的压迫已将我们锤炼得坚不可摧，如今在我们心中燃起的复仇烈焰再也无法被扑灭。]], "_t")
 t([[#{bold}#Chapter Four: Conqueror of West and East#{normal}#
 
 #{italic}#"Our strength must come through our pride, and our pride must rise from our strength. Many are our powers and abilities, and we are unified in our pride of them. Be proud in our great race and revel in the glories we can achieve together."
@@ -18915,15 +18915,15 @@ When Garkul next returned from the east he heard from his spies of great operati
 #{italic}#"我们的力量必须源于自豪，而我们的自豪也必须源于力量。我们的力量与本领多不胜数，而为之自豪让我们团结一心。为我们伟大的种族感到自豪吧，尽情沉醉于我们携手铸就的辉煌之中。"
 - 吞噬者加库尔语录#{normal}#
 
-多年来，伟大的征伐势不可挡。加库尔率军踏遍大地，绝不容忍任何抵抗。艾德瑞尔人被击溃，逃往南方投奔他们的半身人同族纳格尔人。人类分裂成许多王国，加库尔开始将他们逐一歼灭，只在西方和南方留下少数孤立的残部。自然精灵躲入黑暗的森林之中，被强大的兽人大军团团困住。永恒精灵试图抵抗，凭借强大的魔法对兽人部队进行了强有力的阻击，但依然节节败退，被迫退守西南方的首都。矮人在东方死守大厅，加库尔无法攻破他们的石城，但他已制定计划，准备从下方的洞穴杀入。
+多年来，伟大的征伐势不可挡。加库尔率军踏遍大地，绝不容忍任何抵抗。艾德瑞尔人被击溃，逃往南方投奔他们的半身人同族纳格尔人。人类分裂成许多王国，加库尔开始将他们逐一歼灭，只在西方和南方留下少数孤立的残部。自然精灵躲入黑暗的森林之中，被强大的兽人大军团团困住。永恒精灵试图抵抗，凭借强大的魔法顽强阻击兽人部队，但依然节节败退，被迫退守西南方的首都。矮人在东方死守殿堂，加库尔无法攻破他们的石城，但他已制定计划，准备从下方的洞穴杀入。
 
-整个马基·埃亚尔的中部尽在加库尔的掌控之下——从北方荒原到南方湖泊，从岱卡拉山脉到西方海洋。兽人巡逻队遍布每座山谷与田野，发现的任何敌人都被彻底铲除。加库尔得到了坚定不移的拥戴，因为在加库尔的领导下取得的辉煌成就，让每一名兽人都萌生了全新的自豪。
+整个马基·埃亚尔的中部尽在加库尔的掌控之下——从北方荒原到南方湖泊，从岱卡拉山脉到西方海洋。兽人巡逻队遍布每座山谷与田野，发现的任何敌人都被彻底铲除。加库尔赢得了坚定不移的拥戴，因为在他领导下取得的辉煌成就，令每一名兽人都萌生了全新的自豪。
 
-然而胜利尚不完全，因为仍有许多权力与抵抗中心存在，而南方的纳格尔人依然是一大严重威胁。加库尔行事谨慎，在确保胜利之前绝不盲目冒进、分散兵力。他明白自己必须等待时机，扩充军力，使麾下大军达到最强的状态。
+然而胜利尚未彻底，多处敌对势力与抵抗据点仍然存在，而南方的纳格尔人依然是一大严重威胁。加库尔行事谨慎，在确保胜利之前绝不盲目冒进、分散兵力。他明白自己必须等待时机，扩充军力，使麾下大军达到最强的状态。
 
-就在此时，在矮人城市瑞库纳的深处，我们的斥候发现了一件令人惊叹之物——一座夏·图尔远行传送门。血法师们对此展开研究，一段时间后成功将其激活，并发现了一片全新的陆地。那是失落的远东，在大灾变之后与马基·埃亚尔隔绝分离。加库尔在此看到了巨大的契机，下令将数以千计的年轻战士与法师送往远东。他们在那里建立了训练营地，军队可以在返回西方参战之前在那里操练以精通战技。加库尔将这些营地命名为兽人部落，因为他说我族的力量将寄托于此，而这也将是我们最引以为傲之所在。
+就在此时，在矮人城市瑞库纳的深处，我们的斥候发现了一件令人惊叹之物——一座夏·图尔远行传送门。血法师们对此展开研究，一段时间后成功将其激活，并发现了一片全新的陆地。那是失落的远东，在大灾变之后与马基·埃亚尔隔绝分离。加库尔在此看到了巨大的契机，下令将数以千计的年轻战士与法师送往远东。他们在那里建立了训练营地，让军队在返回西方参战前于此操练、精进战技。加库尔将这些营地命名为兽人部落，因为他说我族的力量将寄托于此，而这也将是我们最引以为傲之所在。
 
-然而，当加库尔忙于建立这些兽人部落之时，纳格尔国王正筹划着防御策略。他知道兽人大军很快就会攻打自己的王国，便动用了最顶尖谋士的力量，准备打造一支无法战胜的武装。他召集了全大陆最强大的炼金术士，一同谋划制造一件不可战胜的造物：傀儡之王阿塔玛森。
+然而，当加库尔忙于建立这些兽人部落之时，纳格尔国王正筹划着防御策略。他知道兽人大军很快就会攻打自己的王国，便倚重麾下最顶尖的谋士，准备打造一支无法战胜的武装。他召集了全大陆最强大的炼金术士，一同筹划打造一件战无不胜的造物：傀儡之王阿塔玛森。
 
 当加库尔下一次从远东返回时，他从间谍口中获悉了纳格尔王国正在紧锣密鼓展开的大动作，他知道自己必须正面迎击半身人。但他未曾料到，这将是他此生最后一战。]], "_t")
 t([[#{bold}#Chapter Five: Fall of the Mighty#{normal}#
@@ -18990,9 +18990,9 @@ And those drastic measures come down to me. I am the sole orc left with any adva
 
 I have taken this cavern up as a secret base, far away from the main encampment. I must do dark deeds here, and I wish them to remain hidden...]], [[#{bold}#巫医库贝克的实验笔记，第一部分#{normal}#
 
-复兴我们的种族——我接下的是多么可怕而悲惨的使命。那群猪猡般的人类与半身人彻底摧毁了我们的整个社会，只剩下军方的粗鄙武夫来统治我们的人民。我们仅剩下寥寥几名女性，若不采取极端手段，我们很快便将灭绝。
+复兴我们的种族——我接下的是一项多么可怖而沉痛的使命。那群猪猡般的人类与半身人彻底摧毁了我们的整个社会，如今只剩军方的粗鄙武夫统治我们的人民。我们仅余寥寥几名女性，若不采取极端手段，我族很快便将灭绝。
 
-而这些极端手段全系于我一身。在我们的聚居地被彻底抹杀之前，我便已撤退至远东，因此我是现存唯一掌握高深医术的兽人。我必须寻得一种方法来延长残存雌性的寿命，并让她们以快得多的速度繁衍后代。我将动用我所能支配的一切自然与魔法手段。
+而施行这等极端手段的重担全落在了我肩上。在我们的聚居地被彻底抹杀之前，我便已撤退至远东，因此我是现存唯一掌握高深医术的兽人。我必须设法延长残存雌性的寿命，并大幅加快她们繁衍后代的速度。我将动用一切可供驱使的自然与魔法手段。
 
 我将这处远离主营地的洞穴辟为秘密据点。我必须在这里做些见不得光的事，而我希望这一切永远不为人知……]], "_t")
 t("Clinician Korbek's experimental notes part two", "巫医库贝克的实验笔记，第二部分", "_t")
@@ -19036,9 +19036,9 @@ My mind is in torment. I cannot live like this any longer... I cannot live...]],
 
 可怕……可怕至极的梦魇啊！我都做了些什么？我究竟犯下了何等卑劣而黑暗的罪孽？！
 
-长久以来我一直全神贯注于自己的目标，竟从未停下来想过自己正在对这些女性施加何等惨无人道的暴行。但昨晚我决定唤醒其中一人，看看她会有什么反应。呵，究竟是什么样的反应啊！她的第一个举动便是痛苦地呻吟——肿胀的肺部剥夺了她一切其他交流的方式。但随后她睁开双眼，看到了自己，又看到了身旁的其他人，那双眼中充斥的恐慌与厌恶直刺我的灵魂深处。
+长久以来我一直全神贯注于自己的目标，竟从未停下来想过自己正在对这些女性施加何等惨无人道的暴行。但昨晚我决定唤醒其中一人，看看她会有什么反应。何等惨烈的反应啊！她先是痛苦地呻吟起来——肿胀的肺部让她再也无法以任何其他方式交流。但随后她睁开双眼，看到了自己，又看到了身旁的其他人，那双眼中充斥的恐慌与厌恶直刺我的灵魂深处。
 
-她想死。我知道她一心求死，我能看到她投向我的谴责目光，乞求我赐她一死。但我不能，我不能……这太可怕了。我应该将这处洞穴彻底付之一炬，将我犯下的可怕暴行从世间抹去！但若如此，我们的人民又将何去何从……
+她想死。我知道她一心求死，我能从她投向我的谴责目光中看出，她在乞求我赐她一死。但我不能，我不能……这太可怕了。我应该将这处洞穴彻底付之一炬，将我犯下的可怕暴行从世间抹去！但若如此，我们的人民又将何去何从……
 
 我的心灵饱受折磨。我再也无法这样活下去了……我活不下去了……]], "_t")
 t("Captain Gumlarat's report", "纲勒瑞特队长的报告", "_t")
@@ -19086,21 +19086,21 @@ In time! Bah! This will be my ruin if it comes to that. If there is any appearan
 
 ……
 
-该死！诅咒降临！不知哪个天杀的烈焰杂种盗贼洗劫了废墟！而且竟然是个半身人，一条该死的半身人杂种狗！我真是怒火中烧！
+见鬼！天杀的！不知哪个天杀的烈焰杂种盗贼洗劫了废墟！而且竟然是个半身人，一条该死的半身人杂种狗！我真是怒火中烧！
 
-不知怎的，他趁着黄昏潜入了进去，爬过了一条连我的劳工都进不去的狭窄地道。他从废墟里夺走了一根法杖，竟然从我的兽人身边偷偷溜了出去！这个肮脏阴险的潜行者逃之夭夭了，我的前程也随之搭了进去！我已派斥候追踪他，但这厮极其狡猾。但我决不能让他逃脱！这绝对不可饶恕！
-
-……
-
-我们循着那个无赖的踪迹一路追踪。看来他在一个叫德斯镇的地方与一名矮人和一名人类会合，随后一同向东南进发。跟踪他们三个人比跟踪单独一个潜行者容易得多，但我们仍必须格外谨慎以保持隐蔽。最高统帅部的指令严禁我们暴露行踪，且必须尽可能避免战斗。我随身带领着一支训练有素的弓箭手与战士小队，他们懂得如何在林中隐匿。
-
-那个盗贼和他该死的同党已经进入了一座名为恐惧王座的古老废弃高塔。那是一处古老的地方，素以地牢中充斥着不死亡灵而著称。如果我们强行闯入必将引起骚动，况且此处离东面的人类大城镇又是如此之近……我拿不准该如何行事，已向统帅部发信请示指令。眼下我们潜伏在林中，密切注视着入口处的动静。若是有人带着那根法杖从塔里出来，定要承受我的滔天怒火！
+不知怎的，他趁着黄昏潜了进去，爬过了一条连我的劳工都进不去的狭窄地道。他从废墟里夺走了一根法杖，竟然从我的兽人身边偷偷溜了出去！这个肮脏阴险的潜行者逃之夭夭了，我的前程也随之搭了进去！我已派斥候追踪他，但这厮极其狡猾。但我决不能让他逃脱！这绝对不可饶恕！
 
 ……
 
-统帅部终于回信了——坚守阵地，等待法杖现身。若是近期内仍未出现，他们届时会派出自己的密探。
+我们循着那个无赖的踪迹一路追踪。看来他在一个叫德斯镇的地方与一名矮人和一名人类会合，随后一同向东南进发。跟踪他们三个人比单盯一个潜行者容易得多，但我们仍必须格外谨慎以保持隐蔽。最高统帅部的指令严禁我们暴露行踪，且必须尽可能避免战斗。我随身带领着一支训练有素的弓箭手与战士小队，他们懂得如何在林中隐匿。
 
-届时！呸！真到了那个地步我就彻底完了。一旦那根法杖露面，我必须一把抢下它，以最快的速度返回远东……]], "_t")
+那个盗贼和他该死的同党已经进入了一座名为恐惧王座的古老废弃高塔。那地方年代久远，听说地牢里满是不死亡灵。如果我们强行闯入必将引起骚动，况且此处离东面的人类大城镇又是如此之近……我拿不准该如何行事，已向统帅部发信请示指令。眼下我们潜伏在林中，密切注视着入口处的动静。若是有人带着那根法杖从塔里出来，定要承受我的滔天怒火！
+
+……
+
+统帅部终于回信了——坚守阵地，等待法杖现身。若是近期内仍未出现，他们到时候会派出自己的密探。
+
+到时候！呸！真到了那个地步我就彻底完了。一旦那根法杖露面，我必须一把抢下它，以最快的速度返回远东……]], "_t")
 
 ------------------------------------------------
 section "mod-tome/data/lore/rhaloren.lua"
@@ -19124,9 +19124,9 @@ More have joined our cause. Their eyes have been opened to the injustice our peo
 
 Trust in his power, for he shall bring us all to glory.
 
--- The Inquisitor]], [[闪光洞穴必须受到保护。伟大的领袖已经下令，他的话比任何法律都更不容违逆。我们人数不多，行动必须隐秘，但仍要暗中监视洞穴。凡被发现干涉其中事务的人，都必须诱到我们这处据点，再带到我面前接受审问。
+-- The Inquisitor]], [[闪光洞穴必须受到保护。伟大的领袖已经下令，他的话比任何法律都更不容违逆。我们人数不多，行动必须隐秘，但仍要暗中监视洞穴。凡被发现擅闯洞穴、插手其中的人，都必须诱到我们这处据点，再带到我面前接受审问。
 
-又有更多人投身我们的事业。他们终于看清了我族遭受的不公：其他种族把魔法大爆炸及其影响都归罪于我们。他们受够了长老会的怯懦——当我们在世界各地遭到蔑视与憎恨时，那群人只会默不作声。但最令他们振奋的，还是我们伟大的领袖，以及他研究魔法大爆炸所得的力量。唯有他洞悉我族全部潜能，唯有他能看透我们内心真正拥有的力量。他赐福于我，将我从备受折磨的人生中拯救出来，又以自己的力量触碰了我。唯有他能领导我们的人民！在他的掌控下，世界将见证我们的力量，承认我们是一股不可轻视的势力。
+又有更多人投身我们的事业。他们终于看清了我族遭受的不公：其他种族把魔法大爆炸及其影响都归罪于我们。他们受够了长老会的怯懦——当我们在世界各地遭到蔑视与憎恨时，那群人只会默不作声。但最令他们振奋的，还是我们伟大的领袖，以及他研究魔法大爆炸所得的力量。唯有他洞悉我族全部潜能，唯有他能看透我们内心真正拥有的力量。他赐福于我，将我从备受折磨的人生中拯救出来，又以他的力量感召了我。唯有他能领导我们的人民！凭着他的精深造诣，世界将见证我们的力量，承认我们是一股不可轻视的势力。
 
 信赖他的力量吧，他必将带领我们所有人走向荣耀。
 
@@ -19234,8 +19234,8 @@ To the darkest depths I now depart
 In search of my one fate
 How I long to taste the beating heart
 Of the legendary worm so great!]], [[沙虫的力量节节攀升
-身躯似乎也越发庞大
-高高耸立，身躯长得惊人
+身躯似乎也愈发庞大
+高大巍峨，绵长惊人
 一切恍若梦境……
 
 如今我要奔赴最黑暗的深处
@@ -19335,7 +19335,7 @@ section "mod-tome/data/lore/shertul.lua"
 t("sher'tul", "夏·图尔", "newLore category")
 t("first mural painting", "第一幅壁画", "_t")
 t([[You see here a mural showing a dark and tortured world. Large, god-like figures with powerful auras fight each other, and the earth is torn beneath their feet.
-There is some text underneath ]], [[你能在这壁画上看到一个黑暗和痛苦的世界。散发着强大气场、形似神明的巨大身影在互相厮杀，大地在他们脚下龟裂。
+There is some text underneath ]], [[眼前这幅壁画描绘了一个黑暗而饱受折磨的世界。散发着强大气场、形似神明的巨大身影在互相厮杀，大地在他们脚下龟裂。
 下方写着]], "_t")
 t("which you do not understand: #{italic}#'Sho ch'zun Eyal mor donuth, ik ranaheli donoth trun ze.'#{normal}#", "不明意义的文字：#{italic}#“Sho ch'zun Eyal mor donuth, ik ranaheli donoth trun ze.”#{normal}#", "_t")
 t("#{italic}#'In the beginning the world was dark, and the petty gods fought over their broken lands.'#{normal}#", "#{italic}#“世界之初一片黑暗，伪神们为支离破碎的土地争斗不休。”#{normal}#", "_t")
@@ -19344,13 +19344,13 @@ t([[In this picture a huge god with glowing eyes towers above the land, and in h
 There is some text underneath ]], [[画中，一位双眼闪耀光芒的巨神高耸于大地之上，右手高举太阳。其余神明纷纷逃离，在刺目的光芒下畏缩退避。
 下方写着]], "_t")
 t("which you do not understand: #{italic}#'Fa AMAKTHEL tabak, ik koru bazan tro yu, ik ranaheli tobol don schek ruun. Ik blana dem Soli as banafel ik goriz uf Eyal ik blod, \"Tro fasa goru domus asam, ik goru domit tro Eyal.\"'#{normal}#", "不明意义的文字：#{italic}#'Fa AMAKTHEL tabak, ik koru bazan tro yu, ik ranaheli tobol don schek ruun. Ik blana dem Soli as banafel ik goriz uf Eyal ik blod, \"Tro fasa goru domus asam, ik goru domit tro Eyal.\"'#{normal}#", "_t")
-t("#{italic}#'But AMAKTHEL came, and his might surpassed all else, and the petty gods fled before his glory. And he made the Sun from his breath and held it above the world and said, \"All that this light touches shall be mine, and this light shall touch all the world.'#{normal}#", "#{italic}#但阿马克泰尔来了，他的力量凌驾万物，伪神在其荣光前逃离。他以气息造出太阳，将它高举于世界之上，说：“光所照之处皆归我有，此光将照遍全世界。”#{normal}#", "_t")
+t("#{italic}#'But AMAKTHEL came, and his might surpassed all else, and the petty gods fled before his glory. And he made the Sun from his breath and held it above the world and said, \"All that this light touches shall be mine, and this light shall touch all the world.'#{normal}#", "#{italic}#然而阿马克泰尔降临了，他的伟力凌驾万物，伪神在他的荣光面前仓皇逃散。他以气息造出太阳，高举于世间之上，宣告道：“光所照及之处皆归我有，此光必将普照整个世界。”#{normal}#", "_t")
 t("third mural painting", "第三幅壁画", "_t")
 t([[This picture shows the huge god holding some smaller figures in his hands and pointing out at the lands beyond. You imagine these figures must be the Sher'Tul.
-There is some text beneath ]], [[这幅画显示巨神手中托着一些小小的身影，并指向远方的大陆。你猜这些身影一定就是夏·图尔人。
+There is some text beneath ]], [[这幅画描绘着巨神手托几道渺小的身影，指向远方的大陆。你猜想这些身影必定就是夏·图尔人。
 下方写着]], "_t")
 t("which you do not understand: #{italic}#'Ik AMAKTHEL cosio SHER'TUL, ik baladath peris furko masa bren doth benna zi, ik blod is \"Fen makel ath goru domus ik denz tro ala fron.\"'#{normal}#", "不明意义的文字：#{italic}#“Ik AMAKTHEL cosio SHER'TUL, ik baladath peris furko masa bren doth benna zi, ik blod is \"Fen makel ath goru domus ik denz tro ala fron.\"”#{normal}#", "_t")
-t("#{italic}#'And AMAKTHEL made the SHER'TUL, and gave unto us the powers to achieve all that we set our will to, and said to us \"Go forth to where the light touches and take all for your own.\"'#{normal}#", "#{italic}#阿马克泰尔创造了夏·图尔，给予我们实现一切意愿的力量，他对我们说：“走向光所照及之处，为自己取得一切。”#{normal}#", "_t")
+t("#{italic}#'And AMAKTHEL made the SHER'TUL, and gave unto us the powers to achieve all that we set our will to, and said to us \"Go forth to where the light touches and take all for your own.\"'#{normal}#", "#{italic}#阿马克泰尔创造了夏·图尔，赐予我们实现一切所愿的力量，并对我们说道：“前往光所照及之处，将万物据为己有。”#{normal}#", "_t")
 t("fourth mural painting", "第四幅壁画", "_t")
 t([[You see a mural showing a huge metropolis made of crystal, with small islands of stone floating in the air behind it. In the foreground is sitting a Sher'Tul, with a hand stretched up to the sky.
 There is some text beneath ]], [[你看到一幅壁画，画中是一座巨大的水晶都市，后方有数座小型石质岛屿漂浮在空中。前景中坐着一名夏·图尔人，一只手伸向天空。
@@ -19359,7 +19359,7 @@ t("which you do not understand: #{italic}#'Batialatoth ro Eyal, ik rinsi akan fr
 t("#{italic}#'We conquered the world, and built for ourselves towering cities of crystal and fortresses that travelled the skies. But some were not content...'#{normal}#", "#{italic}#'我们征服了世界，为自己建造了高耸的水晶之城和遨游天际的堡垒，但有些人还不满足……'#{normal}#", "_t")
 t("fifth mural painting", "第五幅壁画", "_t")
 t([[This mural shows nine Sher'Tul standing side by side, each holding aloft a dark weapon. Your eyes are drawn to a runed staff held by the red-robed figure in the centre. It seems familiar somehow...
-There is some text beneath ]], [[这幅壁画显示了九个夏·图尔人肩并肩站着，每人手里都高举着一件黑色武器。画面中央，红袍者手中的符文法杖吸引了你的注意。它看起来很眼熟……
+There is some text beneath ]], [[这幅壁画描绘着九名并肩而立的夏·图尔人，每人皆高举一件漆黑武器。画面中央，红袍者手中的符文法杖吸引了你的目光。它看起来莫名眼熟……
 下方写着]], "_t")
 t("which you do not understand: #{italic}#'Zubadon koref noch hesen, ik dorudon koref noch pasor. Cosief maro dondreth karatu - Ranaduzil - ik jein belsan ovrienis.'#{normal}#", "不明意义的文字：#{italic}#'Zubadon koref noch hesen, ik dorudon koref noch pasor. Cosief maro dondreth karatu - Ranaduzil - ik jein belsan ovrienis.'#{normal}#", "_t")
 t("#{italic}#'Of pride we accepted no equals, and of greed we accepted no servitude. We made for ourselves terrible weapons - the Godslayers - and nine were chosen to wield them.'#{normal}#", "#{italic}#出于骄傲，我们不容任何人平起平坐；出于贪婪，我们不甘受任何奴役。我们为自己锻造了可怕的武器——弑神兵器，并选出九人来执掌它们。#{normal}#", "_t")
@@ -19368,7 +19368,7 @@ t([[You see images of epic battles, with Sher'Tul warriors fighting and slaying 
 There is some text underneath ]], [[你在这幅壁画上看到一幕幕史诗般的战斗——夏·图尔战士们正与体型超过自身十倍、形似神明的存在厮杀，并将其斩灭。
 下方写着]], "_t")
 t("which you do not understand: #{italic}#'Ranaheli meth dondruil ik duzin, ik leisif konru as neremin. Eyal matath bre sun. Ach unu rana soriton...'#{normal}#", "不明意义的文字：#{italic}#'Ranaheli meth dondruil ik duzin, ik leisif konru as neremin. Eyal matath bre sun. Ach unu rana soriton……'#{normal}#", "_t")
-t("#{italic}#'The petty gods were hunted down and slain, and their spirits rent to nothing. The land became our own. But one god remained...'#{normal}#", "#{italic}#伪神们被逐一猎杀，他们的灵魂被撕成虚无。大地终于归我们所有。但是还有一位神存在……#{normal}#", "_t")
+t("#{italic}#'The petty gods were hunted down and slain, and their spirits rent to nothing. The land became our own. But one god remained...'#{normal}#", "#{italic}#伪神们被逐一猎杀，其灵魂被撕裂殆尽、化为虚无。大地终于归我们所有。然而，仍有一位神明尚存……#{normal}#", "_t")
 t("seventh mural painting", "第七幅壁画", "_t")
 t([[You see the red-robed Sher'Tul striking the huge god with the dark, runed staff. Bodies litter the floor around them, and the golden throne behind is bathed in blood. The light in the god's eyes seems faded.
 There is some text underneath ]], [[你看到红袍夏·图尔人用那根刻有符文的黑色法杖攻击巨神。周围尸横遍地，后方的黄金王座浸满鲜血。巨神眼中的光芒似乎已经黯淡……
@@ -19381,7 +19381,7 @@ The text beneath says simply ]], [[这幅巨大的壁画上，巨神瘫倒在地
 下面的文字只有一句：]], "_t")
 t("#{italic}#'The Great Sin.'#{normal}#", "#{italic}#大罪。#{normal}#", "_t")
 t("ninth mural painting", "第九幅壁画", "_t")
-t("This final mural has been ruined, with deep scores and scratches etched across its surface. All you can see of the original appears to be flames.", "最后的这块壁画损坏得很严重，表面刻满了深深的刻痕和划痕。你所能辨认出的原始图案似乎只有火焰。", "_t")
+t("This final mural has been ruined, with deep scores and scratches etched across its surface. All you can see of the original appears to be flames.", "最后这幅壁画已严重损毁，表面布满了深深的刻痕与划痕。原本的图案如今似乎只能辨认出火焰。", "_t")
 t("Yiilkgur raising toward the sky", "伊克格，飞向天空", "_t")
 t("Yiilkgur, the Sher'Tul Fortress is re-activated and raises from the depths of Nur toward the sky.", "伊克格——夏·图尔要塞——被重新激活，从纳尔湖深处升向天空。", "_t")
 t("a living Sher'Tul?!", "活着的夏·图尔人？！", "_t")
@@ -19415,7 +19415,7 @@ t([[#{italic}#Touching the conch makes it emit a sound. As you put it to your ea
 
 "Oh, who would catch us out here? Come on!"
 
-"I, uh, well, I suppose... I should stop this recording."]], [[#{italic}#触摸这只海螺可以使它发出声音。当你将它放于耳边时，你听到一阵悦耳如歌的声音从中传出：#{normal}#
+"I, uh, well, I suppose... I should stop this recording."]], [[#{italic}#轻触这只海螺，它便发出声响。你将它贴近耳边，听见一道悦耳如歌的声音从中传出：#{normal}#
 
 "潮汐守卫艾斯蒙向潮汐使者佐西拉报告。艾露西亚和我已经，嗯，开始侦察外围了。这里，呃，这里的地形很难通行，不过我相信我们会，呃，很快取得进展。我们，呃，我们现在继续……以救世主之名！
 
@@ -19437,11 +19437,11 @@ t([[#{italic}#Touching the conch makes it emit a sound. As you put it to your ea
 
 "Waverider Tiamel reporting. Immediate perimeter is secure, though I have sent some members to scout the surrounding areas. I will feel better when we have mapped the land and are ready to sustain a larger team. Still, we should be perfectly safe as long as the landdwellers do not know of our presence. And even if they dare come here the magics of Zoisla will put their puny star worship to shame.
 
-"I fear that some of the team are not taking our mission seriously. Do they not know the responsibility the Saviour has laid on us? We are his arms and tails in this far land, and it is our duty to protect the farportal which will help bring us to greater strengths. We are his first line of attack against the blood relatives of those who doomed our race so long ago. And with our efforts we shall push forward our race to new boundaries, laying the path for the bright future our great Saviour has planned for us. Long live Slasul! Long live the legend of the Devourer!"]], [[#{italic}#触摸这只海螺可以使它发出声音。当你将它放于耳边时，你听到了一阵低沉的声音从里面传出来：#{normal}#
+"I fear that some of the team are not taking our mission seriously. Do they not know the responsibility the Saviour has laid on us? We are his arms and tails in this far land, and it is our duty to protect the farportal which will help bring us to greater strengths. We are his first line of attack against the blood relatives of those who doomed our race so long ago. And with our efforts we shall push forward our race to new boundaries, laying the path for the bright future our great Saviour has planned for us. Long live Slasul! Long live the legend of the Devourer!"]], [[#{italic}#轻触这只海螺，它便发出声响。你将它贴近耳边，听见一道低沉的声音从中传出：#{normal}#
 
-"踏浪者塔米尔报告。据点周边已确保安全，不过我已派出几名队员侦察附近地带。等我们绘制好这片陆地的地图，并具备维持一支更大规模队伍的条件，我才会更加安心。只要陆地居民不知道我们的存在，我们应该就绝对安全。即便他们胆敢来到这里，佐西拉的魔法也会让他们那微不足道的星辰崇拜相形见绌。
+"踏浪者塔米尔报告。据点周边已确保安全，不过我已派出几名队员侦察附近地带。等我们绘制好这片陆地的地图，并做好维持更大规模队伍的准备，我才会更加安心。只要陆地居民尚未察觉我们的存在，我们应该就绝对安全。即便他们胆敢前来，佐西拉的魔法也会让他们那微不足道的星辰崇拜相形见绌。
 
-"我担心队里有些人没有严肃对待我们的使命。难道他们不知道救世主赋予我们的责任吗？在这片遥远的土地上，我们就是他的手臂和尾巴；我们有责任守护那座远行传送门，它将为我们带来更强大的兵力。我们是他的进攻先锋，目标是那些很久以前毁掉我们种族之人的血亲。凭借我们的努力，我们将带领种族开拓新的疆界，为伟大救世主替我们筹划的光明未来铺平道路。萨拉苏尔万岁！吞噬者的传说万岁！"]], "_t")
+"我担心队里有些人并未认真对待我们的使命。难道他们不知道救世主赋予我们的重任吗？在这片遥远的土地上，我们就是他的手臂和尾巴；我们有责任守护那座远行传送门，它将为我们送来更强大的兵力。我们是他的进攻先锋，矛头直指当年毁掉我族之人的血亲。凭着我们的努力，必将带领种族开拓新的疆界，为我们伟大救世主所筹划的光明未来铺平道路。萨拉苏尔万岁！吞噬者的传说万岁！"]], "_t")
 t("conch (3)", "海螺 (3)", "_t")
 t([[#{italic}#Touching the conch makes it emit a sound. As you put it to your ear you hear a charismatic and commanding voice emanating from within:#{normal}#
 
@@ -19607,9 +19607,9 @@ The best method, if time and situation allows, is to very slowly slice the caste
 
 冰冻毫无效果，任何施法者都绝不可能冻死，不管你听过什么传闻。你听说过的冻死者，要么不是法师，要么只是在装死。
 
-教育程度低下的城镇偏爱火刑，但通常来说，任何有实力的女巫或法师都不会任由自己被抓住、捆起并绑上火刑柱而不设法逃脱。单是堆好所需的柴薪就太费时间，哪怕木柴事先已经备齐。以这种方式处决的通常是魔法同情者，而不是真正的施法者。严格说来，同情魔法并不该判死刑，不过杀一儆百倒也有效，还能警告奥术使用者远离这个社区。
+教育程度低下的城镇偏爱火刑，但通常来说，任何有实力的女巫或法师都不会任由自己被抓住、捆起并绑上火刑柱而不设法逃脱。单是堆好所需的柴薪就太费时间，哪怕木柴事先已经备齐。以这种方式处决的通常是魔法同情者，而不是真正的施法者。严格说来，同情魔法并不该判死刑，不过杀一儆百倒也有效，还能警告奥术使用者远离当地村镇。
 
-如果时间与情势允许，最好的方法是慢慢把施法者切割至死。应把对方牢牢捆在一间密闭房间里，以柳树皮或山毛榉木环住其手腕和头颅。应先缓缓切下脚趾、手指和其他末端部位，再切断全部四肢，最后切开躯干。不要剖开头骨，以免寄居其中的恶魔逃出。头颅应装进金属箱，与其余残骸一同焚烧 24 小时。行刑需要极其锋利的器具；过程中即便要反复磨利也不要惊讶，因为术士常会在行刑前硬化自己的骨头，作为临死前最后一次恶意作祟。
+如果时间与情势允许，最好的方法是慢慢把施法者切割至死。应把对方牢牢捆在一间密闭房间里，以柳树皮或山毛榉木环住其手腕和头颅。应先缓缓切下脚趾、手指和其他末端部位，再切断全部四肢，最后切开躯干。不要剖开头骨，以免寄居其中的恶魔逃出。头颅应装进金属箱，与其余残骸一同焚烧 24 小时。行刑需要极其锋利的器具；过程中即便要反复磨利也不要惊讶，因为术士常会在行刑前硬化自己的骨头，作为临死前最后的恶意报复。
 
 ]], "_t")
 
@@ -19621,10 +19621,10 @@ t("Loremaster Verutir's note", "博学者温罗提的笔记", "_t")
 t([[Loremaster Verutir here. I have been assigned to write an official chronicle of the history of the Sunwall. This will be my notebook as I interview people and travel from place to place. If you are reading this, you are either my patron (thanks again, sir!), a sneak (get out of my journal!), or the finder of my corpse. If the last, please take this to Lord Forosyth of the town of the Sunwall for a reward, tell my wife how I died, and tell the kids that I love them.
 With that said I shall be starting this project by investigating the Elves and their connection to the Sunwall. They should be one of the easier races to interview considering their life expectancy and their penchant for remembering their own history. Of course, there aren't as many of them around as there used to be.
 ...
-Unfortunately though, our local Elves are also unwilling to talk to me about their history, saying they do not have records of the earlier times. However, there is a fellow Thanchir who I hear would be happy to help. The only problem is that he lies on the other side of a huge encampment of orcs, so I will need an escort to help me. We will see how that goes. I have heard things about those adventurer escorts ...]], [[博学者温罗提在此。我受命撰写一部太阳堡垒官方史。这本笔记将记录我四处旅行、采访众人的过程。如果你正在读它，那你要么是我的资助人（再次感谢您，先生！），要么是个偷看者（滚出我的日记！），要么是发现我尸体的人。若是最后一种，请把它带给太阳堡垒城的弗洛萨斯领主领取酬谢，告诉我的妻子我是怎么死的，再告诉孩子们我爱他们。
-闲话到此，我将从调查精灵及其与太阳堡垒的联系开始这项工作。考虑到精灵的寿命和他们热衷于铭记自身历史的性情，他们应该是较容易采访的种族之一。当然，如今这里的精灵已经不像过去那么多了。
+Unfortunately though, our local Elves are also unwilling to talk to me about their history, saying they do not have records of the earlier times. However, there is a fellow Thanchir who I hear would be happy to help. The only problem is that he lies on the other side of a huge encampment of orcs, so I will need an escort to help me. We will see how that goes. I have heard things about those adventurer escorts ...]], [[博学者温罗提在此。我受命撰写一部太阳堡垒官方史。这本笔记将记录我四处旅行、采访众人的过程。如果你正在读它，那你要么是我的资助人（再次感谢您，先生！），要么是个偷看者（离我的日记远点！），要么是发现我尸体的人。若是最后一种，请把它带给太阳堡垒城的弗洛萨斯领主领取酬谢，告诉我的妻子我是怎么死的，再告诉孩子们我爱他们。
+闲话到此，我将先从调查精灵及其与太阳堡垒的联系开始这项工作。考虑到精灵的寿命和他们热衷于铭记自身历史的性情，他们应该是较容易采访的种族之一。当然，如今这里的精灵已经不像过去那么多了。
 ……
-然而不幸的是，当地精灵也不愿向我讲述他们的历史，说他们没有早期时代的记录。不过我听说，有位名叫桑切尔的人很乐意帮忙。唯一的问题是，他人在一座庞大兽人营地的另一边，所以我需要一名护卫协助。到时候再看吧。我可听说过有关那些冒险者护卫的传闻……]], "_t")
+然而不幸的是，当地精灵也不愿向我讲述他们的历史，说他们没有早期的记录。不过我听说，有位名叫桑切尔的人很乐意帮忙。唯一的问题是，他人在一座庞大兽人营地的另一边，所以我需要一名护卫协助。到时候再看吧。我可听说过有关那些冒险者护卫的传闻……]], "_t")
 t([[And boy were all the rumors about unreliable adventurers true. I'd heard that many, many escorted people die when their adventurer flees and protects himself. It is TRUE. Once I got an escort, I headed off in the right direction immediately. However, for some reason, he did not immediately follow, let alone lead. Didn't he know the way to go? Foolish man. Why am I offering my special trainings to someone who doesn't even know where the local portals are! Fortunately I survived, but no thanks to him. I won't even mention his snoring...
 This Thanchir guy really, really needs to find a more urban spot with accessible public transportation (no adventurers please!). However, once I could get him to talk, he did know quite a bit. Apparently, he claims some distant kinship to the first Elf in these parts. They arrived by boat from some legendary land called "Maj'Eyal". He says that it definitely exists, but could provide no real evidence. This should be investigated further]], [[好家伙，关于冒险者不可靠的传闻果然全都是真的。我听说许许多多被护送者都因冒险者丢下他们逃命自保而死。这事千真万确！找到护卫后，我立刻朝正确的方向出发。可不知为何，他没有马上跟来，更别说走在前面带路了。他难道不知道该往哪儿走吗？蠢货。一个连当地传送门在哪儿都不知道的人，我为什么还要把自己的特殊训练传授给他！幸好我活了下来，但可没有半点他的功劳。我甚至都不想提他打呼噜的事……
 桑切尔这人真的、真的该找个更像城市、公共交通也更方便的地方住下（请别再派冒险者了！）。不过好不容易让他开口后，他知道的东西倒真不少。据他说，他与最早来到这一带的那位精灵有些远亲关系。那位精灵乘船从一个叫“马基·埃亚尔”的传奇之地来到这里。桑切尔坚称那个地方确实存在，却拿不出任何实质证据。此事值得进一步调查。]], "_t")
@@ -19656,11 +19656,11 @@ Oh, and I can't risk this note getting into anyone else's hands, can I?  It's go
 
 我对此真的很抱歉；倘若情势不同，我们原本可以成为盟友，我的武器与魔法也能助你对抗威胁马基·埃亚尔的无数敌患。然而事到如今，你继续活着会给我带来极大的不便。
 
-你看，我的经费来自最后的希望城商人。他们想要一座能用的传送门，一旦得到便会停止付钱；更何况，传送门研究一直是我在这里开展其他实验的绝佳掩护。现在你已经让一座传送门运转起来，而且还会想当着全城的面使用它，我就要丢掉这份工作了——可世上还有那么多知识等着我发现！比如死灵法术的医疗应用；这一课题唯一的另一位资料提供者在她丈夫死后不久便失踪了，其他人则全都像伊格兰斯一样狂热反对以任何方式把这种魔法作为基础。还有选择性龙兽育种计划、拿狂热分子做实验以击破他们的反魔法屏障、研究恶魔来了解其变异生理结构，再把那种魔法夺来供我们的军队使用……我还能继续列举，不过不想浪费附魔墨水。重点在于，如果你使用传送门后没有再受伤，我的实验就会终结。理想情况下，你必须消失；但若你从我的地下室冒出来，浑身是伤、两眼狂乱，语无伦次地嚷着我这座小塔的地下室里有不可能存在的怪兽……嘿，那不正好进一步证明，传送门还需更多研究才能安全使用吗？
+你看，我的经费来自最后的希望城商人。他们想要一座能用的传送门，一旦得到便会停止付钱；更何况，传送门研究一直是我在这里开展其他实验的绝佳掩护。现在你已经让一座传送门运转起来，而且还会想当着全城的面使用它，我就要丢掉这份工作了——可世上还有那么多知识等着我发现！比如死灵法术的医疗应用；这一课题除此之外唯一的资料来源在她丈夫死后不久便失踪了，其他人则全都像伊格兰斯般狂热，坚决反对以任何形式将这类魔法用作根基。还有选择性龙兽育种计划、拿狂热分子做实验以击破他们的反魔法屏障、研究恶魔来了解其变异生理结构，再把那种魔法夺来供我们的军队使用……我还能继续列举，不过不想浪费附魔墨水。重点在于，如果你使用传送门后没有再受伤，我的实验就会终结。理想情况下，你必须消失；但若你从我的地下室冒出来，浑身是伤、两眼狂乱，语无伦次地嚷着我这座小塔的地下室里有不可能存在的怪兽……嘿，那不正好进一步证明，传送门还需更多研究才能安全使用吗？
 
-#{italic}#当你继续读下一段时，你注意到上方的一切字迹已经褪去，手中的卷轴也开始发热。#{normal}#
+#{italic}#你继续读下一段时，发现前文的字迹已然尽数褪去，手中的卷轴也开始发热。#{normal}#
 
-不过别担心——你依然可以投身于我的求知事业，为世界作出贡献！我的消息来源称，自你初次闯出名声以来，你的力量一直呈指数式增长，而且你还在造成规模惊人的破坏。我用在你身上的改造传送门约有 33% 的几率抽走你积累的一部分力量；若你感到筋疲力尽，只要躺下，等我的小恶魔仆从把你收走以作进一步测试。如果你并不疲惫：我已经封住了向上的路，并把开关分别放在这一层每一间实验体围栏中。你可以一路杀过去，我则会观察拥有你这等力量的生物对上不同种类敌手时表现如何。我相信你会想冲到顶层杀我报仇，我也鼓励你试一试！你也许会死，但你提供的数据将永垂不朽；如果我的龙傀儡能以非致命方式制服你，我便把你送回底层，调整参数后重复实验。我们可以反复进行，直到我找出你的崩溃临界点，或查明你为何如此特殊；之后你会被关押起来，直到我能研究出可靠的精神控制方法。万一你真的设法杀了我……请尽量别对我的笔记造成太大破坏，好吗？知识与进步比你我二人都重要；别让一时怨恨断送未来可能仰赖我研究成果的成千上万条生命。
+不过别担心——你依然可以投身于我的求知事业，为世界作出贡献！我的消息来源称，自你初次闯出名声以来，你的力量一直呈指数式增长，而且你还在造成规模惊人的破坏。我用在你身上的改造传送门约有 33% 的几率抽走你积累的一部分力量；若你感到筋疲力尽，只要躺下，等我的小恶魔仆从把你收走以作进一步测试。如果你并不疲惫：我已经封住了向上的路，并把开关分别放在这一层每一间实验体围栏中。你可以一路杀过去，我则会观察拥有你这等力量的生物对上不同种类敌手时表现如何。我相信你会想冲到顶层杀我报仇，我也鼓励你试一试！你也许会死，但你提供的数据将永垂不朽；如果我的龙傀儡能以非致命方式制服你，我便把你送回底层，调整参数后重复实验。我们可以反复进行，直到我找出你的崩溃临界点，或查明你为何如此特殊；之后你会被关押起来，直到我能研究出可靠的精神控制方法。万一你真的能杀了我……请尽量别对我的笔记造成太大破坏，好吗？知识与进步比你我二人都重要；别让一时怨恨断送未来可能仰赖我研究成果的成千上万条生命。
 
 哦，还有，我不能冒险让这封信落进别人手里，对吧？你读完几秒后，它就会起火。请在那之前把它扔掉——把你的手烧伤可不是实验的一部分。
 
@@ -19671,9 +19671,9 @@ t([[Angolwen is too timid.  Too paranoid about repeating the mistakes of the pas
 My arguments have just gotten me blank stares and an increasing amount of whispering behind my back (aside from a young couple whose abrupt departure might've been inspired by a particularly passionate rant in response to a lecture on "ethics").  Some of them have even resorted to deflecting my arguments, blaming them on my lack of magical power and saying I've spent too much time working on my drolem!  They think they can inspire the world and protect it from danger without getting their hands dirty; the orc invasions proved that, no, they can't, and I fear that if the demons ever start arriving in full force, we'll be even more woefully unprepared for it.  We even cower from the Ziguranth, no matter how many people die from diseases our healers could cure if they could roam freely, and no matter how easily we could find a way around their defenses if we started capturing a few of their agents.
 
 Well, I won't have it.  I've been selling potions and inscriptions on the side for a couple of years now, in spite of Angolwen's regulations, and managed to amass enough money to set up a laboratory far away from Angolwen.  There, I intend to do the experiments my cowardly, squeamish peers won't.  I'm sure they won't approve, but I'm beyond caring - there are certain things we need to know before it's too late, and if a few zealots or criminals die in the process, it won't matter when my data saves countless lives in the long run.  Construction begins tomorrow - I've got three separate sets of contractors lined up to work on it, so none know the tower's full layout, and I've made arrangements with powerful merchants in Last Hope so I can conduct some of my experiments publicly (they want working portals for trade, and I convinced them I won't cause another Spellblaze trying to make one), providing a convenient cover story for the more...  controversial experiments.  I can have my drolem carry in sensitive equipment so I don't have to answer any problematic questions.  I will NOT escape one band of stuck-up fools just to have another confiscate bone-giants which I spent a fortune on.
-]], [[安格利文太胆怯了。太害怕重蹈过去的覆辙，太过谨慎，行事也不务实，令人恼火。他们只顾规避那些“小小的罪过”，却看不见大局。我一再告诉他们，先祖的错误不在于尝试使用夏·图尔传送门，而在于尚未理解其运作方式便试图将其武器化——我们难道不能搜刮纳格尔设施以取得更多数据，或开始绑架兽人侦察队充当实验对象吗？难道不能在绝境逼得我们炸掉半个世界_之前_，先设法深入了解夏·图尔吗？不，那是“禁忌”魔法，“力量太过强大，凡人不可染指”——直到我们发现自己终究还是需要那种魔法的全部力量。就像一个和平主义者终于拿起链枷自卫，却反手砸中自己的脑袋；正是缺乏了解酿成了灾难。
+]], [[安格利文太胆怯了。太害怕重蹈过去的覆辙，太过谨慎，行事也不务实，令人恼火。他们只顾规避那些“小小的罪过”，却看不见大局。我一再告诉他们，先祖的错误不在于尝试使用夏·图尔传送门，而在于尚未理解其运作方式便试图将其武器化——我们难道不能搜刮纳格尔设施以取得更多数据，或绑架兽人侦察队充当实验对象吗？难道不能在绝境逼得我们炸掉半个世界_之前_，先设法深入了解夏·图尔吗？不，那是“禁忌”魔法，“力量太过强大，凡人不可染指”——直到我们发现自己终究还是需要那种魔法的全部力量。就像一个和平主义者终于拿起链枷自卫，却反手砸中自己的脑袋；正是缺乏了解酿成了灾难。
 
-我的论辩换来的只有茫然目光，以及越来越多的背后窃窃私语（倒是有一对年轻伴侣突然离开，或许是受到我在一场“伦理”讲座后激情驳斥的启发）。有些人甚至开始避开论点本身，把一切归咎于我魔力不足，还说我花了太多时间研究龙傀儡！他们以为不弄脏双手也能启迪世界、保护它免遭危险；兽人入侵已经证明，他们做不到。我担心一旦恶魔开始大举来袭，恐怕到时我们会更加措手不及。我们甚至畏惧伊格兰斯——无论有多少人死于本可由自由行动的治疗者治好的疾病，也不肯抓来几名伊格兰斯成员，轻易找出绕过他们防御的办法。
+我的论辩换来的只有茫然目光，以及越来越多的背后窃窃私语（倒是有一对年轻伴侣突然离开，或许是受到我在一场“伦理”讲座后激情驳斥的启发）。有些人甚至开始避开论点本身，把一切归咎于我魔力不足，还说我花了太多时间研究龙傀儡！他们以为不弄脏双手也能启迪世界、保护它免遭危险；兽人入侵已经证明，他们做不到。我担心一旦恶魔大举来袭，我们会更加措手不及。我们甚至对伊格兰斯畏首畏尾——哪怕让治疗者自由行医本可救下无数病患，也宁可眼看他们病死，而不肯抓来几名伊格兰斯成员，轻易找出绕过他们防御的办法。
 
 好吧，我才不接受这种局面。尽管安格利文有种种规定，我这两年来一直私下出售药水和刻印，终于攒够钱在远离安格利文的地方建一座实验室。在那里，我要做那些胆小怕事的同僚不敢动手的实验。他们肯定不会赞同，可我已经不在乎了——有些事情必须在为时已晚之前弄清楚；只要我的数据长远来看能拯救无数生命，过程中死掉几个狂热分子或罪犯根本无关紧要。明天开始施工。我安排了三批彼此独立的承包商，这样谁都不知道塔的完整布局；我也已经与最后的希望城几位权势商人谈妥，可以公开开展部分实验（他们想要可供贸易使用的传送门，而我让他们相信，我不会因为建造传送门而再引发一次魔法大爆炸），为更……有争议的实验提供方便的掩护。我可以让龙傀儡搬运敏感设备，省得回答棘手问题。我绝不会刚逃离一群自命不凡的蠢货，又让另一群人没收我花重金弄来的骨巨人。
 ]], "_t")
@@ -19731,12 +19731,12 @@ t([[You find a tattered page scrap. Perhaps this is part of a diary entry.
 
 ...
 
-...initely found his treasure stash further on, but had to turn back. If you get this, HELP!"]], [[你找到了一片破烂的纸页残片。也许这是某篇日记的一部分。
-“……又回来了，不过他只是那只又老又蠢的巨魔。不让他察觉到我，轻而易举。
+...initely found his treasure stash further on, but had to turn back. If you get this, HELP!"]], [[你找到了一片破烂的残页。也许这是某篇日记的一部分。
+“……又回来了，不过他只是只又老又蠢的巨魔。想不让他察觉我的动静，轻而易举。
 
 ……
 
-……肯定在更前面找到了他的藏宝处，可我不得不折回来。如果你看到这些，救命！”]], "_t")
+……确实在更前面找到了他的藏宝处，可我不得不折回来。要是你看到这张纸，救命！”]], "_t")
 t([[You find a tattered page scrap. Perhaps this is part of a diary entry.
 "...writing this in a tree and he's at the bottom of it. Waiting. His club is the size of a tall dwarf. Don't think I'm going to make it..."
 
@@ -19759,16 +19759,16 @@ t([[1. You will not talk about Zigur to the wider world, lest evil ears be liste
 7. You will actively hunt down and bring suffering upon any you suspect of using magic, communing with spirits, demon worship, or any you suspect of aiding others in these acts.
 8. You will report to the elders all activity you deem suspicious, especially evidence of cults or secret societies.
 
-These are the rules we live by, these are the rules by which we will save our world. All who fail in these rules will be purged with flame.]], [[1. 你不得向外界谈起伊格，以免被邪恶之耳听见。
-2. 你必须摒弃一切法术和巫术。
+These are the rules we live by, these are the rules by which we will save our world. All who fail in these rules will be purged with flame.]], [[1. 你不得向外界谈起伊格，以免被邪恶之徒窃听。
+2. 你必须摒弃一切法术与巫术。
 3. 你必须摒弃一切受魔法诅咒的物品。
-4. 你必须远离奥术符文的恶毒影响，并烧掉任何接触过它们的皮肉。
-5. 你不得帮助或纵容任何你怀疑使用巫术或召唤术的人。
-6. 你必须记下任何你怀疑施展法术的人，并向长老报告其姓名与住址。
-7. 你必须主动追捕任何你怀疑使用魔法、与灵体沟通或崇拜恶魔的人，并让他们受苦；任何涉嫌协助这些行为的人也必须受到同样处置。
-8. 你必须向长老报告一切你认为可疑的活动，尤其是邪教或秘密结社的证据。
+4. 你必须远离奥术符文的恶毒影响，并灼毁任何接触过它们的皮肉。
+5. 你不得帮助或纵容任何涉嫌使用巫术或召唤术之人。
+6. 你必须记下任何涉嫌施法者的姓名与住址，并向长老禀报。
+7. 你必须主动追捕任何涉嫌使用魔法、通灵或崇拜恶魔者，令其饱受苦痛；任何涉嫌协助此类行径者亦须同样处置。
+8. 你必须向长老禀报一切在你看来可疑的活动，尤其是邪教或秘密结社的证据。
 
-我们依这些守则而活，也将依这些守则拯救世界。凡未能遵守者，都将由烈焰净化。]], "_t")
+我们依这些守则而生，亦将依这些守则拯救世界。凡违背这些守则者，必将被烈焰净化。]], "_t")
 t("The Great Evil", "罪恶之源", "_t")
 t([[We live in a world of wonders. All around us are natural energies and wild powers that are a marvel to see and experience. Soaring birds, mighty bears and ice-breathing dragons all abound in towering mountains, deep oceans and luscious forests. And we are part of this glorious environment, with our thoughts and strengths and all our wondrous capabilities. Truly we live in a fantastic world, and we should be glad to have a place amongst the wonders of Maj'Eyal.
 
@@ -19923,7 +19923,7 @@ section "mod-tome/data/maps/vaults/auto/lesser/loot-vault.lua"
 
 t("scroll", "卷轴", "_t")
 t("Mocking Note", "嘲弄字条", "_t")
-t("A small scrap of paper written in a mocking tone.", "用嘲弄的语调书写的小纸片。", "_t")
+t("A small scrap of paper written in a mocking tone.", "一张字里行间充满嘲弄的小纸片。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/maps/vaults/bandit-fortress.lua"
@@ -19933,7 +19933,7 @@ t("stairs back to %s", "返回%s的楼梯", "_t")
 t("#rng# the Guard", "守卫 #rng#", "_t")
 t("scroll", "卷轴", "_t")
 t("Guard's Journal", "守卫的日志", "_t")
-t("A messily scrawled pile of loose papers.", "一堆乱涂乱画的散乱文件。", "_t")
+t("A messily scrawled pile of loose papers.", "一堆字迹潦草的零散纸张。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/maps/vaults/collapsed-tower.lua"
@@ -19947,7 +19947,7 @@ section "mod-tome/data/maps/vaults/greater-crypt.lua"
 
 t("Something in the floor clicks ominously%s", "地板里有什么东西发出了不祥的咔嗒声%s", "logPlayer")
 t(", and suddenly the world spins around you!", "，突然，你周围的世界开始旋转！", "_t")
-t(", and the crypt rearranges itself around you!", "，突然，你周围地窖的地形自己改变了！", "_t")
+t(", and the crypt rearranges itself around you!", "，你周围的地窖自行重组了！", "_t")
 t("Something in the floor clicks ominously.", "地板里有什么东西发出了不祥的咔嗒声。", "logPlayer")
 t("Something beneath you clicks ominously.", "你脚下有什么东西发出了不祥的咔嗒声。", "logPlayer")
 
@@ -20024,7 +20024,7 @@ t("#rng# the Thug", "暴徒 #rng#", "_t")
 t("Bandit Leader #rng#", "盗贼首领 #rng#", "_t")
 t("scroll", "卷轴", "_t")
 t("Boss's Journal", "老大的日志", "_t")
-t("A messily scrawled pile of loose papers.", "一堆乱涂乱画的散乱文件。", "_t")
+t("A messily scrawled pile of loose papers.", "一堆字迹潦草的零散纸张。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/maps/zones/collapsed-tower.lua"
@@ -20036,7 +20036,7 @@ section "mod-tome/data/maps/zones/halfling-ruins-last.lua"
 
 t("Long tunnel to the island of Rel", "通往瑞尔岛的漫长通道", "_t")
 t("Long tunnel", "漫长的通道", "_t")
-t("As you enter the tunnel you feel a strange compulsion to go backward.", "当你进入隧道时，你感到一种奇怪的冲动，驱使你往回走。", "_t")
+t("As you enter the tunnel you feel a strange compulsion to go backward.", "进入隧道时，你感到一股奇怪的冲动驱使着自己往回走。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/maps/zones/shertul-fortress-caldizar.lua"
@@ -31969,13 +31969,13 @@ To the west lies another dangerous place: the old ruins of Kor'Pul. You heard th
 
 After days of travel, you have found the forest and entered it. What will you find there...?
 ]], [[欢迎你，#LIGHT_GREEN#@name@#WHITE#！
-你是联合王国北部地区的一个居民，那里是人类和半身人平静的家园。你来自于一个叫做德斯的小镇。
-人类是这片土地上最主要的种族，而你就是其中的一员。为了证明你的价值，你决定到野外那些古老的地方去冒险，寻找财富和荣耀。
+你生于联合王国北部——那是人类与半身人共同栖居的祥和之地，你的家乡是名为德斯的小镇。
+人类是这片土地上最常见的种族，你正是其中一员。为了证明自己的价值，你决定深入世间古老而荒僻之地冒险，追寻远古宝藏与荣耀。
 
-你来到了自然精灵森林西部边界附近一个叫做德斯荒野的地方，寻找巨魔沼泽。这是一个被巨魔和野生动物占据的古老树林。
-向西走还有另一个危险的区域：卡·普尔废墟。你听说那里的地下盘踞着大量的害虫和亡灵生物。
+你来到自然精灵森林西部边境的德斯荒野，寻找巨魔沼泽。那是一片盘踞着巨魔与各种野兽的古老密林。
+往西还有另一处险地：古老的卡·普尔废墟。你听说那里的地下洞穴中充斥着害虫与亡灵。
 
-经过了几天的旅行，你终于发现并进入了这片树林，你会在那里发现什么呢……
+历经数日跋涉，你终于找到并踏入了这片森林。你会在那里发现什么呢……
 ]], "_t")
 
 ------------------------------------------------
@@ -31991,14 +31991,14 @@ Only you and Norgan, a fellow Dwarf berserker, have survived, but the orcs will 
 You have sworn that once you reach the Iron Council safely you will take on a life of adventure, looking for fame and treasures of old.
 Away from all those orcs....
 ]], [[欢迎你，#LIGHT_GREEN#@name@#WHITE#！
-你是骄傲而神秘的矮人一族的一员。
-你来自于钢铁王座的矮人帝国，被派去调查古老的瑞库纳堡垒，那里已被兽人占领。
+你出身于骄傲而隐秘的矮人一族。
+你来自钢铁王座矮人帝国，奉命前去调查已被兽人攻占的古老堡垒瑞库纳。
 
-抵达瑞库纳后，你的大部分队友都被杀害了；你必须设法返回钢铁议会，报告在那里所见的一切。
-只有你和矮人狂战士同伴诺尔甘幸存了下来，但是兽人不会让你们轻而易举地逃走。
+抵达不久，你的绝大多数队友便惨遭杀害；如今你必须挣扎着逃回钢铁议会，禀报在那里目睹的一切。
+只有你与矮人狂战士同伴诺尔甘幸存下来，但兽人绝不会轻易放你们离开。
 
-你发誓，假如你能活着回到钢铁议会，你会开始你的冒险生涯，去寻求名声和古老的宝藏。
-远离那些兽人……
+你暗暗发誓，只要能平安回到钢铁议会，就要踏上冒险生涯，去追寻名望与古老的宝藏。
+远远离开那些兽人……
 ]], "_t")
 
 ------------------------------------------------
@@ -32035,16 +32035,16 @@ To the west lies another dangerous place: the old ruins of Kor'Pul. You heard th
 
 After days of travel, you have found the forest and entered it. What will you find there...?
 ]], [[欢迎你，#LIGHT_GREEN#@name@#WHITE#！
-你是来自德斯小镇的一个半身人。大多数人认为半身人是热爱和平的农民，从来不会离开他们的农庄。
-但历史证明，半身人也是不好对付的，他们仍然保留有强大的军队。
-你选择了一条异于常人的道路：成为一名冒险者，半身人很少选择这种寂寞的生活。
+你是来自德斯镇的半身人。世人大多以为半身人只是安享和平的农夫，从不迈出自家田园一步。
+然而历史早已证明，半身人是一股不容小觑的力量，他们至今仍保有一支强大的军队。
+你为自己选了一条罕见的道路：踏上冒险之途，而这种孤独的生活向来不合族人的性子。
 
-你被那些关于龙、黄金以及古老废墟中宝藏的传说所吸引，你决定前往那些古老而荒僻的地方，寻找名声和荣耀。
+受巨龙、黄金与古老废墟宝藏的传说所感召，你决定深入世间古老而荒僻之地，追寻名望与荣耀。
 
-你来到了自然精灵森林西部边境一个叫做德斯荒野的地方，寻找巨魔沼泽。这是一个被巨魔和野生动物占据的古老树林。
-向西走还有另一个危险的区域：卡·普尔废墟。你听说那里的地下盘踞着大量的害虫和亡灵生物。
+你来到自然精灵森林西部边境的德斯荒野，寻找巨魔沼泽。那是一片盘踞着巨魔与各种野兽的古老密林。
+往西还有另一处险地：古老的卡·普尔废墟。你听说那里的地下洞穴中充斥着害虫与亡灵。
 
-经过了几天的旅行，你终于发现并进入了这片树林，你会在那里发现什么呢……
+历经数日跋涉，你终于找到并踏入了这片森林。你会在那里发现什么呢……
 ]], "_t")
 
 ------------------------------------------------
@@ -32077,10 +32077,10 @@ While you know this is a one way trip, you hope to go in a blaze of glory!
 Go forth, venture into the depths of the dungeon and see how far you can get before the end.
 ]], [[欢迎你，#LIGHT_GREEN#@name@#WHITE#！
 你来到了无尽地下城。
-外面的生活无法满足你，所以你到了这里寻求冒险。
-你很清楚，这是一条有去无回的道路，却希望能轰轰烈烈地结束这一生！
+外面的生活无法满足你，于是你来到这里寻求冒险。
+你很清楚，这是一条有去无回的道路，却希望能轰轰烈烈地走完这一生！
 
-向前去，进入地下城深处去冒险吧，看看在生命终点到来前你能走多远。
+前行吧，深入地下城展开冒险，看看在生命尽头到来前你能走多远。
 ]], "_t")
 
 ------------------------------------------------
@@ -32098,16 +32098,16 @@ To the west lies another dangerous place: a camp of Rhaloren. They are renegade 
 
 After days of travel, you have found the caves and entered it. What will you find there...?
 ]], [[欢迎你，#LIGHT_GREEN#@name@#WHITE#。
-你是一名食人魔，来自埃尔瓦拉。
+你是一名来自埃尔瓦拉的食人魔。
 
-你的同族从未亏待过这个世界，你却要面对它的轻蔑和恐惧；若非永恒精灵表示同情并允许你的祖先在埃尔瓦拉避难，魔法狩猎本会将你的种族彻底灭绝。
-如今，你的同族开始摆脱旧有形象，但这并不是你踏上冒险之路的原因；你得知这个世界正面临着无数问题，并打算亲自解决它们。
-你的种族生来就是为了战斗和苦工，而马基·埃亚尔大陆正大量需要这两者。
+你的同族从未亏待过这个世界，你却要面对世人的轻蔑与恐惧；若非永恒精灵心怀同情，准许你的祖先在埃尔瓦拉避难，魔法狩猎本会将你的族群彻底灭绝。
+如今，你的同族正逐渐摆脱过去的刻板印象，但这并非你踏上冒险之路的原因——你得知这个世界正面临无数难题，打算亲自前去解决。
+你的族群生来就擅长战斗与苦役，而马基·埃亚尔正急需这两者。
 
-你来到了永恒精灵首都埃尔瓦拉以北，寻找闪光洞穴，那里被害虫和看似有生命的水晶所侵扰。
-西边还有一个危险的地方：罗兰精灵营地。他们是永恒精灵的叛徒，不愿限制魔法的使用。阻止他们总体上有益于这个世界，尤其有益于庇护你们的永恒精灵恩人。
+你来到永恒精灵首都埃尔瓦拉以北，寻找闪光洞穴，那里盘踞着害虫和仿佛拥有生命的水晶。
+西边还有另一处险地：罗兰精灵营地。他们是永恒精灵的叛徒，不愿限制魔法的使用。阻止他们不仅造福整个世界，对庇护你们的永恒精灵恩人而言更是如此。
 
-经过几天的旅行，你找到了那些洞穴并进入其中。你会在那里发现什么呢？
+经过几天的跋涉，你终于找到了那处洞穴并步入其中。你会在那里发现什么呢……？
 ]], "_t")
 
 ------------------------------------------------
@@ -32183,11 +32183,11 @@ Nagas have been sighted in the Slazish Fens on the other side of the Sunwall Mou
 
 By the power of the Sun and the blessings of the Moons you step forth to find your fate.
 ]], [[欢迎你，#LIGHT_GREEN#@name@#WHITE#！
-你是太阳堡垒的成员，和许多同龄人一样，你受过战斗与魔法训练。这是一段残酷的生活，你有时梦想去遥远的土地冒险，但你也知道你的使命是帮助抵御兽人部落凶猛的攻势、保卫前哨站。但现在，高阶太阳骑士艾琳告诉了你一个新的威胁。
+你是太阳堡垒的一员，和许多同龄人一样，你受过战斗与魔法训练。这里的生活十分艰苦，你有时也会梦想去遥远的土地冒险，但你深知自己的职责是协助保卫前哨站，抵御兽人部落的凶猛攻势。而现在，高阶太阳骑士艾琳向你通报了一个新的威胁。
 
-有人在太阳堡垒群山另一边的斯拉伊什沼泽发现了娜迦的踪迹。他们的目的还未查明，但在这个对你的人民至关重要的时刻，如果同时受到两边夹击，后果将是毁灭性的。尽管对抗兽人部落的前线已抽不出多少兵力，你还是自愿前去调查娜迦的威胁，如有必要就阻止他们。
+有人在太阳堡垒群山另一侧的斯拉伊什沼泽发现了娜迦的踪迹。他们的目的尚不明朗，但在这个对你的同胞至关重要的时刻，若遭到两面夹击，后果将是毁灭性的。尽管对抗兽人部落的前线已抽不出多少兵力，你还是主动请缨前去调查娜迦的威胁，必要时将其阻止。
 
-在太阳之力和月亮的祝福下，你迈步向前寻找你的宿命。
+凭着太阳之力与月亮的祝福，你迈步向前，去追寻自己的宿命。
 ]], "_t")
 
 ------------------------------------------------
@@ -32243,18 +32243,18 @@ During this tutorial you will be guided by dialog boxes such as this one, explai
 Dialog boxes can be dismissed by pressing Escape or clicking outside of their zone (or on the title bar).
 
 Now press #LIGHT_BLUE#escape#LAST# or #LIGHT_BLUE#click outside#LAST# this dialog to close it and proceed.
-]], [[#LIGHT_GREEN#欢迎你来到 ToME 4！#LAST#
+]], [[#LIGHT_GREEN#欢迎来到《马基·埃亚尔的传说》！#LAST#
 
-这个教程会安排给你一个简短的任务以帮助你熟悉这个游戏。
-你是一个人类冒险者，被当地村庄派到森林里去消灭“孤狼”。
+本教程将为你安排一个简短的任务，帮助你熟悉这款游戏。
+你是一名人类冒险者，受当地村庄所托，前往森林消灭“孤狼”。
 
-这个教程角色比普通的初始角色强大得多，而且拥有无限生命。
-普通角色的生命数有限，一旦耗尽便会永久死亡（除非你找到或完成了能让你复活的事物）。
+这个教程角色比普通的初始角色强大得多，且拥有无限生命。
+普通角色的生命数有限，一旦耗尽便会永久死亡（除非你找到了能让你复活的物品，或达成了相应的复活条件）。
 
-在这个教程游戏过程中，你会碰到很多像这样的弹出对话框，来解释游戏的内容。
-对话框可以通过按 Esc 键或者点击框外其他地方或者单击对话框标题来关闭。
+在本教程的游玩过程中，你会遇到像这样用于说明游戏机制的对话框。
+按下 Esc 键、点击框外区域或单击对话框标题栏，即可关闭对话框。
 
-现在按下#LIGHT_BLUE#Esc 键#LAST#或者#LIGHT_BLUE#点击对话框外#LAST#即可关闭此对话框并继续。
+现在请按下#LIGHT_BLUE#Esc 键#LAST#或#LIGHT_BLUE#点击对话框外#LAST#，关闭此对话框并继续。
 ]], "_t")
 
 ------------------------------------------------
@@ -32370,19 +32370,19 @@ Levels are gained when experience reaches 100%. You gain experience from killing
 To open the character levelup screen either press 'p' or right-click on yourself and choose 'Levelup'.
 
 Now open the levelup screen and assign your points.
-]], [[在ToME4中角色的能力取决于他/她的人物等级：角色最高可以升级至50级。
+]], [[在 ToME4 中，角色的实力取决于人物等级：玩家最高可升至 50 级。
 
-每升一级你会获得更多的生命值和其他能量值（比如体力、法力等等）。另外还能获得不同的点数来提升你的角色。
-* #GOLD#属性点数#WHITE#：允许你提升6个主要属性：力量、敏捷、魔力、意志、灵巧和体质。每等级你能获得3个点数。
-* #GOLD#职业技能点数#WHITE#：职业技能是你的职业的核心能力，每升一级获得1点，每5级额外获得1点。
-* #GOLD#通用技能点数#WHITE#：通用技能提供辅助功能或更强的实力，但不一定专属于你的职业；在等级不是 5 的倍数时，你每升一级获得 1 点。
-* #GOLD#技能树解锁点#WHITE#：可以提高你对某一技能树内所有技能的掌握程度，或者也可以解锁一个新的技能树。
+每升一级，你都会获得更多生命值与各类资源（如体力、法力等），以及用于强化角色的不同点数：
+* #GOLD#属性点数#WHITE#：用于提升 6 项主要属性——力量、敏捷、魔力、意志、灵巧与体质。每升一级可获得 3 点。
+* #GOLD#职业技能点数#WHITE#：职业技能构成了你职业的核心能力。每升一级获得 1 点，每 5 级额外获得 1 点。
+* #GOLD#通用技能点数#WHITE#：通用技能提供辅助功能或更强实力，但不一定专属于你的职业。在等级不是 5 的倍数时，每升一级获得 1 点。
+* #GOLD#技能树解锁点#WHITE#：用于提升你对某一技能树的掌握度（增强该技能树内所有技能的威力），或解锁一条新的技能树。
 
-每当你的经验值达到100%时你就升级了。你可以通过杀死和你等级差不多的怪物来获得经验值。
+经验值达到 100% 时即可升级。击杀与你等级相近的敌对生物即可获得经验值。
 
-按下 'p' 键，或者右键点击你自己并选择“升级”，即可打开升级面板。
+按下 'p' 键，或右键点击你自己并选择“升级”，即可打开角色升级面板。
 
-现在，打开你的升级面板，进行升级操作。
+现在，打开升级面板并分配你的点数吧。
 ]], "_t")
 
 ------------------------------------------------
@@ -32529,17 +32529,17 @@ To equip your bow and arrows:
 * Select your bow and arrows, wield them.
 
 There are trolls to the west. Go use your bow and arrows to kill them!
-]], [[远程攻击主要包括射箭、用投石索投掷石块或者施法。
-你现在获得了一把弓，你得用双手持握它。
+]], [[远程战斗主要包括射箭、用投石索投掷石块或施法。
+你现在获得了一把弓，需要双手持握。
 箭矢数量无限，但需要不时通过等待、休息或走动来重新装填。你也可以在弹药栏中装备特殊箭矢，以造成额外伤害或附加效果。
-想要射箭，使用射击技能。目标界面会弹出，就像使用其他技能一样。
+想要射箭，只需使用“射击”技能，此时会像使用其他技能一样弹出瞄准界面。
 
-装备你的弓和箭矢的方法：
+装备弓箭的方法：
 * 打开你的物品栏。
 * 点击副装备按钮切换武器。
-* 选择你的弓和箭矢，将它们装备上。
+* 选中你的弓和箭矢并将其装备上。
 
-西部有一些巨魔，用弓箭来杀死他们！
+西边有一些巨魔，去用弓箭消灭它们吧！
 ]], "_t")
 
 ------------------------------------------------
@@ -32647,11 +32647,11 @@ t([[Many times when you perform an attack, or suffer one, the success of the att
 What about the other #GOLD#combat stats#WHITE#?
 
 They're a little harder to pin down. #LIGHT_GREEN#Physical save#WHITE#,  #LIGHT_GREEN#Spell save#WHITE#,  and #LIGHT_GREEN#Mental save#WHITE# are generally used by a defender when there's some sort of unpleasant effect at stake-- say, getting pinned to the ground or blinded or knocked flying. The #GOLD#combat stat#WHITE# used by the attacker in such cases depends on the source of the attack. Let's consider a few examples...
-]], [[很多时候，当你发动攻击或承受攻击时，攻击是否成功取决于比较攻击者和防御者的 #GOLD#战斗属性#WHITE# 数值。我们已经看到物理攻击（如近身的打击和远程射箭）需要将攻击者的 #LIGHT_GREEN#命中#WHITE# 与防御者的 #LIGHT_GREEN#闪避#WHITE# 值进行比较。
+]], [[很多时候，当你发动或承受攻击时，攻击能否成功取决于攻防双方 #GOLD#战斗属性#WHITE# 数值的对比。前面我们已经了解，物理攻击（如近战打击或弓箭手射出的箭矢）需要将攻击者的 #LIGHT_GREEN#命中#WHITE# 与防御者的 #LIGHT_GREEN#闪避#WHITE# 进行比较。
 
-那么其他 #GOLD#战斗属性#WHITE#呢？
+那么其他 #GOLD#战斗属性#WHITE# 呢？
 
-它们有点难以确定。#LIGHT_GREEN#物理豁免#WHITE#、#LIGHT_GREEN#法术豁免#WHITE#和#LIGHT_GREEN#精神豁免#WHITE# 一般在防御者面临定身、致盲或被击飞之类的不良效果时使用。攻击者在这种情况下使用的#GOLD#战斗属性#WHITE#取决于攻击来源，我们来看几个例子……
+它们就没那么容易一概而论了。#LIGHT_GREEN#物理豁免#WHITE#、#LIGHT_GREEN#法术豁免#WHITE# 和 #LIGHT_GREEN#精神豁免#WHITE# 通常在防御者面临定身、致盲或击飞之类的负面效果时生效。而在这种情况下，攻击者动用哪项 #GOLD#战斗属性#WHITE# 则取决于攻击的来源。我们来看几个例子……
 ]], "_t")
 
 ------------------------------------------------
@@ -32665,14 +32665,14 @@ Second, the stun must take effect. The source of the stun is you, a rampaging be
 A stun is a physical effect, so we use the target's #LIGHT_GREEN#Physical save#WHITE#. Thus we'll be comparing your #LIGHT_GREEN#Physical power#WHITE# to the target's #LIGHT_GREEN#Physical save#WHITE#.
 
 It seems quite natural to always compare #LIGHT_GREEN#Physical power#WHITE# with #LIGHT_GREEN#Physical save#WHITE#, but let's consider another example. 
-]], [[假如你是一个狂战士，你尝试震慑一个目标。要想成功，必须满足两个条件：
+]], [[假如你是一名狂战士，正试图震慑一名敌人。要想成功，必须满足两个条件：
 
-首先，你的攻击必须命中目标！这意味着将你的 #LIGHT_GREEN#命中#WHITE# 和对方的 #LIGHT_GREEN#闪避#WHITE# 进行比较计算。
+首先，你的攻击必须命中目标！这意味着要将你的 #LIGHT_GREEN#命中#WHITE# 与目标的 #LIGHT_GREEN#闪避#WHITE# 进行比较。
 
-然后，震慑必须生效，你的角色是一个狂战士，所以我们选择 #LIGHT_GREEN#物理强度#WHITE# 来判定。
-震慑是一个物理效果，所以我们使用目标的 #LIGHT_GREEN#物理豁免#WHITE#。我们将你的#LIGHT_GREEN#物理强度#WHITE#和目标的#LIGHT_GREEN#物理豁免#WHITE#进行比较计算。
+其次，震慑效果必须生效。这次震慑来自狂暴的狂战士本人，因此我们使用你的 #LIGHT_GREEN#物理强度#WHITE#。
+震慑属于物理效果，因此目标对应的是 #LIGHT_GREEN#物理豁免#WHITE#。于是，这里就会将你的 #LIGHT_GREEN#物理强度#WHITE# 与目标的 #LIGHT_GREEN#物理豁免#WHITE# 进行比较。
 
-看上去 #LIGHT_GREEN#物理强度#WHITE# 和 #LIGHT_GREEN#物理豁免#WHITE# 之间比较是非常自然的事情，但我们来看另一个例子。
+总是用 #LIGHT_GREEN#物理强度#WHITE# 去对抗 #LIGHT_GREEN#物理豁免#WHITE# 似乎理所当然，但我们再来看另一个例子。
 ]], "_t")
 
 ------------------------------------------------
@@ -32698,11 +32698,11 @@ t([[Suppose you're an archmage, and you blast somebody with the Flameshock spell
 This spell does fire damage, which is determined by your #LIGHT_GREEN#Spellpower#WHITE#. #GOLD#Combat stats#WHITE# are not used to mitigate damage, so the defender is going to take the full force of the spell, barring fire resistance (which is a subject for another tutorial).
 
 The spell will also attempt to stun the target. Stunning, you recall, is a physical effect, so the target defends with their #LIGHT_GREEN#Physical save#WHITE#. However, unlike the previous example, the source of this stun is a spell. You will thus compare your #LIGHT_GREEN#Spellpower#WHITE# to the target's #LIGHT_GREEN#Physical save#WHITE# to determine the success of the stun.
-]], [[假如你是一个元素法师，你用火焰冲击打击某个目标。
+]], [[假如你是一名元素法师，正用火焰冲击法术轰击某个目标。
 
-法术造成的火焰伤害由你的 #LIGHT_GREEN#法术强度#WHITE#决定。#GOLD#战斗属性#WHITE# 并不是用来减轻伤害的，所以防御者会受到全部法术伤害，实际受到伤害量与火焰抗性相关（这是另一个教程的主题）。
+该法术造成的火焰伤害由你的 #LIGHT_GREEN#法术强度#WHITE# 决定。#GOLD#战斗属性#WHITE# 并不会用来减免伤害，因此除非有火焰抗性（这是另一个教程的主题）减免，否则防御者将承受这一法术的全部威力。
 
-法术另外也会尝试震慑目标，你应该还记得，震慑是一种物理效果，所以目标以 #LIGHT_GREEN#物理豁免#WHITE# 来计算。然而和前面的例子不同，震慑的来源是一个法术，所以你用你的 #LIGHT_GREEN#法术强度#WHITE# 与目标的#LIGHT_GREEN#物理豁免#WHITE# 来决定震慑的成功率。
+此外，该法术还会尝试震慑目标。你还记得，震慑属于物理效果，因此目标会以 #LIGHT_GREEN#物理豁免#WHITE# 来抵御。但与前一个例子不同，这次震慑源自法术，因此要用你的 #LIGHT_GREEN#法术强度#WHITE# 对抗目标的 #LIGHT_GREEN#物理豁免#WHITE#，以决定震慑能否成功。
 ]], "_t")
 
 ------------------------------------------------
@@ -32725,23 +32725,23 @@ But don't worry. It's usually easy to know what will get used for two reasons:
 #GOLD#1)#WHITE#  Defensive #GOLD#combat stats#WHITE# are used quite consistently; physical effects use #LIGHT_GREEN#Physical save#WHITE#, no matter their source. Magical effects use #LIGHT_GREEN#Spell save#WHITE#, no matter their source. Mental effects use #LIGHT_GREEN#Mental save#WHITE#, no matter their source.
 
 #GOLD#2)#WHITE#  For the most part, any given class uses a single offensive #GOLD#combat stat#WHITE#, so there's not much potential for confusion. A berserker will only be using #LIGHT_GREEN#Physical power#WHITE# to apply effects. Similarly, an archmage will only use #LIGHT_GREEN#Spellpower#WHITE#. 
-]], [[看上去似乎有很多种方式来匹配攻击性 #GOLD#战斗属性#WHITE#……
+]], [[看起来，将攻击性 #GOLD#战斗属性#WHITE#……
 #LIGHT_GREEN#命中#WHITE#
 #LIGHT_GREEN#物理强度#WHITE#
 #LIGHT_GREEN#法术强度#WHITE#
 #LIGHT_GREEN#精神强度#WHITE#
 
-和防御性 #GOLD#战斗属性#WHITE#。
+……与防御性 #GOLD#战斗属性#WHITE# 配对的方式有很多种。
 #LIGHT_GREEN#闪避#WHITE#
 #LIGHT_GREEN#物理豁免#WHITE#
 #LIGHT_GREEN#法术豁免#WHITE#
 #LIGHT_GREEN#精神豁免#WHITE#
 
-别担心，通常很容易知道会使用什么，原因有两个：
+不过别担心，通常很容易判断会用到哪项属性，原因有两个：
 
 #GOLD#1)#WHITE#  防御性 #GOLD#战斗属性#WHITE#的使用方式相当固定：无论来源是什么，物理效果使用 #LIGHT_GREEN#物理豁免#WHITE#，魔法效果使用 #LIGHT_GREEN#法术豁免#WHITE#，精神效果使用 #LIGHT_GREEN#精神豁免#WHITE#。
 
-#GOLD#2)#WHITE#  大多数情况下，每个职业都只使用单一的攻击性 #GOLD#战斗属性#WHITE#，所以也不太会混淆。狂战士只会用 #LIGHT_GREEN#物理强度#WHITE# 判定效果，而元素法师只会使用 #LIGHT_GREEN#法术强度#WHITE#。
+#GOLD#2)#WHITE#  大多数情况下，每个职业都只使用单一的攻击性 #GOLD#战斗属性#WHITE#，因此不太容易混淆。狂战士只会用 #LIGHT_GREEN#物理强度#WHITE# 施加效果，而元素法师只会使用 #LIGHT_GREEN#法术强度#WHITE#。
 ]], "_t")
 
 ------------------------------------------------
@@ -32750,9 +32750,9 @@ section "mod-tome/data/texts/tutorial/stats/stats9.lua"
 t([[Now you know the basics: what these eight #GOLD#combat stats#WHITE# mean and when they're used. It's time to look at some numbers.
 
 Head north to the stairs, and descend into the #GOLD#Dungeon of Adventurer Enlightenment.#WHITE#
-]], [[现在你应该知道，这八个 #GOLD#战斗属性#WHITE# 的含义和使用时机了。现在来看一些数字计算。
+]], [[现在你已经掌握了基础知识：这八项 #GOLD#战斗属性#WHITE# 的含义和使用时机。接下来，让我们看看具体的数值。
 
-向北前进，从楼梯进入 #GOLD#冒险者启蒙地下城#WHITE#。
+向北走向楼梯，进入 #GOLD#冒险者启蒙地下城#WHITE#。
 ]], "_t")
 
 ------------------------------------------------
@@ -32761,9 +32761,9 @@ section "mod-tome/data/texts/tutorial/stats-calc/calc0.lua"
 t([[It's finally time to stab something.
 
 There's an orc up ahead; make sure you're wearing your #GOLD#Helmet of Accuracy (+6)#WHITE# from earlier, and go attack him!
-]], [[终于可以攻击点什么东西了……
+]], [[终于可以找个目标砍两下了。
 
-前面有个兽人，确定你装备了 #GOLD#命中之头盔（+6）#WHITE# 后去攻击他！
+前面有个兽人，确认你戴上了之前的 #GOLD#命中之头盔（+6）#WHITE#，然后去攻击他！
 ]], "_t")
 
 ------------------------------------------------
@@ -32929,9 +32929,9 @@ section "mod-tome/data/texts/tutorial/stats-scale/informed1.lua"
 t([[Armed with the knowledge of how important #GOLD#combat stats#WHITE# are, we now go in search of them. Yours are displayed in your character sheet. Once you've closed this window, you can open it and move your mouse cursor over them to see a brief description of what they do. The tooltip mentions some stuff we haven't covered yet, but we'll get there.
 
 So what about seeing a monster's #GOLD#combat stats#WHITE#? This would hardly be a dungeon without creepy denizens; there's an orc ahead you can examine. Use the mouse or the 'l'ook command to examine that orc.
-]], [[既然已经知道 #GOLD#战斗属性#WHITE# 有多重要，现在就来找找它们。你的属性显示在角色信息面板中。关闭此窗口后，你可以打开角色信息面板，把鼠标指针移到这些属性上，查看它们作用的简要说明。提示中会提到一些尚未讲到的内容，不过我们很快就会讲到。
+]], [[既然已经知道 #GOLD#战斗属性#WHITE# 有多重要，现在就来看看怎么查看它们。你自己的属性显示在角色信息面板中。关闭此窗口后，你可以打开角色信息面板，把鼠标悬停在这些属性上，查看它们作用的简要说明。提示里会提到一些还没讲到的内容，不过我们稍后都会涉及。
 
-那么，怎样查看怪物的 #GOLD#战斗属性#WHITE# 呢？没有诡异住民可算不上地下城；前方有个兽人供你查看。使用鼠标或 l（查看）命令查看那个兽人。
+那么，要怎么查看怪物的 #GOLD#战斗属性#WHITE# 呢？没有阴森的怪物可算不上地下城；前方正好有个兽人可供观察。用鼠标或 l（查看）命令检视那个兽人吧。
 ]], "_t")
 
 ------------------------------------------------
@@ -32951,9 +32951,9 @@ section "mod-tome/data/texts/tutorial/stats-scale/scale10.lua"
 t([[How did you do this time? Your #LIGHT_GREEN#Mental Save#WHITE# score is #00FF80#tier 3#WHITE#, and an item that granted you +6 #LIGHT_GREEN#Mental Save#WHITE# only increased this score by 2.
 
 Can you explain what's going on?
-]], [[这一次如何？你的 #LIGHT_GREEN#精神豁免#WHITE# 是 #00FF80#层级3#WHITE#，+6 #LIGHT_GREEN#精神豁免#WHITE# 的装备仅仅提高这个属性2点而已。
+]], [[这一次结果如何？你的 #LIGHT_GREEN#精神豁免#WHITE# 处于 #00FF80#层级 3#WHITE#，一件 +6 #LIGHT_GREEN#精神豁免#WHITE# 的装备却只让这项属性提高了 2 点。
 
-你能解释一下怎么回事么？
+你能解释一下这是怎么回事吗？
 ]], "_t")
 
 ------------------------------------------------
@@ -33071,9 +33071,9 @@ section "mod-tome/data/texts/tutorial/stats-scale/scale7.lua"
 t([[Those boots appear to have only increased your #LIGHT_GREEN#Physical save#WHITE# by 5.
 
 What do you suppose would be the effects of putting on a helmet with +6 #LIGHT_GREEN#Accuracy#WHITE#?
-]], [[靴子看上去只提高了你#LIGHT_GREEN#物理豁免#WHITE#5点。
+]], [[这双靴子看上去只让你的 #LIGHT_GREEN#物理豁免#WHITE# 提高了 5 点。
 
-猜猜看如果你装备一个 +6 #LIGHT_GREEN#命中#WHITE# 的头盔是啥效果？
+猜猜看，如果你戴上一个 +6 #LIGHT_GREEN#命中#WHITE# 的头盔，会有什么效果？
 ]], "_t")
 
 ------------------------------------------------
@@ -33118,9 +33118,9 @@ section "mod-tome/data/texts/tutorial/stats-tier/tier10.lua"
 t([[Basic attacks, ones that compare #LIGHT_GREEN#Accuracy#WHITE# to #LIGHT_GREEN#Defense#WHITE#, only apply #GOLD#cross-tier afflictions#WHITE# on critical hits.
 
 Still, it's a good reason to not neglect your #LIGHT_GREEN#Defense#WHITE# stat, even if it's not central to your class.
-]], [[比较 #LIGHT_GREEN#命中#WHITE# 与 #LIGHT_GREEN#闪避#WHITE# 的基础攻击，只有在暴击时才会施加#GOLD#越层负面效果#WHITE#。
+]], [[比较 #LIGHT_GREEN#命中#WHITE# 与 #LIGHT_GREEN#闪避#WHITE# 的基础攻击，只有在暴击时才会施加 #GOLD#越层负面效果#WHITE#。
 
-不过，你还是不要忽视你的 #LIGHT_GREEN#闪避#WHITE# 属性，尽管它不是你职业的核心属性。
+即便如此，这依然是不该忽视 #LIGHT_GREEN#闪避#WHITE# 属性的好理由，哪怕它并非你职业的核心属性。
 ]], "_t")
 
 ------------------------------------------------
@@ -33174,15 +33174,15 @@ If not, then consider the following questions:
 2) What tiers are these #GOLD#combat stats#WHITE#?
 
 Feel free to go batter those spiders some more if you need further experimentation!
-]], [[你弄清楚是什么导致了这些新的持续效果了吗？
+]], [[你弄清楚是什么引发了这些新的持续效果吗？
 
-如果没有的话，请思考一下下面几个问题：
+如果还没有，不妨思考下面几个问题：
 
-1) 你作为一个攻击者，使用的是哪一种 #GOLD#战斗属性#WHITE#？而那些蜘蛛作为防御者又用的是哪一种 #GOLD#战斗属性#WHITE#？
+1) 作为攻击者，你使用的是哪项 #GOLD#战斗属性#WHITE#？而那些蜘蛛作为防御者，又使用了哪项 #GOLD#战斗属性#WHITE#？
 
-2) 那些 #GOLD#战斗属性#WHITE# 又是哪一个层级的呢？
+2) 这些 #GOLD#战斗属性#WHITE# 又分别处于哪个层级？
 
-你可以随便攻击这些蜘蛛，来做进一步的测试！
+如果需要进一步测试，尽管再去多教训教训那些蜘蛛！
 ]], "_t")
 
 ------------------------------------------------
@@ -33240,9 +33240,9 @@ section "mod-tome/data/texts/tutorial/stats-tier/tier7.lua"
 t([[Be very careful about neglecting your defensive #GOLD#combat stats#WHITE#. A long-lasting #GOLD#cross-tier effect#WHITE# is dangerous!
 
 At the same time, be on the lookout for enemies a very low defensive #GOLD#combat stat#WHITE#, and consider hitting them with something appropriate to inflict a #GOLD#cross-tier effect#WHITE#!
-]], [[请注意不要忽视你的防御性 #GOLD#战斗属性#WHITE#。一个长时间的 #GOLD#越层效果#WHITE# 是非常危险的！
+]], [[切记不要忽视防御性 #GOLD#战斗属性#WHITE#。持续时间很长的 #GOLD#越层效果#WHITE# 非常危险！
 
-同时，寻找较低防御性 #GOLD#战斗属性#WHITE# 的敌人，然后使用合适的技能打击他们，以造成 #GOLD#越层效果#WHITE#！
+与此同时，也要多留意防御性 #GOLD#战斗属性#WHITE# 很低的敌人，考虑用合适的技能攻击他们，趁机施加 #GOLD#越层效果#WHITE#！
 ]], "_t")
 
 ------------------------------------------------
@@ -33262,9 +33262,9 @@ section "mod-tome/data/texts/tutorial/stats-tier/tier9.lua"
 t([[Their melee attacks seem to sometimes apply the "Off-balance" effect, but not always.
 
 Can you figure out when it gets applied and when it doesn't?
-]], [[他们的近战攻击有时会造成 "失去平衡" 效果，但不总是能成功。
+]], [[他们的近战攻击有时会造成“失去平衡”效果，但并非每次如此。
 
-你能指出，什么时候产生了效果而什么时候又没发生作用么？
+你能弄明白，这个效果什么时候会触发、什么时候不会吗？
 ]], "_t")
 
 ------------------------------------------------
@@ -33298,9 +33298,9 @@ t([[Under what circumstances do you appear to inflict the full-duration bleed ef
 
 For those targets that didn't receive the full duration, how did their applicable #GOLD#combat stat#WHITE# compare to yours?
 
-]], [[在什么情况下你才能造成最长持续时间的流血效果呢？
+]], [[在什么情况下，你才能造成完整持续时间的流血效果？
 
-而对于那些没有受全程流血效果影响的目标，他们相应的 #GOLD#战斗属性#WHITE# 与你的相比如何？
+对于那些没有承受完整流血时长的目标，他们相应的 #GOLD#战斗属性#WHITE# 与你的相比如何？
 
 ]], "_t")
 
@@ -33311,9 +33311,9 @@ t([[If you think you can predict how #GOLD#combat stats#WHITE# affect timed effe
 
 If you don't know yet, see if this sequence of enemies gets you any closer.
 
-]], [[如果你能指出 #GOLD#战斗属性#WHITE# 是怎样影响效果持续时间的话，请在下一个房间测试你的假设。
+]], [[如果你觉得自己已经能预测 #GOLD#战斗属性#WHITE# 如何影响持续效果的时长，就在下一个房间的敌人身上验证你的猜想吧。
 
-如果你没搞清楚，你可以在这些敌人身上进一步测试这些效果。
+如果还没搞清楚，不妨看看这一连串敌人能否帮你离答案更近一步。
 
 ]], "_t")
 
@@ -33333,11 +33333,11 @@ Every five points of #LIGHT_GREEN#Physical Save#WHITE#, #LIGHT_GREEN#Spell Save#
 
 This is opposed by the attacker's corresponding offensive #GOLD#combat stat#WHITE#. They undo one turn of your duration reduction for every five points of their offensive #GOLD#combat stat#WHITE#.
 
-]], [[理想情况下，你是通过思考得出答案，而不只是反复试错。
+]], [[理想情况下，你是靠思考解开这道难题的，而不只是反复试错。
 
-#LIGHT_GREEN#物理豁免#WHITE#、#LIGHT_GREEN#法术豁免#WHITE#和#LIGHT_GREEN#精神豁免#WHITE#每有 5 点，就会使对应持续效果的持续时间缩短 1 回合。
+每 5 点 #LIGHT_GREEN#物理豁免#WHITE#、#LIGHT_GREEN#法术豁免#WHITE# 或 #LIGHT_GREEN#精神豁免#WHITE#，都会使对应持续效果的持续时间缩短 1 回合。
 
-攻击者对应的攻击性 #GOLD#战斗属性#WHITE#会与之对抗。攻击者每有 5 点对应的攻击性 #GOLD#战斗属性#WHITE#，就会抵消 1 回合由你的豁免带来的持续时间缩短。
+攻击者对应的攻击性 #GOLD#战斗属性#WHITE# 会与之对抗：攻击者每有 5 点对应的攻击性 #GOLD#战斗属性#WHITE#，就会抵消你 1 回合的持续时间减免。
 
 ]], "_t")
 
@@ -33412,12 +33412,12 @@ When under the fire of archers or spell casters always try to break line of sigh
 #GOLD#Take cover: Never let them get a clean shot!#WHITE#
 
 Now take cover and wait for the skeleton.
-]], [[一个骷髅法师刚刚向你施放了法术。
-虽然法术效果看起来很绚丽，但你肯定不想被击中太多次。
-受到弓箭手或施法者的远程攻击时，始终尝试切断与他们的视线，他们将被迫向你走来（除非他们足够聪明）。
-#GOLD#寻找掩体：绝不要让他们获得良好的射击视线！#WHITE#
+]], [[一个骷髅法师刚刚朝你施放了法术。
+虽然这场“烟花”看着挺绚丽，但你肯定不想多挨几下。
+遭到弓箭手或施法者远程攻击时，务必设法阻断他们的视线，逼迫他们主动靠近（除非他们足够聪明）。
+#GOLD#寻找掩体：绝不要给他们毫无遮挡的射击机会！#WHITE#
 
-现在寻找掩护，等待骷髅接近。
+现在找好掩护，等待骷髅走过来吧。
 ]], "_t")
 
 ------------------------------------------------
@@ -33475,11 +33475,11 @@ Some of those terrains have innate penalties or tricks. You will have to learn t
 You are about to enter a pond of water; you will not be able to breath inside. When you are in an area where you cannot breathe, an "Air" counter will appear on the left side of the screen. Do not let it reach zero or you will die.
 
 Now go to the other side of the pond.
-]], [[在你的冒险旅途中，你将遇到各种可以通行的地形：草地、沙地、水域、熔岩……
+]], [[在你的冒险旅途中，你会遇到各种可以通行的地形：草地、沙地、水域、熔岩……
 
-其中一些地形带有天生的惩罚或机制。你必须了解它们并学会如何应对。
+其中一些地形带有固有的惩罚或特殊机制，你必须了解它们并学会如何应对。
 
-你即将进入一片水池；你在水中将无法呼吸。当你处于无法呼吸的区域时，屏幕左侧会出现一个“空气”计数器。切勿让它归零，否则你将会死亡。
+你即将进入一个水池，在水中你将无法呼吸。当你处于无法呼吸的区域时，屏幕左侧会出现一个“空气”计数器。切勿让它归零，否则你会死亡。
 
 现在前往水池的另一侧吧。
 ]], "_t")
@@ -33494,10 +33494,10 @@ You can now create new characters with the #LIGHT_GREEN#Adventurer class#WHITE#.
 Adventurers start the game with 7 talent category points and all possible class and generic trees in the game.
 They are a #{bold}#bonus#{normal}# class, in no way meant to be balanced or even working with all possible talent combos.
 Use at your own risk, and have fun.]], [[祝贺你，你通关了！
-你现在可以使用新的职业—— #LIGHT_GREEN#冒险家#WHITE#。
+你现在可以使用新职业——#LIGHT_GREEN#冒险家#WHITE#。
 
-冒险家初始拥有 7 点技能树解锁点，并且可以解锁游戏中的任何职业技能树和通用技能树。
-他们是一种 #{bold}#奖励#{normal}#职业，完全不是为了平衡而设计，甚至不保证能与所有可能的技能组合配合使用。
+冒险家初始拥有 7 点技能树解锁点，并且可以解锁游戏中的所有职业技能树和通用技能树。
+这是一个#{bold}#奖励#{normal}#职业，绝非为了平衡而设计，甚至不保证所有技能组合都能正常运作。
 使用风险自负，祝你玩得开心。]], "_t")
 
 ------------------------------------------------
@@ -33520,21 +33520,21 @@ Class features:#YELLOW#
 
 The Cursed use hate, a resource that grows as they kill their foes and decreases while standing idle.
 Most of their talents are more effective with high hate.
-]], [[被诅咒者因无知、贪婪或愚行而为某个黑暗阴谋效力，如今必须为自己的罪孽付出代价。
-如今，他们唯一的主人，是他们对一切生灵怀有的仇恨。
-他们从遇到的一切生灵的死亡中汲取力量，成为恐怖的战士。
-更可怕的是，任何接近被诅咒者的人都可能受其可怕光环影响而发狂。
-不过其中的一些人努力弥补过错，用自己的被诅咒之力与邪恶战斗。
+]], [[被诅咒者曾因无知、贪婪或愚行而替某个黑暗阴谋效力，如今必须为自己的罪孽付出代价。
+现在，他们唯一的主人，便是对一切生灵的仇恨。
+他们从所遇生灵的死亡中汲取力量，成为恐怖的战士。
+更糟糕的是，任何靠近被诅咒者的人，都可能受其骇人光环的影响而发狂。
+不过，其中也有一些人努力弥补过错，用自己的诅咒之力与邪恶抗争。
 
-你“解除”了本·克鲁塞达尔的诅咒，现在你创建角色时可以选择一个新的职业 #LIGHT_GREEN#被诅咒者#WHITE#。
+你“解除”了本·克鲁塞达尔的诅咒，现在创建新角色时，可以选择 #LIGHT_GREEN#被诅咒者#WHITE# 职业。
 
-被诅咒者是重型近战战士，将所有仇恨倾注于自己的攻击。
+被诅咒者是重型近战战士，将所有仇恨倾注于每一次攻击之中。
 职业特点：#YELLOW#
-- 用你的黑暗光环吞没对手，削弱、混乱、震慑他们并造成伤害
+- 用你的黑暗光环吞没敌人，削弱、震慑并使其陷入混乱，同时造成伤害
 - 追踪你的猎物，将其标记为必死目标
 - 强大的近战能力#WHITE#
 
-被诅咒者使用仇恨值；该资源在他们杀死敌人时增长，静止不动时减少。
+被诅咒者使用仇恨值。仇恨值会在杀死敌人时增长，静止不动时减少。
 他们的大多数技能在仇恨值较高时效果更强。
 ]], "_t")
 
@@ -33600,10 +33600,10 @@ t([[You have discovered Zigur, the bastion of Nature fighting against all arcane
 Magic has caused so much pain and suffering on the world, it needs to stop.
 
 All your new characters will now be able to betray arcane escort quests to send them to Zigur, granting new, different, rewards.
-]], [[你发现了伊格，一个对抗所有奥术力量的自然堡垒。
-魔法给世界带来了如此多的痛苦与苦难，必须让它停止。
+]], [[你发现了伊格——一座对抗一切奥术力量的自然堡垒。
+魔法已给这个世界带来了太多伤痛与苦难，这一切必须终结。
 
-现在，你的所有新角色都可以背叛奥术护送任务，将护送对象送往伊格，从而获得新的、不同的奖励。
+现在，你的所有新角色都可以背叛奥术护送任务，将护送对象送往伊格，从而获得截然不同的全新奖励。
 ]], "_t")
 
 ------------------------------------------------
@@ -33652,18 +33652,18 @@ Campaign features:#YELLOW#
 - No quests, plots, friendly creatures or ways out: only you against all odds.
 - No win condition: you WILL die in the dungeon, but you can prove your worth by going as deep as possible.
 - Pure hack and slash MAYHEM!#WHITE#
-]], [[在混沌纪，九位弑神者出发去消灭众神。
-神祇瑞尔克在试图逃离一位弑神者时，创造了无尽地下城。
-他退入其中，但弑神者紧随其后；每当弑神者追上这位神祇，瑞尔克就会创造新的一层。
-据说这场追猎直到现在仍在地下城深处、极深处继续着。
+]], [[在混沌纪，九位弑神者踏上了毁灭众神的征程。
+神祇瑞尔克在躲避其中一位弑神者追杀时，创造了无尽地下城。
+他退入其中，但弑神者紧追不舍；每当弑神者逼近，瑞尔克便会造出新的一层。
+据说这场追猎至今仍在地下城深处、极深之处延续着。
 
-你解锁了神秘的无尽地下城，现在你在创建新人物时可以选择进入一个新的战役模式：#LIGHT_GREEN#无尽地下城#WHITE#。
+你解开了无尽地下城的秘密，现在创建新角色时，可以选择进入新战役模式：#LIGHT_GREEN#无尽地下城#WHITE#。
 
-无尽地下城的楼层不断增加，层层充满可怕的敌人。
+无尽地下城由无穷无尽的楼层构成，层层遍布可怕的敌人。
 战役特点：#YELLOW#
-- 没有任务、剧情、友善生物或逃生途径：只有你独自面对一切逆境。
-- 不存在最后取胜的情况：你最终会在地城中死去，不过你进入的层数越深说明你的水平越高。
-- 尽情砍杀吧！#WHITE#
+- 没有任务、剧情、友善生物或退路：唯有你孤身直面重重险境。
+- 没有胜利条件：你终将死在地下城中，但深入得越远，就越能证明你的实力。
+- 纯粹的砍杀狂潮！#WHITE#
 ]], "_t")
 
 ------------------------------------------------
@@ -33684,20 +33684,20 @@ Class features:#YELLOW#
 
 Paradox Mages use Paradox for their powers.  It represents how much damage they've done to the spacetime continuum.
 The higher their paradox the greater the effect of their powers but the harder they'll be to control.
-]], [[时间并非线性，只是看起来如此。事实上，时间是一匹织物，正是维系宇宙的经纬。
-有些人企图编织这匹织物，使其弯曲，并依照自己的意志塑形。只有真正献身于此的人，或真正疯狂的人，才能揭开时空的秘密。
+]], [[时间并非线性，只是看似如此。事实上，时间是一张织网，正是维系宇宙的经纬。
+有些人企图编织这张织网，将其弯折并按自己的意志塑形。唯有真正潜心于此、或彻底疯狂之人，才能揭开时空的奥秘。
 
-你已经掌握了这样的秘密。现在创建新角色时，可以选择 #LIGHT_GREEN#时空法师职业#WHITE#。
+你已掌握了这般奥秘，现在创建新角色时，可以选择 #LIGHT_GREEN#时空法师职业#WHITE#。
 
-时空法师是使用时空魔法重塑宇宙的非传统施法者。
+时空法师并非传统施法者，他们借助时空魔法重塑宇宙。
 职业特点：#YELLOW#
-- 控制周围的时间流
-- 扭曲、操纵时间流，甚至将未来的自己拉到现在
-- 操纵空间与重力，将敌人撕成碎片或禁锢在原地
-- 预见未来，甚至回到过去#WHITE#
+- 掌控周围的时间流
+- 扭曲并操纵时间流，甚至将未来的自己拉至当下
+- 操纵空间与重力，将敌人粉碎或禁锢在原地
+- 预见未来，甚至穿越回过去#WHITE#
 
-时空法师使用紊乱值施展能力。它代表他们对时空连续体造成了多大破坏。
-紊乱值越高，能力的效果越强，但也越难控制。
+时空法师使用紊乱值施展能力，它代表他们对时空连续体造成的破坏程度。
+紊乱值越高，能力的效果越强，但也越难掌控。
 ]], "_t")
 
 ------------------------------------------------
@@ -33718,20 +33718,20 @@ Class features:#YELLOW#
 
 Temporal Wardens use Paradox for their powers.  It represents how much damage they've done to the spacetime continuum.
 The higher their paradox the greater the effect of their powers but the harder they'll be to control.
-]], [[时间并非线性，只是看起来如此。事实上，时间是一匹织物，正是维系宇宙的经纬。
-就像所有强大的力量一样，有些人试图操纵并扭曲时间，但也有人试图维护它，而非摧毁它。
-那些学会弯曲而非折断这张织物的人，能够对抗黑暗或贪求力量的势力，维持平衡。
+]], [[时间并非线性，只是看似如此。事实上，时间是一张织网，正是维系宇宙的经纬。
+与所有强大的力量一样，总有人企图操纵并扭曲时间，但也总有人致力于守护它，而非将其摧毁。
+那些学会弯折而非撕裂这张织网的人，能够对抗黑暗或贪求力量的势力，维系平衡。
 
-一名时空守卫教会了你时空法术，现在你可以在创建新角色时选择新的职业：#LIGHT_GREEN#时空守卫#WHITE#。
+一名时空守卫向你传授了时空之道，现在你可以在创建新角色时选择新职业：#LIGHT_GREEN#时空守卫#WHITE#。
 
-时空守卫是同时精通近战和远程战斗的战士。
+时空守卫是同时精通近战与远程战斗的战士。
 职业特点：#YELLOW#
 - 双持一把中型武器和一把小型武器，或使用远程武器技能从远处攻击
-- 操纵时空来加速、制造虫洞，甚至直接将你的目标传送到未来
-- 可以预知未来或者穿越回过去#WHITE#
+- 操纵时空以加速自身、制造虫洞，甚至直接将目标传送到未来
+- 预见未来，甚至穿越回过去#WHITE#
 
-时空守卫使用紊乱值施展能力。它代表他们对时空连续体造成了多大破坏。
-紊乱值越高，能力的效果越强，但也越难控制。
+时空守卫使用紊乱值施展能力，它代表他们对时空连续体造成的破坏程度。
+紊乱值越高，能力的效果越强，但也越难掌控。
 ]], "_t")
 
 ------------------------------------------------
@@ -33973,23 +33973,23 @@ Class features:#YELLOW#
 
 Anorithil use "positive and negative energy" to use their special abilities.
 These are filled by some of their spells and depleted by others, making them alternate their talents.
-]], [[在遥远的东方，称为远东大陆的地方，居住着幸存下来的精灵和人类，与兽人部落和远东大陆的种种危险战斗。
+]], [[在极东之地，一片仅被称为远东的大陆上，居住着仅存的精灵与人类，他们与兽人部落及远东的种种险恶抗争。
 
-星月术士是受过特殊魔法训练、能够聚集太阳与月亮神力的法师。
+星月术士是受过特殊魔法训练、能够凝聚太阳与月亮之力的法师。
 他们在与兽人部落的战斗中学会了如何同时掌控光与影的能量。
-他们的座右铭是：“我们站在太阳与月亮之间，光明与黑暗交汇的地方，在灰色的暮光中寻找我们的命运。”
+他们的座右铭是：“我们立于太阳与月亮之间、光明与黑暗交汇之处，在灰色的暮光中追寻命运。”
 
-你帮助了他们中的一位，现在你可以在创建人物时选择新的职业：#LIGHT_GREEN#星月术士#WHITE#。
+你曾帮助过他们中的一位，现在可以在创建角色时选择新职业：#LIGHT_GREEN#星月术士#WHITE#。
 
 星月术士是依靠正能量和负能量的纯粹施法者。
 职业特点：#YELLOW#
 - 用太阳的光与火灼烧远处的敌人
-- 使用太阳赞歌和月亮圣诗在战斗中强化你的力量
+- 在太阳赞歌与月亮圣诗的强化下投身战斗
 - 用阴影吞噬你的敌人
-- 放置强力圣印来混乱和控制你的敌人#WHITE#
+- 布下强力圣印，使敌人陷入混乱并加以控制#WHITE#
 
-星月术士使用正能量和负能量来施展他们的特殊能力。
-其中一些法术会填充这些能量，另一些则会消耗它们，因此他们需要交替使用技能。
+星月术士使用正能量和负能量来施展特殊能力。
+其中一些法术会补充这些能量，另一些则会消耗它们，因此需要交替使用技能。
 ]], "_t")
 
 ------------------------------------------------
@@ -34052,22 +34052,22 @@ Class features:#YELLOW#
 
 All mages use mana to cast their spells.
 It slowly replenishes over time.
-]], [[魔法狩猎之后魔法并没有从马基·埃亚尔消失。
+]], [[魔法狩猎结束后，魔法并未从马基·埃亚尔消失。
 
-在黄昏纪，当魔法狩猎接近尾声时，卡库罗尔的强大法师莱娜尼尔为各种族仅存的少数法师建立了一个避风港。
-这个地方就是安格利文，魔法之城，在这里，两千多年来一直传授魔法，以保存并发扬它。
+在黄昏纪，当魔法狩猎接近尾声时，卡库罗尔的强大法师莱娜尼尔为各种族仅存的少数法师建立了一处避风港。
+这处避风港便是魔法之城——安格利文。两千多年来，这里一直传授魔法，使其得以传承并发扬光大。
 
-现在，你已经知道了这个故事，你可以在创建人物时选择新的职业 #LIGHT_GREEN#元素法师#WHITE#。
+如今你已听闻这段往事，可以在创建角色时选择新职业：#LIGHT_GREEN#元素法师#WHITE#。
 
-元素法师是施法者中的顶峰，与世界的魔法属性相契合。
+元素法师是登峰造极的施法者，与世间的魔力法则相契合。
 职业特点：#YELLOW#
-- 施放元素法术将敌人烧死或冻结
-- 召唤时空的力量保护自己并削弱敌人
-- 涉猎幻术和幻象
+- 施放元素法术将敌人焚毁或冻结
+- 召唤时空之力保护自己并削弱敌人
+- 涉猎幻术与幻象
 - 操控魔法本身的力量#WHITE#
 
-所有的法师使用法力值来释放他们的法术。
-法力值会随着时间缓慢恢复。
+所有法师都使用法力来施放法术。
+法力会随时间缓慢恢复。
 ]], "_t")
 
 ------------------------------------------------
@@ -34186,16 +34186,16 @@ Talents:
 - #YELLOW#Combust: #WHITE#Disrupt normal burning effects and make them combust at once
 - #YELLOW#Wildfire: #WHITE#Master the Wildfire and pierce even through fire immunities
 ]], [[自远古以来，法师们就一直在进行各种元素试验。
-大多数法师满足于使用火系魔法，有些人则进行深入的研究并创造出了焱系魔法。
-其核心是“野火燎原”，这种火焰炽热无比，甚至可以伤害通常免疫火焰的生物。
+大多数法师满足于使用火系魔法，而少数人则深入钻研，创造出了焱系魔法。
+其核心是“野火燎原”，这种火焰炽热无比，甚至能伤害通常免疫火焰的生物。
 
-你掌握了焱系魔法，现在你可以创建一个新的可以学习 #LIGHT_GREEN#焱系技能#WHITE# 的元素法师角色。
+你已掌握焱系魔法，现在可以创建新的元素法师角色，学习 #LIGHT_GREEN#焱系技能#WHITE#。
 
 技能：
-- #YELLOW# 火焰新星：#WHITE# 对你的四周施放一个火焰新星，造成伤害并击退周围目标。
+- #YELLOW# 火焰新星：#WHITE# 向四周施放火焰新星，造成伤害并击退范围内的目标。
 - #YELLOW# 无尽之焰：#WHITE# 部分火焰法术会在地面留下燃烧的火焰，灼烧其中的生物。
-- #YELLOW# 净化之焰：#WHITE# 站在燃烧地面上点燃自身，使受这些火焰伤害的生物有概率被移除状态效果。
-- #YELLOW# 野火燎原：#WHITE# 你对焱系魔法的掌握使你可以对火焰免疫的生物造成伤害。
+- #YELLOW# 净化之焰：#WHITE# 站在燃烧地面上点燃自身，受这些火焰伤害的生物有概率被清除状态效果。
+- #YELLOW# 野火燎原：#WHITE# 掌握野火燎原，甚至能穿透目标的火焰免疫。
 ]], "_t")
 
 ------------------------------------------------
@@ -34214,14 +34214,14 @@ Talents:
 - #YELLOW#Hurricane: #WHITE#Call down a Hurricane on any creatures you daze, creating a lightning storm around each of them
 - #YELLOW#Tempest: #WHITE#Master the Tempest and pierce even through lightning immunities
 ]], [[自远古以来，法师们就一直在进行各种元素试验。
-大多数法师满足于使用大气系魔法，少数人则深入研究，创造出了风暴魔法。
-其核心是“无尽风暴”，其威力甚至足以伤害通常免疫闪电的生物。
+大多数法师满足于使用大气系魔法，少数人则深入钻研，创造出了风暴魔法。
+其核心便是“无尽风暴”，威力之强甚至足以伤害通常免疫闪电的生物。
 
-你掌握了风暴系魔法，现在你可以创建一个新的可以学习 #LIGHT_GREEN#风暴系技能#WHITE# 的元素法师角色。
+你已掌握风暴系魔法，现在可以创建新的元素法师角色，学习 #LIGHT_GREEN#风暴系技能#WHITE#。
 
 技能：
-- #YELLOW# 闪电新星：#WHITE# 对你的四周施放闪电新星，对周围生物造成闪电伤害并有概率使其眩晕。
-- #YELLOW# 闪电之击：#WHITE# 发射一道快速的闪电箭，眩晕目标。
+- #YELLOW# 闪电新星：#WHITE# 向四周施放闪电新星，对周围生物造成闪电伤害并有概率使其眩晕。
+- #YELLOW# 闪电之击：#WHITE# 发射一道迅疾的闪电箭，使目标眩晕。
 - #YELLOW# 飓风：#WHITE# 你的闪电法术使目标眩晕时，有概率在其周围形成闪电风暴。
 - #YELLOW# 无尽风暴：#WHITE# 掌握无尽风暴，甚至能穿透目标的闪电免疫。
 ]], "_t")
@@ -34244,20 +34244,20 @@ Features:
 
 
 Class evolutions are selected as prodigies and grant new ways to build and expand your class and are only visible to the concerned class.
-]], [[你仅用射线法术、不借助其他任何手段杀死了一个boss，展示了你对这类法术的深入理解。
+]], [[你仅用射线法术、未借助任何其他手段便击杀了一名首领，展现出你对这类法术的深刻理解。
 
-你解锁了元素法师的#LIGHT_GREEN#高阶奇术师#WHITE#职业进阶。
+你已为元素法师解锁#LIGHT_GREEN#高阶奇术师#WHITE#职业进阶。
 
 职业特性：
-- #YELLOW#宽射线#WHITE#: 火焰术，奥术射线，闪电术，粉碎钻击和寒冰箭永久成为宽度为3的射线技能。
-- 获得奇术系技能，拥有以下能力：
-  - #YELLOW#奇术之球#WHITE#: 在地上放置奇术之球，会复制你释放的射线类法术。
-  - #YELLOW#多重施法#WHITE#: 你可以在释放射线类法术的同时交织释放随机非射线法术。
-  - #YELLOW#能量滑流#WHITE#: 在战场上自由行动，当你使用射线类法术的时候可以不消耗回合移动一格。
-  - #YELLOW#元素阵爆发#WHITE#: 终极射线法术，是你对魔法理解的精华。这道宽度为3的纯粹奇术能量射线永远无法被抵抗。
+- #YELLOW#宽射线#WHITE#：火焰术、奥术射线、闪电术、粉碎钻击和寒冰箭永久变为宽度为3的射线法术。
+- 获得奇术系技能，包含以下法术：
+  - #YELLOW#奇术之球#WHITE#：在地上放置一颗奇术之球，复制你施放的所有射线类法术。
+  - #YELLOW#多重施法#WHITE#：施放射线法术对你而言已轻而易举，可在施法时顺势穿插随机的非射线法术。
+  - #YELLOW#能量滑流#WHITE#：在战场上游刃有余，施放射线类法术时可以不消耗回合移动一格。
+  - #YELLOW#元素阵爆发#WHITE#：终极射线法术，凝聚着你对魔法的深刻领悟。这道宽度为3的纯粹奇术能量射线永远无法被抵抗。
 
 
-职业进阶是一种觉醒技，它们可以给予你新的方法来强化你的职业。只有相关的职业才能看到它们。
+职业进阶属于觉醒技，能为你提供构筑与拓展职业的新途径，且仅对对应职业可见。
 ]], "_t")
 
 ------------------------------------------------
@@ -34277,19 +34277,19 @@ Features:
 - Interacts with #GOLD#Irresistible Sun#LAST#
 
 Class evolutions are selected as prodigies and grant new ways to build and expand your class and are only visible to the concerned class.
-]], [[一颗远离埃亚尔、拥有意识的星辰联系了你。它想在旅途中帮助你！
+]], [[一颗远离埃亚尔、拥有自我意识的星辰联系了你。它愿在旅途中助你一臂之力！
 
-你现在解锁了太阳骑士的 #LIGHT_GREEN#日耀神使职业进阶#WHITE#。
+你已为太阳骑士解锁 #LIGHT_GREEN#日耀神使职业进阶#WHITE#。
 
 特性：
 - #GOLD#可以同时装备双手武器和盾牌#LAST#
-- 50% 伤害转化为 #GOLD#光系伤害#LAST#
-- #GOLD#光辉引力#LAST#：每当光明之刃命中时，其伤害变为半径2的球形伤害，且将被命中目标周围5格内的所有敌人拉向该目标。
+- 造成的 50% 伤害转化为 #GOLD#光系伤害#LAST#
+- #GOLD#光辉引力#LAST#：每当光明之刃命中时，伤害变为半径2格的球形范围，并将目标周围5格内的所有敌人拉向该目标。
 - #GOLD#灼热之视#LAST# 的伤害和触发概率翻倍
 - #GOLD#阳光之怒#LAST# 触发时，裁决的剩余冷却时间减少6回合。
-- 与#GOLD#无御之日#LAST#联动。
+- 与#GOLD#无御之日#LAST#产生联动。
 
-职业进阶是一种觉醒技，它们可以给予你新的方法来强化你的职业。只有相关的职业才能看到它们。
+职业进阶属于觉醒技，能为你提供构筑与拓展职业的新途径，且仅对对应职业可见。
 ]], "_t")
 
 ------------------------------------------------
@@ -34317,23 +34317,23 @@ Swap your paladin Talents:#YELLOW#
 Class evolutions are selected as prodigies and grant new ways to build and expand your class. They are only visible to the concerned class.
 ]], [[#{bold}##GOLD#你和我们没什么两样……#LAST##{normal}#
 
-作为太阳骑士你遵守着行动准则。但在经历了世上的各种黑暗之后，你开始怀疑。
+身为太阳骑士，你一向恪守信条。但在目睹世间种种黑暗之后，你开始动摇了。
 
-你为太阳骑士解锁了#LIGHT_GREEN#堕落者职业进阶#WHITE#。
+你已为太阳骑士解锁#LIGHT_GREEN#堕落者职业进阶#WHITE#。
 
-学习新的技能：#YELLOW#
-- 血染：让敌人流血！
-- 背光面：有光的地方就有阴影，你的阴影格外强大。
-- 憎恨：通过流血显现你的憎恨。
-- 挽歌：悲伤和死亡之歌，强化你的意志。#WHITE#
+习得新技能：#YELLOW#
+- 血染：让敌人流血不止！
+- 背光面：有光之处必有阴影，而你的阴影格外强大。
+- 憎恨：借由流血具现你的憎恨。
+- 挽歌：咏唱死亡与悲伤之歌，坚定你的意志。#WHITE#
 
 替换你的太阳骑士技能：#YELLOW#
-- 光辉转变为黑暗光环：将憎恨投射到他人身上，阻碍他们。
-- 十字军转变为无光之阳：呼唤死星的力量来粉碎你的敌人。
-- 守护转变为血色圣殿骑士：使用鲜血的力量控制并打败那些反对你的愚民。
+- 光辉转变为黑暗光环：将自身憎恨投射到他人身上，妨碍他们的行动。
+- 十字军转变为无光之阳：引动死寂太阳的能量，粉碎你的敌人。
+- 守护转变为血色圣殿骑士：以鲜血之力掌控并击败那些与你作对的愚蠢之徒。
 #WHITE#
 
-职业进阶是一种觉醒技，它们可以给予你新的方法来强化你的职业。只有相关的职业才能看到它们。
+职业进阶属于觉醒技，能为你提供构筑与拓展职业的新途径，且仅对对应职业可见。
 ]], "_t")
 
 ------------------------------------------------
@@ -34391,21 +34391,21 @@ Class features:#YELLOW#
 
 Solipsists use their mind to manipulate the world around them.
 They require energy to do so, which they recover naturally over time, and through methods others use to heal the body.
-]], [[织梦者是强大的灵能力者，他们相信世界是由思想和人们的梦境组成的。
-这种力量并非毫无代价，织梦者必须不断与自我抗争，以保持对现实的清晰认识，以免陷入唯我论状态，认为世界和生活在其中的人们不过是自己心灵的幻象。
+]], [[织梦者是强大的灵能者，坚信世界不过是由众生的思想与梦境构筑而成。
+然而这种力量并非毫无代价：织梦者必须不断与自我抗争，以保持对现实的清醒认知，免得陷入唯我之境——认定整个世界及其中生灵皆为自己心灵的虚幻造物。
 
-你先前已经体验过梦境的力量了，现在你可以在创建人物时选择新的职业 #LIGHT_GREEN#织梦者#WHITE#。
+你已亲身体验过梦境的力量，现在可以在创建人物时选择新职业 #LIGHT_GREEN#织梦者#WHITE#。
 
-织梦者利用思想和梦境的力量掌控身边的天地。
+织梦者借由思想与梦境之力操纵周遭世界。
 职业特点：#YELLOW#
-- 能够扭曲现实位面
-- 可储存并释放反馈能量
-- 从意识中召唤强大的战士
-- 将你受到的伤害转化为灵能值损失，并用精神储备维持自己的生命
-- 使你的敌人陷入沉睡，进入它们的梦境，成为对方的梦魇。#WHITE#
+- 扭曲现实结构
+- 储存并释放灵能反馈
+- 从自身意识中召唤强大的战士
+- 将受到的伤害转化为灵能损失，依靠精神储备维系生命
+- 令敌人陷入沉睡，潜入其梦境，化作他们最深的梦魇#WHITE#
 
-织梦者利用自己的心灵掌控身边的天地。
-他们需要灵能来做这一切，灵能会随时间自然回复，也可以通过他人用来恢复生命值的方法回复。
+织梦者以心灵操纵周遭世界。
+为此他们需要消耗灵能；灵能不仅会随时间自然回复，也能通过常人用来治疗躯体的手段得以恢复。
 ]], "_t")
 
 ------------------------------------------------
@@ -34424,17 +34424,17 @@ Race features:#YELLOW#
 - Efficient at using all kind of runes and infusions
 - Imbued with arcane forces
 #WHITE#
-]], [[食人魔是被魔法改变的人类，在埃尔瓦拉与永恒精灵为伴避难。
-他们庞大的身躯由覆盖皮肤的复杂发光符文网络强化（也依赖于这套符文网络），外表令人生畏，却掩盖了他们认真而谦逊的天性。
-在厄流战争中，孔克雷夫创造了食人魔作为工人和战士，但最后他们成为了被遗弃的种族。他们庞大的体型和身上闪光的符文让他们在魔法狩猎期间无处藏身，只有那些逃去永恒精灵领地的少量族群幸免于难。
-由于他们必须维护自己身上的刻印才能存活，他们运用刻印的能力无可比拟，这份知识也代代相传。他们解决问题的时候习惯使用最简单直接的手段，再加上他们……暴躁的脾性，这一切让他们获得了“愚蠢粗暴的野蛮人”这一不公的名声。然而，日益发展的刻印制作贸易正逐渐消除这种印象。
+]], [[食人魔是被魔法改造的人类，如今在埃尔瓦拉的永恒精灵之中避难。
+他们体格庞大，浑身布满错综复杂的发光符文，既借此强化躯体，也仰赖其维生；这副令人生畏的模样，掩盖了他们认真而谦逊的天性。
+厄流战争期间，孔克雷夫创造了食人魔充当战士与劳工，随后却又将他们抛弃。庞大的体型与发光的符文使他们在魔法狩猎中无处遁形，唯有逃往永恒精灵领地的少数族群幸免于难。
+为了活下去，食人魔必须自行维护身上的刻印，因此他们对刻印的驾驭能力无人能及，这门技艺也得以代代相传。不过，他们习惯用最简单直接的方式解决问题，再加上……火爆的脾气，使他们背上了“头脑简单的蛮汉”这一不公恶名；好在日渐兴盛的刻印贸易正逐渐改变世人的成见。
 
-你了解了食人魔过往的详情，并让他们那惊恐万分的创造者得以安息。你消灭了孔克雷夫最后的残余，从名义上为这场早该结束的厄流战争画上了句号。现在，你可以创造新的#LIGHT_GREEN#食人魔#WHITE#角色，在实战中发挥他们的魔法力量吧！
+你揭开了食人魔过往的真相，让那些惊恐万分的创造者得以安息，也借由消灭孔克雷夫最后的残余，从名义上为这场早该落幕的厄流战争画上了句号。现在，你可以创建新的#LIGHT_GREEN#食人魔#WHITE#角色，亲身领略他们的魔法威能吧！
 
 种族特色：#YELLOW#
-- 强壮但不愚笨
-- 善于使用各种纹身和符文
-- 灌注奥术的力量
+- 强壮而不愚钝
+- 精于使用各类纹身与符文
+- 蕴含奥术之力
 #WHITE#
 ]], "_t")
 
@@ -34535,8 +34535,8 @@ Race features:#YELLOW#
 - Stun resistance
 - Fear immunity
 - Special ghoul talents: ghoulish leap, gnaw and retch#WHITE#
-]], [[食尸鬼是邪恶的不死亡灵。通常被死灵法师复活为无意识的仆从，但有些食尸鬼设法保留了意识，在世界上留下一条燃烧的毁灭之路。
-你杀死了领主，一个恶毒的不死亡灵。现在你在创建人物时可以选择新的种族：#LIGHT_GREEN#食尸鬼#WHITE#。
+]], [[食尸鬼是邪恶的不死亡灵。他们通常被死灵法师复活为毫无意识的仆从，但也有少数得以保留神智，在世间肆意游荡、一路散播毁灭。
+你杀死了恶毒的不死亡灵——领主。现在你在创建人物时可以选择新种族：#LIGHT_GREEN#食尸鬼#WHITE#。
 
 种族特色：#YELLOW#
 - 强大的毒素抗性
@@ -34559,15 +34559,15 @@ Race features:#YELLOW#
 - Fear immunity
 - No need to breathe
 - Special skeleton talents: bone armour, resilient bones, re-assemble#WHITE#
-]], [[骷髅是邪恶的不死亡灵。通常被死灵法师复活为无意识的仆从，但有些骷髅设法保留了意识，在世界上留下一条燃烧的毁灭之路。
-你杀死了领主，一个恶毒的不死亡灵。现在你在创建人物时可以选择新的种族：#LIGHT_GREEN#骷髅#WHITE#。
+]], [[骷髅是邪恶的不死亡灵。他们通常被死灵法师复活为毫无意识的仆从，但也有少数得以保留神智，在世间肆意游荡、一路散播毁灭。
+你杀死了恶毒的不死亡灵——领主。现在你在创建人物时可以选择新种族：#LIGHT_GREEN#骷髅#WHITE#。
 
 种族特色：#YELLOW#
 - 毒素免疫
 - 流血免疫
 - 恐惧免疫
 - 无需呼吸
-- 特殊骷髅技能：骨质盔甲，弹力骨骼，重组#WHITE#
+- 特殊骷髅技能：骨质盔甲、弹力骨骼、重组#WHITE#
 ]], "_t")
 
 ------------------------------------------------
@@ -34580,13 +34580,13 @@ You can now create new characters with the #LIGHT_GREEN#Wanderer class#WHITE#.
 Wanderers start the game with 3 randomly selected class trees, 1 randomly selected generic tree and Combat Training.
 Every 5 levels the gain a new random class tree and every 10 levels they gain a new generic tree.
 They are a #{bold}#bonus#{normal}# class, in no way meant to be balanced or even working with all possible talent combos.
-Use at your own risk, and have fun.]], [[从出生以来，你已旅行过许多地方！
-现在你在创建人物时可以选择新的职业：#LIGHT_GREEN#流浪者#WHITE#。
+Use at your own risk, and have fun.]], [[自出生以来，你已游历过许多地方！
+现在你在创建人物时可以选择新职业：#LIGHT_GREEN#流浪者#WHITE#。
 
-流浪者开始游戏时拥有三系随机职业技能，一系随机通用技能，以及战斗训练系。
-每升五级将获得额外一系随机职业技能，每升10级将获得额外一系随机通用技能。
-他们是一种 #{bold}# 奖励 #{normal}# 职业，没有经过任何的平衡测试，也不保证技能可用。
-风险自负，游戏愉快。]], "_t")
+流浪者在开局时拥有3系随机职业技能、1系随机通用技能，以及战斗训练系。
+每升5级将额外获得1系随机职业技能，每升10级将额外获得1系随机通用技能。
+这是一个 #{bold}#奖励#{normal}# 职业，设计上完全不考虑平衡性，也不保证各种技能组合都能顺利配合。
+风险自负，祝你玩得开心。]], "_t")
 
 ------------------------------------------------
 section "mod-tome/data/texts/unlock-warrior_brawler.lua"
@@ -34606,20 +34606,20 @@ Class features:#YELLOW#
 - Control your enemies and break their bones with fierce grappling techniques#WHITE#
 
 Brawlers use stamina and must remain at least semi-mobile.  As such they cannot perform their unarmed talents in massive armor.
-]], [[魔法大爆炸的蹂躏令军队捉襟见肘，许多人无人保护。并非每个人都买得起武器这种奢侈品。
-没有钢铁，各族贫困社群只能依靠自身躯体的力量抵御黑暗。
-这些徒手技艺流传至今。
+]], [[魔法大爆炸的肆虐令军队捉襟见肘，许多人失去庇护。并非每个人都买得起武器这种奢侈品。
+没有钢铁兵刃，各族贫苦社群只能依靠血肉之躯抵御黑暗。
+这些徒手格斗技艺流传至今。
 
-你已经学会了这种技巧，现在你在创建人物时可以选择新的职业：#LIGHT_GREEN#格斗家#WHITE#。
+你已习得这些技艺，现在可以在创建人物时选择新职业：#LIGHT_GREEN#格斗家#WHITE#。
 
-格斗家是以自身身体作战的职业。
+格斗家是几乎只以自身躯体为武器的战士。
 职业特点：#YELLOW#
-- 可以制造致命的连击
-- 装备臂铠或手套来提升伤害
-- 使用计谋迷惑你的敌人并伺机反击
-- 使用凶猛的关节技控制敌人并打碎他们的骨头#WHITE#
+- 通过攻势衔接出致命的连击
+- 穿戴臂铠或手套以提升伤害
+- 智取敌人，诱其落入致命反击
+- 施展凶猛的关节技控制敌人并折断其骨骼#WHITE#
 
-格斗家使用体力，并且必须至少保持一定的机动性。因此，身穿板甲时无法施展徒手技能。
+格斗家消耗体力，且必须至少保持一定的机动性。因此，身穿板甲时无法施展徒手技能。
 ]], "_t")
 
 ------------------------------------------------
@@ -34671,21 +34671,21 @@ Class features:#YELLOW#
 All Wilder classes use Equilibrium for their powers. It represents their connection to nature. 
 The higher it gets the more off-balance they are with it. A high Equilibrium makes for a chance to fail to use a power and lose a turn.
 Stone Wardens also use Mana.
-]], [[尽管大部分埃亚尔的种族都坚信奥术和自然的力量势不两立，矮人们找到了一种方法，可以将它们联结起来，组成一种让人无法忽视的强大力量。
+]], [[尽管埃亚尔的大多数种族都坚信奥术与自然之力水火不容，矮人却找到了将二者融为一体的法门，铸就了一股不可小觑的力量。
 
-你已经初步掌握了一些奥术与自然技能，现在创建的新矮人角色可以选择#LIGHT_GREEN#岩石守卫职业#WHITE#。
+你已初步掌握部分奥术与自然技能，现在可以在创建新矮人角色时选择#LIGHT_GREEN#岩石守卫职业#WHITE#。
 
-岩石守卫是野性系职业，他们植根于自然，从自然和奥术的联结中汲取力量。
+岩石守卫属于野性系职业，植根于荒野，从自然与奥术的交融中汲取力量。
 职业特性：#YELLOW#
-- 双持盾牌，用奥术强化的盾击攻击敌人
-- 结合奥术和自然的力量，产生两个强大的分身。
-- 使用岩石藤蔓抓取并攻击敌人。
-- 变化成巨大的岩石元素，召唤火山。
-- 这是矮人专属的职业，只有在创建角色画面选择矮人才能看到。#WHITE#
+- 双持盾牌，以奥术强化的盾击痛击敌人
+- 融合奥术与自然之力，将自身一分为二，化作两个强大的分身
+- 操纵岩石藤蔓抓取并攻击敌人
+- 化身为巨大的岩石元素，召唤火山
+- 矮人专属职业（仅在创建角色时选择矮人种族才会出现此选项）#WHITE#
 
-所有野性系职业使用自然失衡值作为其能量，它代表着他们与自然之间的联系。
-失衡值越高，他们与自然越不平衡。失衡值过高可能导致能力使用失败并损失一个回合。
-岩石守卫同样使用法力值。
+所有野性系职业都使用失衡值作为能量资源，它体现了他们与自然之间的联系。
+失衡值越高，他们与自然就越失衡。失衡值过高时，施展能力可能会失败并白白耗去一回合。
+岩石守卫同时也使用法力。
 ]], "_t")
 
 ------------------------------------------------
@@ -34762,12 +34762,12 @@ Race features:#YELLOW#
 - Confusion resistance
 - Fast leveling
 - Frail body#WHITE#
-]], [[夺心魔是热带瑞尔岛上的原住民，一个神秘的小型人形种族。
-他们的身体长着白色的毛发，另外，不成比例的巨大脑袋使他们看上去有点滑稽。不过他们是非常灵巧而且意志强大的种族。
-尽管在马基·埃亚尔几乎没有听说过他们，但在烈火纪之前的漫长岁月里，他们曾是半身人国家纳格尔的秘密奴隶。
-他们在烈火纪获得了自由，并从此遵循“维网”——一种由他们强大的灵能维系的心灵统一。
+]], [[夺心魔是一种神秘的小型人形种族，原居于热带的瑞尔岛。
+他们浑身覆盖白色毛发，不成比例的大脑袋令他们看起来颇为滑稽，实则是一个机敏狡黠、意志坚定的种族。
+尽管如今他们在马基·埃亚尔几乎无人听闻，但在长达数个世纪的岁月里，他们曾是半身人国家纳格尔的秘密奴隶。
+他们在烈火纪重获自由，从此遵循“维网”——一种由强大灵能维系的心灵统一。
 
-你帮助了一名夺心魔维网信徒，现在你可以在创建人物时选择新的种族：#LIGHT_GREEN#夺心魔#WHITE#。
+你帮助了一名夺心魔维网信徒，现在你可以在创建人物时选择新种族：#LIGHT_GREEN#夺心魔#WHITE#。
 
 种族特点：#YELLOW#
 - 拥有精神控制的种族能力
@@ -37973,7 +37973,7 @@ t("floor", "地板", "entity type")
 t("lava", "岩浆", "entity subtype")
 t("Farportal: the Far East", "远行传送门：至远东大陆", "entity name")
 t("A farportal is a way to travel incredible distances in the blink of an eye. They usually require an external item to use.", "远行传送门能让人眨眼间跨越难以想象的距离。它们通常需要借助外部物品才能使用。", "_t")
-t("#VIOLET#You enter the swirling portal and in the blink of an eye you are back to the far east.", "#VIOLET#你进入了传送漩涡，一眨眼功夫你发现你回到了远东大陆。", "_t")
+t("#VIOLET#You enter the swirling portal and in the blink of an eye you are back to the far east.", "#VIOLET#你进入了传送漩涡，转瞬间便回到了远东大陆。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/zones/charred-scar/npcs.lua"
@@ -38087,8 +38087,8 @@ section "mod-tome/data/zones/crypt-kryl-feijan/zone.lua"
 
 t("Dark crypt", "黑暗地窖", "_t")
 t("Crypt", "地窖", "_t")
-t("You hear an eerie chanting echoing from a distance.", "你听到远方传来的念诵回响声。", "_t")
-t("The chanting grows louder. You hear a sudden high-pitched scream.", "念诵声增大了。你突然听到一声尖叫。", "_t")
+t("You hear an eerie chanting echoing from a distance.", "你听到远处传来诡异的吟诵回响。", "_t")
+t("The chanting grows louder. You hear a sudden high-pitched scream.", "吟诵声越来越响。突然间，你听到一声刺耳的尖叫。", "_t")
 t("The cultists are about to sacrifice the woman. Stop them!", "邪教徒准备献祭那个女人。阻止他们！", "_t")
 t("The woman lets out a sudden ear-splitting scream that turns from pain to horror as her stomach is ripped open from within by long dark claws. A towering black demon arises, rending her flesh to shreds, and replacing her dying scream with a terrifying roar.", "这个女人突然发出一声震耳欲聋的尖叫，叫声由痛苦转为惊恐——修长的黑色利爪从内部撕开了她的腹部。一个铁塔般的黑色恶魔站了起来，将她的血肉撕成碎片，她临终的惨叫被一声骇人的咆哮取代。", "_t")
 t("You cannot abandon Melinda here!", "你不能放弃梅琳达！", "_t")
@@ -38334,7 +38334,7 @@ You feel like running away!]], [[有毒的气息渗入你的全身，你突然�
 …你感觉自己…就像是猎物…
 你感觉你必须赶紧逃跑！]], "_t")
 t([[As your mind-mouse enters the dream portal you suddenly wake up.
-You feel good!]], [[当梦中的老鼠进入了梦境传送门之时，你突然醒来。
+You feel good!]], [[当梦中的老鼠进入梦境传送门时，你突然醒来。
 你感觉神清气爽！]], "_t")
 t("lost man", "迷路的男人", "_t")
 t([[The noxious fumes have invaded all your body, you suddenty fall into a deep slumber...
@@ -38343,11 +38343,11 @@ t([[The noxious fumes have invaded all your body, you suddenty fall into a deep 
 ... you feel sad ...
 You forgot your wife! Find her!]], [[有毒的气息渗入你的全身，你突然陷入沉眠之中…
 …你感觉自己忘了什么…
-…你感觉自己处在迷失之中…
-…你感觉自己很沮丧…
+…你感觉自己很迷茫…
+…你感觉自己很悲伤…
 你忘了你的妻子！快找到她！]], "_t")
 t([[As you enter the dream portal you suddenly wake up.
-You feel good!]], [[当你进入了梦境传送门之时，你突然醒来。
+You feel good!]], [[当你进入梦境传送门时，你突然醒来。
 你感觉神清气爽！]], "_t")
 t("%s has %d stat point(s) to spend. Press p to use them.", "%s有%d点可用属性点。请按 P 键使用。", "log")
 t("Deep slumber...", "沉眠……", "_t")
@@ -38440,11 +38440,11 @@ Someone foolish has tried to reconstruct it, but was unable to complete the task
 它的身躯由大理石制成，关节由坚固的沃瑞钽打造，仅有的一只眼睛由纯净的红宝石构成，另一只眼睛似乎已经遗失。它高达四十多英尺，巍然耸立在你面前。
 某个蠢货曾试图重建它，却没能完成；这尊傀儡还需要另一只眼睛才能完整。]], "_t")
 t("Atamathon", "阿塔玛森", "_t")
-t("It seems that your %s is made to fit inside the empty eye socket of Atamathon. This is probably very unwise.", "你手中%s的外形看上去似乎可以安装到阿塔玛森的空眼窝内，但也许这样做并不明智。", "tformat")
+t("It seems that your %s is made to fit inside the empty eye socket of Atamathon. This is probably very unwise.", "你手中的%s似乎正好能嵌进阿塔玛森空着的眼窝里，但这么做恐怕极不明智。", "tformat")
 t("The socket seems broken.", "插槽似乎已经损坏。", "log")
 t("#LIGHT_RED#As you insert the gem the golem starts to shake. All its systems and magics are reactivating.", "#LIGHT_RED#当你插入宝石时，傀儡开始震动。它的系统和魔法被重新激活了。", "log")
 t("#LIGHT_RED#Atamathon walks the world again, but without control.", "#LIGHT_RED#阿塔玛森重临世间，却已不受控制。", "log")
-t("Activating defenses. Targetting hostile. **DESTRUCTION**!", "启动防御系统，瞄准目标，**启动摧毁命令**！", "_t")
+t("Activating defenses. Targetting hostile. **DESTRUCTION**!", "防御系统启动。锁定敌对目标。**执行摧毁**！", "_t")
 t("Insert", "插入", "_t")
 t("Cancel", "取消", "_t")
 
@@ -38490,7 +38490,7 @@ t("door", "门", "entity name")
 t("open door", "敞开的门", "entity name")
 t("sand", "沙", "entity subtype")
 t("huge loose rock", "巨大的松动石头", "entity name")
-t("This rock seems to have been sealed off. You need to find a way to open it.", "这块石头被封锁了。你需要找到一种方法来打开它。", "_t")
+t("This rock seems to have been sealed off. You need to find a way to open it.", "这块岩石似乎被封住了。你得想办法打开它。", "_t")
 t("#VIOLET#You hear a rock crumbling opening.", "#VIOLET#你听到了岩石崩裂、通路打开的声音。", "log")
 
 ------------------------------------------------
@@ -38628,7 +38628,7 @@ t("Farportal: the Far East", "远行传送门：至远东大陆", "entity name")
 t([[A farportal is a way to travel incredible distances in the blink of an eye. They usually require an external item to use. You have no idea if it is even two-way.
 This one seems to go to the Far East.]], [[远行传送门能让人眨眼间跨越难以想象的距离。它们通常需要借助外部物品才能使用。你不知道这道门是否为双向的。
 这道门似乎通向远东。]], "_t")
-t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot on the Far East, with no trace of the portal...", "#VIOLET#你进入了传送漩涡，一眨眼的功夫你已经回到了远东大陆，此间毫无传送门的痕迹……", "_t")
+t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot on the Far East, with no trace of the portal...", "#VIOLET#你进入了传送漩涡，转瞬间便踏上了远东大陆，四周已不见传送门的踪迹……", "_t")
 t("Farportal: Iron Throne", "远行传送门：钢铁王座", "entity name")
 t([[A farportal is a way to travel incredible distances in the blink of an eye. They usually require an external item to use. You have no idea if it is even two-way.
 This one seems to go to the Iron Throne in the West.]], [[远行传送门能让人眨眼间跨越难以想象的距离。它们通常需要借助外部物品才能使用。你不知道这道门是否为双向的。
@@ -38641,7 +38641,7 @@ This one seems to go to an unknown place, seemingly out of this world. You dare 
 t("#LIGHT_BLUE#You use the orb on the portal, shutting it down easily.", "#LIGHT_BLUE#你对传送门使用了水晶球，轻而易举地将它关闭了。", "logPlayer")
 t("%s (disabled)", "%s（已禁用）", "tformat")
 t("Invocation Portal: Undeath", "召唤传送门：亡灵", "entity name")
-t("An invocation portal, perpetually summoning beings through it.", "一个召唤传送门，不断地从中召唤出生物。", "_t")
+t("An invocation portal, perpetually summoning beings through it.", "一座召唤传送门，不断将生物召唤至此。", "_t")
 t("Invocation Portal: Elements", "召唤传送门：元素", "entity name")
 t("Invocation Portal: Dragons", "召唤传送门：龙", "entity name")
 t("Invocation Portal: Destruction", "召唤传送门：毁灭", "entity name")
@@ -38903,8 +38903,8 @@ t("A paper scrap, left by an adventurer.", "由冒险者留下的碎纸片。", 
 section "mod-tome/data/zones/lake-nur/zone.lua"
 
 t("Lake of Nur", "纳尔湖", "_t")
-t("You descend into the submerged ruins. The walls look extremely ancient, yet you feel power within this place.", "你进入了水中的废墟。这些墙看起来十分古老，但你仍旧可以感受到此处的能量。", "_t")
-t("As you descend to the next level you traverse a kind of magical barrier keeping the water away. The barrier seems to be failing however and the next level is flooded too.", "当你下到下一层时，你穿过了一道阻挡湖水的魔法屏障。然而这道屏障似乎正在失效，下一层同样被水淹没了。", "_t")
+t("You descend into the submerged ruins. The walls look extremely ancient, yet you feel power within this place.", "你步入了沉没于水下的废墟。这里的墙壁看起来极为古老，但你仍能感受到其中蕴含的力量。", "_t")
+t("As you descend to the next level you traverse a kind of magical barrier keeping the water away. The barrier seems to be failing however and the next level is flooded too.", "深入下一层时，你穿过了一道阻挡湖水的魔法屏障。然而这道屏障似乎正在失效，下一层同样被水淹没了。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/zones/last-hope-graveyard/grids.lua"
@@ -38973,7 +38973,7 @@ You hear the sound of a woman sobbing, and every now and then it turns into a fi
 section "mod-tome/data/zones/mark-spellblaze/grids.lua"
 
 t("Heart of the Sandworm Queen", "沙虫女皇之心", "_t")
-t("The altar seems to react to the heart. You feel you could corrupt it here.", "这个祭坛似乎对心脏起了反应。你感觉到你可以在祭坛上腐化它。", "_t")
+t("The altar seems to react to the heart. You feel you could corrupt it here.", "这座祭坛似乎对心脏产生了反应。你感觉可以在这里腐化它。", "_t")
 t("#GREEN#You put the heart on the altar. The heart shrivels and shakes, vibrating with new corrupt forces.", "#GREEN#你将心脏放在祭坛上。心脏干瘪、抖动，因新的堕落力量而震颤。", "log")
 t("Cancel", "取消", "_t")
 t("Corrupt", "腐化", "_t")
@@ -39016,8 +39016,8 @@ t("cracks", "裂缝", "entity subtype")
 t("huge crack in the floor", "地面上的巨大裂缝", "entity name")
 t("Crack in the floor", "地面上的裂缝", "_t")
 t([[This area appears to have been hit by a huge tremor, breaking the floor in a huge crack.
-You think you can jump to the level below.]], [[这块区域似乎经历过一场剧烈的震动，地面裂开了一道巨大的裂缝。
-你觉得你可以跳到下一层去。]], "_t")
+You think you can jump to the level below.]], [[这片区域似乎遭受过剧烈震动，地面崩裂出一道巨大的缝隙。
+你觉得自己可以跳到下一层去。]], "_t")
 t("Jump", "跳下", "_t")
 t("Stay", "呆在这里", "_t")
 
@@ -39098,7 +39098,7 @@ t("wall", "墙壁", "entity type")
 t("grass", "草地", "entity subtype")
 t("altar of dreams", "梦境祭坛", "entity name")
 t("Altar of Dreams", "梦境祭坛", "_t")
-t("Looking into the altar will let you experience a dream. Without the influence of Mindworm, it'll however have no power over your body. Do you wish to look?", "这个祭坛可以让你体验梦境。然而，没有了心灵蠕虫的影响，它不会对你的身体产生任何实际影响。你想要看一看吗？", "_t")
+t("Looking into the altar will let you experience a dream. Without the influence of Mindworm, it'll however have no power over your body. Do you wish to look?", "凝视这座祭坛可以让你体验梦境。不过，没有了心灵蠕虫的干涉，它已无法对你的身体造成任何影响。你要看一看吗？", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/zones/noxious-caldera/npcs.lua"
@@ -39199,7 +39199,7 @@ section "mod-tome/data/zones/orc-breeding-pit/zone.lua"
 
 t("Orc breeding pits", "兽人育种棚", "_t")
 t("Orc Breeding Pit", "兽人育种棚", "_t")
-t("You arrive in a small underground structure. There are orcs there and as soon as they notice you they scream 'Protect the mothers!'.", "你来到了一个小型地下建筑内。那里有着许多兽人，当他们注意到你时，他们叫道“保护母亲们！”", "_t")
+t("You arrive in a small underground structure. There are orcs there and as soon as they notice you they scream 'Protect the mothers!'.", "你来到了一处小型地下建筑内。里面有不少兽人，一发现你便厉声高喊：“保护母亲们！”", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/zones/paradox-plane/grids.lua"
@@ -39439,12 +39439,12 @@ section "mod-tome/data/zones/ruined-dungeon/grids.lua"
 t("inscription", "铭文", "entity name")
 t("way into the infinite dungeon", "通往无尽地下城的路", "entity name")
 t("Infinite Dungeon", "无尽地下城", "_t")
-t("You have accomplished great deads, but if you enter the infinite dungeon there will be no way back you will go on and on until you meet your glorious death.", "你已经完成了你的伟大使命，不过当你进入无尽地下城之后就永远不能再回来，你只有不断地前进直到你光荣地死去。", "_t")
+t("You have accomplished great deads, but if you enter the infinite dungeon there will be no way back you will go on and on until you meet your glorious death.", "你已经成就了伟大功绩，但一旦踏入无尽地下城，便再无回头之路，只能不断前行，直至光荣地死去。", "_t")
 t("You should not go there. There is no way back. Ever. Maybe later when you have done all you must do.", "你不应该去那里。那里没有回头路，永远没有。也许等你做完了所有必须做的事之后再来吧。", "_t")
 t("sealed door", "被封印的门", "entity name")
 t("orb", "水晶球", "entity name")
 t("Strange Orb", "奇特的水晶球", "_t")
-t("The orb looks inactive.", "水晶球看起来对你不起反应。", "_t")
+t("The orb looks inactive.", "水晶球看起来毫无反应。", "_t")
 t("The orb seems to drip water.", "水晶球似乎在滴水。", "_t")
 t("The orb is covered in dust.", "水晶球覆盖着尘埃。", "_t")
 t("The orb is floating in the air.", "水晶球漂浮在空中。", "_t")
@@ -39469,8 +39469,8 @@ t("#rng# the Guardian", "守护者#rng#", "_t")
 t("Guardian", "守护者", "_t")
 t("You can hear a magical trigger firing off.", "你听到了魔力开关触动的声音。", "_t")
 t("Strange Orb", "奇特的水晶球", "_t")
-t("The orb seems to react badly to your touch; there is a high shriek!", "这颗水晶球似乎对你的触碰起了不妙的反应；你听到了一声尖锐的啸叫！", "_t")
-t("The orb burns to your touch and a loud shout screams out!", "这颗水晶球摸上去滚烫，一声响亮的呼喊冲天而起！", "_t")
+t("The orb seems to react badly to your touch; there is a high shriek!", "这颗水晶球似乎对你的触碰产生了排斥反应，随即响起一声尖锐的啸叫！", "_t")
+t("The orb burns to your touch and a loud shout screams out!", "这颗水晶球灼手滚烫，紧接着爆发出一声震耳的嘶喊！", "_t")
 t("The orb reacts violently to your touch and the walls begin to rumble!", "这颗水晶球对你的触摸反应剧烈，墙壁开始隆隆作响！", "_t")
 t("%s appears out of the thin air!", "%s凭空出现了！", "logSeen")
 t("The orb glows brightly. There is a loud crack coming from the northern central chamber.", "水晶球闪耀着光芒。北部中央大厅传来一声巨响。", "_t")
@@ -39629,7 +39629,7 @@ t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot
 t("Exploratory Farportal", "探索远行传送门", "_t")
 t("The farportal seems to be inactive", "这个远行传送门关闭着", "_t")
 t("The farportal is broken and will not be usable anymore.", "远行传送门损坏了，已经无法使用。", "_t")
-t("The fortress does not have enough energy to power a trip through the portal.", "堡垒能量不足，无法驱动远行传送门进行旅行。", "_t")
+t("The fortress does not have enough energy to power a trip through the portal.", "堡垒能量不足，无法驱动远行传送门进行传送。", "_t")
 t("Do you want to travel in the farportal? You cannot know where you will end up.", "你想穿过远行传送门么？你可不知道它会把你送到哪里。", "_t")
 t("Exploratory Farportal exit", "探索远行传送门出口", "_t")
 t("#VIOLET#As %s falls you notice a portal appearing.", "#VIOLET#当 %s 倒下时你注意到一个传送门出现了。", "logSeen")
@@ -39762,8 +39762,8 @@ section "mod-tome/data/zones/slime-tunnels/grids.lua"
 t("Strange Pedestal", "奇怪的基座", "_t")
 t("This pedestal looks old, you can see the shape of an orb carved on it.", "这个基座看上去很古老，你能看到上面铭刻着一个水晶球的图案。", "_t")
 t([[The pedestal seems to react to something in your bag. After some tests you notice it is the %s.
-Do you wish to use the orb on the pedestal?]], [[这个基座似乎对你包里的东西有反应。经过测试后，你发现是包里的%s。
-你想在这个基座上使用这个水晶球吗？]], "tformat")
+Do you wish to use the orb on the pedestal?]], [[这个基座似乎对你包里的某件东西起了反应。一番试探后，你发现正是%s。
+你想对基座使用这个水晶球吗？]], "tformat")
 t("orb pedestal (dragon)", "水晶球基座：龙", "entity name")
 t("#rng# the Fearsome", "恐怖的#rng#", "_t")
 t("orb pedestal (undeath)", "水晶球基座：亡灵", "entity name")
@@ -39776,10 +39776,10 @@ t("sealed door", "被封印的门", "entity name")
 t("exit to Grushnak Pride", "离开前往格鲁希纳克部落", "entity name")
 t("Entrance to the High Peak", "巅峰入口", "entity name")
 t("High Peak", "巅峰", "_t")
-t("The way forward is blocked. There must be some way around here to unlock those doors.", "向前的道路被阻挡了。这里一定有能打开这些大门的方法。", "_t")
+t("The way forward is blocked. There must be some way around here to unlock those doors.", "前方的道路被堵住了。这附近一定有打开这些大门的方法。", "_t")
 t([[As you stand on the stairs you can feel this is a "do or die" one way trip. If you enter there will be no coming back.
-Enter?]], [[当你站在楼梯上时，你能感觉到这是一次不能回头的战斗，非生即死，一旦进去就不能回来。
-现在进去么？]], "_t")
+Enter?]], [[站在楼梯上，你能感觉到这是一场孤注一掷的不归之行。一旦踏入，便再无回头路。
+确定要进去吗？]], "_t")
 
 ------------------------------------------------
 section "mod-tome/data/zones/slime-tunnels/zone.lua"
@@ -39792,8 +39792,8 @@ section "mod-tome/data/zones/sludgenest/grids.lua"
 t("Strange Pedestal", "奇怪的基座", "_t")
 t("This pedestal looks old, you can see the shape of an orb carved on it.", "这个基座看上去很古老，你能看到上面铭刻着一个水晶球的图案。", "_t")
 t([[The pedestal seems to react to something in your bag. After some tests you notice it is the %s.
-Do you wish to use the orb on the pedestal?]], [[这个基座似乎对你包里的东西有反应。经过测试后，你发现是包里的%s。
-你想在这个基座上使用这个水晶球吗？]], "tformat")
+Do you wish to use the orb on the pedestal?]], [[这个基座似乎对你包里的某件东西起了反应。一番试探后，你发现正是%s。
+你想对基座使用这个水晶球吗？]], "tformat")
 t("orb pedestal (dragon)", "水晶球基座：龙", "entity name")
 t("#rng# the Fearsome", "恐怖的#rng#", "_t")
 t("orb pedestal (undeath)", "水晶球基座：亡灵", "entity name")
@@ -39806,8 +39806,8 @@ t("sealed door", "被封印的门", "entity name")
 t("Entrance to the High Peak", "巅峰入口", "entity name")
 t("High Peak", "巅峰", "_t")
 t([[As you stand on the stairs you can feel this is a "do or die" one way trip. If you enter there will be no coming back.
-Enter?]], [[当你站在楼梯上时，你能感觉到这是一次不能回头的战斗，非生即死，一旦进去就不能回来。
-现在进去么？]], "_t")
+Enter?]], [[站在楼梯上，你能感觉到这是一场孤注一掷的不归之行。一旦踏入，便再无回头路。
+确定要进去吗？]], "_t")
 t("exit to Grushnak Pride", "离开前往格鲁希纳克部落", "entity name")
 
 ------------------------------------------------
@@ -40046,7 +40046,7 @@ t("Temporal Rift: Lake of Nur", "时空裂隙：纳尔湖", "_t")
 t("Space and time distort and lose meaning as you pass through the rift. This place is alien.", "当你穿过裂隙时，时空扭曲、失去了意义。这个地方令人感到陌生。", "_t")
 t("This looks like Maj'Eyal's forest but it looks strangely distorted, beware...", "这里看起来像是马基·埃亚尔的丛林，却诡异地扭曲变形了，当心……", "_t")
 t("As you pass the rift you see what seems to be the Daikara mountains, yet they are not.", "穿过裂隙后，你看到的似乎是岱卡拉山脉，但又并不是。", "_t")
-t("The peace of this place has been disturbed.", "此处的和平被打破了。", "_t")
+t("The peace of this place has been disturbed.", "此处的宁静已被打破。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/zones/test/mapscripts/rooms_test.lua"
@@ -40233,7 +40233,7 @@ t("Farportal: Last Hope", "远行传送门：最后的希望", "entity name")
 t([[A farportal is a way to travel incredible distances in the blink of an eye. They usually require an external item to use. You have no idea if it is even two-way.
 This one seems to go near the town of Last Hope in Maj'Eyal.]], [[远行传送门能让人眨眼间跨越难以想象的距离。它们通常需要借助外部物品才能使用。你不知道这道门是否为双向的。
 这座传送门似乎通往马基·埃亚尔最后的希望城附近。]], "_t")
-t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot on the outskirts of Last Hope, with no trace of the portal...", "#VIOLET#你进入了传送漩涡，一眨眼的功夫便来到了最后的希望的郊外，传送门却已无迹可寻……", "_t")
+t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot on the outskirts of Last Hope, with no trace of the portal...", "#VIOLET#你进入了传送漩涡，一眨眼的工夫便来到最后的希望郊外，传送门却已无迹可寻……", "_t")
 t("rockwall", "岩石墙", "entity type")
 t("grass", "草地", "entity subtype")
 t("Sunwall mountain", "太阳堡垒群山", "entity name")
@@ -40675,7 +40675,7 @@ t("floor", "地板", "entity type")
 t("grass", "草地", "entity subtype")
 t("grass", "草地", "entity name")
 t("Sign", "标志", "entity name")
-t("Contains a snippet of ToME wisdom.", "包含了 ToME 智慧的残片。", "_t")
+t("Contains a snippet of ToME wisdom.", "蕴含着一则 ToME 的智慧箴言。", "_t")
 t("Rune of Enlightenment: Summer Vacation", "启蒙符文：暑假", "entity name")
 t("Causes the player's brain to jettison all recently-acquired knowledge.", "可以净化玩家的大脑，使玩家遗忘所有最近所学的技能。", "_t")
 t("#VIOLET#You feel unenlightened.", "#VIOLET#你感到自己尚未获得启蒙。", "logPlayer")
@@ -40873,7 +40873,7 @@ t("moonstone", "月亮石", "entity name")
 t("floor", "地板", "entity type")
 t("grass", "草地", "entity subtype")
 t("Fearscape Portal", "恶魔空间传送门", "entity name")
-t("An invocation portal, perpetually summoning beings through it.", "一个召唤传送门，不断地从中召唤出生物。", "_t")
+t("An invocation portal, perpetually summoning beings through it.", "一座召唤传送门，不断将生物召唤至此。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/zones/valley-moon/npcs.lua"
@@ -41082,8 +41082,8 @@ t("Way into the lair of Murgol", "穆格尔巢穴的入口", "entity name")
 t("Long road to the Tempest Peak", "通向风暴之巅的长道", "entity name")
 t("Danger...", "小心……", "_t")
 t([[After walking many hours, you finally reach the end of the way. You are nearly on top of one of the highest peaks you can see.
-The storm is raging above your head.]], [[行走多时后，你终于到达了道路尽头。你已接近眼前最高的山峰之一的峰顶。
-风暴在你的头顶肆虐。]], "_t")
+The storm is raging above your head.]], [[行走多时后，你终于到达道路尽头，快要登上眼前数一数二的高峰之巅。
+风暴正在你头顶肆虐。]], "_t")
 t("A gate into Last Hope's graveyard", "通向最后的希望墓地的门", "entity name")
 t("Entrance to Rak'shor Pride bastion", "拉克·肖部落基地入口", "entity name")
 t("Entrance to Gorbat Pride bastion", "加伯特部落基地入口", "entity name")
@@ -42987,15 +42987,15 @@ You are an adventurer, set out to discover wonders, explore old places, and vent
 #FF0000#“魔法大爆炸”#WHITE#所造成的影响已经渐渐减轻。烈火纪之后，大地慢慢自愈，各个文明也纷纷开始重建家园。
 
 自联合王国在#14fffc#图库纳#ffffff#与其妻#14fffc#米雯尼雅#ffffff#的统治下建立，至今已有一百二十二年。
-在他们的统治下，王国天下太平，无论是人类还是半身人的居住地都欣欣向荣，一片繁华。
-十四年前，国王因年纪过大而去世了，他的儿子，#14fffc#托拉克#ffffff#继承了王位。
+他们公正治国，为人类与半身人都带来了繁荣兴盛。
+十四年前，老国王年迈辞世，由其子#14fffc#托拉克#ffffff#继承王位。
 
-精灵们的王国安详而平和。住在埃尔瓦拉的永恒精灵们试图让世界忘记他们在魔法大爆炸中扮演的角色，在精灵王#14fffc#艾伦尼恩·加威尔#ffffff#的统治下快乐地生活着。
+精灵们的王国安详而平和。定居在埃尔瓦拉的永恒精灵试图让世人遗忘他们在魔法大爆炸中扮演的角色，在精灵王#14fffc#艾伦尼恩·加威尔#ffffff#的统治下快乐地生活着。
 而自然精灵则遵从古老的传统，住在森林当中，一如既往地由贤者#14fffc#奈希拉·坦泰兰#ffffff#统领。
 
 近一百年来，钢铁王座的矮人们一直小心谨慎地与联合王国维持着贸易往来，但外界对这个种族所知甚少，甚至不知道他们的统治者是谁。
 
-尽管马基·埃亚尔大陆上的居民都知道是魔法师们帮忙终止了恐怖的魔法大爆炸，但他们也没有忘记正是魔法本身造成了这场灾难。因此法师们至今仍遭社会排斥，甚至被公开猎杀。
+尽管马基·埃亚尔的民众都知道，是法师们协助终结了恐怖的魔法大爆炸，但他们也没有忘记正是魔法本身引发了这场灾难。因此法师们至今仍遭社会排斥，甚至被公开猎杀。
 无论如何，这是个黄金时代，各个文明正在治愈数千年冲突留下的创伤，人类和半身人之间也已缔结了长久的和平。
 
 你是一名冒险者，去见识奇观、探索古迹，为财富与荣耀踏入未知之地。
@@ -43006,17 +43006,17 @@ t("Stunning an opponent slows down their movement and reduces their damage outpu
 t("Movement is key on the battlefield. A stationary fighter will become a dead fighter. One must always seek the position of greatest tactical advantage and continue to re-evaluate throughout the battle.", "移动是战场制胜的关键。原地不动的战士只会变成一具尸体。战斗中必须时刻寻找最具战术优势的位置，并随战局变化不断调整。", "init.lua load_tips")
 t("In the Age of Pyre the orcs learned the secrets of magic, and with their newfound powers nearly overcame the whole of Maj'Eyal.", "在烈火纪，兽人掌握了魔法的奥秘，凭借新获得的力量几乎征服了整个马基·埃亚尔。", "init.lua load_tips")
 t("The orcs once terrorised the whole continent. In the Age of Ascendancy they were rendered extinct, but rumours abound of hidden groups biding their time to return.", "兽人曾经给整个大陆带来了一场浩劫。在卓越纪，他们已被彻底灭绝，但传言四起，仍有隐匿的团体在蛰伏，伺机卷土重来。", "init.lua load_tips")
-t("Intense willpower lets wyrmics take on the natural powers of dragons.", "高强度的意志使龙战士可以获得龙族的自然力量。", "init.lua load_tips")
+t("Intense willpower lets wyrmics take on the natural powers of dragons.", "强大的意志使龙战士能够驾驭龙族的自然力量。", "init.lua load_tips")
 t("Alchemists can transmute gems to create fiery explosions, and are known to travel with a sturdy golem for extra protection.", "炼金术士可以转化宝石制造炽烈的爆炸，并且往往带着一尊坚固的傀儡随行以获得额外保护。", "init.lua load_tips")
 t("In the Age of Pyre the giant golem Atamathon was built with the sole purpose of stopping the orcish leader Garkul the Devourer. The golem was single-handedly destroyed by the orc, who then slaughtered an army of thousands before the demonic fighter was finally slain.", "在烈火纪，人们建造傀儡之王阿塔玛森的唯一目的，就是阻止兽人首领吞噬者加库尔。加库尔仅凭一己之力便摧毁了这尊傀儡，随后又屠戮了一支数千人的军队，最终这名如恶魔般的战士才被杀死。", "init.lua load_tips")
 t("None know what the Sher'Tul looked like, or what caused them all to disappear thousands of years ago. Their rare ruins are a source of mystery and terror.", "无人知晓夏·图尔人的长相，也没有人知道为什么他们在几千年前突然消失了。至今我们仍能从他们仅存的废墟里感受到他们的神秘和恐怖。", "init.lua load_tips")
-t("In deep places dark things dwell beyond description or understanding. None know the source of these hideous horrors.", "地城深处潜藏着无法用语言描述或理解的黑暗事物，无人知道它们从何而来。", "init.lua load_tips")
+t("In deep places dark things dwell beyond description or understanding. None know the source of these hideous horrors.", "地城深处潜藏着难以言喻、无法理解的黑暗存在，无人知晓这些可怖之物从何而来。", "init.lua load_tips")
 t("Who knows what dark thoughts drive people to necromancy? Its art is as old as magic itself, and its creations have plagued all the races since the earliest memories.", "天知道是怎样的阴暗念头驱使人们投身死灵法术？这门技艺与魔法本身同样古老，自各族最初的记忆起，它的造物便一直祸害着所有种族。", "init.lua load_tips")
 t("Some say that in their early days the Shaloren kings experimented with necromancy to preserve their flesh after death, but with little success. The Shaloren vehemently deny this.", "传说永恒精灵的王侯们早年曾用死灵法术做实验，试图在死后保存自己的肉身，但收效甚微。永恒精灵对此矢口否认。", "init.lua load_tips")
 t("120 years ago Toknor and Mirvenia united the human and halfling kingdoms and wiped out the orcish race, thus establishing the Age of Ascendancy.", "120年前，图库纳与米雯尼雅将人类与半身人的王国联合起来，将兽人一族彻底消灭，自此开启了卓越纪。", "init.lua load_tips")
 t("\"The Spellblaze tore Eyal apart and nearly brought about the end of all civilisation. Two thousand years on its shadow still hangs over many lands, and the prideful mages have never been forgiven their place in bringing it about.", "魔法大爆炸撕裂了埃亚尔，整个文明险些彻底毁灭。两千年岁月已过，这场灾祸的阴影依然笼罩着许多土地，而那些高傲的法师也从未因自己酿成浩劫而得到宽恕。", "init.lua load_tips")
 t("Some are cursed with mental powers beyond their full control, turning them to a dark life powered by hatred.", "有些人身负诅咒，拥有难以完全掌控的精神力量，从此堕入由仇恨驱使的黑暗人生。", "init.lua load_tips")
-t("Dreadfell has always been shunned for its haunted crypts, but of late rumours tell of a darker and more terrible power in residence.", "恐惧王座一直以来都因其闹鬼的地宫而为人所避讳，但最近有流言传出，此地盘踞着一股更加黑暗可怖的力量。", "init.lua load_tips")
+t("Dreadfell has always been shunned for its haunted crypts, but of late rumours tell of a darker and more terrible power in residence.", "恐惧王座向来因其闹鬼的地宫而令人避之不及，但近来有流言传出，此地盘踞着一股更加黑暗可怖的力量。", "init.lua load_tips")
 t("Some Sher'Tul artifacts can still be found in hidden places, but it is said they are not to be trifled with.", "在一些隐秘之地仍能找到夏·图尔的神器，但据说切莫等闲视之。", "init.lua load_tips")
 t("Drakes and wyrms are the strongest natural creatures in the world, capable of powers far beyond most other beings.", "龙与巨龙是这个世界上最强大的自然生物，它们所拥有的力量远超大多数其他生物。", "init.lua load_tips")
 t("Giant worms tear open huge passageways through the deserts in the west. It is said great riches lie buried beneath the sand, still decorating the corpses of those who went there seeking great riches.", "西部沙漠中的巨型蠕虫撕开了一条条巨大的通道。据说沙下埋藏着大量财宝，至今仍点缀在那些前去寻宝之人的尸骸上。", "init.lua load_tips")
@@ -43028,20 +43028,20 @@ t("The Thick Skin talent reduces all incoming damage, letting you survive for lo
 t("Regeneration infusions act over several turns, letting you anticipate damage that will be taken and prepare for it.", "回复纹身会在数个回合内生效，让你得以预判将要承受的伤害并提前准备。", "init.lua load_tips")
 t("In the most dire circumstances teleportation can be the best escape, but is not without risk.", "在最危急的时刻，传送可能是最好的逃生手段，但也并非没有风险。", "init.lua load_tips")
 t("The Ziguranth are an ancient order vehemently opposed to magic. Some have become so attuned to nature they can resist arcane forces with their will alone.", "伊格兰斯是一个强烈反对魔法的古老组织。其中一些人与自然高度契合，甚至能仅凭自身意志抵抗奥术力量。", "init.lua load_tips")
-t("Records say that giants once lived civilised lives, with mastery of many crafts and sciences. Now, though, they have adopted nomadic cultures, turning hostile against those that encroach on their lands.", "据史书记载，巨人族曾经也有高度发达的文明，掌握着许多手工和科学技术。不过现在他们已经适应了游牧生活，他们会攻击任何试图侵略的敌人。", "init.lua load_tips")
+t("Records say that giants once lived civilised lives, with mastery of many crafts and sciences. Now, though, they have adopted nomadic cultures, turning hostile against those that encroach on their lands.", "据史书记载，巨人族曾经也有高度发达的文明，掌握着许多工艺与科学技艺。不过如今他们已转入游牧生活，对任何侵犯其领地的人都充满敌意。", "init.lua load_tips")
 t("Zigur was founded by escapees of Conclave experiments during the Allure wars between humans and halflings.", "厄流纪人类与半身人交战期间，一批从孔克雷夫实验中逃出的人创立了伊格。", "init.lua load_tips")
 t("The Thaloren and Shaloren elves have never had good relations, and have been outright hostile since the Spellblaze devastated many Thaloren lands.", "自然精灵与永恒精灵之间关系一直不佳，自从魔法大爆炸摧毁了自然精灵的许多领地之后，他们之间更是相互敌视。", "init.lua load_tips")
 t("The third elven race, the Naloren, were rendered extinct after a huge cataclysm swept the eastern side of Maj'Eyal into the sea.", "精灵的第三个分支——纳鲁精灵，在一场大灾变将马基·埃亚尔的东部地区卷入海中之后，彻底灭绝。", "init.lua load_tips")
-t("Trolls were once seen as little more than beasts or pests, but the orcs trained them up for use in war and they became much more intelligent and fearsome.", "巨魔从前不过被视作与野兽或害虫无异的东西，不过后来兽人因为战争的需要对它们加以训练，如今它们变得聪明得多，也可怕得多。", "init.lua load_tips")
+t("Trolls were once seen as little more than beasts or pests, but the orcs trained them up for use in war and they became much more intelligent and fearsome.", "巨魔从前几乎只被视作野兽或害虫，后来兽人为了战争对它们加以训练，它们便变得聪明得多，也可怕得多。", "init.lua load_tips")
 t("Some say that the foot of a halfling is lucky to own. Halflings do not take well to those who enquire too forcefully.", "有人说拥有一只半身人的脚能带来好运。半身人可不待见那些打听得太起劲的家伙。", "init.lua load_tips")
 t("The Nargol empire was once the largest force in Maj'Eyal, but a combination of the Spellblaze and orcish attacks have dwindled it into insignificance.", "纳格尔帝国曾经是马基·埃亚尔最强大的势力，但魔法大爆炸和兽人的进攻使其日渐衰落，变得无足轻重。", "init.lua load_tips")
-t("Some of the most powerful undead do not fall easily, and only through extreme persistence can they be put to rest.", "那些最强大的不死族并不是那么容易被打败的，只有通过不懈的战斗才能将它们彻底置于死地。", "init.lua load_tips")
+t("Some of the most powerful undead do not fall easily, and only through extreme persistence can they be put to rest.", "一些最强大的不死族极难倒下，唯有坚持不懈方能令其彻底安息。", "init.lua load_tips")
 t("History says little of the ancient race of yeeks that lived in halfling territory, but vanished before the time of the Spellblaze.", "历史对居住在半身人领地上的古代夺心魔族记载甚少，他们在魔法大爆炸之前就已销声匿迹。", "init.lua load_tips")
 t("Dwarves are naturally a inquisitive people, but do not enjoy such inquisition turned on them. Most live secretive lives in their closed-off city, the Iron Throne.", "矮人天性好奇，却不喜欢别人反过来探究他们。大多数矮人在封闭的城市——钢铁王座中，过着隐秘的生活。", "init.lua load_tips")
 t("Alchemists can bind gems to armour to grant them magical effects, to protect the wearer or improve their powers. Some commercial alchemists can imbue gems into jewellery.", "炼金术士可以把宝石镶嵌到盔甲上，赋予其魔法效果，以保护穿戴者或增强其能力。一些提供商业服务的炼金术士还能把宝石镶嵌到首饰中。", "init.lua load_tips")
-t("The Spellblaze was followed by the Age of Dusk, when disease was rife and civilisation collapsed. Necromancers and fell sorcerers took advantage of the chaos to spread their vile deeds.", "魔法大爆炸之后到来的是黄昏纪，那是一个疫病肆虐文明溃败的时代。死灵法师和一些堕落法师利用当时的混乱来散播他们的恶行。", "init.lua load_tips")
+t("The Spellblaze was followed by the Age of Dusk, when disease was rife and civilisation collapsed. Necromancers and fell sorcerers took advantage of the chaos to spread their vile deeds.", "魔法大爆炸之后便是黄昏纪，那是一个疫病肆虐、文明溃败的时代。死灵法师与堕落法师趁乱大行恶事。", "init.lua load_tips")
 t("After the Spellblaze came the Spellhunt, when the normal people rose against the arrogance of the mages and hunted them down like wolves. Some survived and went into hiding, but many innocents were killed.", "魔法大爆炸之后，魔法狩猎随之而来。普通民众奋起反抗法师的傲慢，像猎狼一样追杀他们。一些法师幸存下来并躲藏起来，但也有许多无辜者遇害。", "init.lua load_tips")
-t("Demons are thought to come from another world, brought to Eyal by magical forces. Some are highly intelligent and follow their own ambitions. To what end, none know.", "人们认为恶魔是被魔法力量从其他世界带到埃亚尔的。有些恶魔具有高度的智慧并有他们自己的野心，没人知道他们的真正目的。", "init.lua load_tips")
+t("Demons are thought to come from another world, brought to Eyal by magical forces. Some are highly intelligent and follow their own ambitions. To what end, none know.", "人们认为恶魔是被魔法力量从其他世界带到埃亚尔的。有些恶魔极具智慧，怀有各自的野心，但无人知晓他们究竟有何企图。", "init.lua load_tips")
 t("The art of potion making fell into decline after the Spellhunt, and only a rare few now master the gift.", "魔法狩猎之后，药水制作技艺逐渐衰落，如今只有极少数人掌握这门技艺。", "init.lua load_tips")
 t("It's said that some rare powers can save your soul from the edge of death.", "传说有些罕见的力量可以在死亡边缘拯救你的灵魂。", "init.lua load_tips")
 t("Rumours tell of a shadowy cult kidnapping women and performing strange rites. Their intentions are unknown, and they have so far evaded capture.", "传闻有一个隐秘的邪教组织绑架妇女并举行诡异的仪式，无人知晓其真正目的，至今仍逍遥法外。", "init.lua load_tips")
@@ -43049,13 +43049,13 @@ t("Though slavery is illegal there is still a black market for it, and in some a
 t("Maj'Eyal is the biggest continent in the world of Eyal. Though records suggest other continents and islands may exist it has not been possible to cross the wide and stormy oceans since the Spellblaze and the Cataclysm.", "马基·埃亚尔是埃亚尔世界中最大的一块大陆。虽然记载表明可能还存在其他大陆和岛屿，但自魔法大爆炸和大灾变以来，人们一直无法横渡浩瀚而风暴肆虐的海洋。", "init.lua load_tips")
 t("The effects of the Spellblaze were not all instant, and many centuries later the Cataclysm tore the continent apart once more, devastating coastal areas the destroying all of the Naloren lands.", "魔法大爆炸造成的影响并非仅局限于那一瞬间，数个世纪之后，大灾变再次撕裂了大陆，重创了沿海地区，并彻底摧毁了纳鲁人的全部土地。", "init.lua load_tips")
 t("Archers are fast and deadly, and with pinning shots can render their foes helpless as they swiftly dispatch them.", "弓箭手行动迅捷而致命，他们可以使用定身射击使敌人无力反抗，然后迅速解决他们。", "init.lua load_tips")
-t("Reavers are powerful fighters with corrupted blood, and the strength to wield a one-handed weapon in each arm.", "收割者是流着堕落之血的强大战士，他们双手各可以装备一件单手武器。", "init.lua load_tips")
+t("Reavers are powerful fighters with corrupted blood, and the strength to wield a one-handed weapon in each arm.", "收割者是流着堕落之血的强大战士，他们双手可以各装备一件单手武器。", "init.lua load_tips")
 t("Corruptors feed off the essence of others, and can use their own corrupted blood to launch deadly magical attacks.", "腐化者可以吸取他人的精华，并使用自身的腐化之血发动致命的魔法攻击。", "init.lua load_tips")
 t("Clever rogues can lay traps to damage or debilitate their foes without having to go near them.", "聪明的盗贼可以在不近身的情况下安置陷阱对敌人造成伤害或者削弱他们。", "init.lua load_tips")
-t("Rogues can move silently and stealthily, letting them approach foes unaware or avoid them entirely.", "盗贼可以悄无声息的移动，在敌人毫无察觉的情况下悄悄近身，或者完全避开敌人。", "init.lua load_tips")
-t("A movement infusion can let you quickly approach a ranged opponent, or quickly escape a melee one.", "移动纹身可以使你快速地接近一个远程敌人或者逃离近战敌人。", "init.lua load_tips")
+t("Rogues can move silently and stealthily, letting them approach foes unaware or avoid them entirely.", "盗贼能够悄无声息地潜行，在敌人毫无察觉时靠近，或是完全避开他们。", "init.lua load_tips")
+t("A movement infusion can let you quickly approach a ranged opponent, or quickly escape a melee one.", "移动纹身可以让你迅速接近远程敌人，或快速脱离近战敌人。", "init.lua load_tips")
 t("Invisibility lets you escape notice, giving you the freedom to move or recover your resources, but reduces your damage.", "隐身可以使敌人忽略你，让你自由移动、恢复能量，不过这会降低你的伤害输出。", "init.lua load_tips")
-t("Poison is the domain of assassins and master rogues, and its cunning use can cripple or kill enemies over a long fight.", "毒药学是盗贼大师和刺客的技能，它可以在一场长时间的战斗中削弱或杀死敌人。", "init.lua load_tips")
+t("Poison is the domain of assassins and master rogues, and its cunning use can cripple or kill enemies over a long fight.", "毒药是刺客与盗贼大师的专长，巧妙用毒能在持久战中削弱甚至杀死敌人。", "init.lua load_tips")
 t("Summoners can call upon a variety of natural creatures to protect and support them, reducing the risk to their own flesh considerably.", "召唤师可以召唤不同的自然生物来支援和保护他们，这样可以减少他们直面敌人的危险。", "init.lua load_tips")
 t("The highest sorcerers are known as archmages, and the masters amongst them are said to have the power to change the world. They are feared immensely.", "元素法师被认为是最高级别的法师，据说其中的大师拥有改变世界的力量。他们令世人极为畏惧。", "init.lua load_tips")
 t("Bulwarks are defensive fighters that can take hits more readily than other warriors whilst preparing for the most effective counter attacks.", "盾战士是防御型的战士，他们可以比其他战士职业承受更多伤害，在防御的同时他们也能随时做出反击。", "init.lua load_tips")
@@ -43070,7 +43070,7 @@ t("Most weapons are wielded in the main hand.", "大部分武器由主手握持�
 t("In off hand", "在副手", "_t")
 t("You can use shields or a second weapon in your off-hand, if you have the talents for it.", "如果你有对应的技能，你可以在副手使用盾牌或第二把武器。", "_t")
 t("Psionic focus", "灵能聚焦物", "_t")
-t("Object held in your telekinetic grasp. It can be a weapon or some other item to provide a benefit to your psionic powers.", "使用你的念动力抓取的物品。可以是武器，也可以是其他能增强你心灵力量的物品。", "_t")
+t("Object held in your telekinetic grasp. It can be a weapon or some other item to provide a benefit to your psionic powers.", "以念动力掌控的物品。可以是武器，也可以是其他能增强灵能的物品。", "_t")
 t("On fingers", "在手指上", "_t")
 t("Rings are worn on fingers.", "戒指戴在手指上。", "_t")
 t("Around neck", "在脖子上", "_t")
@@ -43094,11 +43094,11 @@ t("This is your readied tool, always available immediately.", "这是你准备�
 t("Quiver", "弹药栏", "_t")
 t("Your readied ammo.", "你准备好的弹药。", "_t")
 t("Socketed Gems", "镶嵌宝石", "_t")
-t("Gems worn in/on the body, providing their worn bonuses.", "装在身体内/外的宝石，提供宝石的装备属性。", "_t")
+t("Gems worn in/on the body, providing their worn bonuses.", "佩戴于体表或嵌入体内的宝石，可提供其装备属性。", "_t")
 t("Second weapon set: In main hand", "第二套武器：主手", "_t")
-t("Weapon Set 2: Most weapons are wielded in the main hand. Press 'x' to switch weapon sets.", "第二套武器：大部分武器都握在主手。按 X 键切换武器套。", "_t")
+t("Weapon Set 2: Most weapons are wielded in the main hand. Press 'x' to switch weapon sets.", "第二套武器：大部分武器由主手握持。按 X 键切换武器组。", "_t")
 t("Second weapon set: In off hand", "第二套武器：副手", "_t")
-t("Weapon Set 2: You can use shields or a second weapon in your off-hand, if you have the talents for it. Press 'x' to switch weapon sets.", "第二套武器：如果你有对应的技能，你可以副手使用盾牌或第二把武器。按 X 键切换武器套。", "_t")
+t("Weapon Set 2: You can use shields or a second weapon in your off-hand, if you have the talents for it. Press 'x' to switch weapon sets.", "第二套武器：如果你有对应的技能，可以在副手使用盾牌或第二把武器。按 X 键切换武器组。", "_t")
 t("Second weapon set: psionic focus", "第二套武器：灵能聚焦物", "_t")
 t("Weapon Set 2: Object held in your telekinetic grasp. It can be a weapon or some other item to provide a benefit to your psionic powers. Press 'x' to switch weapon sets.", "第二套武器：以念动力掌控的物品。可以是武器，也可以是其他能增强灵能的物品。按 X 键切换武器组。", "_t")
 t("Second weapon set: Quiver", "第二套武器：弹药栏", "_t")
@@ -43107,10 +43107,10 @@ t("Swift Hands", "无影手", "_t")
 t("List of items that can be instantly used by swift hands.", "无影手可即时使用的物品列表。", "_t")
 t("Strength", "力量", "stat name")
 t("str", "力量", "stat short_name")
-t("Strength defines your character's ability to apply physical force. It increases your melee damage, damage done with heavy weapons, your chance to resist physical effects, and carrying capacity.", "力量属性影响你的角色的物理能力，提升力量可以提高物理强度，提高使用重型武器造成的伤害，提高物理豁免，同时提高你的负重量。", "_t")
+t("Strength defines your character's ability to apply physical force. It increases your melee damage, damage done with heavy weapons, your chance to resist physical effects, and carrying capacity.", "力量属性影响角色的物理能力，提升力量可以提高物理强度、重型武器伤害、物理豁免以及负重量。", "_t")
 t("Dexterity", "敏捷", "stat name")
 t("dex", "敏捷", "stat short_name")
-t("Dexterity defines your character's ability to be agile and alert. It increases your chance to hit, your ability to avoid attacks, and your damage with light or ranged weapons.", "敏捷属性体现你身手灵活、反应警觉的能力，提升敏捷可以提升命中，提升闪避，提升使用轻武器和远程武器造成的伤害。", "_t")
+t("Dexterity defines your character's ability to be agile and alert. It increases your chance to hit, your ability to avoid attacks, and your damage with light or ranged weapons.", "敏捷属性体现你身手灵活、反应警觉的能力，提升敏捷可以提高命中、闪避，以及轻武器和远程武器造成的伤害。", "_t")
 t("Magic", "魔力", "stat name")
 t("mag", "魔力", "stat short_name")
 t("Magic defines your character's ability to manipulate the magical energy of the world. It increases your spell power, and the effect of spells and other magic items.", "魔力属性影响你驾驭魔法能量的能力，提升魔力可以提高你的法术强度，以及法术和其他魔法物品的效果。", "_t")
@@ -43195,9 +43195,9 @@ t([[Quekorja was the god of time and possibilities. What stands out about Eyal's
 
  Quekorja was also thought to be responsible for the creat...[i](You know you read this section, but you can't actually remember it. It is almost like something has deliberately erased it from your mind.)[/i]
 
- According to the records of Anglowen, Quekorja was slain during the Godhunt and its body discovered by the mage Linaniil. Linaniil managed to absorb a small portion of the god's power through a dangerous ritual. This tiny shard of power she acquired made her an archmage without peer, a testament to the sheer might of the gods.]], [[奎科加是时间和可能性之神。在埃亚尔关于奎科加的神话传说中，最突出的一点就是它们之间有着极大的矛盾，而在弑神之战之后的传说中它的形象远不如前。对此的一种猜测是，奎科加可能十分热衷于书写历史，还指派了自己的图书管理员来记录它的故事。但由于没有任何记录表明这座图书馆存在过，这种理论被视为纯粹的臆测，没有实际证据支持。另外还有一些不寻常的记录，本应是同一个作者在同一天写的，但其语调和对此神的描述却大相径庭。由于奎科加能够操控时间，因而有观点认为这些记录其实是来自别的时间线。这更加增添了奎科加的神秘。
+ According to the records of Anglowen, Quekorja was slain during the Godhunt and its body discovered by the mage Linaniil. Linaniil managed to absorb a small portion of the god's power through a dangerous ritual. This tiny shard of power she acquired made her an archmage without peer, a testament to the sheer might of the gods.]], [[奎科加是时间与可能性之神。在埃亚尔关于奎科加的神话传说中，最突出的一点便是彼此矛盾重重，而在弑神之战之后的传说里，它的形象远不如从前正面。对此有一种猜测，认为奎科加十分热衷于书写历史，还指派了自己的图书管理员来记录它的事迹。但由于没有任何记录能证明这座图书馆存在过，这种说法被视为纯粹的臆测，缺乏实际证据支持。此外，人们还发现过一些不寻常的记录，据称出自同一作者同日之手，但其语调与对此神的描述却大相径庭。鉴于奎科加能够操控时间，有人认为这些记录实则来自不同的时间线，这更令此神的真相扑朔迷离。
 
- 奎科加也被认为创……[i]（你记得你读过这段文字，但就是记不起其内容，就好像它是被有意从你的脑海中抹去了一样。）[/i]
+ 人们还认为奎科加创……[i]（你记得自己读过这段文字，却怎么也想不起内容，就好像有什么东西刻意将它从你脑海中抹去了一样。）[/i]
 
- 根据安格利文的记载，奎科加在弑神之战之中被杀死了，它的尸体后来被法师莱娜尼尔发现。她成功通过一个危险的仪式吸收了此神的一小部分力量，而就是这微小的力量也使她成为了无可匹敌的大法师。这也证实了诸神的力量是多么的强大。]], "_t")
+ 根据安格利文的记载，奎科加在弑神之战中陨落，它的尸体后来被法师莱娜尼尔发现。她通过一场危险的仪式吸收了此神的一小部分力量，而纵然只是微末残片，也使她成为了无可匹敌的大法师，足见诸神的力量何等强大。]], "_t")
 t("You have accomplished great deeds, but if you enter the infinite dungeon there will be no way back. You will go on and on until you meet your glorious death.", "你已立下丰功伟绩，但一旦踏入无尽地下城，便再无回头之路。你只能不断前行，直至迎来光荣的死亡。", "_t")

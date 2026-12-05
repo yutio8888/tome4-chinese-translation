@@ -4,15 +4,15 @@ section "tome-orcs/data/achievements/special.lua"
 t("No mercy!", "心狠手辣！", "achievement name")
 t("Killed 1000 steam giants civilians.", "杀死 1000 名蒸汽巨人居民。", "_t")
 t("Mercy, mercy!", "慈悲为怀", "achievement name")
-t("Killed Talosis without any civilians deaths.", "杀死泰勒西斯但不杀死其他居民。", "_t")
+t("Killed Talosis without any civilians deaths.", "击杀泰勒西斯，且全程无居民死亡。", "_t")
 t("This will make a big Omelette!", "超大煎蛋卷！", "achievement name")
 t("Collected 40 ritch eggs in the Ritch Hive.", "在里奇虫巢中收集 40 枚里奇蛋。", "_t")
 t("An Other Brick in the Wall", "特立独行", "achievement name")
-t("Defeated Aeryn in the Gates of Morning without destroying the Observatory nor using ritches help.", "在晨曦之门打败艾琳，但不摧毁观星台，也不借助里奇的帮助。", "_t")
+t("Defeated Aeryn in the Gates of Morning without destroying the Observatory nor using ritches help.", "在晨曦之门击败艾琳，且不摧毁观星台、不借助里奇的帮助。", "_t")
 t("No Steam, No Palace. No Palace, No Palace!", "若无蒸汽，则无宫殿。若无宫殿，亦无宫殿！", "achievement name")
-t("Destroyed the Palace of Fumes without first destroying the geothermal valves in the Steam Quarry.", "在不先摧毁蒸汽采石场中的地热阀的情况下摧毁烟雾宫殿。", "_t")
+t("Destroyed the Palace of Fumes without first destroying the geothermal valves in the Steam Quarry.", "未先摧毁蒸汽采石场的地热阀便摧毁烟雾宫殿。", "_t")
 t("Here, I Think You Dropped This", "这是你掉的么？", "achievement name")
-t("Killed Ureslak the Eternal while wielding Ureslak's Femur.", "持用乌瑞斯拉克的股骨击杀永恒的乌瑞斯拉克。", "_t")
+t("Killed Ureslak the Eternal while wielding Ureslak's Femur.", "手持乌瑞斯拉克的股骨击杀永恒的乌瑞斯拉克。", "_t")
 t("Do not go gentle into that good night", "不要温和地走进那个良夜", "achievement name")
 t("Trapped John.", "捕获约翰。", "_t")
 t("I did not want that!", "非我本意", "achievement name")
@@ -22,23 +22,23 @@ t("Die to Nektosh's beam without being pinned, stunned, asleep, dazed, or confus
 t("Make Him Squirm", "榨干他", "achievement name")
 t("Made Nektosh use up the last of his power, then left the area and ignored him until beating the game. The other Whitehooves will catch on any second now...", "让纳克托什用尽能量，然后离开区域并无视他，直到通关为止。其他白蹄族成员随时都会察觉真相……", "_t")
 t("True Savior", "真正的救星", "achievement name")
-t("Freed all the Orc Prides without killing a single mind-controlled orc.", "释放所有兽人部落，并且不杀死任何一名被精神控制的兽人。", "_t")
+t("Freed all the Orc Prides without killing a single mind-controlled orc.", "解放所有兽人部落，且不杀死任何一名被精神控制的兽人。", "_t")
 t("Mender", "修复者", "achievement name")
-t("Destroyed the bosses of the Primal Forest without killing any uncorrupted treants.", "杀死原始森林的boss，同时不杀死任何一名未腐化的树精。", "_t")
+t("Destroyed the bosses of the Primal Forest without killing any uncorrupted treants.", "击杀原始森林的首领，且不杀死任何一名未腐化的树精。", "_t")
 t("Sufficiently Advanced Technology", "高科技", "achievement name")
 t("Put five points into each of the tinker-crafting talents as any mage class.", "以任意法师职业，在每个蒸汽配件制造技能上各投入5点技能点。", "_t")
 t("Radiant Horrorc", "光芒恐兽人", "achievement name")
-t("While fighting in a Sunwall zone, use a Fiery Salve to reach at least 66% affinity for Fire and Light. Pointing and laughing is optional.", "在太阳堡垒的区域内使用烈火药剂，由药剂提供至少 66% 的火焰和光系伤害亲和。指指点点和嘲笑，随你便。", "_t")
+t("While fighting in a Sunwall zone, use a Fiery Salve to reach at least 66% affinity for Fire and Light. Pointing and laughing is optional.", "在太阳堡垒的区域内使用烈火药剂，由药剂提供至少 66% 的火焰和光系伤害亲和。要不要指着他们嘲笑，随你便。", "_t")
 t("Blood on the Moon", "月上血痕", "achievement name")
 t("Kill all of the Star Gazers within 7 game turns.", "7个游戏回合内击杀所有观星者。", "_t")
 t("Once Upon A Time, In the West...", "很久很久以前，在西方……", "achievement name")
 t("Hear the Eidolon's retelling of the Scourge from the West's journey.", "听艾德隆讲述西方天灾的旅程。", "_t")
 t("A Fistful of Gold", "一大堆金币", "achievement name")
-t("Buy an item from an AAA.", "从 AAA 买东西。", "_t")
+t("Buy an item from an AAA.", "从 AAA 处购买一件物品。", "_t")
 t("For a Few Gold More", "更多金币", "achievement name")
 t("Completely deplete an AAA's stock.", "清空一个AAA的库存。", "_t")
 t("The Good, The Bad, and The Yeti", "好人、坏人，还有雪人", "achievement name")
-t("Use mind-controlled yetis to kill 30 foes.", "使用被精神控制的雪人，击杀30名敌人。", "_t")
+t("Use mind-controlled yetis to kill 30 foes.", "利用被精神控制的雪人击杀 30 名敌人。", "_t")
 t("Total Annihilation: Redundancy", "完全歼灭：多此一举", "achievement name")
 t("Wield the Annihilator as an Annihilator.", "作为歼灭者（职业），装备歼灭者（武器）。", "_t")
 
@@ -56,9 +56,9 @@ t("The Palace of Fumes stands in ruins, its Council shattered. The Atmos Tribe w
 t("The Dead God Rests", "亡神沉眠", "achievement name")
 t("You have defeated the Sher'tul Priest trying to resurrect Amakthel, saving both the Prides and the world.", "你消灭了试图复活阿马克泰尔的夏·图尔牧师，拯救了部落和世界。", "_t")
 t("To the Bitter End", "直至最后", "achievement name")
-t("You have destroyed the last remnants of the Atmos Tribe, ending their civilization.", "你消灭了气之部族的最后成员，终结了他们的文明。", "_t")
+t("You have destroyed the last remnants of the Atmos Tribe, ending their civilization.", "你消灭了气之部族最后的残部，终结了他们的文明。", "_t")
 t("Imp'ing Away", "飞走的小鬼", "achievement name")
-t("You have spared the last remnants of the Atmos Tribe, showing mercy where others gave none to the orcs.", "你饶恕了气之部族的最后成员，展现了兽人未曾得到的仁慈。", "_t")
+t("You have spared the last remnants of the Atmos Tribe, showing mercy where others gave none to the orcs.", "你饶恕了气之部族最后的残部，展现了兽人未曾得到的仁慈。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/birth/classes/empyreal.lua"
@@ -746,7 +746,7 @@ t("wall", "墙壁", "entity type")
 t("mech wall", "机械墙", "entity name")
 t("mech door", "机械门", "entity name")
 t("open mech door", "打开的机械门", "entity name")
-t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得你可以打开它。", "_t")
+t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得自己能打开它。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/grids/mechwall.lua"
@@ -762,7 +762,7 @@ t("wall", "墙壁", "entity type")
 t("mech wall", "机械墙", "entity name")
 t("mech door", "机械门", "entity name")
 t("open mech door", "打开的机械门", "entity name")
-t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得你可以打开它。", "_t")
+t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得自己能打开它。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/grids/primal_trunk.lua"
@@ -797,7 +797,7 @@ t("wall", "墙壁", "entity type")
 t("snowy tree", "积雪的树", "entity name")
 t("grass", "草地", "entity subtype")
 t("huge loose rock", "巨大的松动石头", "entity name")
-t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得你可以移开它。", "_t")
+t("This rock is loose, you think you can move it away.", "这块岩石看起来有些松动，你觉得自己能移开它。", "_t")
 t("exit to the worldmap", "通往世界地图的出口", "entity name")
 t("way to the previous level", "通往上一层的路", "entity name")
 t("way to the next level", "通往下一层的路", "entity name")
@@ -2017,13 +2017,13 @@ WARNING: This product has been determined by the Council of Health Authority to 
 
 用爱、关怀和蒸汽采石场最纯净的矿物质制成！
 
-只要一瓶盖的量就能清洁你的气孔，和蒸汽一道排出毒素！
+只要一瓶盖的量就能清洁你的气孔，将毒素随蒸汽一道排出！
 
-也对以下症状有效：头痛、恶心、倦怠、疲劳、各种疼痛，以及广泛性的不适！
+也对以下症状有效：头痛、恶心、倦怠、疲劳、各种疼痛，以及浑身不适！
 
 #{italic}#【一则免责声明印在海报底部边缘，字体小得让你怀疑巨人们是否看得清。】#{normal}#
 
-警告：经卫生理事局评议，此产品与以下症状有相关性：反转性眩晕、毛发可燃性增加、非蒸汽性出汗、夜间惊恐发作、肝脏烦躁症、头痛、尘肺病、脑锁、日间惊恐发作、有丝分裂、关于巨大被宰割物的幻觉、矿工肘、骨骼解放、肠胃声名狼藉、肾脆症、清单恐惧症、整体速度下降、随机传送症、矿工舌、鼻孔合并、某个古老又邪恶的诅咒、低蒸汽压、脂肪燃烧（字面意义）、眼部羽化、兽人体味、奥术干扰、重力丧失、血锁、渎职、直肠铺地毯、虚无主义、傍晚惊恐发作、膝盖生锈，以及气孔的轻微堵塞。]], "_t")
+警告：经卫生理事局评议，此产品与以下症状有相关性：反转性眩晕、毛发可燃性增加、非蒸汽性出汗、夜间惊恐发作、肝脏烦躁症、头痛、尘肺病、脑锁、日间惊恐发作、有丝分裂、关于被宰割的庞大存在的幻觉、矿工肘、骨骼解放、肠胃声名狼藉、肾脆症、清单恐惧症、整体速度下降、随机传送症、矿工舌、鼻孔合并、某个古老又邪恶的诅咒、低蒸汽压、脂肪燃烧（字面意义）、眼部羽化、兽人体味、奥术干扰、重力丧失、血锁、渎职、直肠铺地毯、虚无主义、傍晚惊恐发作、膝盖生锈，以及轻微的气孔堵塞。]], "_t")
 t("tattered poster", "破烂的海报", "_t")
 t([[CLOSING SALE
 for
@@ -2081,11 +2081,11 @@ Thank you for helping ensure we ALL have power, while we work on curing this sho
 
 - 用老式方法烹饪 —— 用火焰魔法或是烧柴的炉子。闪蒸炉做饭固然方便，能源效率却极低。如果您想学习如何用传统炉灶或火焰魔法炉灶做出美味的饭菜，请到地热能源理事局办事处的大堂，免费领取一本简单易学的食谱手册。
 
-- 当您用完蒸汽设备后请记得关闭！据估计，我们足足5%的能源消耗来自闲置时仍未拔掉插头的洗衣机、磨坊、旋转木马、蒸动灯和其他类似设备。用完设备后，请确认已关闭设备；为确保彻底关闭，我们的专家建议完全关上气阀，然后断开设备连接，用标配的盖子盖住出气管。
+- 用完蒸汽设备后，请记得关闭！据估计，我们足足5%的能源消耗来自闲置时仍未拔掉插头的洗衣机、磨坊、旋转木马、蒸动灯和其他类似设备。使用完毕后，请确认已将其关闭；为确保彻底关闭，我们的专家建议完全关上气阀，然后断开设备连接，用标配的盖子盖住出气管。
 
-- 经常检查您的管道。泄漏的阀门和松动的接头会造成大量蒸汽气压流失；规定只要求您家的蒸汽管道每三年检查一次，但也可以接受额外的免费检查（每六个月一次）。自愿申请这些检查，可以大幅减少地热消耗和费用。
+- 经常检查您的管道。泄漏的阀门和松动的接头会造成大量蒸汽气压流失；规定虽只要求您家的蒸汽管道每三年检查一次，但您也可申请额外的免费检查（每六个月一次）。自愿申请这些检查，可以大幅减少地热消耗和费用。
 
-- 用您自身产生的蒸汽！通过定期锻炼和合理膳食，您可以穿着收集服自行供能，再把加压储气罐接到家里的进气阀上，将来自地热系统的能源消耗减少40%以上（具体幅度因个人生产量而异）。短期使用清淤药水可能有帮助，但不建议长期使用。
+- 用您自身产生的蒸汽！通过定期锻炼和合理膳食，您可以穿着收集服自行供能，再把加压储气罐接到家里的进气阀上，将来自地热系统的能源消耗减少40%以上（具体幅度因个人产气量而异）。短期使用清淤药水可能有帮助，但不建议长期使用。
 
 - 请勿从地热系统的气管里装气卖给他人！这违反了理事局制定的相关法律，每违法售出一罐，违者将被处以最高3000金币罚款，并处最长四年监禁。
 
@@ -2110,15 +2110,15 @@ I'm sure you have your doubts as to the efficacy of my lovingly-made armaments; 
 现已
 重新开业！
 
-兽人部队正威胁着我们！虽然我一般情况下也不是个幸灾乐祸的人，但是借这个机会我必须说一下：
+兽人大军已经兵临城下！我平日里虽不是爱幸灾乐祸的人，但趁这个机会，我非说不可：
 
 #{bold}#我早就告诉过你们了，你们这些忘恩负义的人！#{normal}#
 
 你们如今看出我这些绝妙的自卫装置有多么必要了吗？你们明白我为什么如此殚精竭虑、孜孜不倦地制作这些奇特精妙的装置了吗？要是你们当初肯付我开的价——那仅仅是它们实际价值的一小部分——它们本可以拯救无数性命。那些没用的城市守卫看明白了吗？他们本该购买我最新的改良型号，例如#{italic}#精良的自动装填式兽人驱逐装置#{normal}#（仅售 600 金币！马上购买！保护你的家人！），而不是仗着我的产品经久耐用，把我最初那批产品凑合着用了十多年。
 
-别再犯第二次错误了！只需 150 金币就能买下#{italic}#小小大惊喜#{normal}#！什么？你连这个入门价都付不起？那你就该趁我还在生产时买下它！不想被绿皮小野蛮人扯出肠子吧？我给#{italic}#增压防斩作战服#{normal}#定的原价 700 金币简直是白送——如果你现在想要一件，我相信你至少愿意为自己的命付 3800 金币。它利用你自己的排气孔为藏在关节中的微型马达供能，兼具无与伦比的坚固与灵活；保证抵御那些野蛮人施加的任何伤害，又绝不会拖慢你的脚步！看到周围那些死去的守卫了吗？看到没有？他们不顾我的苦苦劝告，根本没穿#{italic}#增压防斩作战服#{normal}#！别让你或你所爱的人落得同样下场！
+别再犯同样的错！只需 150 金币就能买下#{italic}#小小大惊喜#{normal}#！什么？你连这个入门价都付不起？那你就该趁我还在生产时买下它！不想被绿皮小野蛮人扯出肠子吧？我给#{italic}#增压防斩作战服#{normal}#定的原价 700 金币简直是白送——如果你现在想要一件，我相信你至少愿意为自己的命付 3800 金币。它利用你自己的排气孔为藏在关节中的微型马达供能，兼具无与伦比的坚固与灵活；保证能挡住那些野蛮人的任何攻击，又绝不会拖慢你的脚步！看到周围那些死去的守卫了吗？看到没有？他们不顾我的苦苦劝告，根本没穿#{italic}#增压防斩作战服#{normal}#！别让你或你所爱的人落得同样下场！
 
-我相信你对我精心制作的武器是否有效心存疑虑；若想免费见识我的商品有多么优质、多么有效，欢迎试着用武力来抢。我等着你——城市守卫也一样，假如他们妄想以公共利益为由没收这些商品。公众是自掘坟墓，我可不会只出于善心就把他们拉出来；毕竟，他们过去也从未对我施舍过这种善心。
+我相信你对我精心制作的武器是否有效心存疑虑；若想免费见识我的商品有多么优质、多么有效，欢迎试着用武力来抢。有种就来——城市守卫也一样，要是他们妄想打着公共利益的幌子来没收的话。大伙儿是自掘坟墓，我可不会大发善心把他们拉出来；毕竟，他们过去也从未对我发过善心。
 
 #{italic}#[这张海报底部列有一个地址。如果你愿意，可以试着抢劫这家商店，但是店主武装到牙齿——恐怕不值得冒这个险。]#{normal}#
 ]], "_t")
@@ -2162,30 +2162,30 @@ t([["...for posterity!  Let's make sure future generations can hear the moments 
 "AMAKTHEL WILL REWARD YOU FOR YOUR SERVICE AS YOU DESERVE." More crashing.  "YOU SHALL BE BLESSED WITH A BETTER NEW FORM.  A BETTER NEW MIND.  ALL YOUR PEOPLE ARE WELCOME TO..."
 
 #{italic}#(You hear Parmor's voice again.)#{normal}#  "Slag it, RUN!  Grab everything and--"  (The recording ends.)
-]], [[“……为了后世！让我们确保后人能听见历史铸就的时刻！”你又听到了坦塔洛斯议员的声音……接着又听见一个非常奇怪、清晰得过分的声音。即使由设备播放，它听起来仍像从你自己的脑海中传来。#{normal}#
+]], [[“……为了留存后世！一定要让后人亲耳听见历史诞生的时刻！”你又听到了坦塔洛斯议员的声音……接着又响起一个非常奇怪、清晰得过分的声音。即使是从设备里放出来的，听起来也仿佛直接在你脑海中回响。#{normal}#
 
-“是的，是的，好主意。这是重要的一天，对我们双方——不，对整个埃亚尔……那么，我很久以前要的东西，你带来了？”
+“是的，是的，好主意。这是重要的一天，对我们双方——不，对整个埃亚尔皆是如此……那么，我很久以前要的东西，你带来了？”
 
-“当然！只不过——把推车拉过来！”（铿锵声和摩擦声。）“如果您愿意，就打开它吧。”
+“当然！它就在——把推车推过来！”（铿锵声和摩擦声。）“您若愿意，请打开看看吧。”
 
-“不用。我能感受到它的力量，如此熟悉却又如此新奇……这只能是阿马克泰尔本人的眼睛！它真美，所有人都将见识它的美……”
+“不用。我能感受到它的力量，如此熟悉却又如此新奇……这只能是阿马克泰尔本尊之眼！它真美，所有人都将见识它的美……”
 
-“呃……我想这很棒！这将是气之部族和……你的族人之间漫长而美好的合作的开端！要我回上面去告诉他们，我们已经准备好迎接他们，而你也准备好处理兽人的问题了吗？他们，呃，都挺急着想下来的——”
+“呃……太棒了，我想！这将开启气之部族与……您的族人之间漫长而美好的合作！要我回上面去告诉他们，我们已经准备好迎接他们，而您也准备好解决兽人的问题了吗？他们，呃，都挺急着想下来的——”
 
 “去吧，我的传令官。告诉他们，欢迎所有人。”
 
 “你、你在——” #{italic}#背景中传来尖叫声。咕噜声。撞击声。一声遥远、野兽般的咆哮。#{normal}#
 
-“阿马克泰尔将赐予你应得的奖赏，回报你的服侍。”更多撞击声。“你将蒙受赐福，获得更好的全新形体。更好的全新心智。欢迎你的所有族人前来……”
+“阿马克泰尔将赐予你应得的奖赏，回报你的服侍。”更多撞击声。“你将蒙受赐福，获得更胜以往的新形体。更胜以往的新心智。欢迎你的所有族人前来……”
 
 #{italic}#（你再次听到了帕默的声音。）#{normal}#  “该死，快跑！带上所有东西，然后——”（录音结束。）
 ]], "_t")
 t("strange black disk (3)", "奇怪的黑色碟片 (3)", "_t")
 t([[#{italic}#(You hear loud, mechanical rumbling; in the distance, you hear sounds of struggling and bludgeoning, swords slicing through flesh, steamguns being fired, and shouts of pain from giant and horror alike.  Parmor sounds panicked.)#{normal}#
 
-"Mayday, mayday, we are bailing out!  Tantalos is gone, and we are NOT going back for him!  Scrap the tunnel to the Palace of Fumes, scrap the entire damn council, we're getting as far away from here as we can--"  Loud hissing.  "MOTHER OF--!"  Grunts, squishing, slashing.  "Flooring it all the way to the damn Sunwall, we're taking the first farportal off this continent whether those tinies like it or not!  Guess this technically counts as treason, mutiny, whatever, but if the Council's hearing this, BLOW IT OUT YOUR STEAM-HOLES, WE'D RATHER LIVE!  Altitude rising, surface approaching, this is H.C. Parmor signing off--"]], [[#{italic}#（你听到了巨大的机械轰鸣声。远处传来挣扎和殴打的声音、利刃划破血肉的声音、蒸汽枪的枪声，以及巨人和恐魔发出的痛苦怒吼。帕默的声音听起来惊慌失措。）#{normal}#
+"Mayday, mayday, we are bailing out!  Tantalos is gone, and we are NOT going back for him!  Scrap the tunnel to the Palace of Fumes, scrap the entire damn council, we're getting as far away from here as we can--"  Loud hissing.  "MOTHER OF--!"  Grunts, squishing, slashing.  "Flooring it all the way to the damn Sunwall, we're taking the first farportal off this continent whether those tinies like it or not!  Guess this technically counts as treason, mutiny, whatever, but if the Council's hearing this, BLOW IT OUT YOUR STEAM-HOLES, WE'D RATHER LIVE!  Altitude rising, surface approaching, this is H.C. Parmor signing off--"]], [[#{italic}#（你听到了巨大的机械轰鸣声。远处传来搏斗与重击声、利刃划破血肉声、蒸汽枪的枪声，以及巨人和恐魔发出的痛苦怒吼。帕默听起来惊慌失措。）#{normal}#
 
-“求救，求救，我们在撤离！坦塔洛斯完蛋了，我们绝对不会再回去救他的！通往烟雾宫殿的隧道不挖了，那整个该死的议会也不管了，我们必须赶紧跑，越远越好——”巨大的嘶嘶声。“狗娘——！”闷哼声，挤压声，劈砍声。“给我全速冲向太阳堡垒，我们要通过第一座能离开这片大陆的远行传送门，不管那些小不点喜不喜欢！严格说来，这大概算叛国、哗变，随便你们怎么叫吧，可要是议会在听着，就把你们的屁话塞回自己的蒸汽孔里去，我们宁愿活命！海拔上升，准备接近地面，这里是阴霾指挥官帕默，播报完毕——”]], "_t")
+“求救，求救，我们在撤离！坦塔洛斯完蛋了，我们绝不回去救他！通往烟雾宫殿的隧道不挖了，那整个该死的议会也不管了，我们要逃得越远越好——”巨大的嘶嘶声。“他娘的——！”闷哼声，噗嗤声，劈砍声。“全速冲向太阳堡垒！我们要走第一座能离开这片大陆的远行传送门，管那些小不点乐不乐意！严格说来，这大概算叛国、哗变，随便你们怎么叫吧，可要是议会正在听，就把你们的屁话塞回自己的蒸汽孔里去，我们宁愿活命！高度上升，即将抵达地表，这里是阴霾指挥官帕默，通话结束——”]], "_t")
 t("erratic scribblings", "潦草的字迹", "_t")
 t("why is it down there why is it ANYWHERE", "它怎么会在下面？这东西怎么会存在啊？！", "_t")
 t("If anyone finds this, tell the Jarsovi brothers their father lov", "如果有人能找到这张纸，请告诉贾索维兄弟，他们的父亲爱…", "_t")
@@ -2234,9 +2234,9 @@ Regretfully,
 Administrator Quellop]], [[#{italic}#致：卫队队长加尔萨迈
 来自：管理员夸洛普#{normal}#
 
-很高兴看到你和你的随从已经安全抵达！希望你在这里安顿得顺利；感谢你的到来，也请代我感谢埃尔瓦拉的外交官，能在这么短的时间内安排你过来。我希望这是你们一族——当然，既指你们食人魔，也包括派遣你们过来的永恒精灵——与联合王国联手的第一步。
+很高兴看到你和你的随从已经安全抵达！希望你们在这里安顿得顺利；感谢你的到来，也请代我感谢埃尔瓦拉的外交官，能在这么短的时间内安排你过来。我希望这是你们一族——当然，既指你们食人魔，也包括派遣你们过来的永恒精灵——与联合王国联手的第一步。
 
-在远东这里没有伊格兰斯。得益于意念之墙精巧的幻象技术，关押在这里的兽人都十分顺从。这是我们迄今找到的最人道的处置方法——我们希望，随着时间流逝，他的能力最终可以对这些兽人起到永久的镇定效果。不过，在那之前，他们都会温顺而快乐地生活在自己的小小梦境里。你所需要的就是守住这里的围墙，不能让在外游荡的兽人进来救走同族。同时，还要巡逻这里的大厅，确保那些成功脱离幻象的兽人被我们迅速逮捕和解决。这应该会是一件非常容易的工作——但是，如果你需要任何特别帮助或补给的话，请立刻告诉我，我将尽我所能帮助你！
+远东这里没有伊格兰斯。得益于意念之墙精巧的幻象技术，关押在这里的兽人都十分顺从。这是我们迄今找到的最人道的处置方法——我们希望，随着时间推移，他的能力最终能对这些兽人起到永久的镇定效果。不过，在那之前，他们都会温顺而快乐地生活在自己的小小梦境里。你要做的就是守好围墙，防备在外游荡的兽人闯进来营救同族；同时巡逻大厅，确保任何挣脱幻象的兽人都能被迅速制服并处置。这应该会是一份很轻松的差事——不过，如果你需要任何特别协助或补给，请随时告诉我，我会尽我所能帮忙！
 
 此致，
 管理员夸洛普
@@ -2246,7 +2246,7 @@ Administrator Quellop]], [[#{italic}#致：卫队队长加尔萨迈
 #{italic}#致：管理员夸洛普
 来自：卫队队长加尔萨迈#{normal}#
 
-请在休息室里增加四把椅子。
+我们需要在休息室里再添四把椅子。
 
 ——加尔萨迈
 
@@ -2255,7 +2255,7 @@ Administrator Quellop]], [[#{italic}#致：卫队队长加尔萨迈
 #{italic}#致：卫队队长加尔萨迈
 来自：管理员夸洛普#{normal}#
 
-很抱歉，但是我们实在买不起这些。我们用于设施和非必需品的预算已经十分紧张。请尽可能只申请必需品——尽管最后的希望的商人们竞相压价，但由于远行传送门一带安保严密，把东西运到这里仍然很贵。
+很抱歉，我们实在负担不起。我们用于改善设施和非必需品的预算本就十分紧张。请尽量只申请必需品——尽管“最后的希望”的商人们竞相压价，但由于远行传送门一带安保严密，把东西运到这里仍然所费不菲。
 
 深表歉意，
 管理员夸洛普]], "_t")
@@ -2288,9 +2288,9 @@ With growing impatience,
 Administrator Quellop]], [[#{italic}#致：卫队队长加尔萨迈
 来自：管理员夸洛普#{normal}#
 
-我很失望。我今天在营地里转了一圈，做了第一次视察，走廊脏死了！你们难道来到这里之后就没有拖过地吗？不仅如此，西北角还有个警卫在值班时睡着了！我以为整件事的意义就在于让你们留下好印象——如果事情再这么糟糕下去的话，我都有点想让你们收拾铺盖滚蛋，让矮人来接班了！虽然他们的价格不便宜，至少他们是可靠的！
+我很失望。我今天在营地里转了一圈，做了第一次视察，走廊脏死了！你们来到这里之后难道一次地都没拖过吗？不仅如此，西北角还有个警卫在值班时睡着了！我以为整件事的意义就在于让你们留个好印象——要是再这么糟糕下去，我都有点想把你们这帮人打发走，换些矮人来接班了！雇他们虽不便宜，但至少靠得住！
 
-都给我动起来，
+给我把差事办像样点，
 管理员夸洛普
 
 #{bold}#---#{normal}#
@@ -2334,19 +2334,19 @@ PS: If any mention of this is made to your superiors, I'll make sure they also k
 
 给我听着，你这个小蠢货。
 
-当初我们同意来时，要求的是60顶尺寸合适、具有精神牢笼能力的头盔、60套锁甲、至少30张床，以及每天不超过8小时的轮班。现在我们拿到的只有35套头盔，所以我们只能把25个卫兵送回家，否则他们就会和那些兽人一样陷入意念之墙制造的幻象之中——另外，我们所拿到的头盔都是粗糙改装过的，重量约是应有重量的两倍。我们拿到的是板甲而不是锁甲，进一步增加了我们每个人需要承受的负担。因为人手缩减，我们每天必须轮值12小时。（在这样的安排下，显然绝无时间拖地。）除此之外，我们连每人一张床都没有——每天人数不等，总有5到10人没地方睡觉。
+当初我们同意来时，要求的是60顶尺寸合适、具有精神牢笼能力的头盔、60套锁甲、至少30张床，以及每天不超过8小时的轮班。现在我们拿到的只有35顶头盔，所以我们只能把25个卫兵送回家，否则他们就会和那些兽人一样陷入意念之墙制造的幻象之中——另外，我们拿到的头盔都是粗糙改装的，重量差不多是正常情况的两倍。我们拿到的是板甲而不是锁甲，进一步增加了我们每个人需要承受的负担。因为人手缩减，我们每天必须轮值12小时。（在这样的安排下，显然绝无时间拖地。）除此之外，我们连每人一张床都没有——每天人数不等，总有5到10人没地方睡觉。
 
-换作任何其他人，这种排班早就让人彻底累垮了。全靠我们身上的符文，我们才能撑这么久，但符文饱和度日积月累，我们终究需要休息。我们不能直接睡在地板上，我们体型庞大，体重压在硬地上会压出褥疮。所以每次换班，我们总有几人无法入睡或休息。你在西北角看到的那个人，是因力竭而倒下的；他的巡逻路线最长，而且（因为我的疏忽，我很抱歉）正好是前一晚没床可睡的几人之一。
+换作旁人，这种排班早就把人彻底累垮了。全靠我们身上的符文，我们才能撑这么久，但符文饱和度日积月累，我们终究需要休息。我们不能直接睡在地板上，我们体型庞大，体重压在硬地上会压出褥疮。所以每次换班，我们总有几人无法入睡或休息。你在西北角看到的那个人，是因力竭而倒下的；他的巡逻路线最长，而且（因为我的疏忽，我很抱歉）正好是前一晚没床可睡的几人之一。
 
 我们知道，增订精神牢笼头盔很贵，添床也很贵，所以我们想出了最便宜的解决方案：多要几把椅子。只要垫上我们用多余谷物袋做成的几个枕头，我们在椅子上也能睡得跟床上差不多舒服。但如果我们得不到这些，我估计不出三个月，就会有另一名守卫在主要巡逻路线上力竭倒下，而不是像上次那样倒在偏僻角落。也就是说，他会倒在离囚犯很近的地方，头盔可能会直接滚落进兽人手中。一旦有兽人戴上那顶头盔，一切就全完了。
 
-我们受得了这种恶劣条件。总的来说，这仍算得上我们在埃尔瓦拉之外经历过的最好的人际交往之一。如果这种糟糕排班的唯一后果只是累死我们几个人，我们甚至也能接受——但这会导致越狱。而我们绝不会为又一场并非由我们造成的灾难背黑锅！
+我们受得了这种恶劣条件。总的来说，这仍算得上我们在埃尔瓦拉之外与人打交道最顺心的经历之一。如果这种糟糕排班的唯一后果只是累死我们几个人，我们甚至也能接受——但这会导致越狱。而我们绝不会为又一场并非由我们造成的灾难背黑锅！
 
 我已经说过很多遍了，现在是最后一次警告：#{bold}#我们需要在休息室里增加椅子。#{normal}#如果你嫌太贵，我会#{italic}#亲自#{normal}#下到你的住处按住你，让我的人没收你那精致的小床、书桌和梳妆台，把它们拆成木料和软垫给我们自己做新椅子。我和你一样不喜欢抗命行为，但这确实是性命攸关的大事，而且关乎的绝不仅仅是我的人。
 
 ——加尔萨迈
 
-另：如果你向上级提起此事，哪怕只说一个字，我就确保他们也知道你上周走私到这里的气之部族苦艾酒。]], "_t")
+另：如果你向上级提起此事，哪怕只说一个字，我保准让他们也知道你上周走私进来的气之部族苦艾酒。]], "_t")
 t("internment camp correspondence (4)", "拘留营信件 (4)", "_t")
 t([[#{italic}#To: Guard Captain Galsamae
 From: Administrator Quellop#{normal}#
@@ -2375,7 +2375,7 @@ Done.
 -Quellop]], [[#{italic}#致：卫队队长加尔萨迈
 来自：管理员夸洛普#{normal}#
 
-我已经向上级申请了增加预算。很快就会运来十张新床和八把新的椅子的。请问你们还有什么需要的吗？
+我已经申请增加预算了。十张床和八把椅子已在运来的路上。请问你们还需要什么吗？
 
 请接受我诚挚的歉意，
 管理员夸洛普
@@ -2385,7 +2385,7 @@ Done.
 #{italic}#致：管理员夸洛普
 来自：卫队队长加尔萨迈#{normal}#
 
-如果能给南边的楼梯增加钢质的扶手就更好了。
+如果能给南边的楼梯装道钢制扶手就更好了。
 
 ——加尔萨迈
 
@@ -2394,7 +2394,7 @@ Done.
 #{italic}#致：卫队队长加尔萨迈
 来自：管理员夸洛普#{normal}#
 
-好的，我已经办妥了。
+办妥了。
 
 ——夸洛普]], "_t")
 
@@ -2427,19 +2427,19 @@ In a cruel twist of fate, we found what would have been paradise not long after 
 
 要是我们当时就注意到，自己感受到的并不是恢复的力量，该多好。
 
-我们的领袖，风暴之拳加诺克，是在这种能量影响下的第一个牺牲者。如果不是他发作时的场面如此惊人，我们恐怕全都难逃厄运。我们前行时，他的眼神变得狂乱游移，接着发出一阵阵古怪而痛苦的闷哼，随后脚步踉跄，摔倒在地。我们听到了一声脆响，以为他折断了一根手臂；急忙冲上前去，但却停了下来。我们看到，他的背脊和肩膀肿胀移位，几条触手从他的身体上爆裂伸出，裹着它们从体内带出的鲜血、毛发和皮肤。他用这些新长出的肢体撑起身子，好像完全没有注意到自己身上发生的异变。
+我们的领袖，风暴之拳加诺克，是在这种能量影响下的第一个牺牲者。如果不是他发作时的场面如此惊人，我们恐怕全都难逃厄运。我们前行时，他的眼神变得狂乱游移，接着发出一阵阵古怪而痛苦的闷哼，随后脚步踉跄，摔倒在地。我们听到了一声脆响，以为他折断了一条手臂，急忙冲上前去，却猛地停住了脚步。我们看到，他的背脊和肩膀肿胀移位，几条触手猛地破体而出，裹挟着带出的鲜血、毛发和碎皮。他用这些新长出的肢体撑起身子，好像完全没有注意到自己身上发生的异变。
 
 我们后退了几步，看着他变得疯狂，猛地抓住独角者卡巴萨，释放出充斥这些山洞的陌生魔法力量。就在这时，一个奇怪的生物冒了出来，将两人分开，随后悬浮在我们上方。纳克托什奔到妹妹身边时，那个奇怪的生物向我们传达了虚假的许诺，他竟然说加诺克遭遇的恐怖命运是一种“礼物”，让我们也加入他的行列。
 
-我们很单纯，但我们不是蠢货。我们逃离了这一切，感受着魔法的能量在我们身后喷涌炸裂，发出如同腐肉一般的恶心气味，卡巴萨在她哥哥的怀中惨叫。我们在扭曲弯折的隧道中奔跑，在盘旋向上的隧道中奔跑，一直奔跑着，直到我们确信那个奇怪的生物再也找不到我们的踪迹……然而，一个声音从我们的脑海中响起：“太迟了。你们的身体中已经充满了这种‘祝福’的力量。你们来不及从这长长的隧道中逃离，这种力量很快就会在你们的身体中扎根。回来吧，我们可以指引你，把你转化成让你喜悦的新的形态。”隧道更深处还传来一声咆哮，来自那个曾经是加诺克的存在。
+我们很单纯，但我们不是蠢货。我们逃离了这一切，感受着魔法的能量在我们身后喷涌炸裂，发出如同腐肉一般的恶心气味，卡巴萨在她哥哥的怀中惨叫。我们在扭曲弯折的隧道中奔跑，在盘旋向上的隧道中奔跑，一直奔跑着，直到我们确信那个奇怪的生物再也找不到我们的踪迹……然而，一个声音从我们的脑海中响起：“太迟了。你们的身体中已经充满了这种‘祝福’的力量。你们来不及从这长长的隧道中逃离，这种力量很快就会在你们的身体中扎根。回来吧，我们可以指引你，将它引导成令你们满意的新形态。”隧道更深处还传来一声咆哮，来自那个曾经是加诺克的存在。
 
 我们匆忙地检查自己的身体，感觉到我们每个人体内都有一丝那种枯萎魔法的痕迹。纳克托什把卡巴萨带进了一座匆忙搭起的帐篷，然而，她…已经走了。骚动平息后，纳克托什大步走了出来，并作出了异常清醒的判断：这种魔法似乎只对生者起作用。卡巴萨身上的枯萎疾病，和她的心脏一同停止了……尽管这毫无疑问是一个疯狂的想法，但如果我们无法通过其他方法清除这种诅咒，就不得不考虑清除它赖以生存的生命。
 
-他不是我们当中唯一的死灵法师，但这个念头仍几乎无法想象……直到我们意识到它正在生长。这没有任何明显的征兆，我们的身体和心灵正奋力抵抗着这种侵蚀……然而，这件事只是时间问题，而纳克托什剩下的时间恐怕更少。
+他不是我们当中唯一的死灵法师，但这个念头仍几乎无法想象……直到我们察觉体内的诅咒正在滋长。这没有任何明显的征兆，我们的身体和心灵正奋力抵抗着这种侵蚀……然而，这件事只是时间问题，而纳克托什剩下的时间恐怕更少。
 
 我们不情愿地接受了这一切，他开始准备仪式所需要的药剂和魔法。这些东西可以让我们和还活着的时候几乎一模一样，但是不再有生命在我们的身躯中流动。我们的身体得以保存，依然强壮，甚至保有大多数巫妖都没有的触觉和嗅觉……然而，我们仍与自然的恩赐完全隔绝，也无法再生育后代。我们这一代不会因衰老而死亡，但仍将是族群的最后一代。他自愿最后一个接受转化，只教会了我们中的另一个人如何为他举行转化仪式，等所有人都完成转化后，才开始自己的仪式……或许是因为那种枯萎感染的力量在他体内潜伏滋长得更久，或许是因为他在妹妹卡巴萨的帐篷里所经历的痛苦，从那以后，纳克托什就再没真正恢复原样。
 
-命运的转折是残酷的。在我们逃离之后不久，我们就找到了一片充满魔法力量的场所，魔法洞穴——那本应该是我们所日夜希求的乐土，但我们和过去还活着的时候相比，只需要原来十分之一的魔法力量就可以存活。尽管如此，从那以后，这里就一直是我们的家园……大部分软脚族都会冲进这些山洞，把我们像害虫一样扫除，但克鲁克部落以尊重和尊严对待我们，这恐怕是任何米诺陶或不死生物都未曾得到过的待遇（更不用说两者的结合了）。我们仍然是深居简出的种族，而我们现在的状态，让我们与他们交易的理由更少了……然而，他们是我们有史以来最接近朋友的存在，而我猜此刻对他们来说，我们也是如此。]], "_t")
+命运的转折是残酷的。在我们逃离之后不久，我们就找到了一片充满魔法力量的场所，魔法洞穴——那本应该是我们所日夜希求的乐土，但我们和过去还活着的时候相比，只需要原来十分之一的魔法力量就可以存活。尽管如此，从那以后，这里就一直是我们的家园……大部分软脚族都会冲进这些山洞，把我们像害虫一样扫除，但克鲁克部落给予了我们尊重与尊严，这恐怕是任何米诺陶或不死生物都未曾得到过的待遇（更不用说两者的结合了）。我们仍然是深居简出的种族，而我们现在的状态，让我们与他们交易的理由更少了……然而，他们是我们有史以来最接近朋友的存在，而我猜此刻对他们来说，我们也是如此。]], "_t")
 t("a transcribed speech", "记载的一份演说", "_t")
 t([[Men and women of the Krimbul Clan!  I come before you today because with my awakening shall come a greater destiny, one we shall all share.  The dawn of a new age is at hand, and it would do you no good to sleep through it.  Allow me to open your eyes, before I lead you to our ultimate destiny!
 
@@ -2496,18 +2496,18 @@ t([[The strange movement on the far side of Wintertide continues - a shadow here
 
 The nebula behind the Neira constellation continues its slow fading.  Star Gerlyk-P is gone now too, and by most current models, Amakthel-N will be next.  If the last century is any indication, the rate of disappearances is accelerating...  this is most worrying, but what may be more worrying is that Star Quekjora-B has reappeared in an abrupt flash of light, powerful enough to illuminate the night sky for a brief moment.  It is oscillating between green and purple now, a far cry from its original glow of pale orange, and does not quite seem to be spherical...  I can feel its power from here just like I can Shandral or our two moons, dimly but growing stronger.  It's impossible to meaningfully speculate on something so unprecedented, so I will not write my theories down here, but none of them are reassuring.
 
-Aside from these phenomena, all is normal.  The cracks on Mal'Rok and the other Spellblaze-blasted planets in other systems are still slowly fading, and the lights on more distant worlds continue to twinkle.  Stars outside the Neira constellation remain steady, or decay according to standard astronomical models.]], [[在霜华之月背侧，奇怪的运动还在持续——这里是一处阴影，那里是一个小小的斑点或闪光。影像模糊不清，难以分辨。可能是因为某种魔法的干扰，但这到底是在我们这一端，还是霜华之月的那一端，我也没法判断。
+Aside from these phenomena, all is normal.  The cracks on Mal'Rok and the other Spellblaze-blasted planets in other systems are still slowly fading, and the lights on more distant worlds continue to twinkle.  Stars outside the Neira constellation remain steady, or decay according to standard astronomical models.]], [[霜华之月背侧的异动仍在持续——这里是一处阴影，那里是一个小小的斑点或闪光。影像模糊不清，难以分辨。很可能是某种隐匿魔法在作祟，但究竟源于我们这一端，还是霜华之月那一端，我也无法判断。
 
-尼耶拉星座背后的星云仍在缓慢消散。盖里克-P星消失了，根据目前多数模型的计算，阿马克泰尔-N将会成为下一颗消失的星星。从过去一个世纪的情况来看，星星消失的速度正在加快……这是十分令人焦虑的情形，但可能更让人焦虑的是，奎克久拉-B星在骤然爆发的闪光中重新出现，光芒强得足以短暂照亮夜空。它的颜色现在正在绿色和紫色之间震荡，和它原来淡橙色的亮光完全不同，而且，它看起来甚至已经不像是球形……我甚至在这里就能感受到它的力量，就像能感受到山德拉和我们的两个月亮的力量一样，虽然朦胧，却变得越来越强大。我们完全没有办法对这样史无前例的事件进行任何有意义的解释，所以我不准备在这里写下我的理论，但这些假说每一个都让我充满忧虑。
+尼耶拉星座背后的星云仍在缓慢消散。盖里克-P星如今也消失了，按目前多数模型的推算，阿马克泰尔-N将会是下一颗。从过去一个世纪的观测来看，星辰消失的速度正在加快……这已十分令人忧心，但更让人不安的是，奎克久拉-B星在一道骤然爆发的闪光中重新现身，光芒强得足以短暂照亮夜空。它的光色如今在绿紫之间交替变幻，与原先淡橙色的微光截然不同，而且看起来甚至已不像球体……我在这里就能感受到它的力量，就像能感受到山德拉和我们的两轮明月一样，虽尚朦胧，却在不断增强。面对如此史无前例的异象，实在无法作出有意义的推测，因此我不打算在此写下自己的猜想——但它们无一令人安心。
 
-除了这些奇怪的现象之外，星空中的其他一切都很正常。玛·洛克以及其他星系里被魔法大爆炸轰击的行星上的裂缝，仍在慢慢消散。来自更加遥远星球的光亮正在闪烁。尼耶拉星座之外的群星仍然保持稳定，或者按照标准天文学模型的解释慢慢消失。]], "_t")
+除这些异象之外，星空中的其他一切都很正常。玛·洛克以及其他星系中曾遭魔法大爆炸重创的行星，其表面的裂痕仍在缓缓消退，更遥远世界的光点依旧在闪烁。尼耶拉星座之外的群星依然稳定，或依照标准天文学模型的规律正常衰减。]], "_t")
 t("ureslak's lair", "乌瑞斯拉克的巢穴", "newLore category")
 t("a note lying in a puddle", "水坑里的纸条", "_t")
 t([[If you think I'd just leave my plans lying around for anyone to find them, you're an even greater buffoon than Rak'Shor's followers.  You, unlike them, are of no use to me.  [b]Die.[/b]
 
-[i](The bottom half of the paper is illegibly smudged, on account of water dripping onto it from a stalactite above, but has the approximate shape of an explosive-rune trap.  You drop the note, wary of any lingering power it might still have.)[/i] ]], [[如果你以为我会把计划随手乱放，让谁都能找到，那你就是比拉克·肖的追随者还要可笑的小丑。不过你和他们不一样，你对我没有任何用处。[b]去死吧！[/b]
+[i](The bottom half of the paper is illegibly smudged, on account of water dripping onto it from a stalactite above, but has the approximate shape of an explosive-rune trap.  You drop the note, wary of any lingering power it might still have.)[/i] ]], [[如果你以为我会把计划随手乱放，让谁都能找到，那你就是比拉克·肖的追随者还要可笑的小丑。不过你和他们不一样，你对我毫无用处。[b]去死吧！[/b]
 
-[i](这张纸的下半部被弄脏了，难以辨认，看来是上方的钟乳石柱滴下的水弄潮了这张纸。但你可以依稀看到一个爆炸符文陷阱的形状。你赶紧把纸条扔在了地上，生怕纸条上还残留着什么力量。)[/i] ]], "_t")
+[i](这张纸的下半部分被上方钟乳石滴落的水浸得字迹模糊、难以辨认，但依稀能看出一个爆炸符文陷阱的轮廓。你赶紧把纸条丢在地上，生怕上面还残留着什么力量。)[/i] ]], "_t")
 t("var'eyal", "瓦·埃亚尔", "newLore category")
 t("dropped demonic orders", "掉在地上的恶魔指令", "_t")
 t([[I'm not going to lie to you: things aren't going great.  Between the Doomelf escape incidents, the deaths of Khulmanar and a great deal of our more expensive combatants at the hands of the Anomaly, and the disappearance of the First Duathedlen, we've been set back pretty far this year.  As such, your orders are simple: lay low.  Stay out of sight, and conduct passive observation until we can get a foothold and a new plan.
@@ -2522,15 +2522,15 @@ And regarding the First Duathedlen - quit your murmuring right now.  I've seen h
 t("bootlegger's complaint letter", "私酒贩的抱怨信", "_t")
 t([[Look, I know the whole point of this market was to make a place for ANY sort of open trade, without the Allied Kingdoms' scryers breathing down our necks, and I know it's not exactly feasible to set up another portal off the continent...  but do you have any idea how bad it is for business to have the slavers using this with us?  Nobody's going to want to have a nice mug of unregulated-strength ale or pick up a shiny new stolen necklace when, not ten yards away, some helpless person is being led away in chains and wailing in misery.
 
-I'm telling you, ditch the slaves and you'll be bringing in ten times as many patrons for everything else.  Whatever your boss is paying you for the slaves, you'll make more than that - and if you're using the manual labor for yourself, just use the excess funds to buy golems!  Win-win decision, in my opinion.]], [[听着，我知道建立这个市场是为了给[b]任何[/b]自由贸易提供平台，免受联合王国占卜师的严密监视。我也知道，再建立一座通往大陆之外的传送门并不现实……但你知道，让这些奴隶贩子和我们共用这个市场，会给我们的生意带来多坏的影响吗？不到十码之外，就有无助的人戴着镣铐被带走，痛苦地哀嚎，谁还有心思美美品尝一大杯浓度不受管制的麦酒，或是挑选一条闪闪发光的偷来的新项链呢？
+I'm telling you, ditch the slaves and you'll be bringing in ten times as many patrons for everything else.  Whatever your boss is paying you for the slaves, you'll make more than that - and if you're using the manual labor for yourself, just use the excess funds to buy golems!  Win-win decision, in my opinion.]], [[听着，我知道建这个市场就是为了给[b]任何[/b]自由贸易提供去处，免受联合王国占卜师的严密监视。我也知道，再建一座通往大陆之外的传送门并不现实……但你知道让这帮奴隶贩子和我们共用市场，对生意有多大打击吗？不到十码之外，就有无助的人戴着镣铐被拖走、痛苦哀嚎，谁还有心思美美喝上一大杯浓度不受管制的麦酒，或是挑一条偷来的闪亮新项链呢？
 
-我告诉你，只要放弃那些奴隶的生意，你们在其他任何领域，都会迎来相当于现在十倍的顾客。不管你的老板因为奴隶的事情给你多少钱，你肯定可以赚得更多——如果是你自己需要更多劳力的话，干嘛不用这些多赚来的钱买点炼金傀儡呢！依我看，这是双赢的选择。]], "_t")
+我告诉你，只要甩掉奴隶生意，你们其他买卖的客流都能翻上十倍。不管你老板为奴隶生意给你开多少钱，你肯定都能赚得更多——要是你自己需要人手干活，干嘛不用多赚来的钱买点炼金傀儡呢！依我看，这是双赢的选择。]], "_t")
 t("wand-smuggler's apology letter", "魔杖走私犯的道歉信", "_t")
 t([[My sincerest apologies, Admiral.  I received the conjuration wands in bulk, and I had no idea that several of them were merely wands of trap destruction - testing each one would have drained some charge from each, providing an inferior product.
 
-I will be retrieving what portion of the cheerblossom I can get from my deceptive supplier, or her head - whichever you would prefer.  At that point, I will ask that you please consider revoking my banishment from your marketplace.]], [[我很抱歉，海军上将。我进了一大批魔咒魔杖，但我也不知道，这里面居然有几个只是陷阱拆除魔杖——如果逐一测试，就会消耗每根魔杖的一部分充能，降低产品的品质。
+I will be retrieving what portion of the cheerblossom I can get from my deceptive supplier, or her head - whichever you would prefer.  At that point, I will ask that you please consider revoking my banishment from your marketplace.]], [[万分抱歉，海军上将。我批量购进这些魔咒魔杖，实在不知其中竟有几根只是陷阱拆除魔杖——若逐一测试，就会消耗每根魔杖的部分充能，降低产品品质。
 
-我会从那个骗了我的供货商那里尽量追回鼓舞之花，或者取来她的项上人头——看你更想要哪个。到那时，我会恳请你考虑撤回把我赶出市场的决定。]], "_t")
+我会从那个欺骗我的供货商那里尽量追回鼓舞之花，或者取来她的项上人头——看您更想要哪样。届时，还恳请您考虑撤销将我逐出市场的决定。]], "_t")
 t("slaver's inquiry", "奴隶贩子的提议", "_t")
 t([[The anti-scrying nexus you folk set up here is damn impressive, as is the time-release pseudo-rune powered by it - hard to find a spare spot on my skin for it, but I can feel it working for a few days after I'm back in Maj'Eyal.  Great for making sure we can get away from the West portal and disperse without the A.K. catching on or tracking us to a common point of convergence.
 
@@ -2554,7 +2554,7 @@ My point is, when you're writing those letters, write them like King Tolak's loo
 
 -Korbek
 
-PS: Yes, I'm breaking my own rules with this letter - you idiots clearly don't understand subtlety, so I can't assume you'd understand a subtly-written letter.  Yes, I'm aware there's a chance this letter could end up in enemy hands.  No, the irony of that situation would not be lost on me.  Yes, I will hurt whoever thinks they're clever by bringing up any of the preceding.]], [[我们知道：远行传送门邮递系统并不完美这件事当然是我们的过错。我们的人还在努力撤销那个临时拼凑、让你们的传送门无法传送任何非活物的配置——如果我们搞砸了的话，那么很快就会又有人被传送到墙里了。你能穿过传送门而不是光着身子出现在另一边，就已经他妈的是个奇迹了，更别说还能背着背包、连同里面的所有东西一起过来。
+PS: Yes, I'm breaking my own rules with this letter - you idiots clearly don't understand subtlety, so I can't assume you'd understand a subtly-written letter.  Yes, I'm aware there's a chance this letter could end up in enemy hands.  No, the irony of that situation would not be lost on me.  Yes, I will hurt whoever thinks they're clever by bringing up any of the preceding.]], [[我们知道：远行传送门邮递系统并不完美这件事当然是我们的过错。我们的人还在想办法撤掉那个临时拼凑的配置（就是它害得你们的传送门传不了任何非活物）——要是搞砸了，很快又会有人被传进墙里。你能穿过传送门而不是光着身子出现在另一边，就已经他妈的是个奇迹了，更别说还能背着背包、连同里面的所有东西一起过来。
 
 与此同时：我们的邮递系统仍然会丢失几封信，丢失的信件可能被传送到任何地方。它们可能落在离传送门十英尺远的地方，也可能正好落到某个联合王国好事者的手里，说不定还会直接传送进乌鲁洛克的鼻孔里。同样，信上写的任何内容也都可能恰好出现在你最不希望它出现的地方，不管那是哪里。
 
@@ -2562,7 +2562,7 @@ PS: Yes, I'm breaking my own rules with this letter - you idiots clearly don't u
 
 ——库贝克
 
-注：是的，我这封信也违反了自己定下的规矩——你们这些白痴显然不懂什么叫隐晦，所以我不能指望你们读懂一封措辞隐晦的信。是的，我知道这封信也有可能落到敌人手里。不，这其中的讽刺意味我不会看不出来。是的，谁要拿上面任何一条来说事，自作聪明，我就打烂谁的嘴。]], "_t")
+注：是的，我这封信也违反了自己定下的规矩——你们这些白痴显然不懂什么叫隐晦，所以我不能指望你们读懂一封措辞隐晦的信。是的，我知道这封信也有可能落到敌人手里。不，这其中的讽刺我当然心知肚明。是的，谁要敢拿上面任何一条抖机灵，我就打烂谁的嘴。]], "_t")
 t("severed hand", "断手", "_t")
 t([[[i](You see here a rotting human hand in a black leather glove, severed at the wrist.  It is still clutching a cracked artifact resembling an Orb of Many Ways, with a note folded up between the orb and its palm.)[/i]
 
@@ -2583,9 +2583,9 @@ Seriously, though, I'm writing this note so even if I get killed from this, I'm 
 
 好吧，我知道，这就是为什么他是一个[i]疯狂炼金师[/i]，而不是一个过着安稳日子的富裕药水贩子。而且，除了把传送祭坛交给我们的那个家伙，也没有人能亲自去问他。
 
-不管怎么样……库贝克，如果你读到这份信的话，说明那些死矮子又搞砸了。把水晶球交回给他们，希望它能告诉他们所需的信息（好吧，如果要我说的话，[i]希望这东西把他们全炸死[/i]）。你那边的校准没有问题，你那些伪装得很差的暴徒也干得不错（别再放幻术了，这简直是一种侮辱。只要你们肯出钱，我们根本不关心你是谁或者是什么。）我们只需要把自己这边的信号锁调准，就能满足你送来的订单，甚至还能多供一些货。
+不管怎么样……库贝克，如果你读到这份信的话，说明那些死矮子又搞砸了。把水晶球交回给他们，希望它能给出他们需要的信息（好吧，如果要我说的话，[i]希望这东西把他们全炸死[/i]）。你那边的校准没有问题，你那些伪装得很差的暴徒也干得不错（别再放幻术了，这简直是一种侮辱。只要你们肯出钱，我们根本不在乎你们是谁、是什么东西。）我们只需要把自己这边的信号锁调准，就能满足你送来的订单，甚至还能多供一些货。
 
-不过，说真的，我写这份信，就是想让你知道，即使我因此丧命，也算是帮了你一个忙。如果我真的死了，希望你能报答我，确保那个里奇养的小瘪三再也活不到下一次抽签。对此，我会非常感激。
+不过，说真的，我写这份信，就是想让你知道，即使我因此丧命，也算是帮了你一个忙。我要是真死了，就请你报答我一回，确保那个里奇养的小瘪三绝活不到下一次抽签——那我可真得谢谢你。
 ]], "_t")
 t("?...secar", "？……族种", "newLore category")
 t("stnaiG maetS :84 retpahC ,seicepS eht fo tnemssessA s'tonyarG ralohcS", "人巨汽蒸——章八十四第——查调的种人于关特诺雷格者学博", "_t")
@@ -2634,7 +2634,7 @@ Alas, I was not able to study them for long enough to learn more than this.  Kas
 
 只可惜，我没能在这里研究足够长的时间，无法了解到更多内容了。卡西罗斯告诉我，他不能再陪我了，因为他已经安排好要与马基·埃亚尔的英雄会面——好像是说要把探索远行传送门拿来作处理废弃物之用？不管怎样，尽管目前我们与气之部族的往来大多仍靠飞艇空投构装体来进行，但我们很快就有机会与更多族人当面接触，或许除我之外的其他外人不久也能获准亲眼一睹他们城市的风采。他们协助我们平定了克鲁克叛乱，并挫败了叛军首领强夺[b]焚灭号，无耻的天空肆虐者[/b]的企图，这足以保证在未来的漫长岁月里，他们都将是我们坚定的盟友。]], "_t")
 t("Scholar Graynot's Assessment of the Species, Chapter 83: Wei...", "博学者格雷诺特关于人种的调查——第八十三章——Wei……", "_t")
-t("(This note had already caught fire when the paradox anomaly pulled it in from another timeline.  You only had time to read part of the title before it burned away completely.)", "（这张纸条在时空异常把它从另一条时间线拉过来时就已经着火了。你还没来得及看完标题，这张纸条已经被烧得一干二净。）", "_t")
+t("(This note had already caught fire when the paradox anomaly pulled it in from another timeline.  You only had time to read part of the title before it burned away completely.)", "（时空异常将这张纸条从另一条时间线拉过来时，它就已经着火了。你还没来得及看完标题，它便已烧得一干二净。）", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/lore/orcs.lua"
@@ -2657,7 +2657,7 @@ We held strong when the other Prides came for us, and we were fighting with weap
 
 The Atmos, however, did not see the dire circumstances we were in.  They did not see the threat we faced, and I doubt that even if the Grand Architect of the Pride had told them what she knew, they would have listened.  All they saw was their tools of creation being used to destroy, their beautiful inventions being used for something so monstrous, their darling clever "children" causing bloody carnage on a scale hundreds of times greater than they'd ever seen.  They denounced us, and those who had begun to mingle with us promptly retreated back to the mountains.  We were no longer welcome using their technology, and perhaps not even living near their mountains.
 
-We will miss their company, their ancient wisdom, and their cautious kindness.  We will not miss their squeamish ignorance and pompous self-righteousness.]], [[我们的部落从来没有受到其他人的尊重。我们是加库尔军队的支柱，是补给的运送者、道路的建设者、照料伤者的治疗师——这些角色都是支持同胞在激烈战斗中光荣作战所必需的……唉，但这一切只让其他部落勉强承认我们不可或缺，勉强掩饰他们对我们这些“懦夫”和“弱者”的鄙夷。只要有机会，加库尔便会替我们出头，因此在他战败前，他们的偏见都无关紧要。然而不幸的是，联合王国开始击退我们、进攻我们在马基·埃亚尔建造的要塞城镇后，众人却怪罪我们没把城镇造得足以抵挡所有进攻者。“他们到底有什么用？”拉克·肖曾问道，“就算躲在我们身后，他们也还是造不出任何有用的东西！”后来真相揭晓：我们当时的领袖曾据守一座兽人要塞拖住联合王国大军，用投石机把古代纳格尔傀儡抛进人类军阵，为部落大多数妇女和儿童撤回瓦·埃亚尔争取时间。对我们的指控便从怯懦变成了自私和背叛。我们对此保持沉默，希望在重建瓦·埃亚尔的兽人城镇时改变他们的看法，希望他们住进本部落建造的房屋、喝上本部落挖井提供的水后，能明白道理；一时间，这似乎奏效了。我们与其他部落保持距离，在大陆偏远的一角建立自己的家园，只派小队外出从事小规模修缮与建设。我们建造的城墙足以阻止太阳堡垒军队轻易越过，看来这就够了。
+We will miss their company, their ancient wisdom, and their cautious kindness.  We will not miss their squeamish ignorance and pompous self-righteousness.]], [[我们的部落从来没有受到其他人的尊重。我们是加库尔军队的支柱，是补给的运送者、道路的建设者、照料伤者的治疗师——为了支援同胞在激战中光荣奋战，这些职责都缺一不可……唉，但这一切只让其他部落勉强承认我们不可或缺，勉强掩饰他们对我们这些“懦夫”和“弱者”的鄙夷。只要有机会，加库尔便会替我们出头，因此在他战败前，他们的偏见都无关紧要。然而不幸的是，联合王国开始击退我们、进攻我们在马基·埃亚尔建造的要塞城镇后，众人却怪罪我们没把城镇造得足以抵挡所有进攻者。“他们到底有什么用？”拉克·肖曾问道，“就算躲在我们身后，他们也还是造不出任何有用的东西！”后来真相揭晓：我们当时的领袖曾据守一座兽人要塞拖住联合王国大军，用投石机把古代纳格尔傀儡抛进人类军阵，为部落大多数妇孺撤回瓦·埃亚尔争取时间；此后，对我们的指控便从怯懦变成了自私与背叛。我们对此保持沉默，希望在重建瓦·埃亚尔的兽人城镇时改变他们的看法，希望他们住进本部落建造的房屋、喝上本部落挖出的井水后，能明白事理；一时间，这似乎奏效了。我们与其他部落保持距离，在大陆偏远的一角建立自己的家园，只派小队外出从事小规模修缮与建设。我们建造的城墙足以阻止太阳堡垒军队轻易越过，看来这就够了。
 
 唉，这份接纳既没有加深，也没能长久。一个命运攸关的夜晚，大工匠克鲁克与其他部落首领会面后飞奔回来，说我们必须立刻离开，妇女先走。直到今天，我们仍不完全清楚是什么令她如此恐慌……她只告诉我们，如果知道自己究竟在逃避什么，我们就再也不会想与其他部落和平相处，而将来某一天也许会需要这份和平。接下来的几天里，我们迅速搭起一座通往克拉克半岛的桥，一边施工，一边不断回头戒备其他部落。最后一名兽人过桥的当晚，克鲁克用燃烧箭点燃了桥。我们只能看见远处对岸那些被我们险险甩开的追兵手中的火把。
 
@@ -2665,13 +2665,13 @@ We will miss their company, their ancient wisdom, and their cautious kindness.  
 
 我们在山脉远端找到一处合适的家园，四周群山可供防守，土地也足够肥沃，能够养活我们。我们刚安顿下来，飞艇和构装体便越来越频繁地造访；起初只是观察，后来开始与我们交谈，甚至帮忙盖房。不久后，一位构装体的主人终于亲自前来与我们会面；他自称气之部族的一员，也就是我们长期以为只存在于古老神话中的蒸汽巨人。他们是个奇特的民族，我们很快与之成为好友，也逐渐敬佩他们。他们睿智理性，却又重视力量，既不过分傲慢，也不过分怯懦……虽然有些轻佻古怪，但我们想，任谁独自在山顶生活无数岁月都会变成这样。同样，他们似乎把我们视为难以管束却天赋出众的孩子；当他们开始传授以蒸汽压力驱动的机械技术时，我们适应并改进这些技术的速度令他们惊叹。他们给予我们指引和智慧，我们给予他们动力和创新；若是时间足够，我们本可成为真正的盟友。
 
-看来，好事终有结束的一天。一名惊慌失措的斥候冲进营地，宣告一支兽人军队已乘船抵达克拉克半岛海岸，正带着敌意向我们冲来。不论他们当初究竟想得到什么，才迫使大工匠克鲁克离开，如今他们已不甘心空手而归。
+看来，好事终有结束的一天。一名惊慌失措的斥候冲进营地急报，称一支兽人军队已乘船在克拉克半岛海岸登陆，正来势汹汹地朝我们杀来。不论当初他们究竟图谋什么才迫使大工匠克鲁克离开，如今都已不甘心空手而归。
 
-我们把此事告诉气之部族，他们却叫我们只管与兽人大军讲道理；这些巨人显然从未遭受过攻击！即使我们显然需要他们的援助才能活命，也无法从他们那里得到任何帮助。于是，大工匠克鲁克向我们展示了她绘制的一系列设计图；她以前唯恐被气之部族看见，从不敢将其公开——图纸展示了如何把我们有用的蒸汽装置改造成骇人而高效的武器：一副能将旋转的巨型伐木锯作为武器佩戴的背带；便携式蒸汽发生器，让我们能像气之部族一样驱动机械，却无需被管道或软管拴住；拆除射钉枪的保险机构并更换枪管，使其能以惊人速度发射投石索弹丸的办法；以及气之部族赠予我们的珠宝电镀设备的巨型版本，能同时电击数十名入侵者……
+我们把此事告诉气之部族，他们却叫我们只管与兽人大军讲道理；这些巨人显然从未遭受过攻击！哪怕我们显然需要他们的援手才能活命，也得不到他们丝毫帮助。于是，大工匠克鲁克向我们展示了她绘制的一系列设计图；她以前唯恐被气之部族看见，从不敢将其公开——图纸展示了如何把我们有用的蒸汽装置改造成骇人而高效的武器：一副能将旋转的巨型伐木锯作为武器佩戴的背带；便携式蒸汽发生器，让我们能像气之部族一样驱动机械，却无需被管道或软管拴住；拆除射钉枪保险并更换枪管的改装法，使其能以惊人速度发射投石索弹丸；还有以气之部族赠予我们的珠宝电镀装置放大制成的巨型设备，一次便可电击数十名入侵者……
 
-其他兽人部落来袭时，我们坚守阵地，用他们从未见过的武器战斗，造成他们从未学会忍受或治疗的创伤，运用他们根本无法理解、更别说与之对抗的力量。链锯尖啸着撕碎护甲、斩断肢体；巨型抓钩把加伯特的龙骑兵拖下天空，传来他们的惨叫；闪电将兽人的血肉从里到外烤熟，蒸汽喷流将其灼伤，空气中满是焦肉气味；蒸汽枪哒哒作响，把进攻阵形变成尸堆——这些感受也许会萦绕在气之部族和其他部落的噩梦里，对我们而言，却是胜利与安宁的甜美声响、景象和气味。我们取得胜利，仅有寥寥数人阵亡，敌军便溃逃了。克鲁克部落不会被征服。
+其他兽人部落来袭时，我们坚守阵地，用他们从未见过的武器战斗，造成他们从未学会承受也无从医治的创伤，动用他们根本无法理解、更遑论抗衡的力量。链锯尖啸着撕碎护甲、斩断肢体；巨型抓钩把加伯特的龙骑兵拖下天空，传来他们的惨叫；闪电将兽人的血肉从里到外烤熟，蒸汽喷流将其灼伤，空气中满是焦肉气味；蒸汽枪哒哒作响，把进攻阵形变成尸堆——这些感受也许会萦绕在气之部族和其他部落的噩梦里，对我们而言，却是胜利与安宁的甜美声响、景象和气味。我们取得胜利，仅有寥寥数人阵亡，敌军便溃逃了。克鲁克部落不会被征服。
 
-然而，气之部族没有看到我们身处的绝境，也没有看到我们面对的威胁；我甚至怀疑，即便本部落的大工匠将自己知道的一切告诉他们，他们也不会倾听。他们看到的只是自己的创造工具被用于毁灭，美丽的发明被用于如此骇人的事，自己亲爱而聪慧的“孩子”制造了规模比他们见过的大上数百倍的血腥杀戮。他们谴责了我们，那些已经开始与我们来往的巨人也迅速退回山中。他们不再欢迎我们使用他们的技术，甚至也许连我们住在他们的群山附近都不欢迎。
+然而，气之部族没有看到我们身处的绝境，也没有看到我们面对的威胁；我甚至怀疑，即便本部落的大工匠将自己知道的一切告诉他们，他们也不会倾听。他们看到的只是自己用于创造的工具被拿来毁灭，精妙的发明沦为如此骇人的凶器，自己挚爱而聪慧的“孩子”竟制造出规模比他们生平所见大上数百倍的血腥杀戮。他们谴责了我们，那些已经开始与我们来往的巨人也迅速退回山中。他们不再容许我们使用他们的技术，甚至或许连我们栖身于他们的群山附近也不再欢迎。
 
 我们会想念他们的陪伴，他们古老的智慧，和他们那谨慎的善意。我们不会怀念他们那娇气怯懦的无知和浮夸的自以为是。]], "_t")
 
@@ -2684,7 +2684,7 @@ t([[A Reminder to Our Constituents:
 
 Any votes for an individual candidate for office cease to be valid once the primaries are over, and the field has been narrowed down to two (or rarely three, in a close race) candidates.  At this point, you cannot vote for your candidate; instead, a competition will be held, after which its victor will be awarded with the position.  The vote you are submitting now determines how they will be competing.  While we cannot enforce how or why you vote, we request that you respect the spirit of our system, and select a competition which reflects the candidates' capability to handle the responsibilities of the Chief Councilor position.]], [[敬告广大选民：
 
-初选结束后，所有投给个别候选人的选票都将失效，候选人将缩减至两名（如果票数接近，极少数情况下会是三名）。届时，您将不能再投票支持您的候选人；接下来会举行一场比赛，由胜利者获得职位。您现在的投票将决定他们以何种方式竞争。我们无法强制规定您如何投票，也无法规定您出于何种动机投票，但仍请您尊重我们体制的精神，选择能反映候选人履行议长职责能力的比赛项目。]], "_t")
+初选结束后，所有投给候选人本人的选票都将失效，候选人名单将缩减至两名（若票数接近，极少数情况下会是三名）。届时，您将不能再投票支持心仪的候选人；取而代之的是一场竞赛，由胜出者就任该职。您现在投下的选票，将决定他们以何种方式展开较量。虽然我们无法强制规定您的投票方式与动机，但仍请您尊重本制度的精神，选出一项能够检验候选人是否胜任议长职责的比赛项目。]], "_t")
 t("a wrinkled pamphlet", "一本起皱的小册子", "_t")
 t([[A Plea from the Volunteer's Bureau of Gaming:
 
@@ -2696,13 +2696,13 @@ v9.8 uses the "Crumbling Divide" map, providing a barrier that eliminates the po
 
 The consumer edition of this game, v6.0, has won countless awards for its engaging and challenging play, with special attention given to the diverse array of viable strategies and skills tested by it.  Both sides agreed it was a fair game in the Marshall's election, as v1.0; v9.8 is unlikely to disappoint as a method of selecting our next leader.  Vote for [i]Automobiles and Automatons v9.8[/i] this year, and you will not be let down by its winner.]], [[游戏志愿者局的请愿：
 
-我们再一次面临着为议长竞选选定比赛项目的投票。这固然是我们政府中最具声望的职位，但切莫忘记，它或许也是最错综复杂、对我们人民的命运肩负着最重大责任的职位。议长的职责不仅需要审慎、理性的远见，还需要能在短时间内控制突发局面的急智；然而，他或她又必须清楚此类果断行动会立下何种先例、引发哪些意料之外的后果，绝不能轻率行事或意气用事。那样的领袖驱使起我们的公民与军队来，就像醉汉挥舞玻璃瓶一般，根本不在乎手中的武器是否会在过程中摔得粉碎。他或她必须能够提出富有创造性的方案来解决问题，同时对外部建议保持开放态度；既要善于识人，能够从结识的人中挑选出最有价值的贤才，又要善于劝导，说服他们去承担最适合自己的工作……总而言之，这一职位需要极多心智上的才能。因此，这项比赛也应当能够全面考验这些才能。
+我们再一次面临着为议长竞选选定比赛项目的投票。这固然是我们政府中最具声望的职位，但切莫忘记，它恐怕也是最复杂难当、对全体国民命运肩负最重责任的职位。议长的职责不仅需要审慎、理性的远见，还需要能在短时间内控制突发局面的急智；然而，身居此位者又必须清楚此类果断行动会立下何种先例、引发哪些意料之外的后果，绝不能轻率行事或意气用事。那样的领袖驱使起我们的公民与军队来，就像醉汉挥舞玻璃瓶一般，根本不在乎手中的武器是否会在过程中摔得粉碎。议长还必须能够提出富有创造性的方案来解决问题，同时虚心听取外部建议；既要善于识人，能够从结识的人中挑选出最有价值的贤才，又要善于劝导，说服他们去承担最适合自己的工作……总而言之，这一职位对心智才能的要求极高。因此，这项比赛也应当能够全面考验这些才能。
 
-在本次选举中，我们正式推荐桌面游戏[i]汽车与机器人第9.8版[/i]，这是去年在城市卫兵队长角逐中首次引入的那款游戏的改良版本。它那“石油朋克”式的科学奇幻设定，虽说或许容易被当作脱离现实而遭人轻视，但却拥有一套自洽的内部规则，迫使玩家去了解并适应一种全新的现状，正如我们的领袖必须愿意从正在发生的事态中学习并迅速适应一样；不仅如此，由于这款游戏已经问世一年，市面上已有许多探讨其策略的书籍，它同样能检验候选人的长期记忆——正如我们的领袖必须铭记历史，重现先辈的成功，同时避免重蹈他们的覆辙。第9.8版的规则与先前版本有所差异，但又并非完全不同，这使得那些策略书籍只有一部分内容依然准确，正如先辈的智慧只反映了他们所处的时代，而非如今这个日新月异的世界。
+在本次选举中，我们正式推荐桌面游戏[i]汽车与机器人第9.8版[/i]，这是去年在城市卫兵队长角逐中首次引入的那款游戏的改良版本。它那“石油朋克”式的科学奇幻设定，虽然容易被视作脱离现实而遭人轻视，却拥有一套自洽的内部规则，迫使玩家了解并顺应全新的局势，正如我们的领袖必须善于从时局变化中学习并迅速适应一样；不仅如此，由于这款游戏已经问世一年，市面上已有许多探讨其策略的书籍，它同样能检验候选人的长期记忆——正如我们的领袖必须铭记历史，重现先辈的成功，同时避免重蹈他们的覆辙。第9.8版的规则与先前版本有所差异，但又并非完全不同，这使得那些策略书籍只有一部分内容依然准确，正如先辈的智慧只反映了他们所处的时代，而非如今这个日新月异的世界。
 
 第9.8版采用“破碎两极”地图，其中的一道屏障杜绝了激进玩家速战速决的可能，从而考验玩家长远布局的能力；然而，由于屏障两侧都存在非玩家控制的敌人，玩家仍须制定短期规划，以确保自身存活，并在屏障消散时占据有利态势。非玩家敌人遵循一套可预测的规则，排除了运气因素的干扰；同时，我们的通灵师已经找到了一种将同一个灵魂意识复制到两尊棋子人偶中的方法，这意味着双方玩家将使用完全相同的谈判者人偶组合来展现自己的外交手腕。（与往常一样，这些人偶在设计上确保至多一个月后便会释放其中的灵魂，从而尽可能人道地对待亡者。）
 
-这款游戏的消费级版本——第6.0版，已凭借其引人入胜且极具挑战性的玩法斩获了无数奖项，其中它那丰富多样的可行策略与所考验的各类技能更是备受瞩目。在城市卫兵队长的选举中，当时采用的第1.0版便被双方公认为一场公平的博弈；如今作为选拔我们下一任领袖的方式，第9.8版想来也不会令人失望。今年请为[i]汽车与机器人第9.8版[/i]投上一票吧，它的胜出者定不会让你失望。]], "_t")
+这款游戏的消费级版本——第6.0版，已凭借其引人入胜且极具挑战性的玩法斩获了无数奖项，其中它那丰富多样的可行策略与所考验的各类技能更是备受瞩目。在城市卫兵队长的选举中，当时采用的第1.0版便被双方公认为一场公平的博弈；如今用来选拔我们的下一任领袖，第9.8版想必同样不负众望。今年请为[i]汽车与机器人第9.8版[/i]投上一票吧，最终的胜出者定不会令您失望。]], "_t")
 t("a fading poster", "一个发旧的海报", "_t")
 t([[Councilor Tantalos, unlike that cowardly wimp Chief Councilor Kasyros, knows just what to do to solve the steam shortages, and isn't afraid to do it!  Even though he can't reveal his plan yet for security reasons, the Geothermal Authority and our military's highest generals have assured us that his plan would work, without requiring us to ration steam usage or regulate our appliances; let's see Tantalos show that old geezer what-for, and end this drought for good!
 
@@ -2755,7 +2755,7 @@ I intend to trust the only advice our ancestors gave us in the Official Historie
 或许这几年，政治讨论变得有些……浑浊不清了。今日的辩论中到处都是争吵和中伤，让人很难相信过去的议员们除了自己的仕途，还会考虑其他事情，也很难相信激烈的情感表达会出于政治作秀以外的原因。不过，即使那些议员们像我们一样器量狭小而自私，他们也未曾让这些私心影响正史的记录，一次也没有。
 
 我打算信任祖先们在正史中给出的唯一建议。我恳请你们也都信任这条建议。]], "_t")
-t("excerpts from a Council meeting transcript (1)", "一份议会文字记录片段 (1)", "_t")
+t("excerpts from a Council meeting transcript (1)", "议会会议记录节选 (1)", "_t")
 t([[The Steam Council has been called to order, with Chief Councilor Tantalos presiding.  
 
 TANTALOS: "Greetings, my fellow- heh, now [i]lesser[/i] Councilors!  It is my pleasure to finally lead the proceedings.  The agenda for today..." Ruffles through papers. "Is irrelevant, for I have a solution to every malady mentioned therein.  The first order--"
@@ -2790,11 +2790,11 @@ TANTALOS: "Such undignified conduct!  All because you can't accept that the publ
 
 托马克：叹气。“不幸的是，就在克鲁克兽人的地盘底下。那确实是个有潜力的源头，为它提供能量的岩浆也不像我们地底下的那样已经枯竭，但是在那里挖掘会……好吧，我们都知道他们能多快地把建筑工具变成足以匹敌我们武器的兵器。如果我们把在那里开采所需的最新式采矿工具带过去————”
 
-坦塔洛斯：大笑。“采矿工具！你把我当成是怎样的傻瓜？帕拉奎，告诉我那些只有齐腰高、在大陆上到处搜寻兽人反叛者的可笑小个子战士们在想什么。”举起手打断荣誉议员卡西罗斯。“我向你保证，这确实相关。”
+坦塔洛斯：大笑。“采矿工具！你把我当成什么傻瓜了？帕拉奎，告诉我那些只有齐腰高、在大陆上到处搜寻兽人反叛者的可笑小个子战士们在想什么。”举起手打断荣誉议员卡西罗斯。“我向你保证，这确实与正题有关。”
 
 帕拉奎：“不满……根源是深藏已久、不断积聚的怨恨。有些人想消灭克鲁克兽人，也有人想监禁他们。两派都无力直接介入，但肯定能提供某种形式的支援。”
 
-坦塔洛斯：“那么，只要谈判得当，就能让那些对付兽人经验[i]极其丰富[/i]的小东西来协助我们，让在克鲁克兽人境内的一切行动更易掌控。至少，我们可以取得那些已被长期证明能割断兽人喉咙的武器装备……自然，我们确实得想法子改成我们的尺寸。”
+坦塔洛斯：“那么，只要谈判得当，就能让那些对付兽人经验[i]极其丰富[/i]的小东西来协助我们，让在克鲁克兽人境内的一切行动更易掌控。至少，我们可以弄到那些久经考验、足以割断兽人喉咙的武器装备……自然，我们确实得想法子改成我们的尺寸。”
 
 帕拉奎：“他们有个种族，护甲可以给我们用。穿起来有点紧，但是足够了。”
 
@@ -2802,10 +2802,10 @@ TANTALOS: "Such undignified conduct!  All because you can't accept that the publ
 
 卡西罗斯：[这一发言被认为言辞过于粗鄙，经4比2投票表决从记录中删除。]
 
-坦塔洛斯：“真是不成体统的发言啊！这一切只因为你不能接受群众想要回他们的蒸汽。他们想要蒸汽的愿望，超过了留下那些肮脏的小绿皮的愿望，超过了对弄脏自己双手的恐惧，也超过了按[i]你[/i]的方法做事的愿望。所以！兹认定我们能从中获益良多，认定我们拥有或能够取得实施这一计划的手段，也认定这正是选民之所愿。我看不需要进一步讨论了。纳沙尔，之后我想跟你讨论一个魔杖的事情。散会。”
+坦塔洛斯：“真是不成体统的发言啊！这一切只因为你不能接受群众想要回他们的蒸汽。他们对蒸汽的渴望，胜过留着那些肮脏的小绿皮，胜过害怕弄脏双手，也胜过按[i]你[/i]的法子行事。所以！兹认定我们能从中获益良多，认定我们拥有或能够取得实施这一计划的手段，也认定这正是选民之所愿。我看不需要进一步讨论了。纳沙尔，之后我想跟你谈谈一根魔杖的事。散会。”
 
 [此时，卡西罗斯议员在正式辞去议会职务前发表了一篇长篇演讲。演讲另有文件记录。] ]], "_t")
-t("excerpts from a Council meeting transcript (2)", "一个议会文字记录片段 (2)", "_t")
+t("excerpts from a Council meeting transcript (2)", "议会会议记录节选 (2)", "_t")
 t([[(Ink has been spilled on this transcript - you can only read certain passages.)
 
 ???: "[...]ame me for this!  YOUR mechanics examined that airship, YOUR equipment was used to repair it, and it's YOUR fault it went down!"
@@ -2850,7 +2850,7 @@ TANTALOS: "The meeting has been adjourned.  You should be training our necropsyc
 
 [……]
 
-将“就算好设备射中或者刺中潘多尔议员的脸，他也认不出那是好设备”这句话记入记录的动议，以3比1通过，议员坦塔洛斯弃权。
+将“就算好设备迎面射中或刺中潘多尔议员，他也照样不识货”这句话载入会议记录的动议，以3比1通过，议员坦塔洛斯弃权。
 
 将“托马克议员的长袍闻起来有苦艾酒和流浪汉的味道”这句话记入记录的动议，以3比1通过，议员坦塔洛斯弃权。
 
@@ -2858,20 +2858,20 @@ TANTALOS: "The meeting has been adjourned.  You should be training our necropsyc
 
 [……]
 
-坦塔洛斯：“如果你们都闹够了……到底情况有多糟糕？我想要细节和事实，而不是指责。”
+坦塔洛斯：“如果你们都闹够了……情况到底有多糟糕？我要听细节和事实，不要听指责。”
 
 托马克：“你不想听指责，是因为整件事都是你的主意！都是你的错，才害得我们————”
 
-谴责坦塔洛斯议员把托马克议员扔出窗外的动议未被通过（1比1，议长身份打破平局），议员帕拉奎、纳沙尔和潘多尔弃权。
+谴责坦塔洛斯议员把托马克议员扔出窗外的动议未获通过（1比1，议长身份打破平局），议员帕拉奎、纳沙尔和潘多尔弃权。
 
 [……]
 
-坦塔洛斯：“所以，市集里少了几个饭桶，克鲁克兽人已经开始在大陆行动。在我看来，他们目前不归我们负责————那些“联合王国”和“太阳堡垒”的家伙们可以对付。多亏了潘多尔的斥候，我们有了一件武器，可以对准克鲁克部落的老家形成威慑，应该能给我们争取更多时间。我们应该用这段时间加强守备……并考虑其他方案。散会。”
+坦塔洛斯：“所以，市集里少了几个饭桶，克鲁克兽人已经开始在大陆行动。在我看来，他们目前不归我们负责————自有那些‘联合王国’和‘太阳堡垒’的家伙去对付。多亏了潘多尔的斥候，我们有了一件武器，可以对准克鲁克部落的老家形成威慑，应该能给我们争取更多时间。我们应该用这段时间加强守备……并考虑其他方案。散会。”
 
 帕拉奎：“其他方案？”
 
 坦塔洛斯：“已经休会了。你现在应该去训练我们的通灵师，议员。”]], "_t")
-t("excerpts from a Council meeting transcript (3)", "一个议会文字记录片段 (3)", "_t")
+t("excerpts from a Council meeting transcript (3)", "议会会议记录节选 (3)", "_t")
 t([[TANTALOS: "Tell the others of the unfortunate developments, Palaquie."
 
 PALAQUIE: "The Kruk Orcs, under %s, appear to have pushed to the last bastion of the Sunwall forces...  none of my visions predict this ending favorably for anyone of non-Orcish descent.  With the Sunwall gone, there will be no further distractions for the Kruk.  In short, the Sunwall are doomed - and we are next."
@@ -2975,7 +2975,7 @@ Once upon a time, there was a Doomelf by the name of <?=Lore.pocket_time_winner.
 
 Once upon a time, there was a Shalore Adventurer by the name of <?=Lore.pocket_time_winner.name?>, who was quite certain of what he was doing.  He'd learned an extremely uncommon set of abilities - great talent with unarmed martial arts, some psychic potential to swing a staff in the air while leaving his hands free, stone magic that used his punches as a focus to blast foes with a hailstorm of earthen missiles - and once he had enough practice to master a few of these, he started effortlessly destroying any foe he faced... until he encountered the Weirdling Beast.  The battle was intense, and soon, both were on the verge of death, on opposite sides of the fortress's foyer; the Adventurer knew he couldn't afford to rush in close to finish the beast off, so he launched a pair of earthen missiles at it instead.  However, the moment they left his hands, he felt the grip of hard bone around his waist, legs, and back, pulling him at an incomprehensible speed into the Weirdling Beast's grasp.  Perhaps <?=Lore.pocket_time_winner.name?> could have survived an ensuing fistfight, but he had been pulled faster than his own missiles could fly, and now he found himself between the stony projectiles and their original target--
 
-Once upon a time, a great spirit put down its pen and closed its notebook, sighing in frustration.]], [[<? Lore.init_pocket_time_data() ?>从前，有个半身人炼金术士叫做<?=Lore.pocket_time_winner.name?>。她与可靠的傀儡一起向巨魔沼泽进发，把沿途的敌人消灭殆尽；不过，遇到普罗克斯时，他弯下腰来，在离她的脸仅几英寸、完全处于炸弹爆炸范围内的地方大吼，她顿时慌了，从腰带上拽下一个炼金瓶————
+Once upon a time, a great spirit put down its pen and closed its notebook, sighing in frustration.]], [[<? Lore.init_pocket_time_data() ?>从前，有个半身人炼金术士叫做<?=Lore.pocket_time_winner.name?>。她与可靠的傀儡一起向巨魔沼泽进发，把沿途的敌人消灭殆尽；不过，遇到普罗克斯时，他弯下腰来，凑到离她脸庞仅几英寸的地方大吼，整个人完全处在炸弹的爆炸范围内；她顿时慌了神，从腰带上扯下一个炼金瓶————
 
 从前，有个矮人狂战士名叫<?=Lore.pocket_time_winner.name?>。当他的朋友被兽人战士砍倒时，他正穿过瑞库纳的大厅逃命，却迎面撞上了两个兽人，然后————
 
@@ -2983,17 +2983,17 @@ Once upon a time, a great spirit put down its pen and closed its notebook, sighi
 
 从前————
 
-从前，有位名叫<?=Lore.pocket_time_winner.name?>的伟大英雄，是一名矮人岩石守卫。旅程刚开始，她就含糊不清地咒骂着世道不公，随后耸耸肩，继续前行。她与最亲近的同伴一道从瑞库纳逃离，用自然能力清除了深渊咆哮与迷宫里的堕落之力，从嗜杀的代号“Z”的魔掌中救出了一个叫做“夺心魔”的奇怪新生物，甚至连岱卡拉的巨人向她扔来的巨石也没能阻挡她。她势不可挡地向前推进，消灭了众多曾经伤害过许多人的威胁。她发现了失落的孔克雷夫宝库，让最后几个最初被造出来的食人魔安息，从卡洛·斐济邪教徒的魔掌中救出了一个姑娘，最终站在了恐惧王座的塔门前，技艺历经锤炼，满载旅程中找到的各种珍奇装备。她一边向上攀登，一边与一波波蹒跚的不死生物战斗，终于与领主正面交锋。这时，一个骷髅战士从后袭来。它用战锤使出一记震慑打击，恰好砸中了她唯一的野性纹身所在之处。她头昏眼花，脚步踉跄，试图激活纹身的力量；直到一阵可怕的寒流蔓延到四肢，将她封在冰中，她才清醒过来————
+从前，有位名叫<?=Lore.pocket_time_winner.name?>的伟大英雄，是一名矮人岩石守卫。旅程刚开始，她就含糊不清地咒骂着世道不公，随后耸耸肩，继续前行。她与最亲近的同伴一道从瑞库纳逃离，用自然能力清除了深渊咆哮与迷宫里的堕落之力，从嗜杀的代号“Z”的魔掌中救出了一个叫做“夺心魔”的奇怪新生物，甚至连岱卡拉的巨人向她扔来的巨石也没能阻挡她。她势不可挡地向前推进，铲除了众多曾残害世人的祸患。她发现了失落的孔克雷夫宝库，让最后几名初代食人魔得以安息，从卡洛·斐济邪教徒的魔掌中救出了一个姑娘，最终站在了恐惧王座的塔门前，技艺历经锤炼，满载旅程中找到的各种珍奇装备。她一边向上攀登，一边与一波波蹒跚的不死生物战斗，终于与领主正面交锋。这时，一个骷髅战士从后袭来。它用战锤使出一记震慑打击，恰好砸中了她唯一的野性纹身所在之处。她头昏眼花，脚步踉跄，试图激活纹身的力量；直到一阵可怕的寒流蔓延到四肢，将她封在冰中，她才清醒过来————
 
 从前，有个自然精灵召唤师叫做<?=Lore.pocket_time_winner.name?>，在一条蛇旁开始了旅程，这条蛇对时间魔法的精通程度异乎寻常————
 
-从前，有个名叫<?=Lore.pocket_time_winner.name?>的可怕恶棍，是一名食人魔收割者，迷上了魔法大爆炸洞穴中被污染的晶体结构。他先在深夜淹死了最后的希望城的一名守卫，偷走她的附魔戒指，随后便一路在大陆上大肆破坏，吸取被战斧砍死或被长剑刺穿的对手的力量，每夺走一条性命，就变得更加强大。他加入大腐化者的阵营，袭击伊格，确保没有什么能阻止他的奥术瘟疫散播，之后把沙虫女皇之心带到魔法大爆炸污染的土地上，将它的自然祝福腐化成枯萎的苦难之源。他坐视一个邪教献祭少女、召唤他们的恶魔主人，只为亲手杀死它。他一想到前往远东，亲眼看着四支兽人大军溃散流血、肿块和疮遍布他们的皮肤、生命缓慢地从眼中流失，就垂涎不已。沃尔部落最好的战士也无法阻止他劫掠兵器库，但一个瘸腿而病弱的兽人撑起身子，靠在封印的门上，求他别打开；他只是大笑，在走向门时用靴子碾碎了兽人的头颅，然后踢倒了门，却随即感到自己的骨甲在一大群强大得难以形容的七彩巨龙喷出的吐息风暴中解体。即使是<?=Lore.pocket_time_winner.name?>也知道什么时候该从战斗中逃跑，在激活“相位之门”符文的同时握紧了拳头；当刺眼的闪光消失时，他发现自己几英寸外就是————
+从前，有个名叫<?=Lore.pocket_time_winner.name?>的可怕恶棍，是一名食人魔收割者，迷上了魔法大爆炸洞穴中被污染的晶体结构。他先在深夜淹死了最后的希望城的一名守卫，偷走她的附魔戒指，随后便一路在大陆上大肆破坏，吸取被战斧砍死或被长剑刺穿的对手的力量，每夺走一条性命，就变得更加强大。他加入大腐化者的阵营，袭击伊格，确保没有什么能阻止他的奥术瘟疫散播，之后把沙虫女皇之心带到魔法大爆炸污染的土地上，将它的自然祝福腐化成枯萎的苦难之源。他坐视一个邪教献祭少女、召唤他们的恶魔主人，只为亲手杀死它。他一想到前往远东，亲眼看着四支兽人大军溃散流血、肿块与溃疮遍布他们的皮肤、生命缓慢地从眼中流失，就垂涎不已。沃尔部落最好的战士也无法阻止他劫掠兵器库，但一个瘸腿而病弱的兽人撑起身子，靠在封印的门上，求他别打开；他只是大笑，迈步走向门边时用靴子碾碎了兽人的头颅，随即踹倒了门，却随即感到自己的骨甲在一大群强大得难以形容的七彩巨龙喷出的吐息风暴中解体。即使是<?=Lore.pocket_time_winner.name?>也知道什么时候该从战斗中逃跑，在激活“相位之门”符文的同时握紧了拳头；当刺眼的闪光消失时，他发现自己几英寸外就是————
 
 从前，有个魔化精灵叫<?=Lore.pocket_time_winner.name?>，幸运地因一次落星撞击而摆脱了恶魔的心灵控制，随后便动身，试图用新获得的力量逃离困住她的轨道地狱。那些调查员和切割者是为折磨囚徒而设计的，过于脆弱，无法应付直接交战；在她的烈火之刃面前，他们几乎和那些未经转变、除了文书工作外没什么技能的红宝石之子一样轻易倒下。很快，她开始觉得，灌注到体内的恶魔魔法说不定已让她接近无敌。当一个恶魔雕像呼唤她时，她毫不犹豫地试着吸收它更多的力量，根本没注意到雕像召唤了一个乌鲁洛克的精英卫兵————
 
-从前，有个永恒精灵冒险者叫<?=Lore.pocket_time_winner.name?>，他很清楚自己在做什么。他学会了一套相当不寻常的能力————了不起的空手武术天赋，一种能让法杖在空中挥舞、同时腾出双手的心灵潜能，以及以拳击为媒介、用冰雹般的石弹轰击敌人的石系魔法————练到精通其中几项后，他便开始轻而易举地消灭所有遇到的敌人……直到他遇到了异形触手。战斗非常激烈，不一会儿，双方都濒临死亡，分处要塞前厅的两端；冒险者知道自己不能贸然冲上前近距离解决那野兽，于是改为向它发射了两枚石弹。然而，石弹刚离手，他就感到坚硬的骨爪紧紧扣住了腰、腿和后背，以快得难以理解的速度将他拖到异形触手的掌中。或许<?=Lore.pocket_time_winner.name?>能在随后的近身搏斗中活下来，但他被拖动的速度比石弹飞行还快，现在他发现自己处在这些石制投射物和它们原来的目标之间————
+从前，有个永恒精灵冒险者叫<?=Lore.pocket_time_winner.name?>，他很清楚自己在做什么。他学会了一套相当不寻常的能力————了不起的空手武术天赋，一种能让法杖在空中挥舞、同时腾出双手的心灵潜能，以及以拳击为媒介、用冰雹般的石弹轰击敌人的石系魔法————练到精通其中几项后，他便开始轻而易举地消灭所有遇到的敌人……直到他遇到了异形触手。战斗非常激烈，不一会儿，双方都濒临死亡，分处要塞前厅的两端；冒险者知道自己不能贸然冲上前近距离解决那野兽，于是改为向它发射了两枚石弹。然而，石弹刚离手，他就感到坚硬的骨爪紧紧扣住了腰、腿和后背，以匪夷所思的速度将他拖向异形触手的掌中。或许<?=Lore.pocket_time_winner.name?>能在随后的近身搏斗中活下来，但他被拖动的速度比石弹飞行还快，此刻他发现自己正夹在这些石弹与原本的目标之间————
 
-从前，一个伟大的灵魂放下了它的笔，合上了它的笔记本，沮丧地叹气。]], "_t")
+从前，一位伟大的灵魂放下笔，合上笔记本，沮丧地叹了口气。]], "_t")
 t("a telepathic message <The Tale of Maj'Eyal>", "心灵传讯《马基·埃亚尔的传说》", "_t")
 t([[<? Lore.init_pocket_time_data() ?>Once upon a time, there was <?=Lore.pocket_time_winner.race?> <?=Lore.pocket_time_winner.class?> by the name of <?=Lore.pocket_time_winner.name?>.  <?=Lore.pocket_time_winner.HeShe?> came from humble beginnings, dealing with minor threats like the mad nature-guardian Norgos or yet another reincarnation of Kor'Pul, but as <?=Lore.pocket_time_winner.heshe?> traveled throughout the land, <?=Lore.pocket_time_winner.heshe?> grew stronger and more skilled, and began to take on ever more fearsome opponents.  <?=Lore.pocket_time_winner.HeShe?> purged the corrupted horrors of Yiikgur and claimed the long-forgotten flying fortress for <?=Lore.pocket_time_winner.himher?>self, but even this was a mere stepping stone on the way to the tower of Dreadfell.  The Master, a necromancer of terrible power and even more terrible sadism, waited for <?=Lore.pocket_time_winner.himher?> there with an army of the undead, clutching an ancient weapon of incredible power...  but <?=Lore.pocket_time_winner.name?> bravely pressed on, cutting through the hordes of skeletons and ghouls, prevailing where so many others had failed.  Eventually, <?=Lore.pocket_time_winner.heshe?> stood victorious over the vampire's body, and took the Staff of Absorption with <?=Lore.pocket_time_winner.himher?>, safely away from undead hands.  Maj'Eyal was safe once more.
 
@@ -3149,15 +3149,15 @@ At this point, it should go without saying that reckless use of magic is a dire 
 Fortunately, there is an alternative available!  With the proper respect, care, and concentration given to Nature, one can be rewarded with powers rivaling or besting the popular uses of magic.  On the civilian level, summoned fireflies can replace magical lighting, regeneration salves can replace healing spells, and accelerated crop growth makes for a far more nutritious diet than conjured foodstuffs.  For martial purposes, there's very little that can stand up to the powers of Nature.  An experienced disciple of Eyal can summon loyal beasts faster than any mage can blast them, crush spellswords of all types with draconic might, or dissolve a necromancer's army in a tide of corrosive ooze.  And if the disciple in question is familiar with the practices of the Ziguranth...  We do not condone their approach to defending nature, but their techniques speak for themselves when facing a hostile mage.  The best part about these abilities, though, is that they are self-limiting!  There is no potential for a runaway chain reaction, or a lone megalomaniac destroying much of Eyal.  The planet willingly gives us its power, and is conscious enough to take it away if we start abusing its gifts.  Even the most powerful of Wilders cannot abuse their power to the perverse degree that a necromancer can.
 
 Thus, we're putting our efforts into two areas.  The first is advocacy of Natural alternatives to magic, talking to spellcasters to determine what they use magic for and figuring out ways to use Nature's abilities to do the same task just as well (if not more so).  We've continued the Ziguranth efforts to make all-natural replacements for Ogric runes (we predict that life expectancy is now only reduced by 40% with our newest mixtures), developed fertilizing recipes that outperform arcane methods of producing food, created wells near desert settlements otherwise dependent on water magic, and developed so many other techniques and applications that make magic just as obsolete as it is hazardous.  The second is minimizing the harm done by the arcane, by educating spellcasters on the safe, responsible, and Nature-conscious use of magic.  Not every spellcaster is evil, and in fact, some may enrich the lives of those around them!  Runic magic is at least somewhat self-limiting, and we are working with the Living Fossils guild in hopes of developing a new type of magic, one inherently linked to and limited by Nature.  Their stone-wardens have maintained perfect harmony with Nature despite constant use of the arcane; if this is truly the way forward, then we shall welcome it with open arms.
-]], [[我们承认时代正在改变。由于重新发现的东方盟友带来影响，不到一年间，联合王国已从勉强容忍魔法转为公开接纳魔法。此外，如果报告可信，瓦·埃亚尔的生态系统尽管经历了数千年不间断的魔法使用，依然健康完好。因此，我们的观点和方法必须与时俱进；我们绝不会无视新知识。
+]], [[我们承认时代正在改变。受重新取得联系的东方盟友影响，不到一年间，联合王国已从勉强容忍魔法转为公开接纳魔法。此外，如果报告可信，瓦·埃亚尔尽管数千年来从未间断过使用魔法，其生态系统依然健康完好。因此，我们的观点和方法必须与时俱进；我们绝不会无视新知识。
 
-事到如今，鲁莽使用魔法会对……几乎一切构成严重威胁，应当已经不言而喻。埃亚尔至今尚未完全从黄昏纪猖獗的死灵魔法造成的损害中恢复，更别说魔法大爆炸本身造成的损害。杜绝一切魔法使用，才是确保惨剧不会重演的唯一办法……但从太阳骑士和星月术士来看，较低阶的奥术运用可能并无内在的腐化或危害效果。与我们长期以来的信念相反，他们成功以安全而负责的方式使用魔法。我们还不至于盲目到否认这给人莫大的宽慰。话虽如此，这丝毫不能证明魔法最可怕的潜力不存在。也许尚未有太阳骑士或星月术士堕落到黄昏纪术士那般邪恶的深渊，或像引发魔法大爆炸的法师那般可悲而鲁莽；但这并不表示他们的魔法没有遭到滥用的可能。
+事到如今，鲁莽使用魔法会对……几乎世间一切构成严重威胁，这一点理应不言而喻。连黄昏纪猖獗的死灵魔法留下的创伤，埃亚尔至今都尚未痊愈，更遑论魔法大爆炸本身造成的浩劫。杜绝一切魔法使用，才是确保惨剧不会重演的唯一办法……但从太阳骑士和星月术士来看，较低阶的奥术运用可能并无内在的腐化或危害效果。与我们长期以来的信念相反，他们成功以安全而负责的方式使用魔法。我们还不至于盲目到否认这令人倍感宽慰。话虽如此，这丝毫不能说明魔法最可怕的隐患并不存在。也许尚未有太阳骑士或星月术士堕落到黄昏纪术士那般邪恶的深渊，或像引发魔法大爆炸的法师那般可悲而鲁莽；但这并不表示他们的魔法没有遭到滥用的可能。
 
-幸运的是，我们还有另一种选择！只要给予自然应有的尊重、关怀与专注，人们便可获得足以媲美乃至胜过魔法常见应用效果的力量。在民用方面，召唤萤火虫可以替代魔法照明，再生药剂可以替代治疗法术，加速作物生长也能提供比魔法造出的食物更有营养的饮食。在战斗中，很少有什么能抵挡自然之力。经验丰富的埃亚尔信徒能不断召唤忠诚的野兽，速度比任何法师用法术轰杀这些野兽还快；他们也能以巨龙之力击溃各种魔法战士，或用腐蚀性软泥的浪潮溶解死灵法师的军队。如果这名信徒还熟悉伊格兰斯的手段……我们不赞同他们保卫自然的方式，但面对敌对法师时，他们的技术足以证明自身价值。最妙的是，这些能力会自我限制！它们不会引发失控的连锁反应，也不会让某个妄自尊大的狂人独自毁掉埃亚尔的大片土地。星球自愿赐予我们力量，也具有足够的意识，能在我们开始滥用恩赐时将其收回。即使最强大的野性系能力者，也无法像死灵法师那样把力量滥用到反常的程度。
+幸运的是，我们还有另一种选择！只要给予自然应有的尊重、关怀与专注，人们便可获得足以媲美乃至胜过常见魔法的力量。在民用方面，召唤萤火虫可以替代魔法照明，再生药剂可以替代治疗法术，加速作物生长也能提供比魔法造出的食物更有营养的饮食。在战斗中，很少有什么能抵挡自然之力。经验丰富的埃亚尔信徒能不断召唤忠诚的野兽，速度比任何法师用法术轰杀这些野兽还快；他们也能以巨龙之力击溃各种魔法战士，或用腐蚀性软泥的浪潮溶解死灵法师的军队。如果这名信徒还熟悉伊格兰斯的手段……我们不赞同他们保卫自然的方式，但面对敌对法师时，他们的技术足以证明自身价值。最妙的是，这些能力会自我限制！它们不会引发失控的连锁反应，也不会让某个妄自尊大的狂人独自毁掉埃亚尔的大片土地。星球自愿赐予我们力量，也具有足够的意识，能在我们开始滥用恩赐时将其收回。即使最强大的野性系能力者，也无法像死灵法师那样把力量滥用到反常的程度。
 
-因此，我们正把精力投入两个领域。第一是倡导用自然力量代替魔法：与施法者交谈，了解他们使用魔法的目的，再设法用自然能力同样出色、甚至更好地完成任务。我们延续伊格兰斯的工作，为食人魔符文制作全天然替代品（据我们估计，最新配方现在只会使预期寿命缩短 40%），研制胜过奥术食物生产方法的肥料配方，在原本依赖水系魔法的沙漠聚居地附近开凿水井，并开发了无数其他技术与应用，使魔法显得既危险又过时。第二是把奥术造成的危害降至最低，教导施法者以安全、负责且顾及自然的方式使用魔法。并非每个施法者都是邪恶的；事实上，有些人或许能改善身边人的生活！符文魔法至少在一定程度上会自我限制；我们也正与活化石公会合作，希望开发一种与自然内在相连、受自然约束的新魔法。他们的岩石守卫尽管不断使用奥术，仍与自然保持着完美和谐；如果这确实是未来之路，我们将张开双臂欢迎它。
+因此，我们正把精力投入两个领域。第一是倡导用自然力量代替魔法：与施法者交谈，了解他们使用魔法的目的，再设法用自然能力同样出色、甚至更好地完成任务。我们延续伊格兰斯的工作，为食人魔符文制作全天然替代品（据我们估计，最新配方现在只会使预期寿命缩短 40%），研制比奥术造食更胜一筹的肥料配方，在原本依赖水系魔法的沙漠聚居地附近开凿水井，并开发了无数其他技术与应用，使魔法显得既危险又过时。第二是把奥术造成的危害降至最低，教导施法者以安全、负责且顾及自然的方式使用魔法。并非每个施法者都是邪恶的；事实上，有些人或许能改善身边人的生活！符文魔法至少在一定程度上会自我限制；我们也正与活化石公会合作，希望开发一种与自然天生契合、且受自然约束的新型魔法。他们的岩石守卫尽管不断使用奥术，仍与自然保持着完美和谐；如果这确实是未来之路，我们将张开双臂欢迎它。
 ]], "_t")
-t("a leaf-bound journal", "一本被树叶包裹的笔记", "_t")
+t("a leaf-bound journal", "一本以树叶装订的日记", "_t")
 t([[[i](You see here a leaf-bound journal; the moment you open it, it begins to wither and crumble.  You manage to rip out one page; it is still disintegrating, but slowly enough that you can read it before it turns to dust.)[/i]
 
 Another vandalized poster.  Calling us traitors, collaborators, declaring themselves the True Ziguranth.  Fools, the lot of them.
@@ -3208,9 +3208,9 @@ t("a very old journal (3)", "非常古老的日志 (3)", "_t")
 t([[I don't like automatons.  Machines that operate by themselves, with no personal input...  why, they don't require any skill or ability to operate!  You need only rely on what someone else has done by inventing it!  Mark my words, our dependence on these things will be the death of us, making us weak in body and mind...  but I must admit, they have gotten the job done.  Only a few days after we brought in these arachnoid contraptions, they excavated enough of the offending cavern (and presumably purged enough of whatever pollutant was down there) that living workers are once again willing to work in the nearby areas.  I don't care if it was superstition or what, because we're going to make quota for this month - those caves had a lot of vents to work with!
 
 Still not sure why the Council confiscated the cargo from the third machine we sent down there, but whatever.  Those uppity do-nothings can keep the gold or jewels or whatever was in there.
-]], [[我不喜欢自动机械。那些机器居然可以自己行动，不需要人的干涉……哼，这根本不需要任何操纵的技巧和能力！你只需要依赖那些发明它的人所做的事情就可以了！记住我的话，依赖这些东西迟早会害死我们，让我们的身体和头脑都变得虚弱……但我必须承认，它们确实完成了任务。我们调来这些机械蜘蛛才几天，它们就把那个惹麻烦的洞穴挖开了足够大的一片（大概也把底下不知什么污染物清掉了不少），让活着的工人们又愿意到附近一带干活了。我才不在乎这是不是迷信，因为我们这个月能完成指标了——那些洞穴里有好多地热口可以利用！
+]], [[我不喜欢自动机械。无需人手干预就能自行运转的机器……哼，操作起来根本不需要任何技巧和本事！你只需坐享发明者弄出来的现成成果就行了！记住我的话，依赖这些玩意儿迟早会害死我们，让我们的身体和头脑都变得孱弱……但我必须承认，它们确实把活儿干成了。我们调来这些机械蜘蛛才几天，它们就把那个惹麻烦的洞穴挖开了足够大的一片（大概也把底下不知什么污染物清掉了不少），让活生生的工人们又愿意到附近一带干活了。我才不管之前那是不是迷信，反正我们这个月能完成指标了——那些洞穴里有好多地热口可以利用！
 
-我到现在还是不明白，为什么议会要没收我们派下去的第三台机器带回来的货物，但是管他呢。不管里面是什么黄金珠宝，就让那些高高在上的废物拿去玩吧。
+我到现在还是不明白，为什么议会要没收我们派下去的第三台机器带回来的货物，不过管他呢。不管里头是什么黄金珠宝，就让那些高高在上的废物留着吧。
 ]], "_t")
 
 ------------------------------------------------
@@ -3234,9 +3234,9 @@ I can barely bring myself to tell You the indignity I suffer through in service 
 
 I am sorry, my god - were I in a better position, Your rebirth would not be contingent on #{italic}#negotiating#{normal}# with the unworthy souls trespassing in Your world...  but I cannot afford the risk of using force.  Perhaps it is some minor consolation that You will now be able to personally show them Your fury.]], [[工作仍在继续，很快所有人都将知晓他们新神的名讳。哪怕只是触碰手中仅有的这只“手”，也足以让我为兄弟们的罪孽落泪，却又急切地盼着你被肢解的身躯重归完整……埃亚尔的深处将成为重铸你的熔炉，上方那些新近排空的岩浆通道则会化作炉火。
 
-我几乎羞于告诉你，为侍奉你，我忍受了何等屈辱……一群卑劣的野蛮人——并非你的造物，因而不配得到你的怜悯——竟掌握着你躯体最后两块碎片之一。我与“气之部族”会面，提出以你极少的一部分认可与力量换取它；这份回报远远足以补偿为你重生而耗尽的地热喷口。他们却畏惧你的赐福，拒绝了我的提议。他们是个骄傲的部族，骄傲了太久，久到没有察觉自己早已一无可傲。我只见过一次如此傲慢，而气之部族的傲慢甚至更加不合时宜。他们会一直盲目而顽抗，直到覆灭的那一刻；我只需等待，届时从他们文明的尸骸中筛出那块碎片。
+我几乎羞于告诉你，为侍奉你，我忍受了何等屈辱……一群卑劣的野蛮人——并非你的造物，因而不配得到你的怜悯——竟掌握着你躯体最后两块碎片之一。我与“气之部族”会面，提出以你的一丝认可与微末力量换取它；这份回报早已绰绰有余，足以补偿为你重生而耗尽的地热喷口。他们却畏惧你的赐福，拒绝了我的提议。他们是个骄傲的部族，骄傲了太久，久到没有察觉自己早已一无可傲。如此傲慢我只见过一次，而放在气之部族身上甚至更加不合时宜。他们会一直盲目而顽抗，直到覆灭的那一刻；我只需等待，届时从他们文明的尸骸中筛出那块碎片。
 
-抱歉，我的神——若我的处境好些，你的重生本不至于取决于同这些擅闯你世界的卑贱灵魂#{italic}#谈判#{normal}#……但我承担不起动用武力的风险。或许稍可宽慰的是，如今你将能亲自向他们展现你的怒火。]], "_t")
+抱歉，我的神——若我的处境好些，你的重生本不必仰赖与这些擅闯你世界的卑贱灵魂#{italic}#谈判#{normal}#……但我承担不起动用武力的风险。或许稍可宽慰的是，如今你将能亲自向他们展现你的怒火。]], "_t")
 t("a journal (4)", "一份日志 (4)", "_t")
 t([[The foolish creations of the lesser gods have simply handed me Your mouth, in return for a few of the apostates' trinkets!  Unearthed by Dwarves, brought from a distant land by Humans, offered to me by Trolls...  None were aware of how they were helping You, so do not spare these humanoids Your wrath.  They deserve cleansing as much as the Giants, Elves, and other creatures from the lesser gods, creatures that still refuse Your blessing.
 
@@ -3246,9 +3246,9 @@ The Giants are beginning to falter, as the creations of the pettier gods inevita
 t("a journal (5)", "一份日志 (5)", "_t")
 t([[This is a time of celebration...  The Atmos have brought us a gift.  I no longer require their cooperation as a people; a handful of Blessed guards (including, in poetic irony, some of the former heretics) will suffice to keep the degenerates from disturbing Your return.  It will only be mere days until You are whole again...  You are an artist, and this world shall be Your canvas.  The degenerates will weep first at Your beauty when they behold You, then for the fate of their world, and then when they realize their sins and the fate they deserve.
 
-I will not beg You for redemption or forgiveness.  My species has already proven itself to be a treacherous, prideful mistake.  All I beg for is to live long enough to see Your masterpiece.]], [[这是一个值得庆祝的时刻……气之部族的人给我们带来了一份大礼。我不再需要他们全族的合作；几名被祝福的守卫（讽刺的是，其中还有一些曾经的异端）就足以阻止那些腐朽者干扰你的回归。再过短短几天，你就会恢复完整……你是一位艺术家，而这个世界将成为你的画布。当那些腐朽者真正亲眼看到你的时候，他们首先会为你的无上美丽哭泣，接下来会为他们世界的命运哭泣，最后，他们将会因意识到自己的罪行和应得的命运而哭泣。
+I will not beg You for redemption or forgiveness.  My species has already proven itself to be a treacherous, prideful mistake.  All I beg for is to live long enough to see Your masterpiece.]], [[这是一个值得庆祝的时刻……气之部族的人给我们带来了一份大礼。我不再需要他们全族的合作；几名被祝福的守卫（讽刺的是，其中还有一些曾经的异端）就足以阻止那些腐朽者干扰你的回归。再过短短几天，你就会恢复完整……你是一位艺术家，而这个世界将成为你的画布。当那些腐朽者亲眼目睹你的真容时，他们首先会为你的至美而泣，接着会为自己世界的命运而泣，最后，则会因认清自身的罪孽与应得的下场而泣。
 
-我不会乞求你的救赎和宽恕。我的种族已经证明，自己不过是一个背信、傲慢的错误。我所恳求的唯一一件事，就是活到亲眼见证你的杰作。]], "_t")
+我不会乞求你的救赎与宽恕。我的种族已经证明，自己不过是一个背信、傲慢的错误。我唯一的恳求，便是能活着亲眼见证你的杰作。]], "_t")
 t("a journal (6)", "一份日志 (6)", "_t")
 t([[the fragments reform
 the visage of genius and beauty is once more
@@ -3347,12 +3347,12 @@ I'll spare you the speech about insubordination, lying, and bypassing the chain 
 
 -Outpost Leader John]], [[特瑞尔，
 
-我尊重你的本意，也尊重你为保障我们安全所付出的努力；这是我没有立刻把这封信交给艾琳的唯一原因。这份条约给我们换来了什么，你有哪怕一点概念吗？你真以为没有托拉克国王的帮助，我们还能阻止各部落残余联合起来，并至少在未来几十年里成为我们的巨大麻烦吗？就算我不同意艾琳女士认为兽人应当获得救赎机会的看法，这份条约也确保了我们能从一个国家那里获得[i]巨量[/i]援助——而就在去年，这个国家还在容忍四处游荡、对法师施以私刑的团伙。
+我尊重你的本意，也尊重你为保障我们安全所付出的努力；这是我没有立刻把这封信交给艾琳的唯一原因。这份条约给我们换来了什么，你到底清不清楚？你真以为没有托拉克国王的帮助，我们还能阻止各部落残余联合起来，免得他们至少在未来几十年里成为我们的心腹大患吗？就算我不同意艾琳女士认为兽人应当获得救赎机会的看法，这份条约也确保了我们能从一个国家那里获得[i]巨量[/i]援助——而就在去年，这个国家还在容忍四处游荡、对法师施以私刑的团伙。
 
-关于抗命、撒谎和越过指挥链，我就不训斥你了，因为：第一，严格来说你“只是”在要求我犯下这些过错；第二，我有更要紧的事要做，没工夫给你写长篇训诫，何况我[i]确信[/i]你完全清楚自己错在哪里。我就直说了：永远别再想干这种事。我会留着你的信；如果你今后牵涉任何可疑的武力使用，我就会把它作为证据提交。我原以为你不至于如此。
+关于抗命、撒谎和越级行事，我就不训斥你了，因为：第一，严格来说你“只是”在要求我犯下这些过错；第二，我有更要紧的事要做，没工夫给你写长篇训诫，何况我[i]确信[/i]你完全清楚自己错在哪里。我就直说了：永远别再想干这种事。我会留着你的信；如果你今后牵涉任何可疑的动武事件，我就会把它作为证据提交。我原以为你不至于如此。
 
 -前哨站首领约翰]], "_t")
-t("a large, embossed envelope", "一个大大的，有压花的信封", "_t")
+t("a large, embossed envelope", "一个宽大的压花信封", "_t")
 t([[#{bold}#TO WHOM IT MAY CONCERN:#{normal}#
 
 Whereas, it can be assumed with 100% certainty that the individual reading this note is the most esteemed authority of the group residing on the bridge connecting Var'Eyal and the Clork Peninsula, as the construct trusted to deliver this message cannot be coerced to decode it;
@@ -3378,7 +3378,7 @@ Regards,
 
 我是首席议员坦塔洛斯，代表#{bold}#气之部族#{normal}#人民；兽人在不用一长串无礼蔑称时，会称我们为“蒸汽巨人”，这个名字颇为有趣，我们也就接受了。克拉克半岛是我们的土地；早在这些讨厌的暴徒蜂拥而入前，我们便已在此和平生活了数千年。过去，我们安居于理应属于我们的高地，俯视他们在半岛那些不值一提的偏远地区游荡，也乐得如此；然而种种不幸已迫使我们出手。
 
-我们发明的技术比你们乃至任何尚存的微型种族都要#{bold}#先进得多#{normal}#。我们的平民日常享用的奢华设备，连你们的国王都没有；我们的军队装备着可怖武器，能让毫无训练的普通人与熟练弓手旗鼓相当，也能让略有经验的射手在如此远的距离上精准杀敌，连大法师都会艳羡，只有其中最强大者例外。我们的人民非常强壮，即使按体重计算也胜过你们中的任何人，更不必说我们高耸于你们这些孩童般生物之上的优势。我们拥有数不尽的珍贵自然资源，众多才华横溢的工匠也会很快适应为出口制作较小尺寸的服装、珠宝和瓶装佳酿——当然还有许多其他优质商品。显然，贵方这些身材矮小的人民能从我们这里获益良多；眼下我们只要求克拉克半岛继续作为#{bold}#我们的#{normal}#土地，也希望贵方或许能提供一些军事或物资援助，协助我们#{italic}#处理#{normal}#兽人带来的麻烦。
+我们发明的技术比你们乃至任何尚存的微型种族都要#{bold}#先进得多#{normal}#。我们的平民日常享用的奢华设备，连你们的国王都没有；我们的军队装备着可怖武器，能让毫无训练的普通人与熟练弓手旗鼓相当，也能让略有经验的射手在超远距离上精准毙敌，除最顶尖者外，就连大法师也要为之艳羡。我们的人民非常强壮，即使按体重计算也胜过你们中的任何人，更不必说我们在你们这些孩童般的生物面前居高临下的体型优势。我们拥有数不尽的珍贵自然资源，众多才华横溢的工匠也很快便能熟练制作供出口的小尺寸服装、珠宝和瓶装佳酿——当然还有许多其他优质商品。显然，贵方这些身材矮小的人民能从我们这里获益良多；眼下我们只要求克拉克半岛继续作为#{bold}#我们的#{normal}#土地，也希望贵方能酌情提供一些军事或物资援助，协助我们#{italic}#处理#{normal}#兽人带来的麻烦。
 
 我们应该会面详谈；或者，我可以安排借给你们一件用于远程交流的神器。请尽快让这具构装体带回答复。
 
@@ -3442,11 +3442,11 @@ My apologies, but you're going to have to go back to King Tolak empty-handed - w
 
 Anyway, my advice is to request permission to send a few Shining Inquisitors to King Tolak to assist in the investigations on his end.  However they're evading detection here in the East, they either can't use it in the West or simply let their guard down once they're back home, judging from the rising arrest rates - we can help the Allied Kingdoms hit the weak link of this chain, and have the Inquisitors keep an eye on things in Maj'Eyal while they're at it.  Not that I don't trust that King Tolak intends to honor his commitment to keep those foul Ziguranth from ever pulling off anything like the Sunset Massacre again, but...  well, if a farportal altar made it onto the black market under the Allied Kingdoms' watch, possibly courtesy of a mad alchemist who lived practically next door to the King, I don't have too much faith in their ability to drag a bunch of clandestine fanatics into the light, out from the cover of that supposedly-benign Menders group.  I'm sure they're trying their hardest; all I'm suggesting is that we do the same.]], [[艾琳女士：
 
-抱歉，你只能空手回去见托拉克国王了——我们仍不知道走私者如何通过。现有最好证据是巨魔帝国港口附近沙漠传来震动（那里守卫仍太严密，在联合王国全面支援前无法正面进攻），似乎有人用地术开凿隧道；不过也可能只是马基·埃亚尔英雄未清剿干净的少数布莱亚后代在活动。探知法术也无济于事——某种反探知结界正发挥作用，却隐藏得极好，我们无法判断它来自大陆何处，也不知道影响了多少实体。唯一似乎可以确定的是，他们又拼凑出了一座远行传送门。我们知道的唯一一座就在晨曦之门正中央，而我愿意相信我们还没无能到让一队又一队奴隶贩子和走私贩子从七成守军眼皮底下走过都察觉不到。若他们真在用那座门，那他们施展的就是我们有史以来见过的最佳隐形法术。
+抱歉，你只能空手回去见托拉克国王了——我们仍不知道走私者如何通过。目前最有力的线索，是巨魔帝国港口附近的沙漠传来震动（那里守卫仍太严密，在联合王国全面支援前无法正面进攻），似乎有人用地术开凿隧道；不过也可能只是马基·埃亚尔英雄未清剿干净的少数布莱亚后代在活动。探知法术也无济于事——某种反探知结界正发挥作用，却隐藏得极好，我们无法判断它来自大陆何处，也不知道遮蔽了多少目标。眼下看来唯一能确定的是，他们又拼凑出了一座远行传送门。我们知道的唯一一座就在晨曦之门正中央，而我愿意相信我们还没无能到让一队又一队奴隶贩子和走私贩子从七成守军眼皮底下走过都察觉不到。若他们真在用那座门，那他们施展的就是我们有史以来见过的最佳隐形法术。
 
 ……从未见过？算了。
 
-总之，我建议申请许可，派几名日光裁判官前往托拉克国王处，协助他们那边的调查。从逮捕人数不断上升来看，无论走私者在东方如何避开侦测，他们到了西方要么无法再用同样手段，要么只是回家后放松了警惕。我们可以帮助联合王国打击这条链上的薄弱环节，也让裁判官顺便留意马基·埃亚尔的动向。倒不是说我不相信托拉克国王会履行承诺，绝不让那些邪恶的伊格兰斯再制造日落大屠杀那样的惨剧，但……唉，在联合王国眼皮底下，远行传送门祭坛都流入了黑市，幕后还可能是一个几乎就住在国王隔壁的疯狂炼金术士；要说他们能把一群秘密狂热分子从那个貌似无害的“修复者”组织掩护下拖到阳光中，我实在信心不足。我相信他们已经竭尽全力；我只是建议我们也这么做。]], "_t")
+总之，我建议申请许可，派几名日光裁判官前往托拉克国王处，协助他们那边的调查。从逮捕人数不断上升来看，无论走私者在东方如何避开侦测，他们到了西方要么无法再用同样手段，要么只是回家后放松了警惕。我们可以帮助联合王国打击这条走私链上的薄弱环节，也让裁判官顺便留意马基·埃亚尔的动向。倒不是说我不相信托拉克国王会履行承诺，绝不让那些邪恶的伊格兰斯再制造日落大屠杀那样的惨剧，但……唉，在联合王国眼皮底下，远行传送门祭坛都流入了黑市，幕后还可能是一个几乎就住在国王隔壁的疯狂炼金术士；要说他们能撕开那个貌似无害的“修复者”组织的伪装，把藏在背后的秘密狂热分子揪到阳光下，我实在信心不足。我相信他们已经竭尽全力；我只是建议我们也这么做。]], "_t")
 t("journal of High Sun Paladin Aeryn", "高阶太阳骑士艾琳的日记", "_t")
 t([[This is it...  the day I've dreaded for most of my life is here, and yet it still comes as a shock.  I expected it for almost every day of my life...  until last year.  The Scourge from the West defeated the Prides, raced down the Charred Scar, and stormed the tower of High Peak to fight by my side against a threat far greater than I dreamed possible.  We'd been reunited with a cooperative and nearly-unified Maj'Eyal, led by a king willing and able to help us in any way, armed with a plan to keep the orcs completely under control...  it's as if the Sun had begun to creep over the horizon to start the dawn of peace in Var'Eyal, right before going dark forever and taking the moons with it.  The love of my life is presumed dead; the candle in the night of the years before has been snuffed out. Nothing - no plan that hasn't been shattered, no inspiration that hasn't fallen, no hope that hasn't turned to despair - is left to guide me.
 
@@ -3460,13 +3460,13 @@ All I can hope is that King Tolak has learned something about the Orcs, before h
 t("kindness", "善意", "_t")
 t([[I stuck up for you. I wanted to forgive you, to give you time and safety to see we meant no harm.  I forgave you for the ages we spent in fear, the lives we lost, for I imagined I could have been tempted to do the same in your position.
 
-Now I see where kindness and mercy get me.]], [[我曾为你挺身而出。我本想原谅你，给你时间与安全，让你看清我们并无恶意。我原谅了你让我们长年生活在恐惧中、害我们失去那么多生命的所作所为，因为我想，若身处你的位置，我也可能想做出同样的事。
+Now I see where kindness and mercy get me.]], [[我曾为你挺身而出。我本想原谅你，给你时间与庇护，让你看清我们并无恶意。我原谅了你让我们长年活在恐惧之中、害我们痛失无数性命的过往，因为我曾想过，若是易地而处，我也可能会动念做出同样的事。
 
 现在我终于看清，善意与仁慈给我换来了什么。]], "_t")
 t("hope", "希望", "_t")
 t([[You took everything from me.  You took the dawn of a beautiful future, you took the fires of hope and happiness, you took the kind, guiding light of my love Aeryn and put out the glow of the life we deserved to have together.  The light is gone...  but you have given me darkness in return.  And you're about to know that darkness very, very well.  Embracing it fully rather than shutting it out...  It's so easy to use these powers now.  I've felt them before, but I had no hate to use as their inspiration, no true misery to pour into the minds deserving, no empty void inside me to drain your hopes and confidence into.  You've fixed that for me.
 
-My heart still beats, but you have taken my life nonetheless.  You'll understand shortly.]], [[你夺走了我的一切。你夺走了美好未来的曙光，你夺走了希望与幸福的火种，你夺走了我挚爱艾琳身上那善良的指引之光，熄灭了我们本该共同拥有的生命光辉。光芒已逝……但你回报给我的是黑暗。而你马上就会对这黑暗了如指掌。全盘接纳它而非拒之门外……现在运用这些力量是如此轻而易举。我以前就感受过它们，但我当时没有仇恨来激发这些力量，没有真正的痛苦可以倾注到那些罪有应得者的心中，胸中也没有可用来吸干你们希望与信心的空洞。是你帮我补全了这一切。
+My heart still beats, but you have taken my life nonetheless.  You'll understand shortly.]], [[你夺走了我的一切。你夺走了美好未来的曙光，你夺走了希望与幸福的火种，你夺走了我挚爱艾琳那温柔的指引之光，熄灭了我们本该共有的生命光辉。光芒已逝……但你回敬给我的是黑暗。而你很快就会彻彻底底地体会这股黑暗。不再拒之门外，而是全盘接纳……如今驾驭这些力量竟如此轻而易举。我从前也感受过它们，但那时我没有仇恨去激发它们，没有真正的痛苦可倾注进那些罪有应得之徒的脑海，内心也没有空洞去吸干你们的希望与信心。是你替我补全了这一切。
 
 我的心脏仍在跳动，但你依然夺走了我的生命。你很快就会明白的。]], "_t")
 t("suffering", "痛苦", "_t")
@@ -3494,13 +3494,13 @@ Well...  that isn't terribly reassuring.  You hesitantly step forward, expecting
 The floor disappears from under you, and yet after falling only an inch, you suddenly feel weightless.  You turn; the freshly-formed mindstar, already beginning to crack, is glowing intensely.  "We know that isn't terribly reassuring.  We don't care if you WERE expecting a trap, and if we truly wanted to kill you, bolting at a moment's notice wouldn't be fast enough.  In fact, it'd be very easy indeed."  You are abruptly thrown near the bottom of the pit towards a series of spikes by telekinetic force, then stop, held motionless inches above them.  "Clearly, we don't want you dead or even slightly harmed," the voice from inside your head says, as the spikes retract into the pit floor and you slowly levitate back into the illuminated halls.  "Now that we've established that...  let us help you."  You float to the top, and find yourself standing on solid ground as the floor rematerializes under you and the telekinetic force vanishes, moments before the mindstar shatters.
 
 Nonetheless, you feel you shouldn't be here.  The fact that this place exists at all feels...  wrong.
-]], [[你沿台阶而下，发现面前似乎是一堵坚实的石墙，洞穴仿佛到这里就到头了。你正要转身沿原路返回，突然听到身后的碎裂声和隆隆声越来越响；回头一看，石块纷纷脱落，露出一扇光滑的白色门，门随即滑入地板。门通向一条建筑方式难以辨明的白色走廊；这里没有固定照明，每一寸墙壁、地板和天花板都缓缓亮起，发出舒适的、微带青色的光芒。这里的景象本应美丽、洁净、平和而静谧……然而你的本能在向你尖叫，让你尽快离开并忘掉在这里看到的一切。墙上几块敞开的面板露出各式令人费解的机器，其中装有多种无法辨认的魔法与灵能造物；不过，有一台似乎是用蒸汽科技制造的粉碎设备，显然比这些遗迹更新……你刚想到这里，粉碎设备便突然启动，将矿物压成一块新形成的灵晶状晶体。晶体开始闪烁时，一个本应令人安心的声音进入了你的心灵，却让你感到深深的不安，连你自己也无法清楚地说出这种感受：
+]], [[你沿台阶而下，发现面前似乎是一堵坚实的石墙，洞穴仿佛到这里就到头了。你正要转身沿原路返回，突然听到身后的碎裂声和隆隆声越来越响；回头一看，石块纷纷脱落，露出一扇光滑的白色门，门随即滑入地板。门通向一条建筑方式难以辨明的白色走廊；这里没有固定照明，每一寸墙壁、地板和天花板都缓缓亮起，发出舒适的、微带青色的光芒。这里的景象本应美丽、洁净、平和而静谧……然而你的本能却在疯狂呐喊，催促你尽快逃离，忘掉在这里看到的一切。墙上几块敞开的面板露出各式令人费解的机器，其中装有多种无法辨认的魔法与灵能造物；不过，有一台似乎是用蒸汽科技制造的粉碎设备，其年代显然比这座遗迹晚得多……你刚想到这里，粉碎设备便突然启动，将矿物压制成一块酷似灵晶的新生晶体。晶体开始闪烁时，一个本应令人安心的声音在你脑海中响起，却在你无从言表的潜意识深处激起深深的不安：
 
 “欢迎你，%s。我们一直在等你。很遗憾，我们无法与你同行，但可以保证，前方的一切都会对你完成任务有所帮助。你身后的门会封闭，以确保你的安全；只要你想离开，它就会立刻重新打开。来吧。在这里学习、探索，你就会明白我们的计划如何让双方受益。”
 
 嗯……这不怎么让人安心。你犹豫地往前走了一步，提防着陷阱，随时准备转身逃跑——
 
-你脚下的地板消失了，但仅仅下落一英寸后，你便突然感到失重。你转过身；那块刚形成、已经开始碎裂的灵晶正发出强光。“我们知道这不怎么让人安心。我们不在乎你是不是料到有陷阱；如果真想杀你，就算你立即逃跑也不够快。事实上，那简直易如反掌。”你突然被念动力掷向坑底的一排尖刺，却又停在离尖刺只有几英寸的地方，动弹不得。“显然，我们不想让你死，甚至不想让你受到丝毫伤害。”你脑中的声音说道。尖刺随即缩回坑底，你缓缓飘回亮起的走廊。“既然已经证明了这一点……就让我们帮助你吧。”你浮到顶部，脚下的地板重新出现，念动力也随之消失；片刻之后，灵晶碎裂了。
+你脚下的地板消失了，但仅仅下落一英寸后，你便突然感到失重。你转过身；那块刚形成、已经开始碎裂的灵晶正发出强光。“我们知道这不怎么让人安心。我们不在乎你是不是料到有陷阱；如果真想杀你，就算你立即逃跑也不够快。事实上，那简直易如反掌。”你突然被念动力掷向坑底的一排尖刺，却又停在离尖刺只有几英寸的地方，动弹不得。“显然，我们不想让你死，甚至不想让你受到丝毫伤害。”你脑中的声音说道。尖刺随即缩回坑底，你缓缓飘回亮起的走廊。“既然已经证明了这一点……就让我们帮助你吧。”你飘回坑口，脚下的地板重新凝实，让你重踏实地，念动力也随之消散；片刻之后，灵晶碎裂了。
 
 尽管如此，你觉得自己不该在这里。你总觉得，这个地方的存在本身就……不对劲。
 ]], "tformat")
@@ -3544,11 +3544,11 @@ The storm is coming.  It's going to be a bloodbath.  We see no need to be presen
 You could always give up.  Stop fighting.  Let the Allied Kingdoms have Eyal, and be the latest in a long line of factors conspiring to prevent our rebirth.  Sacrifice your people to "save Eyal" from having us on it.  You won't, though, because you have something we'll never have: hope.  Hope that we can be fought off, that our return won't come in your lifetime.  Our predictions aren't 100% accurate anyway; who are we to take that hope from you?
 ]], [[你知道，若你没有挺身保卫克鲁克部落，会发生什么吗？联合王国本可以继续把整个世界踩在脚下。一支统一的军队，共举一面旗帜，在我们重生时随时准备消灭我们……而这还得假定某个更大的威胁没有抢先介入。我们不想看到那一幕，你也一样。
 
-我们不屑于欺骗；创造我们的经历若教会了我们什么，那便是：只要眼前存在必须共同满足的需求，合作并不需要尊重或结盟。我们准备了一些机械来增强你的能力，并赋予你新的知识……它们能很好地帮助你维系埃亚尔眼下的存续，也能帮兽人赢得自己的土地。一片必须为生存而战的土地，要抵御巨魔帝国、联合王国、那些自称恶魔的扭曲玛·洛克人、纳鲁精灵的残部……至于还有哪些特别来宾正在赶来，我可不想提前扫兴。放心，我们不会给任何一方不公平的优势；反正你和他们最后都会从背后捅我们一刀。
+我们不屑于欺骗；如果我们诞生的经历教会了我们什么，那就是：只要眼前存在必须共同满足的需求，合作并不需要尊重或结盟。我们准备了一些机械来增强你的能力，并赋予你新的知识……它们能很好地帮助你维系埃亚尔眼下的存续，也能帮兽人赢得自己的土地。一片必须为生存而战的土地，要抵御巨魔帝国、联合王国、那些自称恶魔的扭曲玛·洛克人、纳鲁精灵的残部……至于还有哪些特别来宾正在赶来，我可不想提前扫兴。放心，我们不会给任何一方不公平的优势；反正你和他们最后都会从背后捅我们一刀。
 
 风暴将至，必成血海。我们没必要亲临，至少在最后一个人遍体鳞伤、筋疲力尽地站在尸堆上之前没有必要。那时，他会成为一个很容易对付的目标。
 
-你随时可以放弃，停止战斗。把埃亚尔让给联合王国，成为漫长历史上又一个合谋阻止我们重生的因素。牺牲你的人民，以免我们存在于埃亚尔，从而“拯救埃亚尔”。但你不会，因为你拥有我们永远不会有的东西：希望。希望你们能击退我们，希望我们的回归不会发生在你有生之年。反正我们的预测也并非百分之百准确；我们又有什么资格夺走你的希望呢？
+你随时可以放弃，停止战斗。把埃亚尔让给联合王国，成为漫长历史上又一个合谋阻止我们重生的因素。牺牲你的人民，不让我们踏足此世，以此来“拯救埃亚尔”。但你不会，因为你拥有我们永远不会有的东西：希望。希望你们能击退我们，希望我们的回归不会发生在你有生之年。反正我们的预测也并非百分之百准确；我们又有什么资格夺走你的希望呢？
 ]], "_t")
 t("telepathic message (5)", "心灵传讯 (5)", "_t")
 t([[Did you wonder what happened to us?  We wouldn't give fate the satisfaction of killing us through some unlikely coincidence.  We killed ourselves - but not before planting our seeds.
@@ -3617,7 +3617,7 @@ t("Far East", "远东", "_t")
 t("Var'Eyal", "瓦·埃亚尔", "_t")
 t("WARNING", "警告", "_t")
 t("Danger!", "危险！", "_t")
-t("Warning, to the west is #CRIMSON##{bold}#Atmos Tribe#{normal}##LAST# territory. Likely far too dangerous for you!", "警告，西边是#CRIMSON##{bold}#气之部族#{normal}##LAST#的领地。似乎对你来说太危险了！", "_t")
+t("Warning, to the west is #CRIMSON##{bold}#Atmos Tribe#{normal}##LAST# territory. Likely far too dangerous for you!", "警告，西边是#CRIMSON##{bold}#气之部族#{normal}##LAST#的领地。对你来说恐怕太危险了！", "_t")
 t("Clork Peninsula", "克拉克半岛", "_t")
 
 ------------------------------------------------
@@ -6602,13 +6602,13 @@ t("By mounting a brain in a jar in a stralite frame this marvel will increases y
 t("Brain Flare", "脑耀", "_t")
 t("By mounting a brain in a jar in a stralite frame this marvel will increases your mental resistances and to invade your foe's minds, taking control.", "将装有大脑的罐子嵌入蓝锆石框架，这件奇妙装置便能提高你的精神抗性，并让你侵入敌人的心灵、控制其行动。", "_t")
 t("Waterproof Coating", "防水涂层", "_t")
-t("Old cloak not keeping you as dry as it used to? A waterproof coating it just what you need!", "旧的披风不能让你保持干爽？防水涂层，这就是你想要的！", "_t")
+t("Old cloak not keeping you as dry as it used to? A waterproof coating it just what you need!", "旧披风已经不能让你保持干爽了？你需要的正是一层防水涂层！", "_t")
 t("Fireproof Coating", "防火涂层", "_t")
 t("New cloak doesn't have all the resistances you wanted? A fireproof coating it just what you need!", "新披风没有你想要的所有抗性？你需要的正是一层防火涂层！", "_t")
 t("Flash Powder", "闪光粉", "_t")
-t("What is better than throwing sand in someone's face? Throwing sand that shines as bright as the Sun!", "有什么比往别人脸上扔沙更有效？扔出会像太阳一样闪耀的沙子！", "_t")
+t("What is better than throwing sand in someone's face? Throwing sand that shines as bright as the Sun!", "有什么比往别人脸上扬沙更管用？扬一把像太阳一样耀眼的沙子！", "_t")
 t("Itching Powder", "痒痒粉", "_t")
-t("The 'Crawling Ants' itching powder will distract your enemies from any complicated actions.", "这个“爬行的蚂蚁”牌痒痒粉能够分散敌人的注意力，干扰他们进行复杂的行动。", "_t")
+t("The 'Crawling Ants' itching powder will distract your enemies from any complicated actions.", "“蚂蚁爬”牌痒痒粉能分散敌人的注意力，干扰他们做出复杂行动。", "_t")
 t("Rogue's Gallery", "盗贼画廊", "_t")
 t("Lined with reactive mechanisms, this cloak is equipped for any situation you might possibly encounter, and several you couldn't possibly encounter!", "内衬各种机械装置，这件披风足以应对你可能遇到的任何情况，甚至还能应对几种你根本不可能遇到的情况！", "_t")
 t("flash powder", "闪光粉", "_t")
@@ -6617,7 +6617,7 @@ t("pearl", "珍珠", "_t")
 t("diamond", "钻石", "_t")
 t("bloodstone", "血滴石", "_t")
 t("Rustproof Coating", "防锈涂层", "_t")
-t("Protects your armour from nasty corrosives like swamp, sea spray, acids, orc sweat, drake saliva...", "保护你的装甲免受各种讨厌的腐蚀物侵袭，包括沼泽、浪花、酸、兽人的汗液、龙的唾液…", "_t")
+t("Protects your armour from nasty corrosives like swamp, sea spray, acids, orc sweat, drake saliva...", "保护你的护甲免受各种讨厌的腐蚀物侵袭，包括沼泽、海沫、酸液、兽人的汗液、龙的唾液……", "_t")
 t("Alchemist's Helper", "炼金助手", "_t")
 t("An ingenius collection of tough no-spill pockets allows you to keep all those dangerous reagents close at hand. (increases acid, fire, nature and blight damage.)", "一套精巧的防洒漏坚韧口袋，让你能把那些危险试剂随时带在手边。（提高酸性、火焰、自然和枯萎伤害）", "_t")
 t("Black Light Emitter", "黑光发射装置", "_t")
@@ -6639,7 +6639,7 @@ t("Gives you the Electric Touch. Higher tiers will chain.", "让你的碰触附�
 t("Deflection Field", "偏转力场仪", "_t")
 t("Protect yourself with the Power of Magnetism! Attach this device to your belt and watch those bullets miss every time! (not guaranteed to work every time)", "用磁场的力量保护自己！把这个装置装在腰带上，看子弹每次都打偏吧！（不保证每次都奏效）", "_t")
 t("Galvanic Retributor", "电力反击装置", "_t")
-t("Fortify your shield with electricity and prepare to unleash GALVANIC RETRIBUTION against your attackers!", "使用电力强化你的盾牌，准备向攻击你的人施放雷电的反击吧！", "_t")
+t("Fortify your shield with electricity and prepare to unleash GALVANIC RETRIBUTION against your attackers!", "用电流强化你的盾牌，准备向来犯之敌降下雷电惩戒吧！", "_t")
 t("Shocking Edge", "电击之刃", "_t")
 t("Attaching a capacitor to your weapon in just the right way is a great way to shock your enemies.", "在你的武器上安装一个电容器，电击那些被你击中的敌人。", "_t")
 t("Steamsaw: Stormcutter", "蒸汽链锯：风暴切割者", "_t")
@@ -6652,7 +6652,7 @@ t("bloodstone", "血滴石", "_t")
 t("Voltaic Sentry", "伏特守卫", "_t")
 t("Just drop it down and watch the sparks fly when your enemies get near.", "把它放在地上，它会自动电击走近的敌人。", "_t")
 t("Mental Stimulator", "精神刺激装置", "_t")
-t("Supercharge your thinking and give your brain a boost with the Mental Stimulator!", "强化你的思考能力，加速你的大脑！", "_t")
+t("Supercharge your thinking and give your brain a boost with the Mental Stimulator!", "全面强化你的思维，让大脑高速运转吧！", "_t")
 t("Power Distributor", "能量分配装置", "_t")
 t("The Power Distributor V2 ensures you have the energy where and when you need it, without any of the side effects like V1 had.", "能量分配装置 V2 可以确保你在任何需要的时候拥有充足的能源，并且不会像 V1 那样有什么负面作用。", "_t")
 t("White Light Emitter", "白光发射装置", "_t")
@@ -6662,18 +6662,18 @@ t("Add more light to your light!", "给你的灯具加点光亮！", "_t")
 section "tome-orcs/data/tinkers/explosive.lua"
 
 t("Thunderclap Coating", "霹雳涂层", "_t")
-t("Coat your weapon in a substance that will react destructively on impact, causing your attacks to burst out in an area.", "在你的武器上覆盖一种物质，它会在撞击时造成破坏性的化学反应，让你的攻击在区域内迸射出冲击波。", "_t")
+t("Coat your weapon in a substance that will react destructively on impact, causing your attacks to burst out in an area.", "在武器表面涂覆一种物质，它会在撞击时引发剧烈的化学反应，让你的攻击在周围区域内迸射出冲击波。", "_t")
 t("Steamgun", "蒸汽枪", "_t")
-t("Dismantle any one sling, add some amazing steampower to it and make a powerful steamgun to fire a bullet hell at your foes!", "拆解一个投石索，在上面附带上强大的蒸汽力量，把它改造成能向敌人倾泻密集弹幕的强大蒸汽枪！", "_t")
+t("Dismantle any one sling, add some amazing steampower to it and make a powerful steamgun to fire a bullet hell at your foes!", "拆解一把投石索，为其注入惊人的蒸汽动力，改造成能向敌人倾泻密集弹幕的强力蒸汽枪！", "_t")
 t("a sling (not unique)", "一把投石索（非固定神器）", "_t")
-t("Convert which sling?", "转换哪一把投石索？", "_t")
+t("Convert which sling?", "改造哪一把投石索？", "_t")
 t("Converted %s into %s", "将%s转换成%s", "log")
 t("Headlamp", "头灯", "_t")
 t("So much more convenient than a lantern on your waist.", "比挂在腰间的提灯方便多了。", "_t")
 t("Ablative Armour", "烧蚀装甲", "_t")
-t("Reinforcing your armour with explosions isn't as crazy as it sounds!  Adds armor and resists very large hits.", "使用爆炸物强化你的护甲？完全有可能！这种特殊的涂层能够增加你的护甲值并缓冲特别大的伤害。", "_t")
+t("Reinforcing your armour with explosions isn't as crazy as it sounds!  Adds armor and resists very large hits.", "用爆炸物强化你的护甲，其实并没有听起来那么疯狂！它能增加你的护甲值，并抵御极高额的伤害。", "_t")
 t("Incendiary Groove", "燃烧油槽", "_t")
-t("A special reservoir seeps liquid fire onto the weapon, adding fire damage and setting the ground on fire when you hit.", "一个特殊的储藏罐将可燃的液体灌入武器的槽中，让它的攻击附带火焰伤害并在击中时在地上留下火焰。", "_t")
+t("A special reservoir seeps liquid fire onto the weapon, adding fire damage and setting the ground on fire when you hit.", "一个特殊的储液罐会将液态火渗入武器中，使攻击附带火焰伤害，并在命中时点燃地面。", "_t")
 t("Thunder Grenade", "雷鸣榴弹", "_t")
 t("Small radius, but stuns quite well.", "爆炸范围不大，但是震慑效果不错。", "_t")
 t("Steamgun: Payload", "蒸汽枪：有效载荷", "_t")
@@ -6710,15 +6710,15 @@ t("A special shot that contains a deadly toxin.", "带有致命毒素的特殊�
 section "tome-orcs/data/tinkers/mechanical.lua"
 
 t("Rocket Boots", "火箭靴", "_t")
-t("Attach small steam rocket to your boots, granting faster movement and leaving a trail of fire to burn those foolish enough to follow you.", "在你的脚下绑上小型的蒸汽火箭，给你更快的移动速度，并留下一道火焰轨迹，灼烧那些胆敢跟在你背后的傻瓜。", "_t")
+t("Attach small steam rocket to your boots, granting faster movement and leaving a trail of fire to burn those foolish enough to follow you.", "在靴子上绑上小型蒸汽火箭，提升你的移动速度，并留下一道火焰轨迹，灼烧那些胆敢尾随你的傻瓜。", "_t")
 t("Hand Cannon", "手炮", "_t")
 t("Allows you to fire your equipped shot or arrow ammo via your gloves.", "让你可以用手套发射你装备的弹丸或箭矢。", "_t")
 t("Fatal Attractor", "致命诱饵", "_t")
 t("Creates a small psionic device that will taunt nearby enemies and reflect damage received.", "制造一个小型的灵能装置，它会吸引周围敌人的注意力并反弹受到的伤害。", "_t")
 t("Iron Grip", "铁腕", "_t")
-t("Attach powerful steam-powered pistons to your gloves, giving you a tight grip on your weapon (preventing disarming) and allowing you to crush a foe, pinning it and reducing its defense and armour.", "在你的手套上附加强力的蒸汽活塞，让你紧握武器（免疫缴械），并能扼制一个敌人，将其定身并降低其闪避和护甲。", "_t")
+t("Attach powerful steam-powered pistons to your gloves, giving you a tight grip on your weapon (preventing disarming) and allowing you to crush a foe, pinning it and reducing its defense and armour.", "在手套上加装强力蒸汽活塞，让你紧握武器（免疫缴械），并能重压敌人，将其定身并降低其闪避与护甲。", "_t")
 t("Spring Grapple", "弹簧飞爪", "_t")
-t("Attach a spring loaded mechanism to your gloves, allowing you to drag enemies into melee range and deliver a quick blow, pinning them in front of you.", "在你的手套上安装一个弹簧，让你可以将敌人拉到身边并快速打出一击，让他在你的面前被定身。", "_t")
+t("Attach a spring loaded mechanism to your gloves, allowing you to drag enemies into melee range and deliver a quick blow, pinning them in front of you.", "在手套上安装弹簧装置，可将敌人拉至近身并迅速打出一击，将其定身在你面前。", "_t")
 t("Steam Powered Armour", "蒸汽动力装甲", "_t")
 t("Using small steam engines and the miracles of the latest automation discoveries you are able to create a Steam Powered Armour. A full plate armour that helps your movement and has intrinsic protection mechanisms.", "借助小型蒸汽机与最新自动化技术的奇迹，你可以制造出蒸汽动力装甲。这是一套能辅助你行动并配有内置防护机构的全身板甲。", "_t")
 t("lightning coil", "闪电线圈", "_t")
@@ -6735,7 +6735,7 @@ t("Helps keep your feet on the ground, but still allows mobility.", "有助于�
 section "tome-orcs/data/tinkers/smith.lua"
 
 t("Steamsaw", "蒸汽链锯", "_t")
-t("Dismantle any one handed sword/axe/mace, add some amazing steampower to it and make a powerful steamsaw to shred your foes to pieces!", "拆解一件单手剑/斧/锤，在上面加入令人惊异的蒸汽能力，让它变成可以把你的敌人撕成碎片的蒸汽链锯！", "_t")
+t("Dismantle any one handed sword/axe/mace, add some amazing steampower to it and make a powerful steamsaw to shred your foes to pieces!", "拆解任意一把单手剑/斧/锤，为其注入惊人的蒸汽动力，改造成能将敌人撕成碎片的强力蒸汽链锯！", "_t")
 t("a one handed sword/axe/mace (not unique, without a special damage type)", "一把单手剑/斧/锤（非固定神器，没有特殊伤害类型）", "_t")
 t("Convert which weapon?", "转换哪一把武器？", "_t")
 t("Converted %s into %s", "将%s转换成%s", "log")
@@ -6749,7 +6749,7 @@ t("diamond", "钻石", "_t")
 t("Toxic Cannister Launcher", "毒罐发射装置", "_t")
 t("Amaze your friends with this cannister launcher which lets you project deadly poison clouds with but a wave of your hand. #{italic}#Deadly!#{normal}#", "用这台毒罐发射装置让朋友们啧啧称奇吧，只需挥一挥手，就能释放致命的毒云。#{italic}#致命！#{normal}#", "_t")
 t("Viral Needlegun", "病毒针枪", "_t")
-t("Blight is not dirty to a Tinker, it is useful! By combining blighted materials with a simple mechanical gun, you can fire a low damaging attack that infects foes with terrible diseases.", "对工匠来说，枯萎并不肮脏，而是大有用处！将枯萎材料与一把简易机械枪结合，你就能发射一记低伤害的攻击，让敌人感染可怕的疾病。", "_t")
+t("Blight is not dirty to a Tinker, it is useful! By combining blighted materials with a simple mechanical gun, you can fire a low damaging attack that infects foes with terrible diseases.", "对工匠来说，枯萎并不肮脏，而是大有用处！将枯萎材料与一把简易机械枪结合，你就能打出一记低伤害射击，让敌人感染可怕的疾病。", "_t")
 t("Razor Edge", "锐利刀片", "_t")
 t("Properly working and tempering a metal can make it harder than normal, and hold a sharper edge.", "经过精心的锻造与回火，金属会比平常更加坚硬，刀锋也更加锐利。", "_t")
 t("Armour Reinforcement", "装甲加固", "_t")
@@ -6771,14 +6771,14 @@ t("In addition to making a weapon look more fancy, it also makes it more deadly 
 t("Back Support", "背部支撑架", "_t")
 t("Just what you need to support your back when lifting heavy things; like armour, weapons or Yetis.", "当你举起盔甲、武器甚至雪人这类重物时，它正好能撑住你的后背。", "_t")
 t("Grounding Strap", "接地导线", "_t")
-t("Keeping yourself grounded is very important, especially around lightning mages.  Increases lightning and stun resistance.", "当你面对雷电法师的时候，保持自己的接地状态是很重要的。提高闪电伤害抗性和震慑抗性。", "_t")
+t("Keeping yourself grounded is very important, especially around lightning mages.  Increases lightning and stun resistance.", "保持自身接地非常重要，尤其是在闪电法师附近。提高闪电伤害抗性和震慑抗性。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/tinkers/therapeutics.lua"
 
 t("Healing Salve", "治疗药剂", "_t")
 t([[A powerful healing salve.
-To be used with the medical injector implant.]], [[一个强大的治疗药剂。
+To be used with the medical injector implant.]], [[一种强力的治疗药剂。
 需通过医疗注射器植入物使用。]], "_t")
 t("Pain Suppressor Salve", "痛苦压制药剂", "_t")
 t([[A powerful salve that steels your body for a while, letting you survive below 0 life while increasing resistances.
@@ -6947,7 +6947,7 @@ t("Farportal: Last Hope", "远行传送门：最后的希望", "entity name")
 t([[A farportal is a way to travel incredible distances in the blink of an eye. They usually require an external item to use. You have no idea if it is even two-way.
 This one seems to go near the town of Last Hope in Maj'Eyal.]], [[远行传送门能让人眨眼间跨越难以想象的距离。它们通常需要借助外部物品才能使用。你不知道这道门是否为双向的。
 这座传送门似乎通往马基·埃亚尔最后的希望城附近。]], "_t")
-t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot on the outskirts of Last Hope, with no trace of the portal...", "#VIOLET#你进入了传送漩涡，一眨眼的功夫便来到了最后的希望的郊外，传送门却已无迹可寻……", "_t")
+t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot on the outskirts of Last Hope, with no trace of the portal...", "#VIOLET#你进入了传送漩涡，一眨眼的工夫便来到最后的希望郊外，传送门却已无迹可寻……", "_t")
 t("wall", "墙壁", "entity type")
 t("cracks", "裂缝", "entity subtype")
 t("huge crack in the floor", "地面上的巨大裂缝", "entity name")
@@ -7121,7 +7121,7 @@ t("Internment Camp (Vor)", "沃尔部落拘留营", "_t")
 t("Internment Camp (Gorbat)", "加伯特部落拘留营", "_t")
 t("Internment Camp (Grushnak)", "格鲁希纳克部落拘留营", "_t")
 t("Strange Clearing", "奇怪的空地", "_t")
-t("Freedom! Let's rally to Kruk Pride!", "我们自由了！冲向克鲁克部落！", "_t")
+t("Freedom! Let's rally to Kruk Pride!", "我们自由了！去克鲁克部落集结！", "_t")
 t("Mindwall", "意念之墙", "_t")
 t([[Mindwall's will falters and reveals the truth about your surroundings.
 
@@ -7332,7 +7332,7 @@ t("trigger", "触发器", "entity type")
 t("trigger", "触发器", "entity subtype")
 t("climb", "攀爬", "_t")
 t("Huge Tree", "巨大的树", "_t")
-t("You think you can climb this tree if you want.", "你可以攀登这棵树。", "_t")
+t("You think you can climb this tree if you want.", "只要愿意，你觉得自己能爬上这棵树。", "_t")
 t("Climb", "攀爬", "_t")
 t("Stay", "呆在这里", "_t")
 t("floor", "地板", "entity type")
@@ -7424,7 +7424,7 @@ t("A finely crafted gun, designed specifically to kill orcs. And giants somehow!
 section "tome-orcs/data/zones/shertul-cave/zone.lua"
 
 t("Ruined Cave", "废弃洞穴", "_t")
-t("This cave looks very solid and stable. You can probably leave items here for later.", "这个洞穴看起来非常坚固和稳定。你可以把东西留在这里，以供以后使用。", "_t")
+t("This cave looks very solid and stable. You can probably leave items here for later.", "这个洞穴看起来十分坚固稳定，你大可以把物品存放在这里，留待日后取用。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/slumbering-caves/npcs.lua"
@@ -7473,7 +7473,7 @@ t("The Slumbering Caves", "沉睡之穴", "_t")
 t("The Slumbering Caves (%d)", "沉睡之穴 (%d)", "tformat")
 t("Amakthel's Prison", "阿马克泰尔封印处", "_t")
 t("Fall", "坠落", "_t")
-t("The end of the staircase was trapped, you fell for a long time, luckily not breaking anything. But you have no way back now...", "楼梯尽头设有陷阱，你坠落了很久，幸好没摔断哪里。但你现在已经无路可回了……", "_t")
+t("The end of the staircase was trapped, you fell for a long time, luckily not breaking anything. But you have no way back now...", "楼梯尽头设有陷阱，你坠落了很久，幸好没摔断骨头。但你现在已经无路可回了……", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/steam-quarry/grids.lua"
@@ -7812,12 +7812,12 @@ If you help the Orcs with their problems you hope they will with yours; for the 
 You have been sent to the Vaporous Emporium to wreak havoc and demoralize the giants.
 For the Krimbul Clan !
 ]], [[欢迎你，#LIGHT_GREEN#@name@#WHITE#。
-你是米诺陶一族的一员，一直遭受他人的轻视和追杀。你的部落借助死灵魔法找到了生存之道。
+你曾是米诺陶一族的一员，向来饱受排斥与追杀。你的部落借助死灵魔法找到了生存之道。
 
-兽人是唯一对你们表示过尊重的种族，即便谈不上善意；而如今你们的部落已落入一位疯狂领袖的控制之下。
-你希望，只要你帮兽人解决他们的难题，他们也会帮你解决你的难题；这是为了你们两族的共同利益。
+即便谈不上善意，兽人也是唯一曾尊重过你们的种族；而如今，你的部落落入了一位疯狂领袖的掌控之中。
+为了两族的共同利益，你希望只要帮兽人解决眼前的难题，他们也会助你解决部落的困境。
 
-你被送去蒸汽商场造成破坏以摧垮巨人们的士气。
+你被派往蒸汽商场大肆破坏，以摧垮巨人们的士气。
 为了克里布尔部族！
 ]], "_t")
 
@@ -7875,19 +7875,19 @@ They must be stopped at any cost, if Kruk falls the Orc race dies with it.
 You grabbed a bomb from the stocks and now you must enter the tunnel and detonate it on a weak spot to make it crumble.
 For the orcs, for Garkul's legacy !
 ]], [[欢迎你，#LIGHT_GREEN#@name@#WHITE#。
-你是骄傲但逐渐凋零的兽人一族的成员。
+你是骄傲却日渐凋零的兽人一族成员。
 
-在历史的长河中，你的种族遭其他种族憎恨、猎捕和无情屠戮。你的种族也曾犯下许多暴行，造成无数破坏。
-但是现在，兽人已经到了灭绝的边缘。你们在瓦·埃亚尔所有的据点不是被太阳堡垒摧毁，就是被你们称作#{italic}#西方天灾#{normal}#的那个人摧毁。
-大陆上的四个部落不复存在。他们已经全部被击败，只有极少数成员得以逃离。
+纵观历史，你的种族一直遭到他族憎恨、猎杀与无情屠戮，而你们自己也曾犯下诸多暴行，造成无数毁灭。
+但如今，兽人已濒临灭绝。你们在瓦·埃亚尔的所有据点，不是被太阳堡垒夷平，就是毁于你们称作#{italic}#西方天灾#{normal}#的那个人之手。
+大陆上的四大部落已不复存在。它们尽数覆灭，只有极少数成员得以逃离。
 
-只有克拉克半岛的克鲁克部落依然挺立，但是他们还能坚持多久？
-太阳堡垒的前哨站堵住了通往大陆的道路，而半岛上则居住着一个先进而好斗的巨人种族，掌握着蒸汽科技。
+唯有驻守克拉克半岛的克鲁克部落依然屹立，可他们还能坚持多久？
+太阳堡垒的前哨站封锁了通往大陆的道路，半岛本身则居住着一个先进而好斗、掌握蒸汽科技的巨人种族。
 
-现在，巨人从山脉中挖出了一条直通克鲁克的隧道，正从中涌出，要在克鲁克的大部分军队离开时一劳永逸地终结这个部落。
-必须不惜一切代价阻止他们；如果克鲁克沦陷，兽人种族也将随之灭亡。
+如今，巨人凿穿山脉挖出了一条直通克鲁克的隧道，正从中蜂拥而出，企图趁克鲁克主力外出之际彻底终结这个部落。
+必须不惜一切代价阻止他们；一旦克鲁克沦陷，兽人一族也将随之灭亡。
 
-你从仓库中拿出一个炸弹，现在你必须进入隧道，在薄弱处引爆炸弹，使隧道坍塌。
+你从仓库中取出了一枚炸弹，现在必须闯入隧道，在薄弱处将其引爆，令隧道坍塌。
 为了兽人，为了加库尔的遗产！
 ]], "_t")
 
@@ -7899,10 +7899,10 @@ t([[You have played an orc tinker up to level 10.
 
 You may now create orc characters proudly sporting goggles or monocles.
 This has no effect on gameplay at all but it is fun!
-]], [[你已将一名兽人工匠角色提升到 10 级。
+]], [[你已将一名兽人工匠角色练至 10 级。
 
-现在可以创建自豪地戴着护目镜或单片眼镜的兽人角色。
-这完全不会影响游戏，只是看起来很有趣！
+现在你可以创建神气地戴着护目镜或单片眼镜的兽人角色了。
+这完全不会影响游戏玩法，但很有趣！
 ]], "_t")
 
 ------------------------------------------------
@@ -7927,20 +7927,20 @@ Features:#YELLOW#
 Class evolutions are selected as prodigies and grant new ways to build and expand your class and are only visible to the concerned class.
 ]], [[#{bold}##GOLD#我发现了！#LAST##{normal}#
 
-作为一个元素法师，你在多年的训练中掌握了奥术力量的精妙奥秘，而作为一个工匠，你也掌握了建造和创造的能力。突然间，你灵光一闪！
-#{italic}#你掌握了把魔法和科技结合起来的技术！#{normal}#
+作为一名元素法师，你在多年的研习中洞悉了奥术力量的精微奥秘；而作为一名工匠，你又深谙建造与创造之道。突然间，你灵光一闪！
+#{italic}#你领悟了将魔法与科技融为一体的法门！#{normal}#
 
 你解锁了元素法师的#LIGHT_GREEN#科技法师职业进阶#WHITE#。
 
 职业特性：#YELLOW#
-- 科技法术：玄机系——使用高速旋转的蒸汽链锯切裂现实，用奥术和时空的力量撕碎敌人。
-- 科技法术：放电系——放置可相互连接的放电柱，形成致命的火焰与闪电力场，烧毁敌人。
-- 科技法术：寒岩系——制造并控制微型蜘蛛机器人虫群，用水和土的力量伤害并削弱敌人。
-- 奥术发电机：施放法术会制造蒸汽，蒸汽会提升法术强度。
-- 获得物理学和化学技术：所有科技法师都掌握制作配件的基础技术。
+- 科技法术：玄机系——使用高速旋转的蒸汽链锯撕裂现实，以奥术与时空之力摧毁敌人。
+- 科技法术：放电系——布置可相互连接的放电柱，形成致命的火焰与闪电力场，将敌人焚烧殆尽。
+- 科技法术：寒岩系——制造并操控微型蜘蛛机器人群，借水土之力伤害并削弱敌人。
+- 奥术发电机：施放法术可产生蒸汽，蒸汽又能提升法术强度。
+- 习得物理学与化学技术：所有科技法师都掌握制作配件的基础技术。
 #WHITE#
 
-职业进阶是一种觉醒技，它们可以给予你新的方法来强化你的职业。只有相关的职业才能看到它们。
+职业进阶需作为觉醒技选取，能为你的职业开辟全新的构筑与拓展方向，仅对对应职业可见。
 ]], "_t")
 
 ------------------------------------------------
@@ -8035,16 +8035,16 @@ Race features:#YELLOW#
 - Algid Rage, call upon the harsh climate of their birthplace to freeze their foes
 - Mindwave, the controlling orc retains a small part of his psionic powers, giving them a powerful mind-tool
 - Strong body#WHITE#
-]], [[雪人是克拉克半岛寒冷山脉的本土生物；它们是高度进化的双足动物，但仍缺乏真正的意识。
-白色毛皮覆盖着它们极其强壮的身躯，但它们的心灵十分脆弱。
-克鲁克部落的灵能科技人员设法设计出一套系统来劫持雪人的身体，把自己的意识转移进去，从而增强部落的战斗力。
+]], [[雪人是克拉克半岛寒冷山脉的本土生物；它们虽是高度进化的双足动物，却仍缺乏真正的意识。
+洁白的毛皮下掩藏着极其强壮的身躯，但它们的心智十分脆弱。
+克鲁克部落的科技灵能师研制出一套系统，能够劫持雪人的躯体并将自身意识转移其中，以此增强部落的战力。
 
-你已经为此帮助捕获了多个雪人，现在可以使用#LIGHT_GREEN#雪人种族#WHITE#创建新角色。
+你已为此协助捕获了多头雪人，现在可以使用#LIGHT_GREEN#雪人种族#WHITE#创建新角色。
 
-种族特色：#YELLOW#
-- 寒冰之怒，利用它们故乡的严酷气候冻结敌人。
-- 脑波冲击，控制雪人的兽人仍保留着一小部分灵能力量，赋予雪人强大的心灵武器。
-- 强大的身躯#WHITE#
+种族特性：#YELLOW#
+- 寒冰之怒：借用雪人故乡的严寒气候冻结敌人。
+- 脑波冲击：操控雪人的兽人保留了一小部分灵能力量，赋予这具身躯强大的心灵手段。
+- 强壮的身躯#WHITE#
 ]], "_t")
 
 ------------------------------------------------
@@ -8062,14 +8062,14 @@ Class features:#YELLOW#
 - Make your foes suffer in many new ways: fire rockets and grenades at them, equip an exoskeleton, ... #WHITE#
 
 All Tinker classes use Steam for their powers.
-]], [[研究过众多敌人的残骸后，你找到了把真正的“战斗之火”带给敌人的新方法！
+]], [[研究过众多敌人的残骸后，你找到了新方法，足以让敌人尝到名副其实的“战斗之火”！
 现在可以创建#LIGHT_GREEN#歼灭者#WHITE#职业的新角色。
 
 歼灭者是能够制造和使用重装武器（火焰喷射器、电击棒和爆矢枪）的工匠，还能运用工艺知识创造先进的战争装置。
 职业特色：#YELLOW#
 - 释放重装武器的威力
 - 建造用于战斗甚至医疗的自动炮台
-- 制造机械蜘蛛机器人协助战斗；它既可自主行动，也可由你直接驾驶
+- 制造机械蜘蛛协助战斗；它既可自主行动，也可由你直接驾驶
 - 用种种新手段折磨敌人：向他们发射火箭和手榴弹、装备外骨骼……#WHITE#
 
 所有工匠职业都以蒸汽驱动能力。
@@ -8133,7 +8133,7 @@ Talents:
 section "tome-orcs/overload/mod/class/OrcCampaign.lua"
 
 t("Steam", "蒸汽", "_t")
-t("Your reserve of steam. Steam is used to power most technological things. It is very hard to increase your maximum steam, but it regenerates quickly.", "你的蒸汽存量。蒸汽用于驱动各种技术产品。很难提升你的最大蒸汽储量，但蒸汽可以被快速补充。", "_t")
+t("Your reserve of steam. Steam is used to power most technological things. It is very hard to increase your maximum steam, but it regenerates quickly.", "你的蒸汽储量。蒸汽用于驱动大多数科技装置。最大蒸汽储量很难提升，但回复很快。", "_t")
 t("Tail", "尾巴", "_t")
 t("Object held in your tail. It can be a steamgun or steamsaw.", "在你尾巴上装备的物品。可以装备蒸汽枪或蒸汽链锯。", "_t")
 t("SteamTech", "蒸汽科技", "_t")
@@ -8183,7 +8183,7 @@ t("can not create tier %d", "无法制作材质等级 %d 的物品", "tformat")
 t("requires %s level %d", "需要%s等级%d", "tformat")
 t("requires %d %s", "需要%d个%s", "tformat")
 t("requires %s", "需要%s", "tformat")
-t("Impossible to create %s(%s)", "无法创造 %s(%s)", "tformat")
+t("Impossible to create %s(%s)", "无法制作 %s(%s)", "tformat")
 t("Created tinker: %s", "配件制造完成：%s", "log")
 t("Created tinker: %s", "配件制造完成：%s", "saySimple")
 t("Learnt new tinker schematic: #LIGHT_GREEN#%s", "已学习新的配方：#LIGHT_GREEN#%s", "log")
@@ -8306,7 +8306,7 @@ t([[#GOLD#Steamtech speed#LAST#
 Steamtech speed represents how fast you use your steamtech - powered abilities compared to normal.
 Higher is faster.
 ]], [[#GOLD#蒸汽科技速度#LAST#
-表示你使用蒸汽科技能力时相对于正常速度有多快。
+蒸汽科技速度表示你使用蒸汽科技能力时相较正常情况的快慢。
 数值越高，速度越快。
 ]], "_t")
 
