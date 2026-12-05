@@ -698,8 +698,8 @@ t([[Your actions foreshadow a bleak outcome for your foes.
 		Each time you deal darkness, fire, blight or acid damage you curse your foe with an effect that stacks up to %d times (this can happen only once per creature per turn).
 		The vim you get for killing the creature is increased by 100%% for every stack of Bleak Outcome.
 		The vim's worth of a creature depends on your Willpower.]], [[你的一举一动都是敌人悲惨结局的预兆。
-		每次你造成暗影、火焰、枯萎或酸性伤害时，你诅咒你的目标，最多叠加至 %d 次（每个敌人每回合最多触发一次）。
-		每有一层诅咒，你杀死被诅咒目标时获得的活力值增加 100%%。
+		每当你造成暗影、火焰、枯萎或酸性伤害时，都会诅咒目标，此效果最多叠加 %d 层（每个生物每回合最多触发一次）。
+		目标身上每有一层悲惨结局，你击杀它时获得的活力值便增加 100%%。
 		生物提供的活力值取决于你的意志。]], "tformat")
 t("Weakened Soul", "灵魂弱化", "talent name")
 t("For each stack of Bleak Outcome up to %d the afflicted creatures are weakened, reducing their resistances by 2%%.", "悲惨结局每叠加一层（至多 %d 层），受影响的生物都会被削弱，抗性降低 2%%。", "tformat")
@@ -707,9 +707,9 @@ t("Grim Future", "无情未来", "talent name")
 t([[The future looks grim indeed... for your foes.
 		You can target a creature affected by Bleak Outcome to consume up to %s stacks, dealing %0.2f darkness damage to it for every stack and increasing your Spellpower by 4 per stacks for 6 turns.
 		While powered-up you can not apply new Bleak Outcome stacks.		
-		Damage is based on your Spellpower.]], [[对你的敌人来说，未来非常无情。
-		你可以指定一个被悲惨结局影响的生物，至多消耗 %s 层叠加效果，每层造成 %0.2f 暗影伤害，并使你的法术强度每层提高 4 点，持续 6 回合。
-		当你处于强化状态下，无法施加新的悲惨结局效果。
+		Damage is based on your Spellpower.]], [[未来确实一片黯淡……对你的敌人而言。
+		你可以指定一个受悲惨结局影响的生物，至多消耗其 %s 层效果，每层对其造成 %0.2f 点暗影伤害并使你的法术强度提高 4 点，持续 6 回合。
+		处于强化状态期间，你无法施加新的悲惨结局效果。
 		伤害受法术强度加成。]], "tformat")
 t("Ominous Shadow", "不祥黑影", "talent name")
 t([[By gorging yourself on up to %d stacks of Bleak Outcome from a creature, you turn into an Ominous Shadow for one turn per stack.
@@ -729,15 +729,15 @@ t("%s resists the silence!", "%s抵抗了沉默！", "logSeen")
 t("%s resists the grasp!", "%s抵抗了抓取！", "logSeen")
 t([[Send out a claw of fire, striking in a line doing %0.2f damage leading to a target. The target is caught in the claw's grasp, taking %d%% weapon damage as fire damage and becoming unable to move for %d turns, while also taking %0.2f damage per turn.
 		Starting from talent level 4, it will also silence.
-		The beam damage and damage over time will increase with your Spellpower.]], [[对目标伸出一只火炎之爪，对直线上的生物造成 %0.2f 点火焰伤害。目标被火炎之爪抓住后，受到 %d%% 火焰武器伤害，并在 %d 回合不能移动，同时每回合受到 %0.2f 点火焰伤害。
-		技能等级 4 级以后，目标同时会被沉默。
+		The beam damage and damage over time will increase with your Spellpower.]], [[对目标伸出一只火炎之爪，对直线上的生物造成 %0.2f 点火焰伤害。目标被火炎之爪抓住后，受到 %d%% 火焰武器伤害，在 %d 回合内无法移动，同时每回合受到 %0.2f 点火焰伤害。
+		从技能等级 4 级起，目标还会被沉默。
 		射线伤害和持续伤害受法术强度加成。]], "tformat")
 t("Reckless Strike", "舍身一击", "talent name")
 t("#CRIMSON#(%d reckless backlash)#LAST#", "#CRIMSON#(%d 舍身一击反噬)#LAST#", "tformat")
-t("Hits the target doing %d%% weapon damage. This attack cannot miss, and ignores all armor and resistances on the target. However, you take damage equal to %d%% of the damage dealt, or 30%% of your current HP, whichever is lower.", [[攻击目标，造成 %d%% 武器伤害。本次攻击必中，且无视目标护甲和抗性。但是，你自己会受到输出伤害的 %d%% 或者当前生命值 30%% 的伤害，取数值较低者。]], "tformat")
+t("Hits the target doing %d%% weapon damage. This attack cannot miss, and ignores all armor and resistances on the target. However, you take damage equal to %d%% of the damage dealt, or 30%% of your current HP, whichever is lower.", [[攻击目标，造成 %d%% 武器伤害。本次攻击必中，且无视目标的所有护甲与抗性。但你自己也会受到反噬伤害，数值等同于本次造成伤害的 %d%% 或自身当前生命值的 30%%，取较低者。]], "tformat")
 t("Share the Pain", "以眼还眼", "talent name")
 t([[You revel in the heat of battle. Whenever an enemy damages you within melee range, you have a %d%% chance to counter with an attack for %d%% weapon damage.
-		You get once chance to deal this damage to a particular target each turn.]], [[你沉迷于战争的狂热。当一个近身的敌对生物伤害你时，有 %d%% 几率自动反击，造成 %d%% 武器伤害。
+		You get once chance to deal this damage to a particular target each turn.]], [[你沉醉于激战的狂热之中。每当近战范围内的敌人对你造成伤害时，你有 %d%% 几率自动反击，造成 %d%% 武器伤害。
 	每回合对同一目标只有一次触发机会。]], "tformat")
 
 ------------------------------------------------
@@ -761,7 +761,7 @@ t("Use the very power of the Spellblaze to destroy your foes.", "调用魔法大
 t("brutality", "残暴", "talent type")
 t("Devastating two-handed physical attacks fueled by demonic power.", "用恶魔之力驱使双手武器，施展毁灭性的打击。", "_t")
 t("torture", "折磨", "talent type")
-t("Cripple your enemies with vicious two-handed attacks.", "用恶毒的双手攻击让敌人残废。", "_t")
+t("Cripple your enemies with vicious two-handed attacks.", "用凶残的双手攻击重创并致残敌人。", "_t")
 t("wrath", "愤怒", "talent type")
 t("Destroy your enemies with intense two-handed physical attacks fueled by demonic power.", "用恶魔之力驱使双手武器，毁灭你的敌人。", "_t")
 t("Fearfire", "恐惧之炎", "talent type")
@@ -807,16 +807,16 @@ t([[Each time you walk or move you gain a blight charge. You can store up to %d 
 		- restore %0.2f vim per charge
 		- deal %0.2f blight damage per charge to a target in range %d.
 		- create a shield absorbing %d per chage damage and refelcting half of it back to attackers.
-		The damage scales with your Spellpower.]], [[每次你行走、移动时，你获得一次枯萎充能。你最多能积累 %d 次充能。
-		当你取消该技能时，你会消耗这些充能，选择造成以下效果之一
-		- 每层充能恢复 %0.2f 活力值
-		- 对 %d 格内的一个目标，每层充能造成 %0.2f 枯萎伤害。
-		- 制造护盾，每层充能吸收 %d 伤害，并将一半的伤害返还给攻击者。
+		The damage scales with your Spellpower.]], [[每次行走或移动时，你会获得一层枯萎充能，最多可叠加 %d 层。
+		关闭该技能时，可消耗这些充能，选择触发以下效果之一：
+		- 每层充能恢复 %0.2f 点活力值。
+		- 对 %d 格内的一个目标，每层充能造成 %0.2f 点枯萎伤害。
+		- 制造护盾，每层充能吸收 %d 点伤害，并将其中一半反弹给攻击者。
 		伤害受法术强度加成。]], "tformat", {1,2,4,3,5})
 t("Corrupt Light", "腐化之光", "talent name")
 t([[Weave darkness in a radius of %d. All unlit grids contribute to your power by increasing all your damage done for %d turns.
-		Damage increase depends on the number of grids extinguished.]], [[在半径 %d 范围内扩散黑暗。每一块黑暗的地形，都在接下来的 %d 回合里增加你的伤害。
-		伤害增加效果受熄灭的地格数量加成。]], "tformat")
+		Damage increase depends on the number of grids extinguished.]], [[在半径 %d 格范围内编织黑暗。范围内每一块无光地格都会在接下来的 %d 回合内提升你的所有伤害。
+		伤害增幅取决于被熄灭的地格数量。]], "tformat")
 t("Shadowmeld", "暗影融合", "talent name")
 t([[Whenever you are on an unlit grid you can meld with the shadows, gaining %d stealth power.
 		While stealthed you wrap shadows around you in a defensive cloak, giving you a %d%% chance to ignore physical or magical detrimental effects.
@@ -850,12 +850,12 @@ t([[You turn into a pillar of doom, sprouting flame tendrils in radius 2 around 
 t("Doomed Nature", "自然末日", "talent name")
 t([[You curse a target for 5 turns to sever its connection to Nature.
 		Each time it tries to use a natural or psionic power it has %d%% chances to fail and instead trigger a fireball of radius 1 doing %0.2f fire damage.
-		The damage increases with you Spellpower stat.]], [[你诅咒目标 5 回合，割裂其与自然的联系。
-		每次被诅咒的目标试图使用自然或灵能力量时，有 %d%% 几率失败并制造一个火球，对半径 1 内的生物造成 %0.2f 火焰伤害。
+		The damage increases with you Spellpower stat.]], [[诅咒目标 5 回合，斩断其与自然的联系。
+		被诅咒的目标每次试图使用自然或灵能力量时，有 %d%% 几率施放失败并触发一个半径 1 格的火球，造成 %0.2f 点火焰伤害。
 		伤害受法术强度加成。]], "tformat")
 t("Acid Burst", "酸性爆发", "talent name")
 t([[Whenever you block an attack with your shield, you release a cloud of acidic vapour, dealing %d damage in an area of radius 3 over %d turns.
-		The damage will increase with your spellpower.]], [[每次你格挡攻击时，将释放少量酸性气体，在半径 3 的范围内造成 %d 伤害，持续 %d 回合。
+		The damage will increase with your spellpower.]], [[每当你用盾牌格挡攻击时，都会释放出一团酸雾，在半径 3 格范围内造成 %d 点伤害，持续 %d 回合。
 		伤害受法术强度加成。]], "tformat")
 t("Corrosive Cone", "锥形酸液", "talent name")
 t([[When you deal a critical strike in melee, you send out a cone of acid, dealing %d damage to all enemies and melting walls you hit.
@@ -869,13 +869,13 @@ t("Flash Block", "瞬间格挡", "talent name")
 t("In a fiery display of speed you raise your shield to block instantly.", "你带着一阵火光迅速举起盾牌，瞬间完成格挡。", "tformat")
 t("Blackice", "黑冰", "talent name")
 t([[Each time your kill a creature with non-fire damage you gain a blackice charge for 20 turns (stacking to %d).
-		At any moment you can use a charge to infect a creature with blackice, reducing its fire and physical resistance by %d%% for 7 turns.]], [[每次你用非火焰伤害杀死生物时，你获得一次黑冰充能，持续 20 回合，最多累计 %d 次。
-		任何时候，你能消耗一次充能，用黑冰感染一个生物，降低其 %d%% 火焰和物理抗性 7 回合。]], "tformat")
+		At any moment you can use a charge to infect a creature with blackice, reducing its fire and physical resistance by %d%% for 7 turns.]], [[每当你用非火焰伤害击杀生物时，都会获得一层黑冰充能，持续 20 回合（最多叠加 %d 层）。
+		你可以随时消耗一层充能，用黑冰感染一名生物，使其火焰和物理抗性降低 %d%% ，持续 7 回合。]], "tformat")
 t("Doomfire", "毁灭之火", "talent name")
 t([[Raging flames burn foes and allies alike, doing %0.2f fire damage in a radius of %d each turn for %d turns.
 		Demons standing in the doomfire will instead be healed.
-		The damage will increase with your Spellpower.]], [[向地上释放一片火焰，每回合可对敌我双方造成 %0.2f 火焰伤害，半径 %d 格，持续 %d 回合。
-		站在毁灭之火中的恶魔不会被伤害，而会被治疗。
+		The damage will increase with your Spellpower.]], [[释放一片熊熊烈焰，每回合对敌我双方造成 %0.2f 点火焰伤害，半径 %d 格，持续 %d 回合。
+		站在毁灭之火中的恶魔不会受到伤害，反而会获得治疗。
 		伤害受法术强度加成。]], "tformat")
 t("Pain Affinity", "痛苦协调", "talent name")
 t([[Whenever you take blight damage you bask in the sweet pain for 2 turns, increasing all damage affinity by 15%%.
@@ -893,8 +893,8 @@ t("Doom Storm", "毁灭风暴", "talent name")
 t("firestorm", "火焰风暴", "_t")
 t([[A furious fire storm rages around the caster, doing %0.2f fire damage in a radius of 3 each turn for %d turns.
 		You closely control the firestorm, preventing it from harming your party members.
-		The damage and duration will increase with your Spellpower.]], [[制造一片激烈的火焰风暴，每回合对施法者周围 3 格范围内的目标造成 %0.2f 火焰伤害，持续 %d 回合。
-		你精确地操控火焰风暴，阻止它伤害你的队友。
+		The damage and duration will increase with your Spellpower.]], [[施法者周围卷起狂暴的火焰风暴，每回合对半径 3 格内的目标造成 %0.2f 点火焰伤害，持续 %d 回合。
+		你能精准操控火焰风暴，使其不会误伤队友。
 		伤害和持续时间受法术强度加成。]], "tformat")
 t("Frostfire Nova", "霜火爆炸", "talent name")
 t([[Fire a blast of frostfire in radius %d, doing %0.2f fire damage and freezing creatures in ice blocks for 4 turns.
@@ -920,8 +920,8 @@ t([[Deal a blight-enhanced melee blow, dealing %d%% blight damage.
 t("Meteor Slam", "落星重击", "talent name")
 t("You cannot use Meteor Slam without a shield!", "你没有盾牌，无法使用落星重击！", "logPlayer")
 t([[Using demonic forces you jump high in the sky and fall down on your target as a meteor, slamming the ground with your shield.
-		The impact is so powerful it shakes the ground in radius %d, dealing a %d%% fire and physical shield attack to all foes and turning the ground into lava.]], [[你使用恶魔的力量跳上天空，然后落下，如流星一般使用盾牌重击敌人。
-		这一打击无比强大，震撼 %d 格范围的地面，对所有敌人造成 %d%% 火焰物理盾牌伤害，并将地面变成岩浆。]], "tformat")
+		The impact is so powerful it shakes the ground in radius %d, dealing a %d%% fire and physical shield attack to all foes and turning the ground into lava.]], [[你借助恶魔之力跃上高空，如流星般砸向目标并用盾牌重击地面。
+		猛烈的冲击震撼半径 %d 格内的地面，对范围内所有敌人造成 %d%% 火焰与物理混合盾牌伤害，并将地面化为岩浆。]], "tformat")
 t("Blazing Phase", "烈焰突袭", "talent name")
 t([[By seathing yourself in flames you phase to a distant location.
 		Any creature caught in the way is burnt for %0.2f fire damage which you use to regain %d vim.
@@ -941,8 +941,8 @@ t([[Whenever you take direct damage, there is a %d%% chance that your your disea
 		Each turn the disease deals %0.2f blight damage and reduce one random attribute (strength, dexterity, constitution) by %d.
 		This may only happen once per turn.
 		The damage increases with your spellpower.]], [[每当你受到直接伤害时，你充满疫病的躯体有 %d%% 几率爆发出枯萎能量，使攻击者感染随机疾病，持续 %d 回合。
-		疾病每回合造成 %0.2f 枯萎伤害，并会降低随机一项属性（力量、敏捷或体质） %d。
-		这一效果最多每回合触发一次。
+		该疾病每回合造成 %0.2f 点枯萎伤害，并使随机一项属性（力量、敏捷或体质）降低 %d 点。
+		这一效果每回合最多触发一次。
 		伤害受法术强度加成。]], "tformat")
 t("Volcanic Skin", "火山皮肤", "talent name")
 t("raging volcano", "喷发中的火山", "_t")
@@ -965,7 +965,7 @@ t("", "", "log")
 section "tome-ashes-urhrok/data/talents/corruptions/demonic-pact.lua"
 
 t("13%% chance to trigger a Blood Spray cast of level %d", "13%%几率触发等级 %d 的鲜血喷射", "tformat")
-t("Reduces duration of detrimental effects by 40%", "降低负面效果的持续时间40%", "_t")
+t("Reduces duration of detrimental effects by 40%", "使负面效果的持续时间缩短 40%", "_t")
 t("+2 to all Demon Seeds, Spellblaze and Demonic Pact talents", "所有恶魔种子，魔法大爆炸系和恶魔契约系技能等级+2", "_t")
 t("%s (%d/%d life, level %d)", "%s (%d/%d 生命值，等级 %d)", "tformat")
 t("demon seed", "恶魔种子", "_t")
@@ -1007,13 +1007,13 @@ t([[Your knowledge of demonic forces grows, allowing you to bind more seeds to y
 		At level 3 it lets you bind a seed to your shield.
 		At level 4 it lets you bind a seed to your second ring.
 		At level 5 it lets you bind a seed to your main body armour.
-		]], [[你对恶魔力量的理解增长了，你可以将更多种子与装备结合，且可以召唤恶魔。
+		]], [[你对恶魔力量的理解愈发深入，能将更多种子与装备结合，并召唤恶魔。
 		你将奥术腐化之力导入一枚恶魔种子，临时召唤对应的恶魔，持续 %d 回合。
 		召唤出来的恶魔能回复生命，再次召唤时会保留上次召唤结束时的生命值。
 		如果恶魔死亡，将不能再使用同一个种子进行召唤，直到它被复活为止。
 		这一技能可以通过你装备或背包中任何可用的种子召唤恶魔。
 
-		随着你越来越善于结合种子，你也能使用更多种子：
+		随着你结合种子的技艺日益娴熟，你能使用的种子也会增多：
 		技能等级 2 时你能将种子与第一枚戒指结合。
 		技能等级 3 时你能将种子与盾牌结合。
 		技能等级 4 时你能将种子与第二枚戒指结合。
@@ -1099,16 +1099,16 @@ t([[You learn to use death around you to an even greater advantage.
 		技能等级 3 或以上时，黑暗支配还能保护你免于死亡：每层使你的死亡下限降低 %d 点生命值。]], "tformat")
 t("Blood Pact", "鲜血契约", "talent name")
 t([[Pay %d%% of your current life and gain 100%% darkness damage conversion for 1 turns.
-			If Dark Reign is active you also gain %d stamina and %d vim per stack.]], [[支付 %d%% 当前生命值，1 回合内你造成的所有伤害转化为暗影伤害。
-			如果黑暗支配开启，每有一层，你获得 %d 体力与 %d 活力。]], "tformat")
+			If Dark Reign is active you also gain %d stamina and %d vim per stack.]], [[消耗 %d%% 当前生命值，1 回合内你造成的所有伤害转化为暗影伤害。
+			如果黑暗支配开启，每有一层，你获得 %d 点体力与 %d 点活力。]], "tformat")
 t("Erupting Darkness", "黑暗爆发", "talent name")
 t("raging volcano", "喷发中的火山", "_t")
 t([[When Dread End creates pools of darkness you can focus your raging thoughts on them to make them erupt into volcanos.
 		Up to %d pools in radius %d will erupt, producing a volcano for %d turns.
 		Each turn the volcano will send out fiery boulders that deal %0.2f fire and %0.2f physical damage.
-		The effects will improve with your Spellpower.]], [[当黑暗终结制造出黑暗能量池时，你能将狂怒集中于这些能量池，将其转变为火山。
-		至多 %d 个能量池将会喷发（半径 %d 内），转化为火山，持续 %d 回合。
-		每回合火山将喷射火焰巨石，造成 %0.2f 火焰与 %0.2f 物理伤害。
+		The effects will improve with your Spellpower.]], [[当黑暗终结制造出黑暗能量池时，你能将狂怒意念集中于这些能量池，使其化作火山。
+		至多 %d 个位于半径 %d 格内的能量池将会喷发，转化为火山，持续 %d 回合。
+		每回合火山将喷射火焰巨石，造成 %0.2f 点火焰与 %0.2f 点物理伤害。
 		效果受法术强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -1130,12 +1130,12 @@ t([[You infuse your shield with the energies of Urh'Rok, bringing about a magica
 		治疗量不受法术强度影响。]], "tformat")
 t("Hardened Core", "硬化之核", "talent name")
 t([[Taking example from Mal'Rok, the demon's homeworld you harden yourself.
-		Increases total armour by %d%% + 10 and spellpower by %d.]], [[从恶魔家乡玛·洛克中学习，强化自身。
-		增加 10 + %d%% 总护甲值，获得 %d 法术强度。]], "tformat")
+		Increases total armour by %d%% + 10 and spellpower by %d.]], [[效法恶魔故乡玛·洛克，强化自身。
+		总护甲值提高 10 + %d%% ，法术强度提高 %d 点。]], "tformat")
 t("Demonic Madness", "疯狂旋转", "talent name")
 t([[You spin around madly with your shield, bashing all those around you for %d%% shield damage as darkness, confusing your foes for %d turns.
-		At level 4 you also automatically block at the end.]], [[你疯狂旋转你的盾牌，攻击周围生物，造成 %d%% 暗影盾牌伤害并使其混乱 %d 回合。
-		技能等级 4 时，你自动进入格挡状态。]], "tformat")
+		At level 4 you also automatically block at the end.]], [[你持盾疯狂旋身，猛击周围生物，造成 %d%% 暗影属性的盾牌伤害并使其混乱 %d 回合。
+		技能等级 4 时，还会自动进入格挡状态。]], "tformat")
 t("Blighted Shield", "枯萎之盾", "talent name")
 t([[Your shield is infused with a powerful blight. Anytime you block and apply a counterstrike effect the target is also afflicted by a curse of impotence.
 		Cursed creatures have all their damage decreased by %d%% for 5 turns.
@@ -1175,8 +1175,8 @@ section "tome-ashes-urhrok/data/talents/corruptions/heart-of-fire.lua"
 t("Burning Sacrifice", "燃烧献祭", "talent name")
 t([[Whenever you kill a burning enemy, you will instantly deal a melee attack against a random adjacant enemy at %d%% power. 
 		Additionally, Incinerating Blows will always trigger on this attack (or your next attack), dealing %d%% of its normal damage to all enemies hit and stunning, ignoring the cooldown.
-		This can only trigger once every 5 turns.]], [[每次你击杀一个燃烧的敌对生物时，会立刻对一个随机相邻敌对生物进行一次攻击，造成 %d%% 武器伤害。
-		另外，这次攻击（或你的下一次攻击）必定触发焚尽强击，对所有击中的敌对生物造成 %d%% 正常伤害并使其震慑，无视冷却时间。
+		This can only trigger once every 5 turns.]], [[每当你击杀一名处于燃烧状态的敌人时，会立刻对相邻的一名随机敌人发动近战攻击，造成 %d%% 武器伤害。
+		另外，这次攻击（或你的下一次攻击）必定触发焚尽强击，无视冷却时间，对所有命中的敌人造成 %d%% 正常伤害并使其震慑。
 		此效果每 5 回合只能触发一次。]], "tformat")
 t("Fiery Aegis", "火焰守护", "talent name")
 t([[Draw in the raging fires and envelop yourself in them. Remove all burns from enemies in a radius of 5 around you, and create a shield lasting %d turns with a power of %d, increased by 15%% for each burn removed.
@@ -1187,7 +1187,7 @@ t([[Your connection to fire nourishes you. Whenever you strike an enemy in melee
 		Each turn they remain within 10 spaces of you, all enemies with cursed flames will spread it to other burning enemies in radius 1, causing you to heal for the same amount for each enemy, as well as dealing %d fire damage on spreading.]], [[你与火焰的联系滋养着你。近战命中敌人会施加诅咒之焰，每个受诅咒的敌人每回合为你恢复 %0.2f 点生命值和 %0.2f 点活力值；不再燃烧时，诅咒消失。
 		每回合，你半径 10 内的受诅咒敌人有 50%% 几率将诅咒传播给其半径 1 内尚未受诅咒的敌人，使其燃烧并造成总计 %d 点火焰伤害。]], "tformat")
 t("Blazing Rebirth", "烈焰重生", "talent name")
-t("Restore yourself to full health, but take damage equal to the damage healed over %d turns. This damage is split evenly among you and all burning enemies in radius %d. Damage you take is irresistable. Damage to enemies is fire damage.", [[生命值恢复为满值，但治疗值转化为持续 %d 回合的伤害。伤害会平均分配给你自己和 %d 格范围内的燃烧敌对生物。你受到的伤害无法减免，敌对生物受到火焰伤害。]], "tformat")
+t("Restore yourself to full health, but take damage equal to the damage healed over %d turns. This damage is split evenly among you and all burning enemies in radius %d. Damage you take is irresistable. Damage to enemies is fire damage.", [[将生命值回满，但会在 %d 回合内受到与治疗量等值的伤害。该伤害会平均分摊给你自己和 %d 格范围内所有处于燃烧状态的敌人。你受到的伤害无法减免，敌人受到的则是火焰伤害。]], "tformat")
 
 ------------------------------------------------
 section "tome-ashes-urhrok/data/talents/corruptions/infernal-combat.lua"
@@ -1195,16 +1195,16 @@ section "tome-ashes-urhrok/data/talents/corruptions/infernal-combat.lua"
 t("Flame Leash", "火焰束缚", "talent name")
 t([[Tendrils of flame fire from your hands in a narrow cone. Any foes caught inside will be pulled in towards you and have its movement speed reduced by %d%% for 4 turns.
 		Each tendril will leave a trail of fire in its path dealing %0.2f fire damage for 4 turns.
-		The damage increases with spellpower.]], [[火焰触须从你的手中伸出，在狭窄的锥形范围内伸展。
-		被火焰触须抓住的敌人将被拉过来，同时移动速度减少 %d%%， 持续 4 回合。
-		每个触须会留下火焰痕迹，每回合造成 %0.2f 火焰伤害，持续 4 回合。
+		The damage increases with spellpower.]], [[火焰触须自你手中射出，呈狭窄锥形向前蔓延。
+		被触须缠住的敌人会被拉向你，同时移动速度降低 %d%% ，持续 4 回合。
+		每条触须都会在路径上留下火焰轨迹，每回合造成 %0.2f 点火焰伤害，持续 4 回合。
 		伤害受法术强度加成。]], "tformat")
 t("Demon Blade", "恶魔之刃", "talent name")
 t([[Imbue your weapon with fire for 5 turns. During this time all your melee hits will trigger a ball of fire of radius 1 dealing %0.2f fire damage.
 		This effect can only happen once per turn.
-		The damage increases with spellpower.]], [[向你的武器灌输火焰之力，持续 5 回合。
-		每次近战攻击命中时会释放一个火球，在半径 1 的范围内造成 %0.2f 火焰伤害。
-		这个效果每回合只能触发一次。
+		The damage increases with spellpower.]], [[为你的武器灌注火焰之力，持续 5 回合。
+		期间每次近战攻击命中时会释放一个半径 1 格的火球，造成 %0.2f 点火焰伤害。
+		此效果每回合只能触发一次。
 		伤害受法术强度加成。]], "tformat")
 t("Link of Pain", "苦痛链接", "talent name")
 t("Select the source:", "选择源生物：", "logPlayer")
@@ -1220,9 +1220,9 @@ t("%s resists the shield bash!", "%s抵抗了盾牌猛击！", "logSeen")
 t([[Demon horns temporarily grow on your shield as you bash a foe with it for %d%% damage.
 		If the attack hits the creature is impaled by the horns, causing it to bleed black blood for 50%% of the damage done as darkness over 5 turns.
 		Any time you damage this foe in melee while it bleeds you get healed for %d (this can only happen once per turn).
-		The healing power increases with your spellpower.]], [[你的盾牌上暂时长出恶魔之角，你用它猛击敌人，造成 %d%% 伤害。
-		如果攻击命中，目标将被恶魔之角刺穿，在 5 回合内以暗影伤害的形式流失黑血，总量相当于所造成伤害的 50%%。
-		目标流血期间，每当你以近战对其造成伤害，你就会回复 %d 生命。
+		The healing power increases with your spellpower.]], [[你的盾牌暂时生出恶魔之角，你以此猛击敌人，造成 %d%% 伤害。
+		如果命中，目标会被恶魔之角刺穿并流淌黑血，在 5 回合内受到相当于本次伤害 50%% 的暗影流血伤害。
+		目标流血期间，每当你近战对其造成伤害，便会回复 %d 点生命。
 		治疗效果受法术强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -1230,7 +1230,7 @@ section "tome-ashes-urhrok/data/talents/corruptions/npcs.lua"
 
 t("Soul Eater", "灵魂吞噬者", "talent name")
 t("#CRIMSON#%s is bound to %s will.", "#CRIMSON#%s受缚于%s的意志。", "logSeen")
-t("#PURPLE#As %s falls down you see %s reach to it, devour its essence and raise it back as a demonic husk.", "#PURPLE#当%s倒下时，你看到%s靠向它，吞噬了它的精华，并将其复活为恶魔尸傀。", "logSeen")
+t("#PURPLE#As %s falls down you see %s reach to it, devour its essence and raise it back as a demonic husk.", "#PURPLE#%s倒下之际，你看到%s向它伸出手，吞噬了它的精华，并将其复活为恶魔尸傀。", "logSeen")
 t("%s (demonic husk)", "%s（恶魔尸傀）", "tformat")
 t([[Any nearby allied creature that is not a summon will be bound to your will.
 		Each time a creature bound to your will dies it is resurrected as a demonic husk.
@@ -1266,7 +1266,7 @@ t("You gain %.1f turns!", "你获得了%.1f个回合！", "logPlayer")
 t("You consume the fear of enemies in radius %d, healing for %d life and gaining %0.1f%% of a turn for each stack up to a max of %.1f turns.", [[你汲取 %d 格内敌对生物的恐惧（不会移除恐惧），每层恐惧为你恢复 %d 点生命，并获得 %0.1f%% 回合的行动时间，至多 %.1f 回合。]], "tformat")
 t("Hope Wanes", "绝望碾压", "talent name")
 t([[You crush the spirit of a target with at least %d fear stacks, consuming all stacks and making it unable to act for %d turns.
-		This talent ignores saves and immunities.]], [[击溃恐惧叠加至少 %d 层的目标的精神，消耗其全部恐惧层数，使目标 %d 回合无法行动。
+		This talent ignores saves and immunities.]], [[对至少带有 %d 层恐惧的目标施放，击溃其精神并消耗全部恐惧层数，使其在 %d 回合内无法行动。
 		此技能无视豁免和免疫。]], "tformat")
 
 ------------------------------------------------
@@ -1296,9 +1296,9 @@ t("Tale of Destruction", "毁灭传说", "talent name")
 t([[You chant the destruction of Mal'Rok, the demon's homeworld.
 		Each time you kill a creature you send out a magical ripple in radius %d that applies a bane of blindness or confusion for %d turns.
 		Baned creatures also suffer %0.2f darkness damage per turn.
-		Damage increases with your spellpower.]], [[你赞颂恶魔家乡玛·洛克的毁灭。
-		每次你杀死生物时，你将释放魔法波动，在半径 %d 范围内施加持续 %d 回合的目盲或混乱灾祸。
-		受到灾祸影响的生物每回合还将受到 %0.2f 暗影伤害。
+		Damage increases with your spellpower.]], [[你咏唱恶魔故乡玛·洛克的毁灭。
+		每当你击杀生物时，便会释放魔法波动，在半径 %d 格内施加持续 %d 回合的目盲或混乱灾祸。
+		受到灾祸影响的生物每回合还将受到 %0.2f 点暗影伤害。
 		伤害受法术强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -1327,8 +1327,8 @@ t([[Hits the target with your weapon doing %d%% weapon damage. If the attack hit
 		受到灼魂之罚的恶魔会被恶魔空间的火焰灼烧。]], "tformat")
 t("Eternal Suffering", "无尽苦痛", "talent name")
 t([[Your strikes are imbued with a vile power that extends your victim's suffering. When hitting in melee, you have a (%d%%) chance to extend the length of all negative effects and reduce the length of all positive effects on the target by %d turn(s).
-		This can only trigger on any particular target once every 6 turns.]], [[你的攻击充溢着恶毒的力量，能够延长敌人的苦痛。当近战命中时，有 %d%% 几率延长对方所有的负面状态持续时间并降低所有正面状态的持续时间，增减幅度为 %d 回合。
-		该效果对同一目标每 6 回合才能生效一次。]], "tformat")
+		This can only trigger on any particular target once every 6 turns.]], [[你的攻击充溢着恶毒的力量，能够延长敌人的苦痛。近战命中时，有 %d%% 几率使目标所有负面状态的持续时间延长、所有正面状态的持续时间缩短，增减幅度为 %d 回合。
+		该效果对同一目标每 6 回合只能生效一次。]], "tformat")
 
 ------------------------------------------------
 section "tome-ashes-urhrok/data/talents/corruptions/wrath.lua"
@@ -1363,15 +1363,15 @@ t([[Your body overflows with the power of the Fearscape, turning you into a powe
 		-Abduction: If it hits, get an additional %d attacks at 35%% weapon damage.
 		-Incinerating Blows: Increases chance of bonus damage to %d%%.
 		-Fearfeast: Gain %0.1f vim per stack.
-		-Maw of Urh'rok: Increases cone width by %d degrees.]], [[恶魔空间的力量充溢了你的身体，将你转换成一个强大的恶魔，持续 %d 回合。变身期间，体力恢复和物理强度增加 %d， 缴械和震慑免疫率提高 %d%%。
+		-Maw of Urh'rok: Increases cone width by %d degrees.]], [[恶魔空间的力量充溢你的身躯，令你化身为强大的恶魔，持续 %d 回合。变身期间，体力恢复和物理强度提高 %d ，缴械和震慑免疫提高 %d%% 。
 		物理强度、体力恢复和状态抗性加值受法术强度加成。
-		变身期间，其他技能也受到强化：
-		-汲魂痛击：冷却时间减少 %d。
-		-舍身一击：增加 %d%% 全体抗性穿透，持续 %d 回合。
-		-歼灭挥斩：增加半径 %d。
+		变身期间，其他技能也会获得强化：
+		-汲魂痛击：冷却时间减少 %d 。
+		-舍身一击：获得 %d%% 全体抗性穿透，持续 %d 回合。
+		-歼灭挥斩：半径增加 %d 。
 		-锁魂之链：如果命中，额外附加 %d 次 35%% 武器伤害的攻击。
-		-焚尽强击：增加额外伤害几率至 %d%%。
-		-恐惧盛宴：每汲取一层叠加的恐惧，获得 %0.1f 点活力。
+		-焚尽强击：额外伤害的触发几率提高至 %d%% 。
+		-恐惧盛宴：每汲取一层恐惧，获得 %0.1f 点活力。
 		-乌鲁洛克之口：锥形角度增加 %d 度。]], "tformat")
 
 ------------------------------------------------
@@ -1381,7 +1381,7 @@ t("race", "种族技能", "talent category")
 t("doomelf", "魔化精灵", "talent type")
 t("The various racial bonuses a character can have.", "角色可能拥有的各种种族加成。", "_t")
 t("Haste of the Doomed", "末日加速", "talent name")
-t("You must have an empty space to teleport to.", "你必须寻找一片空地进行传送。", "logPlayer")
+t("You must have an empty space to teleport to.", "你必须选择一处空地进行传送。", "logPlayer")
 t([[Hasten yourself out of phase, teleporting you to a specific location up to %d spaces away.
 		You can activate this talent up to twice within the same turn, but the second activation will not be instant.
 		Afterwards you stay out of phase for 5 turns. In this state your defense is increased by %d and all your resistances by %d%%.

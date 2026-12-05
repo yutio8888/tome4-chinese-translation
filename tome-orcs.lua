@@ -3930,13 +3930,13 @@ t("", "", "_t")
 section "tome-orcs/data/talents/celestial/cosmic.lua"
 
 t("Lunar Orb", "月光之球", "talent name")
-t("Fires out a bolt of cosmic energy in the target direction. The projectile continues until it hits a wall or the edge of the map, dealing %0.2f dark damage to enemies hit and restoring %d negative energy. The negative energy gained is reduced by 25%% per enemy hit, restoring a maximum of %d. Enemies hit will become aware of you.", "向目标方向射出一道宇宙能量，能量会一直飞行，直到碰到墙或者到达地图边缘，对命中的敌人造成 %0.2f 的暗影伤害并回复 %d 负能量。负能量回复量最大为 %d， 每击中一个敌人将少回复 25%% 的负能量，被击中的敌人将注意到你。", "tformat")
+t("Fires out a bolt of cosmic energy in the target direction. The projectile continues until it hits a wall or the edge of the map, dealing %0.2f dark damage to enemies hit and restoring %d negative energy. The negative energy gained is reduced by 25%% per enemy hit, restoring a maximum of %d. Enemies hit will become aware of you.", "向目标方向射出一道宇宙能量，直至撞墙或抵达地图边缘才会停止，对命中的敌人造成 %0.2f 点暗影伤害并回复 %d 点负能量。最多可回复 %d 点负能量，且每命中一名敌人，回复量减少 25%%。被击中的敌人会察觉到你。", "tformat")
 t("Astral Path", "星光大道", "talent name")
-t("The spell fizzles: there are no available spots to teleport to.", "法术失败了：周围没有可供传送到的区域。", "logSeen")
+t("The spell fizzles: there are no available spots to teleport to.", "法术失败了：周围没有可供传送的位置。", "logSeen")
 t([[Fire an orb of negative energy towards a spot within range %d.
 		When the orb reaches its destination, it will teleport you to its location.
-		The speed of the projectile (%d%%) increases with your movement speed]], [[在 %d 格内发射一个负能量球。
-		当负能量球到达目的地时，会将你传送到其位置。
+		The speed of the projectile (%d%%) increases with your movement speed]], [[朝 %d 格内的目标位置发射一颗负能量球。
+		负能量球抵达目的地时，会将你传送至该处。
 		其飞行速度 (%d%%) 受你的移动速度加成。]], "tformat")
 t("Galactic Pulse", "银河脉冲", "talent name")
 t([[Sends out a slow-moving spiral of cosmic energy towards a target location within range 8.
@@ -3971,23 +3971,23 @@ t("Whichever of your positive and negative energies is a higher percentage regen
 t("Magnetic Inversion", "磁反转", "talent name")
 t("Swap your current positive and negative energy levels. This spell takes no time to cast.", "交换你当前的正能量与负能量值，这个法术是瞬发法术。", "_t")
 t("Plasma Bolt", "等离子球", "talent name")
-t("Fires out a bolt of pure energy, dealing %0.2f light and %0.2f darkness damage in a radius of %d, and slowing targets hit. Their movement is reduced by %d%% and attacking, casting and mind attacks by %d%%. The bolt will attune to your current positive and negative energy amounts.", "发射一道纯净能量飞弹，在半径 %d 的范围内造成 %0.2f 点光系伤害和 %0.2f 点暗影伤害，并使命中的目标减速。其移动速度降低 %d%%， 攻击、施法和精神攻击速度降低 %d%%。 飞弹会根据你当前的正能量和负能量数值进行调谐。", "tformat", {3,1,2,4,5})
+t("Fires out a bolt of pure energy, dealing %0.2f light and %0.2f darkness damage in a radius of %d, and slowing targets hit. Their movement is reduced by %d%% and attacking, casting and mind attacks by %d%%. The bolt will attune to your current positive and negative energy amounts.", "发射一枚纯净能量弹，在半径 %d 格内造成 %0.2f 点光系伤害和 %0.2f 点暗影伤害，并使命中目标减速：移动速度降低 %d%% ，攻击、施法和精神攻击速度降低 %d%% 。能量弹会根据你当前的正负能量数值进行调谐。", "tformat", {3,1,2,4,5})
 
 ------------------------------------------------
 section "tome-orcs/data/talents/celestial/reflection.lua"
 
 t("Diffraction Pulse", "衍射脉冲", "talent name")
-t("Create a distortion at the target tile, knocking back all projectiles and changing their direction to face away if possible.", "在目标地块制造一处扭曲，击退所有抛射物，并尽可能使它们转向外侧。", "_t")
+t("Create a distortion at the target tile, knocking back all projectiles and changing their direction to face away if possible.", "在目标位置制造一处扭曲，击退所有抛射物，并尽可能使其朝外偏转。", "_t")
 t("Mirror Wall", "反射镜墙", "talent name")
 t("mirror wall", "反射镜墙", "_t")
 t("Creates a wall %d units long for %d turns, reflecting all projectiles that hit it and blocking sight.", "创造一堵长度为 %d 的墙，持续 %d 回合，反射所有击中此墙的抛射物并且阻挡视线。", "tformat")
 t("Spatial Prism", "空间棱镜", "talent name")
-t("Target a projectile in mid-flight to clone it and target that projectile independently. You gain ownership over the new projectile.", "选择一个飞行中的抛射物，复制它，并指定新抛射物的目标。你获得新抛射物的所有权。", "_t")
+t("Target a projectile in mid-flight to clone it and target that projectile independently. You gain ownership over the new projectile.", "选定一个飞行中的抛射物并将其复制，你可以为新抛射物独立指定目标。新抛射物归你所有。", "_t")
 t("Mirror Self", "自我镜像", "talent name")
 t("Mirror Image (%s)", "镜像 (%s)", "tformat")
 t("A cloned image of you.", "你的克隆影像。", "_t")
 t("Mirror Self", "自我镜像", "_t")
-t("Summons a clone for %d turns which casts all the spells you cast, dealing %d%% damage and having %d%% health. Additionally, all light damage the clone deals becomes darkness damage and all darkness damage becomes light damage.", "召唤一个镜像，持续 %d 回合。镜像会施放你施放的所有法术，造成 %d%% 的伤害，并拥有 %d%% 的生命值。此外，镜像造成的所有光伤害转换为暗影伤害，所有暗影伤害转换为光伤害。", "tformat")
+t("Summons a clone for %d turns which casts all the spells you cast, dealing %d%% damage and having %d%% health. Additionally, all light damage the clone deals becomes darkness damage and all darkness damage becomes light damage.", "召唤一个镜像，持续 %d 回合。镜像会同步施放你使用的所有法术，造成 %d%% 伤害，并拥有 %d%% 生命值。此外，镜像造成的所有光系伤害会转化为暗影伤害，所有暗影伤害会转化为光系伤害。", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/celestial/sol.lua"
@@ -4057,7 +4057,7 @@ t([[Sting the target with your ovipositor, injecting %d larvae into it to finish
 		发育期结束后，每只幼虫都会破体而出，各自造成 %0.2f 点物理和 %0.2f 点火焰伤害。
 		]], "tformat")
 t("Slumbering...", "沉睡中…", "talent name")
-t("@Source@ enters a deep slumber.", "@Source@进入深睡眠。", "_t")
+t("@Source@ enters a deep slumber.", "@Source@陷入深度沉睡。", "_t")
 t("#STEEL_BLUE#%s slumbers...", "#STEEL_BLUE#%s睡着了……", "saySimple")
 t("#CRIMSON#%s awakens!", "#CRIMSON#%s醒来了！", "saySimple")
 t("The Dead God slumbers. For now.", "已死之神正在沉睡。起码现在是这样。", "_t")
@@ -4082,8 +4082,8 @@ t([[Summon a storm of swirling sawblades to slice your foes, inflicting %d physi
 		伤害和持续时间随精神强度提高。]], "tformat")
 t("Razor Saw", "剃刀飞锯", "talent name")
 t([[Launches a sawblade with intense power doing %0.2f physical damage to all targets in line.
-		The damage will increase with Mindpower]], [[发射一个动能十足的锯刃，对一条线内的所有目标造成 %0.2f 物理伤害。
-		伤害会随着你的精神强度增长。]], "tformat")
+		The damage will increase with Mindpower]], [[猛力发射一枚锯刃，对直线上的所有目标造成 %0.2f 点物理伤害。
+		伤害随精神强度提高。]], "tformat")
 t("Rocket Dash", "火箭突进", "talent name")
 t("@Source@ rockets forward!", "@Source@借助火箭向前突进！", "_t")
 t([[Dash forward using rockets.
@@ -4130,8 +4130,8 @@ t([[Dash forward using rockets.
 		If the spot is reached and occupied, you will perform a free melee attack against the target there and knock them back 4 spaces as well as anyone else they collide with.
 		This attack does 180% weapon damage.
 		You must dash from at least 2 tiles away.]], [[借助火箭向前突击。
-		如果目标地点已被占据，那么你到达的时候会对目标进行一次不耗回合的近战攻击并击退他和任何被他撞到的目标 4 格。
-		这个攻击会造成 130% 武器伤害。
+		如果目标地点已被占据，你在抵达时会对其发动一次不耗回合的近战攻击，并将该目标及其撞到的所有单位击退 4 格。
+		此次攻击造成 130% 武器伤害。
 		你必须从至少 2 格外开始突击。]], "_t")
 t("Laser Powered Smash", "激光重击", "talent name")
 t("@Source@ unleashes the power of the Gloryhammer!", "@Source@释放了光荣之锤的终极力量！", "_t")
@@ -4159,10 +4159,10 @@ t("Resilient Body", "坚韧身躯", "talent name")
 t([[Your yeti's body is very resilient to detrimental effects.
 		Each time you are hit by a physical, magical, or mental detrimental effect your body reacts with a burst of healing.
 		This effect heals for %d and can only occur up to 3 times per turn.
-		It increases with your Constitution stat.]], [[你的雪人身躯面对负面状态十分坚韧。
-		每当你被物理、魔法或精神负面状态击中时，你的身体会反射性地触发恢复之力。
-		这个效果会治疗你 %d 生命值，且每回合最多触发 3 次。
-		治疗值会受体质值加成。]], "tformat")
+		It increases with your Constitution stat.]], [[你的雪人身躯对负面状态有着极强的韧性。
+		每当你受到物理、魔法或精神负面状态影响时，你的身体会本能地涌现恢复之力。
+		该效果为你回复 %d 点生命值，每回合最多触发 3 次。
+		治疗量受体质加成。]], "tformat")
 t("Mindwave", "脑波冲击", "talent name")
 t([[You willingly fry a few parts of your yeti's brain to trigger a huge psionic blast in cone of radius %d.
 		Any foes caught in the blast will suffer %0.2f mind damage and be confused (35%% power) for %d turns.
@@ -4206,24 +4206,24 @@ t("a piece of solidified air", "一块固化的空气", "_t")
 t([[You concentrate your will in a cone in front of you, condensing the air into a tangible, solid form.
 		Any creatures caught inside take %0.2f physical damage.
 		Any places with no creatures will be filled with solid air, blocking the way for %d turns.
-		The damage will increase with your Mindpower.]], [[你集中精神力把你前方的锥形空间内的空气凝聚成固态。
-		任何陷入其中的生物都会受到 %0.2f 的物理伤害。
-		任何没被生物占据的地方会被固化空气占满，阻路 %d 回合。
+		The damage will increase with your Mindpower.]], [[你集中精神，将前方锥形区域内的空气凝结为固态。
+		身处其中的所有生物都会受到 %0.2f 点物理伤害。
+		未被生物占据的区域会被固态空气填满，阻挡通行 %d 回合。
 		伤害受精神强度加成。]], "tformat")
 t("Superconduction", "超导", "talent name")
 t([[Call a streak of lightning on your target, dealing %0.2f to %0.2f lightning damage.
 		If it is wet the lightning propagates to all foes in radius %d, doing the same damage to each.
 		All affected foes are seared for 4 turns, reducing their fire resistance by %d%% and and mind save by %d.
-		The damage will increase with your Mindpower.]], [[召唤一道闪电劈向你的目标，造成 %0.2f 到 %0.2f 闪电伤害。
-		如果目标被浸湿了，那么闪电扩散，对半径 %d 格内的所有敌人造成同样的伤害。
-		所有受影响的敌人都会被烧焦 4 回合，降低他们的火焰抗性 %d%% 和精神豁免 %d。
+		The damage will increase with your Mindpower.]], [[召唤一道闪电劈向目标，造成 %0.2f 至 %0.2f 点闪电伤害。
+		若目标处于浸湿状态，闪电便会扩散，对半径 %d 格内的所有敌人造成同等伤害。
+		所有受影响的敌人都会被烧焦 4 回合，使其火焰抗性降低 %d%% ，精神豁免降低 %d 点。
 		伤害受精神强度加成。]], "tformat")
 t("Negative Biofeedback", "负反馈", "talent name")
 t([[Any time you deal damage with a psionic ability you incur a negative biofeedback in your foes, stacking up to %d times for 5 turns.
 		Each stack reduces their physical save by %d, defense and armour by %d.
-		This effect may only occur once per turn.]], [[每当你使用精神技能造成伤害时，你对你的敌人施加一个负反馈，能叠加至 %d 层并持续 5 回合。
+		This effect may only occur once per turn.]], [[每当你使用精神技能造成伤害时，会对敌人施加一层负反馈，最多叠加 %d 层，持续 5 回合。
 		每层都会使其物理豁免降低 %d 点，闪避与护甲降低 %d 点。
-		这个效果每回合只能作用于一个目标，但同一目标在该回合内可多次叠层。]], "tformat")
+		该效果每回合只能作用于一个目标，但同一目标在该回合内可多次叠层。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/psionic/gestalt.lua"
@@ -4247,19 +4247,19 @@ t("You must have either a psionic damage shield active or Improved Gestalt avail
 t([[Instantly channel all of your remaining steam to replenish your psi energies and either enhance your active psionic damage shield or trigger a new one.
 		The (new or existing) shield duration is increased by 3 turns and its power is boosted by %d%% of the steam used.
 		You restore psi equal to %d%% of the steam used.
-		This talent requires Gestalt to be active and either an active psionic damage shield or Improved Gestalt off cooldown.]], [[瞬间引导你剩余的所有蒸汽来补充你的灵能并强化已激活的精神护盾或制造一个新的精神护盾。
-		护盾的持续时间会增加 3 回合，并能额外吸收相当于所消耗蒸汽量 %d%% 的伤害。
+		This talent requires Gestalt to be active and either an active psionic damage shield or Improved Gestalt off cooldown.]], [[瞬间引导所有剩余蒸汽以补充灵能，同时强化已激活的精神护盾，或生成一个新的精神护盾。
+		护盾的持续时间增加 3 回合，并额外吸收相当于所消耗蒸汽量 %d%% 的伤害。
 		你回复相当于所消耗蒸汽量 %d%% 的灵能。
-		此技能需要格式塔处于激活状态，并且有一个精神护盾或强化格式塔不在冷却中。]], "tformat")
+		此技能需要格式塔处于激活状态，且身上已有精神护盾或强化格式塔不在冷却中。]], "tformat")
 t("Forced Gestalt", "强制格式塔", "talent name")
 t([[Temporarily expand your mind to force your Gestalt upon your foes in a radius of 5. Up to %d foe(s) will be affected.
 		The Gestalt will drain each affected foe's powers (physical power, mind power, spell power and steam power) by %d for 5 turns.
 		Your own powers will be increased in return by the drained amount (reduced for each additional foe).
 		In addition for 5 turns you can sense creatures beyond your sight, even through walls in radius %d.
-		The effects improve with your Mindpower.]], [[暂时延伸你的心灵以使你的格式塔笼罩你周围半径 5 格内的敌人，最多可影响 %d 个敌人。
-		格式塔会吸收每个被影响敌人的各项强度（物理强度，精神强度，法术强度，蒸汽强度） %d 点，持续 5 回合。
-		你自身的各项强度会增加所吸取的数额（每多影响一个敌人，效果都会衰减）。
-		除此之外，在 5 回合内，你可以感知半径 %d 格内视野之外的生物，即使隔着墙壁也不例外。
+		The effects improve with your Mindpower.]], [[暂时扩张心灵，使格式塔笼罩周围半径 5 格内的敌人，最多影响 %d 个目标。
+		格式塔会吸取每个受影响敌人的各项强度（物理、精神、法术与蒸汽强度）各 %d 点，持续 5 回合。
+		你自身的各项强度则会按吸取的数额相应提高（每多影响一个敌人，收益都会衰减）。
+		此外，在 5 回合内，你可以感知半径 %d 格内视野之外的生物，即使隔墙也能察觉。
 		效果受精神强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -4289,9 +4289,9 @@ t("Uncertainty Principle", "测不准原理", "talent name")
 t("#STEEL_BLUE#(%d quantum shifted)#LAST#", "#STEEL_BLUE#(%d 量子转移)#LAST#", "tformat")
 t([[While inside a psionic fog the quantum state of space is warped by your powerful tech-augmented psionic powers.
 		When you would get hit you instead find yourself in an adjacent location.
-		This effect has a cooldown.]], [[身处灵能之雾中时，空间的量子态会被你那经科技强化的强大灵能扭曲。
-		当你即将被击中时，你会改为出现在相邻位置。
-		这个效果有冷却时间。]], "tformat")
+		This effect has a cooldown.]], [[身处灵能之雾中时，经科技强化的强大灵能会扭曲空间的量子态。
+		当你即将被击中时，你会转而出现在相邻位置。
+		该效果有冷却时间。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/psionic/psionic.lua"
@@ -4302,7 +4302,7 @@ t("Harness steam energies to power your own mind.", "利用蒸汽能量来驱动
 t("action at a distance", "超距作用", "talent type")
 t("Focus your mental energies to make things happen. Or combust.", "集中精神，让一切如愿发生。或者干脆燃烧起来。", "_t")
 t("psionic fog", "灵能之雾", "talent type")
-t("Psionically manipulate steam to harass your foes and protect yourself.", "灵能操控蒸汽骚扰敌人并保护自己。", "_t")
+t("Psionically manipulate steam to harass your foes and protect yourself.", "以灵能操控蒸汽，袭扰敌人并保护自己。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/spells/galvanic-technomancy.lua"
@@ -4327,13 +4327,13 @@ t([[Using your arcane power you force galvanic rods to linger for %d turns. Whil
 		At level 3 all affected creatures are shocked, reducing their stun and pin resistances by half.
 		At level 5 your weapon (if metallic, or embedded with a metallic tinker) acts as a rod that does not count towards your maximum.
 		This spell has 15%% chance to try to activate Hurricane, if used.
-		The damage will increase with your Spellpower.]], [[你使用奥术能量来让放电柱额外停留 %d 回合。停留的放电柱不会活动，但是可以和其他放电柱建立链接。
-		如果在 %d 格范围内有两枚放电柱，它们会链接起来，形成一条放电射线。
-		如果在 %d 格范围内有三枚放电柱，它们会链接起来，形成一个三角形的放电领域。
-		任何被放电射线或放电领域击中的生物都会每回合受到 %0.2f 放电伤害。
-		你最多同时释放三枚放电柱。
-		技能等级 3 时，所有被影响的生物会被震撼，使他们的震慑和定身抗性减半。
-		技能等级 5 时，你的金属武器，或是装载了金属配件的武器，可以作为一个放电柱使用，该放电柱仍计入你的放电柱总量。
+		The damage will increase with your Spellpower.]], [[你运用奥术能量让放电柱额外停留 %d 回合。停留期间放电柱处于休眠状态，但可以与其他放电柱建立链接。
+		若两枚放电柱彼此相距 %d 格以内，它们便会相连，形成一条放电射线。
+		若三枚放电柱彼此相距 %d 格以内，它们便会相连，形成一个三角形的放电领域。
+		任何处于放电射线或放电领域中的生物，每回合都会受到 %0.2f 点放电伤害。
+		你最多同时维持三枚放电柱。
+		技能等级 3 时，所有受影响的生物都会陷入震撼，使其震慑和定身抗性减半。
+		技能等级 5 时，你的金属武器或装载了金属配件的武器可视作一枚放电柱，且仍计入你的放电柱总量。
 		若飓风已激活，这一法术有 15%% 的几率尝试触发它。
 		技能伤害受法术强度加成。]], "tformat")
 t("Unstable Blast", "不稳定爆破", "talent name")
@@ -4349,9 +4349,9 @@ t("Energy Mass Conversion", "质能转换", "talent name")
 t("You need Galvanic Arcing active and three rods to cast this spell.", "你需要开启电弧放射并至少有三个放电柱才能释放这一法术。", "logPlayer")
 t([[Using large amounts of arcane power you create a supercharged Unstable Blast in your rods.
 		The extra energy is briefly converted to a huge mass, pulling in all creatures (but you) in range %d of any rod towards the center of the galvanic field.
-		Can only be used with a triangular field is setup.]], [[你使用大量的奥术能量，在你的放电柱中造成一股超载的不稳定爆破。
-		额外的能量将会被转化成巨大的质量，将在任何放电柱 %d 格范围内所有的生物（不包括你）拖向放电领域的中央。
-		只能在激活了一个三角放电领域的时候才可以使用。]], "tformat")
+		Can only be used with a triangular field is setup.]], [[你倾注大量奥术能量，在放电柱中引发一次超载的不稳定爆破。
+		多余的能量会短暂转化为巨大的质量，将任意放电柱 %d 格范围内的所有生物（不包括你）拉向放电领域的中央。
+		只能在三角放电领域形成时使用。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/spells/occult-technomancy.lua"
@@ -4384,11 +4384,11 @@ t([[Spin your saw at incredible speeds for an instant, fully breaking reality in
 		At level 3 any projectiles caught in the beam are instantly annihilated.
 		At level 5 the beam is so strong that all creatures caught inside are knocked back 3 tiles.
 		The breach is so deep that the beam will always have the maximum possible length it can.
-		The damage will increase with your Spellpower.]], [[让你的链锯以难以置信的速度旋转，撕裂周围的现实，在你面前产生一条宽度为 3 的射线。
-		所有被射线击中的生物将会受到 %0.2f 玄机伤害，并且进入脱离现实的状态。它们的整体速度降低 %d%%， 发射的一切抛射物也会被减速 %d%%， 持续 4 回合。
-		技能等级 3 时，射线范围内的所有抛射物也会被立刻摧毁。
-		技能等级 5 时，这一射线的力量是如此强大，所有被击中的生物都会被击退 3 格。
-		这道裂隙是如此之深，射线总会延伸至其可能达到的最大长度。
+		The damage will increase with your Spellpower.]], [[瞬间让链锯以惊人的速度旋转，彻底撕裂现实，在你前方射出一条宽 3 格的射线。
+		所有被射线击中的生物受到 %0.2f 点玄机伤害并脱离现实，使其整体速度降低 %d%% ，发射的一切抛射物速度降低 %d%% ，持续 4 回合。
+		技能等级 3 时，射线范围内的所有抛射物都会被立刻摧毁。
+		技能等级 5 时，射线威力极大，会将击中的所有生物击退 3 格。
+		这道裂隙深邃无比，使射线总会延伸至最大长度。
 		伤害受法术强度加成。]], "tformat")
 t("Ethereal Steam", "虚幻蒸汽", "talent name")
 t([[You reach out through the aether to all creatures in sight that were slowed by Reality Breach or Congeal Time.
@@ -4408,11 +4408,11 @@ t([[Using your sheer arcane power you keep breaches in spacetime open for %d tur
 		Each turn they are open you project an occult clone of your saw along each breach, damaging any creature caught for %d%% occult weapon damage.
 		The saw cuts both in a physical and arcane way, reducing the duration of a random beneficial effect on each target by %d each time.
 		Each target can only be affected once per turn.
-		This spell is only usable for one turn after casting Reality Breach but any Reality Breach cast during its duration is also recorded inside.]], [[你调动强大的奥术力量，在时空中切开的裂缝会保持开放，持续 %d 回合。
-		在这一裂缝打开的每一回合里，裂缝中会投射出你链锯的玄机克隆，对所有被击中的生物造成 %d%% 玄机武器伤害。
-		这把链锯会同时进行物理和奥术层面的切割，每次击中会降低目标身上一个随机增益效果的持续时间 %d 回合。
-		每个目标每回合只会被这一效果影响一次。
-		此法术只能在施放现实切裂后的下一回合使用，但它持续期间施放的任何现实切裂也会被记录其中。]], "tformat")
+		This spell is only usable for one turn after casting Reality Breach but any Reality Breach cast during its duration is also recorded inside.]], [[你调动强大的奥术力量，使时空中的裂隙保持开启 %d 回合。
+		裂隙开启期间，每回合都会沿每道裂隙投射出链锯的玄机幻影，对击中的所有生物造成 %d%% 玄机武器伤害。
+		链锯会同时从物理与奥术层面进行切割，每次命中都会使目标身上一个随机增益效果的持续时间缩短 %d 回合。
+		每个目标每回合只会被此效果影响一次。
+		此法术只能在施放现实切裂后的下一回合使用，但在其持续期间施放的任何现实切裂也会被记录其中。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/spells/other-technomancy.lua"
@@ -4423,9 +4423,9 @@ t("You can only cast this spell after casting an other technomancy spell.", "你
 t([[After casting a technomancy spell you store some of its energies that you can then use to overload your arcane dynamo, increasing the steam it generates per 10 mana spent by 4 for 4 turns.
 		In addition the energies spills outward in radius 3, dealing %0.2f damage (damage type based on the type of technomancy spell used).
 		This spell is only usable after casting a technomancy spell and until you use any other spell or talent.
-		The damage will increase with your Spellpower.]], [[每当你释放一个科技法术，你都会储存它一部分的能量，用来超载你的奥术发电机。每消耗 10 点法力值，它产生的蒸汽就增加 4 点，持续 4 回合。
-		此外，这些能量会在你周围半径 3 格内溢出，造成 %0.2f 伤害。（伤害类型基于你使用的科技法术的类型）
-		这个法术只能在你施放科技法术之后、且尚未使用任何其他法术或技能时使用。
+		The damage will increase with your Spellpower.]], [[每当你施放一个科技法术，都会储存其部分能量，用以超载你的奥术发电机，使其每消耗 10 点法力值额外产生 4 点蒸汽，持续 4 回合。
+		此外，这些能量还会向你周围半径 3 格内溢出，造成 %0.2f 点伤害（伤害类型取决于所施放的科技法术）。
+		此法术只能在你施放科技法术之后、且尚未使用任何其他法术或技能时使用。
 		技能伤害受法术强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -4435,13 +4435,13 @@ t("spell", "法术", "talent category")
 t("undead drake", "亡灵飞龙", "talent type")
 t("Take on the defining aspects of an Undead Drake.", "获得亡灵龙的标志性特征。", "_t")
 t("galvanic technomancy", "科技法术：放电", "talent type")
-t("Combine the power of steamtech and arcane forces to destroy your foes with fire and lightning.", "结合蒸汽科技和奥术能量的力量，用火焰和闪电元素摧毁你的敌人。", "_t")
+t("Combine the power of steamtech and arcane forces to destroy your foes with fire and lightning.", "结合蒸汽科技与奥术之力，用火焰和闪电元素摧毁你的敌人。", "_t")
 t("terrene technomancy", "科技法术：寒岩", "talent type")
-t("Combine the power of steamtech and arcane forces to destroy your foes with earth and water.", "结合蒸汽科技和奥术能量的力量，用水和土元素摧毁你的敌人。", "_t")
+t("Combine the power of steamtech and arcane forces to destroy your foes with earth and water.", "结合蒸汽科技与奥术之力，用水和土元素摧毁你的敌人。", "_t")
 t("occult technomancy", "科技法术：玄机", "talent type")
-t("Combine the power of steamtech and arcane forces to destroy your foes with arcane and time.", "结合蒸汽科技和奥术能量的力量，用奥术和时间元素摧毁你的敌人。", "_t")
+t("Combine the power of steamtech and arcane forces to destroy your foes with arcane and time.", "结合蒸汽科技与奥术之力，用奥术和时间元素摧毁你的敌人。", "_t")
 t("other technomancy", "科技法术：其他", "talent type")
-t("Combine the power of steamtech and arcane forces to destroy your foes.", "结合蒸汽科技和奥术能量的力量，摧毁你的敌人。", "_t")
+t("Combine the power of steamtech and arcane forces to destroy your foes.", "结合蒸汽科技与奥术之力，摧毁你的敌人。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/spells/terrene-technomancy.lua"
@@ -4457,12 +4457,12 @@ t([[You build %d micro spiderbot(s) from the earthly elements around you. Spider
 		The cooldown of this spell is affected by Body of Stone.
 		The damage will increase with your Spellpower.
 
-		You have currently %d spiderbot(s) up.]], [[你使用周围的土元素制造 %d 个迷你蜘蛛机器人。蜘蛛机器人是由和你的力量相连的奥术致冷单元驱动的。
-		蜘蛛机器人每个回合会对它们的目标造成 %0.2f 寒岩（物理和寒冷）伤害。极寒的攻击有 25%% 的几率冻结目标的双脚，将他们定身 5 回合。
-		如果目标被击杀了，蜘蛛机器人将会跳跃到你半径 %d 格范围内的另一个敌人身上。
-		如果这个目标上有多个机器人，并且范围内还有其他空闲目标，它们会尽可能分散到更多目标上。
-		如果同一个目标身上附着多个蜘蛛机器人，它们会合为一体攻击，伤害会叠加（但收益递减），并且只进行一次冻结判定。
-		你可以维持最多 %d 个蜘蛛机器人，他们最多存活 %d 回合。但是，只有在你视野范围内的蜘蛛机器人才会行动。
+		You have currently %d spiderbot(s) up.]], [[你用周围的土元素制造 %d 个迷你蜘蛛机器人，它们由与你自身力量直连的奥术致冷单元驱动。
+		蜘蛛机器人每回合会对目标造成 %0.2f 点寒岩（物理和寒冷）伤害。极寒的攻击有 25%% 的几率冻结目标双脚，将其定身 5 回合。
+		如果目标死亡，蜘蛛机器人会跳到你周围半径 %d 格内的另一个敌人身上。
+		如果同一目标身上有多个蜘蛛机器人，且范围内还有其他空闲目标，它们会尽可能分散到更多目标上。
+		如果同一目标身上附着多个蜘蛛机器人，它们会合为一体攻击，伤害叠加（收益递减），且只进行一次冻结判定。
+		你最多可同时维持 %d 个蜘蛛机器人，它们最多存活 %d 回合，但只有在你视野范围内的蜘蛛机器人才会行动。
 		这一技能的冷却时间受岩石身躯的影响。
 		技能伤害受法术强度加成。
 
@@ -4474,7 +4474,7 @@ t([[Each time a spiderbot expires it digs around, producing either a Glacial Vap
 		这些特殊的寒霜冰雾和地震不会影响施法者。
 		伤害随法术强度提高。]], "tformat")
 t("Ramming Bot", "机器人冲撞", "talent name")
-t("You need an arcane dynamo and an active spiderbot to cast this spell.", "你需要奥术发电机和一个活跃的蜘蛛机器人才能释放这一法术。", "logPlayer")
+t("You need an arcane dynamo and an active spiderbot to cast this spell.", "你需要奥术发电机和一个存活的蜘蛛机器人才能释放这一法术。", "logPlayer")
 t([[Command a random spiderbot to jump onto your target at ramming speed. The impact destroys the bot (possibly triggering Cryogenic Digs).
 		This creates a radius %d explosion dealing %0.2f terrene damage to all creatures while also freezing them for %d turns and rendering them wet for %d turns.
 		The cooldown of this spell is affected by Body of Stone.
@@ -4487,9 +4487,9 @@ t([[You call back up to %d spiderbots to you to create protective barrier for %d
 		Spiderbots have %d life and they take damage in order, always fully absorbing the blow that destroyed them.
 		If Cryogenic Digs is active when a spiderbot is destroyed it jumps to the attacker and triggers the dig there.
 		The cooldown of this spell is affected by Body of Stone.
-		]], [[你召回最多 %d 个蜘蛛机器人，在你的身边形成一个保护屏障，持续 %d 回合。
-		蜘蛛机器人有 %d 点生命值，会依次承受伤害。被摧毁时，它们会完全承受摧毁它们的那一击伤害。
-		如果低温掘进处于激活状态，被摧毁的机器人会跳向攻击者，并在那里触发低温掘进。
+		]], [[你召回最多 %d 个蜘蛛机器人，在身边形成保护屏障，持续 %d 回合。
+		蜘蛛机器人拥有 %d 点生命值，会依次承受伤害，且必定完全吸收将其摧毁的那一击。
+		如果低温掘进处于激活状态，被摧毁的机器人会跳向攻击者，并在其位置触发低温掘进。
 		这一技能的冷却时间受岩石身躯的影响。
 		]], "tformat")
 
@@ -4499,22 +4499,22 @@ section "tome-orcs/data/talents/spells/undead-drake.lua"
 t("Raze", "夷为平地", "talent name")
 t([[You revel in death, devouring the souls of your victims. Whenever you inflict damage to a target, you deal an additional %0.2f darkness damage.
 		Additionally, you gain %d souls whenever you score a kill.
-		The damage will scale with the highest of your spell or mind power and can only occur up to 25 times per turn.]], [[你在死亡中狂欢，吞噬受害者的灵魂。每当你对一个目标造成伤害时，你造成 %0.2f 额外暗影伤害。
-		除此之外，每当你杀死敌人时你获得 %d 个灵魂。
-		伤害将会随你法术强度和精神强度中较高者变化，且每回合最多触发 25 次。]], "tformat")
+		The damage will scale with the highest of your spell or mind power and can only occur up to 25 times per turn.]], [[你沉醉于死亡，吞噬受害者的灵魂。每当你对目标造成伤害时，会额外造成 %0.2f 点暗影伤害。
+		此外，每当你击杀敌人时，会获得 %d 个灵魂。
+		伤害受法术强度和精神强度中较高者加成，且每回合最多触发 25 次。]], "tformat")
 t("Infectious Miasma", "疫毒瘴气", "talent name")
 t([[Release a cloud of deadly miasma over a targeted area, dealing %0.2f darkness damage to all units inside it with a 20%% chance of inflicting a disease that will do blight damage and weaken either Constitution, Strength or Dexterity for %d turns.
-		The damage will scale with the highest of your spell or mind power.]], [[在目标区域释放一个致命的瘴气云团，对其中所有的目标造成 %0.2f 暗影伤害并有 20%% 几率使其感染一个持续 %d 回合的疾病。疾病将造成枯萎伤害并降低体质，力量，或敏捷。
-		伤害将会随你法术强度和精神强度中较高者变化。]], "tformat")
+		The damage will scale with the highest of your spell or mind power.]], [[在目标区域释放一团致命瘴气，对范围内所有单位造成 %0.2f 点暗影伤害，并有 20%% 几率使其感染持续 %d 回合的疾病，造成枯萎伤害并降低体质、力量或敏捷。
+		伤害受法术强度和精神强度中较高者加成。]], "tformat")
 t("Vampiric Surge", "吸血狂潮", "talent name")
 t([[You surge with a life draining energy for %d turns.
-		While the effect lasts, you heal yourself for %d%% of all damage you deal.]], [[你激发一波吸血能量，持续 %d 回合。
-		在状态持续中你造成的所有伤害的 %d%% 都将转换为你的生命。]], "tformat")
+		While the effect lasts, you heal yourself for %d%% of all damage you deal.]], [[你激发出吸血能量，持续 %d 回合。
+		效果持续期间，你所造成全部伤害的 %d%% 都会转化为你的生命值。]], "tformat")
 t("Necrotic Breath", "死灵吐息", "talent name")
 t("@Source@ breathes a wave of darkness!", "@Source@喷出一股黑暗浪潮！", "_t")
 t([[You breathe a wave of deathly miasma in a cone of radius %d. Any target caught in the area will take %0.2f darkness damage over 4 turns and receive either a bane of confusion or a bane of blindness for 4 turns.
-		The damage will increase with your Magic, and the critical chance is based on your Spell crit rate.]], [[你向半径 %d 的锥形内喷出致死瘴气。任何被喷到的目标将在 4 回合内受到 %0.2f 暗影伤害并被混乱灾祸或致盲灾祸影响。
-		伤害将会随着你的魔力增长，并且暴击率基于你的魔法暴击率。]], "tformat")
+		The damage will increase with your Magic, and the critical chance is based on your Spell crit rate.]], [[你向半径 %d 格的锥形区域喷出致死瘴气。范围内的目标将在 4 回合内受到 %0.2f 点暗影伤害，并陷入混乱灾祸或致盲灾祸。
+		伤害受魔力加成，暴击率取决于你的法术暴击率。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/artillery.lua"
@@ -4526,24 +4526,24 @@ t([[You equip an automated, shoulder mounted rocket launcher. Each turn it will 
 t("Incendiary Powder", "燃烧粉末", "talent name")
 t([[Augment your rockets with highly flammable materials, causing them to burn targets for %0.2f fire damage over 3 turns. Subsequent shots against burning targets refresh the effect of the duration (but do not stack) and inflict %0.2f additional fire damage.
 Targets affected by this burning that fall below 25%% life enter a state of panic, giving them a %d%% chance each turn to flee in terror from you.
-The fire damage will increase with your Steampower.]], [[用高度易燃的物质强化你的火箭，让它们可以引燃目标，在 3 回合内造成 %0.2f 火焰伤害。继续击中被引燃的目标会刷新效果的持续时间（但不能叠加），并造成 %0.2f 额外火焰伤害。
-被这一燃烧效果影响的目标若生命值降低到 25%% 以下，将会陷入恐慌的状态，他们每回合有 %d%% 的几率在恐慌中逃离你。
+The fire damage will increase with your Steampower.]], [[用高度易燃材料强化你的火箭，使其引燃目标，在 3 回合内造成 %0.2f 点火焰伤害。再次击中燃烧中的目标会刷新持续时间（不可叠加），并额外造成 %0.2f 点火焰伤害。
+受此燃烧效果影响的目标若生命值降至 25%% 以下，会陷入恐慌，每回合有 %d%% 几率惊恐地逃离你。
 火焰伤害受蒸汽强度加成。]], "tformat")
 t("Lock On", "目标锁定", "talent name")
 t("You require a steamgun for this talent.", "你需要一把蒸汽枪才能使用这一技能。", "logPlayer")
 t([[Lock on to your target with your rocket pod for 5 turns.
 While locked on your regular rocket pod attacks are disabled. However, each turn you automatically fire a rocket barrage dealing %d%% increased damage at your target.
 Marked targets also lose %d defense and cannot benefit from concealment or evasion.
-The defense loss will increase with your Steampower.]], [[让你的火箭巢锁定目标 5 回合。
-当你锁定目标的时候，自动火箭发射将会被暂停。然而，每回合你会朝目标发射火箭弹幕，造成额外 %d%% 的伤害。
-被标记的目标还会失去 %d 点闪避，且无法从隐蔽或躲闪中受益。
+The defense loss will increase with your Steampower.]], [[用火箭巢锁定目标 5 回合。
+锁定期间，常规自动火箭发射将暂停，但每回合会自动朝目标发射火箭弹幕，伤害提高 %d%% 。
+被标记的目标还会失去 %d 点闪避，且无法享受隐蔽或躲闪效果。
 闪避降低值随蒸汽强度提高。]], "tformat")
 t("Death From Above", "死亡天降", "talent name")
 t([[You use your rocket pods to launch yourself into the air for 3 turns, firing a radius 2 barrage of rockets that deal %d%% steamgun damage as fire in radius 2. 
 		While flying you gain %d%% movement speed, %d%% chance to evade melee and ranged attacks, and can reactivate this talent at will to repeat the rocket barrage.
-		Using any talent other than Rocket Barrage will end this effect immediately.]], [[你启动火箭巢，将自己发射到天空中，持续 3 回合，同时发射范围为 2 的火箭弹幕，在半径 2 格内造成 %d%% 火焰蒸汽枪伤害。
-		当处在飞行状态的时候，你获得 %d%% 移动速度， %d%% 几率躲闪近战和远程攻击，并且可以重新激活这个技能，再次发射火箭弹幕。
-		使用任何火箭弹幕之外的技能都会提前终止这一效果。]], "tformat")
+		Using any talent other than Rocket Barrage will end this effect immediately.]], [[你启动火箭巢将自己发射升空，持续 3 回合，同时发射火箭弹幕，在半径 2 格内造成相当于蒸汽枪伤害 %d%% 的火焰伤害。
+		飞行期间，你获得 %d%% 移动速度和 %d%% 几率躲闪近战与远程攻击，并可随时重新激活此技能以再次发射火箭弹幕。
+		使用除火箭弹幕以外的任何技能都会立即终止此效果。]], "tformat")
 t("Rocket Barrage", "火箭弹幕", "talent name")
 t("Fires a barrage of rockets in radius 2, dealing %d%% steamgun damage as fire.", "发射火箭弹幕，在半径 2 格内造成 %d%% 火焰蒸汽枪伤害。", "tformat")
 
@@ -4600,7 +4600,7 @@ t([[You send a small steam-powered flying grapple to a target. The drone is homi
 t("Net Projector", "束网弹射器", "talent name")
 t("%s resists the net.", "%s抵抗了束网。", "logSeen")
 t([[Sends a lightly electrified net of radius 2 toward a target, all creatures caught inside will be pinned in place for 5 turns.
-		While the electricity is not enough to do damage it does shock their body, reducing all resistances by %d%%.]], [[向目标发射一张半径 2 格的轻微带电网，范围内的所有敌人会被定身 5 回合。
+		While the electricity is not enough to do damage it does shock their body, reducing all resistances by %d%%.]], [[向目标发射一张半径 2 格的微弱电网，范围内的所有敌人会被定身 5 回合。
 		电流虽不足以造成伤害，却会电击它们的身体，使所有抗性降低 %d%%。]], "tformat")
 t("Sawfield", "飞锯领域", "talent name")
 t([[For 4 turns many small saws circle around the target in radius %d, making any creature caught inside bleed for %0.2f physical damage.
@@ -4620,7 +4620,7 @@ t("Cloak Gesture", "披风花招", "talent name")
 t("@Source@ weaves @hisher@ cloak!", "@Source@挥舞@hisher@披风！", "_t")
 t([[With a gesture of your cloak, you drop a small incendiary device in front of you, creating a wall of thick steam of %d length that burns creatures passing it for %0.2f fire damage and blocks sight for 5 turns.
 		At level 5 the action is so perfect that your foes even lose track of you entirely.
-		Damage increases with your steampower.]], [[在抖动披风的同时，在面前扔下一个小型的爆燃设备，产生一堵长度为 %d 的浓密蒸汽墙。对穿越的生物造成 %0.2f 的火焰伤害，并且阻挡生物视线。效果持续 5 回合。
+		Damage increases with your steampower.]], [[抖动披风的同时在面前掷下一枚小型爆燃装置，生成一堵长度为 %d 的浓密蒸汽墙，对穿越其中的生物造成 %0.2f 点火焰伤害并阻挡视线，持续 5 回合。
 		技能等级 5 时，敌人会完全失去你的踪迹。
 		伤害受蒸汽强度加成。]], "tformat")
 t("Embedded Restoration Systems", "嵌入式回复系统", "talent name")
@@ -4672,7 +4672,7 @@ t([[Throw a tremor engine on the battlefield that will trigger after 2 turns.
 		For 5 turns after triggering, it will constantly shake the ground and stun, pin, or disarm any creature in radius %d for %d turns.
 		#{italic}#The ground is mere paper to you!#{normal}#]], [[在战场上投掷一枚 2 回合后触发的巨震引擎。
 		触发后的 5 回合内，它会持续震动地面，使半径 %d 格内除你以外的任意生物被震慑、定身或缴械 %d 回合。
-		#{italic}#你脚下只是纸张，并非大地。颤抖吧！#{normal}#]], "tformat")
+		#{italic}#大地在你面前不过薄纸一张！#{normal}#]], "tformat")
 t("Seismic Activity", "地震爆发", "talent name")
 t("raging volcano", "喷发中的火山", "_t")
 t([[On its last pulse, your Tremor Engine shakes violently, raising a volcano for %d turns.
@@ -4707,7 +4707,7 @@ t("Punishment", "惩戒", "talent name")
 t("#CRIMSON#%s unleashes a punishing strike for %d%% bonus damage!", "#CRIMSON#%s释放一次惩罚打击，造成%d%%额外伤害！", "logSeen")
 t([[Slam your saws into your target, dealing 100%% weapon damage + %d%% per physical, magical, or mental effect on them (up to 7 effects).
 			Sustains are not effects.
-		#{italic}#The Metal Punisher!#{normal}#]], [[用链锯猛力拍击目标，造成 100%% 武器伤害，目标身上每有一个物理、魔法或精神状态，额外增加 %d%% 伤害（最多 7 个）。
+		#{italic}#The Metal Punisher!#{normal}#]], [[用链锯猛击目标，造成 100%% 武器伤害，目标身上每有一个物理、魔法或精神状态，额外增加 %d%% 伤害（最多 7 个）。
 			持续技能不视作状态。
 		#{italic}#钢铁惩戒！#{normal}#]], "tformat")
 t("Battlefield Veteran", "战场老兵", "talent name")
@@ -4726,8 +4726,8 @@ section "tome-orcs/data/talents/steam/blacksmith.lua"
 
 t("Massive Physique", "强壮体魄", "talent name")
 t([[Working iron has honed your body into an amazing shape, granting %d strength and constitution.
-		At talent level 5, you are so incredibly built that you gain one size category.]], [[长期打铁，让你的身体格外强壮，增加 %d 力量和体质。
-		技能等级 5 时，你的肌肉是如此巨大，体型增大一个等级。]], "tformat")
+		At talent level 5, you are so incredibly built that you gain one size category.]], [[长期打铁让你的身体格外强壮，增加 %d 点力量和体质。
+		技能等级 5 时，你的体格格外魁梧，体型增大一个等级。]], "tformat")
 t("Endless Endurance", "永不疲倦", "talent name")
 t([[Working long hours at a forge has made you incredibly slow to tire and given you endless vitality.
 		Your healing factor is increased by %d%% and your life regeneration by %0.2f.
@@ -4774,7 +4774,7 @@ t([[You swap your bullets for more massive ones for %d turns.
 t("Combustive Bullets", "爆炸子弹", "talent name")
 t([[You coat your bullets with flammable materials, for the next %d turns each bullet will explode when it hits its target, dealing %0.2f fire damage to all foes within radius 2 (most of your shooting talents fire two bullets at once).
 		Damage will increase with Steampower.
-		Only one bullet enhancement can be used at once.]], [[在子弹上覆盖了可燃材料。在接下来的 %d 回合，子弹在击中目标后都会爆炸，对 2 格范围内的敌人造成 %0.2f 火焰伤害（大多数射击技能一次发射两枚弹药）。
+		Only one bullet enhancement can be used at once.]], [[在子弹上涂覆可燃材料。接下来的 %d 回合内，子弹击中目标后会发生爆炸，对半径 2 格内的敌人造成 %0.2f 火焰伤害（大多数射击技能一次发射两枚弹药）。
 		伤害随蒸汽强度提高。
 		一次只能使用一种弹药强化能力。]], "tformat")
 
@@ -4786,8 +4786,8 @@ t("Increases weapon damage by %d%% and Physical Power by 30 when using steamsaws
 t("Overheat Saws", "过热链锯", "talent name")
 t("You require two steamsaws for this talent.", "你需要两把蒸汽链锯才能使用这一技能。", "logPlayer")
 t([[Channel hot steam around your saws, burning foes you strike in melee for %0.2f fire damage over 3 turns (which can stack)!
-		#{italic}#Hot, steamy maiming!#{normal}#]], [[用蒸汽包裹链锯，对近战攻击命中的目标在 3 回合内造成 %0.2f 点火焰伤害（可以叠加）。
-		#{italic}#滚烫的蒸汽，死吧！#{normal}#]], "tformat")
+		#{italic}#Hot, steamy maiming!#{normal}#]], [[用炽热蒸汽包裹链锯，对近战攻击命中的目标在 3 回合内造成 %0.2f 点火焰伤害（可以叠加）。
+		#{italic}#滚烫蒸腾的残杀！#{normal}#]], "tformat")
 t("Tempest of Metal", "金属狂怒", "talent name")
 t([[Continuously swing your steamsaws around you, dealing %d%% weapon damage to adjacent foes each time you attack.
 		Your chaotic motions make it difficult for anything to hit you, granting %d%% chance to completely negate all damage.
@@ -4810,12 +4810,12 @@ t([[You repurpose your steam engine to emit a cloud of toxic, corrosive chemical
 		Each time miasma is reapplied the failure chance increases, up to %d%% after 5 reapplications.
 		The first time each turn a target affected by miasma is hit by a melee or ranged attack the miasma seeps into their wounds, dealing an additional %0.2f acid damage.
 		Miasma duration does not increase on re-apply.
-		When a creature survives the miasma it becomes immune to it for 9 turns.]], [[你改造蒸汽机，使其在你周围释放出一团有毒且具有腐蚀性的化学云雾。
-		每当你使用一个非瞬发的蒸汽科技技能的时候，你会在周围产生半径为 3 格的瘴气云，持续 3 回合（重复触发时刷新）；云中的敌人会受到持续 5 回合的瘴气效果，治疗效果减少 %d%%， 且会有 %d%% 的几率使用技能失败。
-		瘴气效果叠加的时候，敌人使用技能失败的几率也会上升，最多叠加五次，达到 %d%%。
-		当被瘴气影响的目标每回合第一次被近战或远程攻击击中的时候，瘴气会渗入他们的伤口，额外造成 %0.2f 酸性伤害。
-		再次施加瘴气时，持续时间不会延长。
-		当一个生物在瘴气效果中存活下来后，它会免疫瘴气效果 9 回合。]], "tformat")
+		When a creature survives the miasma it becomes immune to it for 9 turns.]], [[你改造了蒸汽机，使其在你周围释放有毒且具腐蚀性的化学云雾。
+		每当你使用非瞬发蒸汽科技技能时，都会在周围生成一片半径 3 格的瘴气云，持续 3 回合（重复触发时刷新）；云中的敌人会受到持续 5 回合的瘴气效果，治疗效果降低 %d%% ，且有 %d%% 几率使用技能失败。
+		瘴气效果叠加时，敌人使用技能失败的几率会随之提高，最多叠加 5 次，达到 %d%% 。
+		受瘴气影响的目标每回合首次遭到近战或远程攻击命中时，瘴气会渗入其伤口，额外造成 %0.2f 酸性伤害。
+		重复施加瘴气不会延长持续时间。
+		生物熬过瘴气效果后，将在 9 回合内免疫瘴气。]], "tformat")
 t("Caustic Dispersal", "腐蚀扩散", "talent name")
 t("You require a steamgun for this talent.", "你需要一把蒸汽枪才能使用这一技能。", "logPlayer")
 t("You fire a toxic shell that explodes in radius %d, dealing %d%% weapon damage as acid and leaving behind a cloud of miasma for %d turns that inherits all effects from your Miasma Engine.", "你发射一枚毒气弹，在半径 %d 格范围内爆炸，造成 %d%% 酸性武器伤害，并留下一团瘴气，持续 %d 回合。瘴气效果继承你瘴气引擎技能的一切效果。", "tformat")
@@ -4880,21 +4880,21 @@ t([[You load advanced grenades into your launcher.
 	Chemical Grenade: Deals acid damage and slows targets by %d%% for 3 turns.
 	Shock Grenade: Deals lightning damage and shocks targets for %d turns, reducing stun and pin resistance by 50%%.
 	In addition, your turrets now explode when destroyed, dealing %0.2f physical damage to enemies in radius 3.
-	You can only choose a single type of grenade at a time.]], [[你往你的发射器内装入高级榴弹。
-	燃烧榴弹：在 3 回合内造成火焰伤害，增加所受到的伤害 %d%%。
-	化学榴弹：造成酸性伤害，减速目标 %d%%， 持续 3 回合。
-	电击榴弹：造成闪电伤害，震撼目标 %d 回合，使目标震慑和定身抗性减少50%%。
-	另外，你的炮台被摧毁的时候会引发爆炸，对半径 3 格内的敌人造成 %0.2f 物理伤害。
+	You can only choose a single type of grenade at a time.]], [[你往发射器内装入高级榴弹。
+	燃烧榴弹：在 3 回合内造成火焰伤害，使目标受到的伤害提高 %d%% 。
+	化学榴弹：造成酸性伤害，并使目标减速 %d%% ，持续 3 回合。
+	电击榴弹：造成闪电伤害并震撼目标 %d 回合，使其震慑和定身抗性降低 50%%。
+	此外，你的炮台被摧毁时会发生爆炸，对半径 3 格内的敌人造成 %0.2f 物理伤害。
 	你只能同时激活一种榴弹类型。]], "tformat")
 t("Barrage", "榴弹轰炸", "talent name")
 t("You require a steamgun and an empty grenade launcher for this talent.", "你需要一把蒸汽枪和一个空的榴弹发射器才能使用这一技能。", "logPlayer")
 t([[You load a magazine of %d grenades into your launcher, causing your next %d shots to fire a random grenade type in place of your usual Grenade Launcher, dealing 50%% of the usual grenade damage.
 		While the magazine is loaded your attack speed is increased by %d%%.
-		Your Grenade Launcher talent must be on cooldown to use this talent, and the magazine will only last for 6 turns.]], [[你往发射器中装入一组 %d 发榴弹，让你接下来的 %d 次射击时会从榴弹发射器中发射一枚随机类型的榴弹，造成 50%% 榴弹伤害。
-		当你装入榴弹后，你的攻击速度提高 %d%%。
-		你的榴弹发射器技能必须处于冷却状态才能使用该技能。装入的榴弹最多持续 6 回合。]], "tformat")
+		Your Grenade Launcher talent must be on cooldown to use this talent, and the magazine will only last for 6 turns.]], [[你往发射器中装入一组 %d 发榴弹，使你接下来的 %d 次射击都会附带发射一枚随机类型的榴弹，造成 50%% 的常规榴弹伤害。
+		弹匣装填期间，你的攻击速度提高 %d%% 。
+		只有当榴弹发射器技能处于冷却状态时才能使用本技能，且装入的榴弹最多持续 6 回合。]], "tformat")
 t("Incendiary Grenade", "燃烧榴弹", "talent name")
-t("Enhance your grenade with an incendiary agent that burns through armor, dealing fire damage over 3 turns and increasing damage taken while burning by %d%%.", "用高度易燃物质强化榴弹，烧蚀敌人护甲，3回合内造成火焰伤害，在目标燃烧时增加所受到的伤害 %d%%。", "tformat")
+t("Enhance your grenade with an incendiary agent that burns through armor, dealing fire damage over 3 turns and increasing damage taken while burning by %d%%.", "用高度易燃物质强化榴弹，烧蚀敌人护甲，在 3 回合内造成火焰伤害，并使目标在燃烧期间受到的伤害提高 %d%%。", "tformat")
 t("Chemical Grenade", "化学榴弹", "talent name")
 t("Enhance your grenade with incapacitating chemicals that deal acid damage and reduce global speed by %d%% for 3 turns.", "用致残化学物质强化榴弹，造成酸性伤害，降低目标整体速度 %d%%， 持续 3 回合。", "tformat")
 t("Shock Grenade", "电击榴弹", "talent name")
@@ -4946,10 +4946,10 @@ t([[In an awesome feat of agility and technological prowess, you toss both of yo
 		蒸汽枪在空中期间，你视为被缴械，不能使用武器攻击。
 		这场表演令人眼花缭乱，让敌人难以集中精力对付你，使你的全部抗性提高 %d%%。]], "tformat")
 t("Dazzling Jump", "炫目大跳", "talent name")
-t("%s seems immune to the powerful kick.", "%s似乎对强力的踢腿免疫。", "logSeen")
+t("%s seems immune to the powerful kick.", "%s似乎免疫了这记重踢。", "logSeen")
 t([[While your foes are distracted by your Awesome Toss, you use powerful steam motors to jump into the air and kick a target %d tiles away.
-		The impact is so great that it ripples outwards, slowing all creatures in radius 3 by %d%% for 4 turns while the reaction force propels you %d tiles backwards.]], [[当你的敌人被华丽抛枪吸引时，你启动强力的蒸汽引擎，跳向空中，将目标踢走 %d 格。
-		这次攻击冲击力非常大，半径 3 以内所有敌人将被减速 %d%%， 持续 4 回合，同时反冲力让你后退 %d 格。]], "tformat")
+		The impact is so great that it ripples outwards, slowing all creatures in radius 3 by %d%% for 4 turns while the reaction force propels you %d tiles backwards.]], [[趁敌人被华丽抛枪分散注意力时，你启动强力蒸汽引擎跃向空中，将目标踢飞 %d 格。
+		巨大的冲击力向四周扩散，使半径 3 格内所有敌人减速 %d%% ，持续 4 回合，同时反冲力会将你推后 %d 格。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/engineering.lua"
@@ -4962,8 +4962,8 @@ t([[You open all steam valves at once, releasing a radius %d wave of superheated
 		效果受当前蒸汽值加成。1 点蒸汽值时，强度约为 50 点或更高蒸汽值时的 31%%（当前强度系数 %d%%）。]], "tformat")
 t("Innovation", "创新", "talent name")
 t([[Your knowledge of physical laws allows you to use and improve equipment in ways their creators never dreamed.
-		Increases all stats, saves, armour, and defense bonuses by %d%% on equipment that is crafted by a master or powered by steamtech.]], [[你对物理学的了解令你能以全新的方式改进装备。
-		增加大师制作或者蒸汽科技的装备提供的属性、豁免、护甲和闪避 %d%%。]], "tformat")
+		Increases all stats, saves, armour, and defense bonuses by %d%% on equipment that is crafted by a master or powered by steamtech.]], [[你对物理规律的掌握使你能以全新方式运用并改进装备。
+		使大师制作或蒸汽科技装备提供的属性、豁免、护甲与闪避加成提高 %d%%。]], "tformat")
 t("Supercharge Tinkers", "配件超频", "talent name")
 t([[Using a huge amount of steam, you temporarily supercharge your tinkers and other steam-powered talents.
 		For %d turns, you gain %d steampower and %d%% steamtech critical chance.]], [[消耗大量蒸汽，令所有配件和蒸汽技能超频工作 %d 回合。
@@ -5012,10 +5012,10 @@ t([[When you reach 10 molten points your armour overheats, reaching temperatures
 		When this happens all molten points are consumed and trigger a Furnace Vent at the creature that triggered the last molten point.
 		This effect drains 15 steam when triggered, and will not trigger if steam is too low.
 		#{italic}#It's only a flesh burn!#{normal}#
-		]], [[当你已有 10 点融化点数并再次受到非物理、非精神伤害时，你的护甲过热，温度极高，以至于最多 %d 个负面物理状态被高温驱散。
-		同时，一个特殊的医疗注射器会为你注射火焰免疫血清，令你免疫烧伤效果。
-		该效果触发时，消耗所有融化点数，并自动对造成该次伤害的生物触发一次通风孔效果。
-		该效果将消耗 15 点蒸汽。蒸汽不足时不能触发。
+		]], [[当你已有 10 点融化点数并再次受到非物理、非精神伤害时，你的护甲会极度过热，高温会直接灼除你身上最多 %d 个负面物理状态。
+		同时，特制医疗注射器会为你注射火焰免疫血清，令你免疫烧伤效果。
+		该效果触发时会消耗所有融化点数，并自动对造成该次伤害的生物触发一次通风孔效果。
+		该效果消耗 15 点蒸汽，蒸汽不足时无法触发。
 		#{italic}#不过是皮肉烫伤！#{normal}#
 		]], "tformat")
 
@@ -5028,32 +5028,32 @@ t([[You link your weapons and shield to your steam generators, using them to loa
 		Each time you fire a Heavy Weapon you reload %d ammo.
 		Each time you raise your shield to block, you reload 1 Heavy Weapon ammo.
 		This also increases weapon damage by %d%% and Physical Power by 30 when using steamguns or heavy weapons.
-		In addition, your steamgun and heavy weapon shots now bypass friendly targets harmlessly.]], [[你将武器和盾牌连接到蒸汽发生器，使用它们来为你的武器填充弹药，并强化武器的能力。
-		每当你使用蒸汽枪射击的时候，有 %d%% 的几率填充一枚重装武器的弹药。
-		每当你使用重装武器射击的时候，会填充 %d 枚弹药。
-		每当你使用盾牌格挡的时候，会填充一枚重装武器的弹药。
-		这一技能也会在你使用蒸汽枪或重装武器的时候提升武器伤害 %d%%， 提升物理强度 30。
-		另外，你的蒸汽枪和重装武器射击可以安全地穿过友方目标。]], "tformat")
+		In addition, your steamgun and heavy weapon shots now bypass friendly targets harmlessly.]], [[你将武器和盾牌接入蒸汽发生器，借其动力自动装填弹药并强化武器威力。
+		每次使用蒸汽枪射击时，有 %d%% 几率装填 1 枚重装武器弹药。
+		每次使用重装武器射击时，会装填 %d 枚弹药。
+		每次使用盾牌格挡时，会装填 1 枚重装武器弹药。
+		使用蒸汽枪或重装武器时，还会使武器伤害提高 %d%% ，物理强度提高 30。
+		此外，你的蒸汽枪和重装武器射击将无害地穿过友方目标。]], "tformat")
 t("Exoskeleton", "机械外骨骼", "talent name")
 t("#STEEL_BLUE#(%d exoskeleton)#LAST#", "#STEEL_BLUE#(%d 外骨骼)#LAST#", "tformat")
 t([[Current exoskeleton life: %d/%d
 		You craft a set of steam powered armor that fits over your regular armor, enhancing your defense. The armor has %d life, and 50%% of all damage taken is redirected to it.
 		Your powered armour repairs 5%% of it’s maximum life each turn, and each time you spend steam it will be repaired for %d%% of the steam cost.
 		The armor's maximum life will increase with your Steampower.]], [[当前机械外骨骼生命值： %d / %d
-		你制造一台蒸汽驱动的机械外骨骼，可以装载在你平常的护甲外面，增强你的防御能力。机械外骨骼具有 %d 生命值，你受到的所有伤害的 50%% 会转移到它身上。
-		你的机械外骨骼每回合会修复 5%% 的最大生命值，每当你消耗蒸汽的时候，它也会修复相当于蒸汽消耗量 %d%% 的生命值。
+		你制造了一套蒸汽驱动的机械外骨骼，可套在常规护甲之外以增强防御。机械外骨骼拥有 %d 点生命值，你所受伤害的 50%% 会转移由它承担。
+		机械外骨骼每回合会自我修复 5%% 最大生命值；每当你消耗蒸汽时，它还会额外修复相当于蒸汽消耗量 %d%% 的生命值。
 		外骨骼的最大生命值受蒸汽强度加成。]], "tformat")
 t("Hypervision Goggles", "强化视觉护目镜", "talent name")
 t([[Enhance your vision for %d turns, giving you vision of all targets in range %d, even through walls. While the goggles are active you also spot flaws in your opponent's defenses, increasing your resistance penetration by %d%%.
-In addition, the goggles passively increase your stealth, invisibility and trap detection by %d.]], [[强化你的视觉，持续 %d 回合。你将能看到半径 %d 格范围内的所有目标，该效果可以穿墙。当护目镜激活的时候，你也能注意到敌人防御上的弱点，增加你的抗性穿透 %d%%。
-此外，护目镜会被动增加你 %d 点侦测潜行、侦测隐形和陷阱侦测强度。]], "tformat")
+In addition, the goggles passively increase your stealth, invisibility and trap detection by %d.]], [[强化你的视觉，持续 %d 回合，使你能看到半径 %d 格内的所有目标（可穿墙）。护目镜激活期间，你还能洞察敌人防御的破绽，使你的抗性穿透提高 %d%% 。
+此外，护目镜会被动提高你 %d 点潜行侦测、隐形侦测和陷阱侦测强度。]], "tformat")
 t("AED", "电击除颤器", "talent name")
 t([[Prepare a defensive device that stores an electrical charge for 8 turns.
 If your life falls below 0 while the AED is active it will activate to shock you back into life, negating the triggering attack, restoring %d life and dealing %0.2f lightning damage in radius %d that dazes affected enemies for 3 turns.
 If the AED does not activate, the cooldown is reduced by 15 turns.
-The healing and damage will increase with your Steampower.]], [[准备好一个防御性的设备，其电力可以持续 8 回合。
-当你的生命值降到 0 点以下的时候，电击除颤器会启动，把你救活，取消这一致死的攻击，恢复 %d 点生命值，并在半径 %d 格范围内造成 %0.2f 闪电伤害，眩晕目标 3 回合。
-如果电击除颤器没有启动，其冷却时间会减少 15 回合。
+The healing and damage will increase with your Steampower.]], [[准备一台蓄电防御装置，电力可持续 8 回合。
+期间若你的生命值降至 0 以下，电击除颤器会自动触发将你救活，抵消这次致命攻击，为你恢复 %d 点生命值，并在半径 %d 格范围内造成 %0.2f 闪电伤害，使受影响的敌人眩晕 3 回合。
+若电击除颤器未触发，其冷却时间减少 15 回合。
 生命值恢复量和伤害受蒸汽强度加成。]], "tformat", {1,3,2})
 
 ------------------------------------------------
@@ -5079,9 +5079,9 @@ t("Static Shot", "静电射击", "talent name")
 t([[You fire a special, electrically charged shot with your steamgun(s) at a spot within range.
 		When each shot reaches its target, it bursts into electrified shrapnel within radius %d, which shocks each target hit and deals %d%% weapon damage as lightning.
 		Shocked targets lose up to %d non-magical effects (for the first shot that hits).
-		This talent does not use ammo.]], [[你用蒸汽枪向射程内的一处位置进行一次特殊的带电射击。
-		每发子弹抵达目标位置时，都会爆裂成电化弹片，波及半径 %d 格，电击命中的每个目标，并对其造成 %d%% 武器伤害的闪电伤害。
-		被电击的目标失去至多 %d 个物理或精神增益效果（仅第一发命中时生效）。
+		This talent does not use ammo.]], [[你用蒸汽枪向射程内的指定位置发射特制带电弹。
+		每发子弹抵达目标点时，都会爆裂成带电弹片，波及半径 %d 格，电击命中的每个目标，造成相当于 %d%% 武器伤害的闪电伤害。
+		被电击的目标将失去至多 %d 个物理或精神增益效果（仅第一发命中时生效）。
 		本技能不消耗弹药。]], "tformat")
 
 ------------------------------------------------
@@ -5116,10 +5116,10 @@ t("Trick Shot", "魔术射击", "talent name")
 t([[Your cunning and dexterity allow you to fire incredible trick shots that can hit multiple targets.
 		You precisely aim your trick shot to ricochet amongst foes you can see so that whenever it hits something solid (creature or solid wall), it will bounce towards the next closest foe.
 		It may ricochet up to %d times (or until it misses) within range 5 of your first target and will not target the same foe twice.
-		Your shot deals %d%% weapon damage on its first strike, but loses %d%% damage and %d(%d%%) accuracy with each bounce.]], [[你的灵巧和敏捷让你能射出可命中多个目标的精妙魔术射击。
-		你精确瞄准，使这发魔术射击在你看得见的敌人之间弹射：每当它命中坚固物体（生物或坚固墙壁），都会按与第一个目标的距离由近及远弹向下一个敌人。
-		子弹最多弹射 %d 次（或直到未命中），只能在第一个目标周围 5 格范围内弹射，不会命中同一个目标两次。
-		第一次命中将造成 %d%% 武器伤害，之后每次弹射下降 %d%% 伤害和 %d （%d%%） 命中。]], "tformat")
+		Your shot deals %d%% weapon damage on its first strike, but loses %d%% damage and %d(%d%%) accuracy with each bounce.]], [[你的灵巧和敏捷使你能施展可命中多个目标的精妙魔术射击。
+		你精确瞄准，使这发子弹在你可见的敌人之间弹射：每当它命中实体（生物或坚固墙壁），便会按与首个目标的距离由近及远弹向下一个敌人。
+		子弹最多弹射 %d 次（或直至未命中），弹射范围限于首个目标周围 5 格内，且不会重复命中同一目标。
+		首次命中造成 %d%% 武器伤害，此后每次弹射都会使伤害降低 %d%% ，命中降低 %d （ %d%% ）。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/heavy-weapons.lua"
@@ -5172,16 +5172,16 @@ t([[You replace your steamgun and attack with a lightning-charged staff to engag
 t("Stormstrike", "暴风打击", "talent name")
 t([[Sweep your shockstaff, striking all enemies in a frontal arc for %d%% weapon damage as lightning and reducing their damage dealt by %d%% for 3 turns.
 		If you have a shield, you will also strike them.
-		While active this replaces your normal melee attack.]], [[挥舞电击棒，攻击正面弧形范围内的所有敌人，造成 %d%% 闪电武器伤害，降低他们所造成的伤害 %d%%， 持续 3 回合。
-		如果你装备了盾牌，你还会附加一次盾击。
-		该效果持续期间会取代你的普通近战攻击。]], "tformat")
+		While active this replaces your normal melee attack.]], [[挥舞电击棒横扫正面弧形范围内的所有敌人，造成相当于 %d%% 武器伤害的闪电伤害，并使其造成的伤害降低 %d%% ，持续 3 回合。
+		若装备了盾牌，还会附加一次盾击。
+		该效果持续期间将取代你的普通近战攻击。]], "tformat")
 t("Boltgun", "爆矢枪", "talent name")
 t("You require heavy ammunition to fire your boltgun.", "你需要重装武器弹药才能使用爆矢枪。", "logPlayer")
 t([[You replace your steamgun and attack with a multi-barreled bolt launcher, firing deadly chemical-infused flechettes.
 		
-		Each attack fires twice for %d%% weapon damage as acid and generates %d steam per hit.]], [[你把你的蒸汽枪替换成一具多管弩箭发射器，发射注入致命化学物质的弹矢。
+		Each attack fires twice for %d%% weapon damage as acid and generates %d steam per hit.]], [[你将蒸汽枪换为一具多管弩箭发射器，发射注有致命化学物质的弹矢。
 
-		每次攻击造成两次 %d%% 酸性武器伤害，击中恢复 %d 蒸汽。]], "tformat")
+		每次攻击发射两发，各造成 %d%% 酸性武器伤害，每次命中产生 %d 点蒸汽。]], "tformat")
 t("Flechette Burst", "弹矢爆射", "talent name")
 t("%s resists the disarm!", "%s抵抗了缴械！", "logSeen")
 t("Fire two chemical flechettes, dealing %d%% weapon damage as acid and generating %d steam per hit.", "发射两枚化学弹矢，造成 %d%% 酸性武器伤害，每次击中恢复 %d 蒸汽。", "tformat")
@@ -5204,10 +5204,10 @@ t([[You augment your shield with your heavy weapon technology, causing an effect
 #AQUAMARINE#Shockstaff#LAST#: Sheathe your shield in lightning and attack all enemies in radius 3, dealing %d%% shield damage as lightning and gaining a barrier absorbing an amount of damage equal to 100%% of the highest damage dealt for 6 turns.
 #AQUAMARINE#Boltgun#LAST#: Fire a blast of flechettes from your shield at all enemies in radius 7, dealing %d%% shield damage as acid. %d flechettes remain embedded in each target for 6 turns, and when struck by a melee or ranged attack a flechette will detonate and cause acid damage equal to 50%% of the shield damage dealt.
 These attacks will not trigger Counterstrike.
-The chance to silence will increase with your Steampower.]], [[你使用重装武器技术强化你的盾牌，在你装备重装武器的时候进行格挡，会触发以下的特殊效果。
-#AQUAMARINE#火焰喷射器#LAST#: 在火焰喷射器攻击半径范围内，释放出燃烧的呛人浓烟。被击中的敌人会受到 %d%% 火焰盾牌伤害，并被沉默 %d 回合。
-#AQUAMARINE#电击棒#LAST#: 为盾牌注入闪电，攻击半径 3 格范围内的所有敌人，造成 %d%% 闪电盾牌伤害，并获得相当于最高伤害值 100%% 的伤害吸收护盾，持续 6 回合。
-#AQUAMARINE#爆矢枪#LAST#: 从盾牌中向半径 7 格内的所有敌人发射一阵腐蚀性弹矢，造成 %d%% 酸性盾牌伤害。每个目标身上会嵌入 %d 枚腐蚀性弹矢，持续 6 回合；目标每被近战或远程攻击命中一次，就会有一枚弹矢爆炸，造成相当于此次盾击所造成伤害 50%% 的酸性伤害。
+The chance to silence will increase with your Steampower.]], [[你运用重装武器技术强化盾牌，在装备重装武器时发动格挡将触发以下特殊效果：
+#AQUAMARINE#火焰喷射器#LAST#：在与火焰喷射器相同半径的范围内释放灼热呛人的浓烟，使范围内的敌人受到相当于 %d%% 盾牌伤害的火焰伤害，并陷入沉默 %d 回合。
+#AQUAMARINE#电击棒#LAST#：将闪电缠绕于盾牌之上，攻击半径 3 格内的所有敌人，造成相当于 %d%% 盾牌伤害的闪电伤害，并获得一个伤害吸收护盾，吸收量等于本次最高伤害值的 100%%，持续 6 回合。
+#AQUAMARINE#爆矢枪#LAST#：从盾牌向半径 7 格内的所有敌人齐射一阵腐蚀性弹矢，造成相当于 %d%% 盾牌伤害的酸性伤害。每个目标身上会嵌入 %d 枚弹矢，持续 6 回合；目标每被近战或远程攻击命中一次，便会有一枚弹矢引爆，造成相当于此次盾击伤害 50%% 的酸性伤害。
 这些攻击不会触发反击效果。
 沉默几率受蒸汽强度加成。]], "tformat")
 t("Safety Override", "武器过载", "talent name")
@@ -5234,7 +5234,7 @@ t([[Steam generator that permanently creates %0.1f steam per turn.
 t("steam %d", "蒸汽 %d", "tformat")
 t("Implant: Medical Injector", "植入物：医疗注射器", "talent name")
 t("#LIGHT_BLUE#Medical injector selected to be used first by salves.", "#LIGHT_BLUE#已将医疗注射器设为药剂的首选注射器。", "saySimple")
-t("This medical injector will now be used first if available when using medical salves.", "使用医疗药剂时，如果可用，将优先使用此医疗注射器。", "logPlayer")
+t("This medical injector will now be used first if available when using medical salves.", "使用医疗药剂时，若此医疗注射器可用，将优先使用它。", "logPlayer")
 t("Medical injector allows using therapeutics with %d%% efficiency and cooldown mod of %d%%.", "医疗注射器能以 %d%% 的效率使用药剂，冷却修正为 %d%%。", "tformat")
 t("efficiency %d%% / cooldown %d%%", "效率 %d%% / 冷却 %d%%", "tformat")
 
@@ -5244,8 +5244,8 @@ section "tome-orcs/data/talents/steam/magnetism.lua"
 t("Static Shock", "静电震击", "talent name")
 t([[Using your Block talent surrounds you and your minions in a static barrier for 4 turns, increasing all resistances by %d%%. If an enemy deals damage to you or your minions, the barrier will shock them for %d%% of your shield damage.
 		This effect cannot damage the same target more than once per turn, and will not interact with Counterstrike.
-You now also use your Cunning in place of Strength when equipping shields as well as when calculating shield damage.]], [[当你使用格挡技能的时候，你会在自己和你的炮台身边产生一个静电屏障，增加所有抗性 %d%%， 持续 4 回合。如果有敌人对你或炮台造成伤害，屏障会电击它们，造成 %d%% 盾牌伤害。
-		这一效果每回合对同一目标最多造成一次伤害，且不会与反击效果相互作用。
+You now also use your Cunning in place of Strength when equipping shields as well as when calculating shield damage.]], [[使用格挡技能时，你与炮台周围会产生一道静电屏障，使所有抗性提高 %d%% ，持续 4 回合。若有敌人对你或炮台造成伤害，屏障会电击该敌人，造成 %d%% 盾牌伤害。
+		此效果每回合对同一目标最多造成一次伤害，且不会与反击效果产生联动。
 装备盾牌时，你以灵巧代替力量满足属性需求；计算盾牌伤害时，也以灵巧代替力量。]], "tformat")
 t("Magnetic Field", "磁性力场", "talent name")
 t("You require a shield for this talent.", "你需要一面盾牌才能使用这一技能。", "logPlayer")
@@ -5264,8 +5264,8 @@ The maximum damage you can absorb will increase with your Steampower.]], [[在�
 t("Lightning Web", "闪电之网", "talent name")
 t("lightning web", "闪电之网", "_t")
 t([[Project a radius 3 electric field from your shield lasting %d turns. Enemies within this field will take an automatic shield strike for %d%% lightning damage each turn, while allies will gain flat damage reduction equal to %d%% (%d) of block value.
-		All damage reduced by this effect will be stored for Capacitor Discharge.]], [[从盾牌投射一道半径 3 格、持续 %d 回合的电场。电场内的敌人每回合会自动受到一次盾牌攻击，造成 %d%% 闪电盾牌伤害；盟友则获得相当于格挡值 %d%% （%d） 的固定伤害减免。
-		此效果减免的全部伤害都会为“电力放出”储存。]], "tformat")
+		All damage reduced by this effect will be stored for Capacitor Discharge.]], [[从盾牌投射一道半径 3 格、持续 %d 回合的电场。电场内的敌人每回合会自动受到一次盾牌攻击，造成相当于 %d%% 盾牌伤害的闪电伤害；盟友则获得相当于格挡值 %d%% （ %d ）的固定伤害减免。
+		此效果减免的全部伤害都会储存起来，供“电力放出”使用。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/mecharachnid.lua"
@@ -5280,8 +5280,8 @@ t("Mecharachnid Link", "机械蜘蛛链接", "talent name")
 t("Link to the summoner.", "链接到召唤者。", "_t")
 t("Self-destruction", "自爆", "talent name")
 t([[The mecharachnid self-destructs, destroying itself and generating a blast of fire in a radius of %d, doing %0.2f fire damage.
-		This spell is only usable when the mecharachnid's master is dead.]], [[机械蜘蛛引爆自身，将自己摧毁，并在 %d 格范围内产生一个火焰爆炸，造成 %0.2f 火焰伤害。
-		这个技能只有机械蜘蛛的主人死亡时能够使用。]], "tformat")
+		This spell is only usable when the mecharachnid's master is dead.]], [[机械蜘蛛引爆并摧毁自身，在半径 %d 格内引发火焰爆炸，造成 %0.2f 点火焰伤害。
+		此技能仅在机械蜘蛛的主人死亡时可用。]], "tformat")
 t("A heavily armored mechachnical spider, armed to the teeth with advanced weaponry.", "一只身披重甲、以先进武器武装到牙齿的机械蜘蛛。", "_t")
 t("Your mecharachnid is out of sight; you cannot establish direct control.", "你的机械蜘蛛在视野外，你无法建立直接控制。", "logPlayer")
 t("Mecharachnid", "机械蜘蛛", "talent name")
@@ -5298,7 +5298,7 @@ The mecharachnid has an inbuilt teleportation device that will recall it to you 
 你的机械蜘蛛获得 %d 级蒸汽枪掌握、强化命中和重甲训练技能。机械蜘蛛使用敏捷代替力量装备护甲。
 机械蜘蛛带有一个内置的传送装置，如果在战斗结束后它不在你的附近，会自动传送到你的身边。]], "tformat")
 t("Stormcoil Generator", "风暴线圈发电机", "talent name")
-t("You equip your mecharachnid with a stormcoil generator, a mechanical device that projects a powerful electrical field. On taking a hit greater than 15%% of its maximum life, the excess damage will be reduced by %d%% and converted into energy, giving your mecharachnid %d%% increased global speed for 2 turns.", "你给机械蜘蛛装备风暴线圈发电机，这一装置可以产生强大的电力场。当受到超过最大生命值 15%% 的伤害的时候，超过的伤害将会被降低 %d%%， 并被转化为能量，增加机械蜘蛛 %d%% 的整体速度，持续 2 回合。", "tformat")
+t("You equip your mecharachnid with a stormcoil generator, a mechanical device that projects a powerful electrical field. On taking a hit greater than 15%% of its maximum life, the excess damage will be reduced by %d%% and converted into energy, giving your mecharachnid %d%% increased global speed for 2 turns.", "你为机械蜘蛛加装风暴线圈发电机，使其能够产生强大的电场。当它受到超过最大生命值 15%% 的伤害时，超出部分的伤害会降低 %d%% 并转化为能量，使机械蜘蛛的整体速度提高 %d%% ，持续 2 回合。", "tformat")
 t("Mecharachnid Chassis", "机械蜘蛛底盘", "talent name")
 t("Assault", "强袭", "_t")
 t("Armament", "武装", "_t")
@@ -5306,7 +5306,7 @@ t("#LIGHT_RED#You must not be in combat to change the chassis.", "#LIGHT_RED#你
 t("#LIGHT_RED#Your mecharachnid must not be in combat to change its chassis.", "#LIGHT_RED#你的机械蜘蛛必须在战斗外才能切换底盘。", "logPlayer")
 t("#LIGHT_RED#Your mecharachnid is already in chassis %s.", "#LIGHT_RED#你的机械蜘蛛已经装配了%s底盘。", "logPlayer")
 t("Mecharachnid chassis changed to: #GOLD#%s", "机械蜘蛛底盘切换为：#GOLD#%s", "logPlayer")
-t("You require your mecharachnid to be adjacent, and must be out of combat.", "你需要你的机械蜘蛛与你相邻，并且你和机械蜘蛛都必须处于非战斗状态。", "logPlayer")
+t("You require your mecharachnid to be adjacent, and must be out of combat.", "机械蜘蛛必须与你相邻，且双方均须处于非战斗状态。", "logPlayer")
 t([[You craft a new chassis for your mecharachnid, allowing you to tailor it to different situations. Each chassis grants the mecharachnid a new talent category, the ability to attach a weapon to their tail, as well as granting them %d class talent points to spend in a new category based off their chassis.
 
 		You can choose from the 2 chassis below by activating this talent outside of combat (default chassis: Assault)
@@ -5322,7 +5322,7 @@ t([[You craft a new chassis for your mecharachnid, allowing you to tailor it to 
 		尾部武器默认不会自动攻击，而是用于施展特殊技能。]], "tformat")
 t("Mecharachnid Piloting", "驾驶机械蜘蛛", "talent name")
 t("You require your mecharachnid to be adjacent.", "你需要你的机械蜘蛛在你身边。", "logPlayer")
-t("Leap into your mecharachnid, assuming direct control of it for %d turns. While piloting it, all damage dealt is increased by %d%%, resistances are increased by %d%%, and all of its talents cooldown twice as fast.", "跳入机械蜘蛛，直接控制它 %d 回合。当控制它的时候，它所造成的所有伤害增加 %d%%， 抗性增加 %d%%， 所有技能冷却速度加倍。", "tformat")
+t("Leap into your mecharachnid, assuming direct control of it for %d turns. While piloting it, all damage dealt is increased by %d%%, resistances are increased by %d%%, and all of its talents cooldown twice as fast.", "跳入机械蜘蛛，直接操控它 %d 回合。操控期间，其造成的所有伤害提高 %d%% ，抗性提高 %d%% ，且所有技能冷却速度加倍。", "tformat")
 t("steamtech", "蒸汽科技", "talent category")
 t("armament", "武装", "talent type")
 t("Ranged combat mecharachnid abilities.", "机械蜘蛛的远程战斗技能。", "_t")
@@ -5331,19 +5331,19 @@ t("Close combat mecharachnid abilities.", "机械蜘蛛的近身战斗技能。"
 t("Overrun", "超速撞击", "talent name")
 t("You require a tail-mounted steamsaw for this talent.", "你必须在尾部安装蒸汽链锯才能使用这一技能。", "logPlayer")
 t("Your mecharachnid cannot do that currently.", "你的机械蜘蛛目前不能这么做。", "logPlayer")
-t("#Source# provokes #Target# to attack it.", "#Source#强制#Target#攻击它。", "logCombat")
+t("#Source# provokes #Target# to attack it.", "#Source#迫使#Target#攻击自己。", "logCombat")
 t([[You rush to the target and strike with your tailsaw, dealing %d%% damage and taunting enemies within radius %d.
 		You now also use your Dexterity in place of Strength when equipping Steamsaws as well as when calculating weapon damage, and have your Steamsaw damage increased by %d%% and Physical Power by %d.]], [[你冲向敌人，用尾部蒸汽链锯进行攻击，造成 %d%% 伤害，并嘲讽该目标（不会波及周围 %d 格内的其他敌人）。
 		装备蒸汽链锯的时候，你以敏捷代替力量来计算装备需求和武器伤害，并使你的蒸汽链锯伤害提高 %d%%， 物理强度提高 %d。]], "tformat")
 t("Defensive Protocol", "防御协议", "talent name")
-t("Enhancements to your mecharachnid combat skill increases your melee and ranged evasion by %d%%, and causes you to automatically strike adjacent enemies with your tailsaw for %d%% damage each turn.", "强化机械蜘蛛的近身战斗能力，增加 %d%% 概率躲闪近战和远程攻击，你每回合会自动用尾部的蒸汽链锯打击相邻的敌人，造成 %d%% 伤害。", "tformat")
+t("Enhancements to your mecharachnid combat skill increases your melee and ranged evasion by %d%%, and causes you to automatically strike adjacent enemies with your tailsaw for %d%% damage each turn.", "强化机械蜘蛛的近身战斗能力，使你的近战和远程闪避几率提高 %d%% ，且每回合自动用尾部蒸汽链锯攻击相邻敌人，造成 %d%% 伤害。", "tformat")
 t("Pincer Strike", "钢爪钳制", "talent name")
 t("#Target# resists the pincer strike from #Source#!", "#Target#抵抗了#Source#的钢爪钳制！", "logCombat")
 t("You strike the target with your tailsaw for %d%% damage. If this hits, you attempt to clamp them with your pincers for %d turns. This pins, reduces their attack, spell and mind speed by %d%%, and lets you make a free, unavoidable strike with your tailsaw against them each turn for %d%% damage. This ends if you move more than 1 tile from the target.", "你用尾部蒸汽链锯攻击目标，造成 %d%% 伤害。若命中，你会尝试用钳爪将目标钳制 %d 回合，使其定身，并使其攻击、法术和精神速度降低 %d%%。 在此期间，你每回合都会用尾部蒸汽链锯对其发动一次额外且无法闪避的攻击，造成 %d%% 伤害。若你与目标的距离超过 1 格，该效果结束。", "tformat")
 t("Automated Repair System", "自动修复系统", "talent name")
 t([[On falling below 0 life, you engage an automated repair mode. While in this mode you cannot act, but can survive below -%d life, heal for %0.1f life each turn and have all resistances increased by %d%%. This will last until you are destroyed or until you are fully healed.
-		This effect has a cooldown.]], [[当生命值降低到 0 点以下的时候，你会启动自动修理模式。在自动修理模式下，你不能活动，生命值下限为 -%d， 每回合恢复 %0.1f 生命值，并且所有抗性增加 %d%%。 这一效果直到你的生命值完全恢复或者你被摧毁才会终止。
-		这一效果具有冷却时间。]], "tformat")
+		This effect has a cooldown.]], [[当生命值降至 0 以下时，你会启动自动修理模式。该模式下你无法行动，但生命值下限为 -%d ，每回合恢复 %0.1f 点生命值，且所有抗性提高 %d%% 。此效果持续至生命值完全回满或自身被摧毁为止。
+		该效果存在冷却时间。]], "tformat")
 t("Gauss Cannon", "电磁炮", "talent name")
 t("You require a tail-mounted steamgun for this talent.", "你必须在尾部安装蒸汽枪才能使用这一技能。", "logPlayer")
 t([[Fire a charged shot at the farthest target with your tail-mounted steamgun that pierces through your enemies, ignoring armor and dealing %d%% weapon damage as lightning.
@@ -5352,8 +5352,8 @@ t([[Fire a charged shot at the farthest target with your tail-mounted steamgun t
 t("Magnetic Accelerator", "磁性加速", "talent name")
 t("You must have an empty space to leap to.", "你必须有一块空地才能跳跃过去。", "logPlayer")
 t([[Improved power output increases the speed of your projectiles by %d%%, critical damage by %d%%, and allows you to automatically reload each turn.
-		In addition, you can instantly activate this talent to gain a sudden burst of speed, moving to a tile in range %d.]], [[增强你的能量输出，你的抛射物速度加快 %d%%， 暴击伤害增加 %d%%， 你每回合会自动填弹。
-		另外，你可以主动激活这一技能，爆发出一阵急速，立刻移动到 %d 格范围内的某个格子内。]], "tformat")
+		In addition, you can instantly activate this talent to gain a sudden burst of speed, moving to a tile in range %d.]], [[增强能量输出，使你的抛射物速度提高 %d%% ，暴击伤害提高 %d%% ，且每回合自动填弹。
+		此外，你还可以主动激活此技能，瞬间爆发极速，立刻移动至 %d 格范围内的指定位置。]], "tformat")
 t("Haywire Missiles", "导弹乱射", "talent name")
 t("You require a steamgun for this talent.", "你需要一把蒸汽枪才能使用这一技能。", "logPlayer")
 t([[Fires a barrage of charged missiles from your tail-mounted steamgun at a radius %d area, dealing %d%% steamgun damage as lightning as well as dazing those within for 2 turns.
@@ -5390,7 +5390,7 @@ t([[Your bloodstar effect also burns part of your victim's flesh, dealing %0.2f 
 		炽烈的火焰会产生蒸汽，你通过格式塔以灵能吸收这些蒸汽，每回合获得 %d 点蒸汽（每多一名受害者，蒸汽生成量减少 70%%）。
 		该伤害不会打断眩晕效果，受蒸汽强度加成。]], "tformat")
 t("Deathstar", "死亡灵晶", "talent name")
-t("When you use a shoot class talent to hit a creature affected by bloodstar an other shoot talent will have its current cooldown reduced by %d turns.", "每次你使用射击类技能命中一个被血液灵晶影响的目标时，随机另一项冷却中的射击类技能冷却时间减少 %d 回合。", "tformat")
+t("When you use a shoot class talent to hit a creature affected by bloodstar an other shoot talent will have its current cooldown reduced by %d turns.", "每当你使用射击类技能命中受血液灵晶影响的目标时，随机使另一项冷却中的射击类技能冷却时间减少 %d 回合。", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/other.lua"
@@ -5398,7 +5398,7 @@ section "tome-orcs/data/talents/steam/other.lua"
 t("Medical Injector", "医疗注射器", "talent name")
 t("Medical Urgency Vest", "医疗急救背心", "talent name")
 t("#LIGHT_BLUE#Medical Urgency Vest selected to be used first by salves.", "#LIGHT_BLUE#已将医疗急救背心设置为药剂的首选注射器。", "saySimple")
-t("This medical injector will now be used first if available when using medical salves.", "使用医疗药剂时，如果可用，将优先使用此医疗注射器。", "logPlayer")
+t("This medical injector will now be used first if available when using medical salves.", "使用医疗药剂时，若此医疗注射器可用，将优先使用它。", "logPlayer")
 t("The medical urgency vest allows using therapeutics with %d%% efficiency and cooldown mod of %d%%.", "医疗急救背心能以 %d%% 的效率使用药物，冷却时间修正为 %d%%。", "tformat")
 t("Life Support", "生命支持系统", "talent name")
 t("#LIGHT_BLUE#Life Support Suit selected to be used first by salves.", "#LIGHT_BLUE#已将生命支持服设置为药剂的首选注射器。", "saySimple")
@@ -5423,7 +5423,7 @@ t([[Fires your ammo at an enemy in range %d for %d%% weapon damage.  If this tin
 t("Fatal Attractor", "致命诱饵", "talent name")
 t("Not enough space to summon!", "没有足够的空间召唤！", "logPlayer")
 t("fatal attractor", "致命诱饵", "_t")
-t("A psionic contraption that reflects damage and forces things to attack it.", "一个反射伤害并迫使周围单位攻击它自身的灵能装置。", "_t")
+t("A psionic contraption that reflects damage and forces things to attack it.", "一个灵能装置，能够反射伤害并迫使周围单位攻击它。", "_t")
 t([[Quickly create a psionic-enhanced metal contraption that lures all your foes to it and reflects %d%% of the damage it takes to its attackers.
 		The contraption will have %d life and last 5 turns.
 		Damage, life, resists, and armor scale with your Steampower.]], [[快速制造一个灵能强化的金属装置，吸引所有敌人攻击它，并将其所受伤害的 %d%% 反弹给攻击者。
@@ -5498,8 +5498,8 @@ t([[Shatters the mind of your victim, giving you full control over its actions f
 		When the effect ends, you pull out your mind and the victim's body collapses, dead.
 		This effect does not work on rares, bosses, or undead.
 		.]], [[粉碎受害者的心智，使你完全控制其行动 6 回合。
-		当效果结束时，你抽离自己的思维，受害者的身体随之倒地死亡。
-		稀有怪、boss、亡灵不受控制。
+		效果结束时，你抽离思维，受害者随之倒地身亡。
+		稀有怪、boss 和亡灵不受此效果影响。
 		.]], "tformat")
 t("Shocking Touch", "电击之触", "talent name")
 t([[Touch a creature to release a nasty electrical charge into them, doing %0.2f lightning damage.
@@ -5513,15 +5513,15 @@ t("Flash Powder", "闪光粉", "talent name")
 t("%s resists the blinding light!", "%s抵抗了致盲！", "logSeen")
 t([[Throw a handful of dust that rapidly oxidises, releasing a blinding light.
 		Creatures in a cone of radius %d are blinded for %d turns.
-		The blindness effect is applied with your Steampower.]], [[扔一把尘土，迅速氧化，释放出眩目的光芒。
-		致盲锥形半径 %d 格内的生物 %d 回合。
+		The blindness effect is applied with your Steampower.]], [[扬出一把迅速氧化的粉末，释放出刺眼强光。
+		使半径 %d 格锥形范围内的生物致盲 %d 回合。
 		致盲强度受蒸汽强度加成。]], "tformat")
 t("Itching Powder", "痒痒粉", "talent name")
 t("%s resists the itching powder!", "%s抵抗了痒痒粉！", "logSeen")
 t([[Throw a handful of dust that is very itchy to touch.
 		Creatures in a cone of radius %d are itchy for %d turns, causing them to fail talents %d%% of the time.
-		The itchiness effect is applied with your Steampower.]], [[释放一把痒痒粉。
-		锥形半径 %d 格内的生物将瘙痒 %d 回合，使其使用技能时有 %d%% 几率失败。
+		The itchiness effect is applied with your Steampower.]], [[撒出一把痒痒粉。
+		半径 %d 格锥形范围内的生物将瘙痒 %d 回合，使用技能时有 %d%% 几率失败。
 		瘙痒效果的命中判定受蒸汽强度加成。]], "tformat")
 t("Thunder Grenade", "雷鸣榴弹", "talent name")
 t("%s resists the explosion!", "%s抵抗了爆炸！", "logSeen")
@@ -5542,7 +5542,7 @@ t([[Fires a bolt of lightning, doing %0.2f lightning damage.
 		伤害受蒸汽强度加成。]], "tformat")
 t("Voltaic Sentry", "伏特守卫", "talent name")
 t("volatic sentry", "伏特守卫", "_t")
-t("A strange device. Your hair stands on end when you approach.", "一个奇怪的装置。当你走近时，你的头发竖起来了。", "_t")
+t("A strange device. Your hair stands on end when you approach.", "一个奇怪的装置。一走近，你的头发便根根竖起。", "_t")
 t([[Place an electrically charged sentry device at a location.
 		Every turn it will fire a bolt of electricity at a nearby enemy.
 		The bolts do %0.2f lightning damage.
@@ -5733,8 +5733,8 @@ t("Blunt Shot", "钝击射击", "talent name")
 t("Fire a relatively low-powered shot at a foe doing %d%% weapon damage, if it hits a cone-shaped shockwave of radius 4 emanates from the impact, stunning it and all creatures caught inside for %d turns.", [[发射相对低能量的子弹，造成 %d%% 武器伤害。子弹命中时将从命中点向外扩散出半径 4 格的锥形冲击波，震慑目标及范围内所有生物 %d 回合。]], "tformat")
 t("Vacuum Shot", "真空射击", "talent name")
 t([[Attach a psionic steam device to a shot doing %d%% weapon damage.
-		When it hits a foe the device activates, violently sucking all the air nearby, pulling in all creatures in radius %d.]], [[将灵能蒸汽装置安装在子弹上，造成 %d%% 武器伤害。
-		子弹命中时，将抽取周围空气，吸引半径 %d 范围内所有生物。]], "tformat")
+		When it hits a foe the device activates, violently sucking all the air nearby, pulling in all creatures in radius %d.]], [[在子弹上加装灵能蒸汽装置并射出，造成 %d%% 武器伤害。
+		子弹命中敌人时，装置会猛烈抽吸周围空气，将半径 %d 格内的所有生物拉向命中点。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/steam/sawmaiming.lua"
@@ -5777,7 +5777,7 @@ t([[When you kill a foe you place small explosives with shrapnels inside its bod
 section "tome-orcs/data/talents/steam/steam.lua"
 
 t("Steam Pool", "蒸汽能量池", "talent name")
-t("Allows you to have a steam pool. Steam is used to use most steamtech equipments and powers.", "让你有一个蒸汽池。蒸汽用于大多数蒸汽技术装备和能力。", "_t")
+t("Allows you to have a steam pool. Steam is used to use most steamtech equipments and powers.", "使你拥有蒸汽池。大多数蒸汽技术装备与能力都需要消耗蒸汽。", "_t")
 t("inscriptions", "刻印", "talent category")
 t("implants", "植入物", "talent type")
 t("Steamtech directly embedded on the skin.", "直接嵌入皮肤的蒸汽技术。", "_t")
@@ -5795,11 +5795,11 @@ t("You don't just know how tinkering works, you know all the interesting details
 t("butchery", "屠杀", "talent type")
 t("Strap saws to your arms and rush into battle!", "把链锯绑在双臂上，冲进战场！", "_t")
 t("sawmaiming", "链锯", "talent type")
-t("Use steam powered saws to their maximum efficiency! Maim! Cut! Shred!", "最大限度使用蒸汽动力链锯！致残！切裂！肢解！", "_t")
+t("Use steam powered saws to their maximum efficiency! Maim! Cut! Shred!", "将蒸汽动力链锯的威力发挥到极致！致残！切裂！肢解！", "_t")
 t("battlefield management", "战地控制", "talent type")
 t("Use steam powered saws to maneuver around the battlefield, gaining strategic advantage.", "使用蒸汽动力链锯在战场上机动，获得战略优势。", "_t")
 t("battle machinery", "战术机械", "talent type")
-t("Use steam powered engines to tilt the battle in your favour.", "使用蒸汽动力引擎让战局向对你有利的方向倾斜。", "_t")
+t("Use steam powered engines to tilt the battle in your favour.", "利用蒸汽动力引擎，让战局向你倾斜。", "_t")
 t("automated butchery", "自动化屠杀", "talent type")
 t("Improve your saws and tinkers with automated processes to help shred your foes.", "利用自动化流程改进你的链锯和配件，助你撕碎敌人。", "_t")
 t("furnace", "熔炉", "talent type")
@@ -5831,7 +5831,7 @@ t("The use of high explosives.", "使用高爆炸药的能力。", "_t")
 t("gadgets", "工具", "talent type")
 t("Cunning devices to augment your combat skill.", "用来增强你战斗能力的灵巧装置。", "_t")
 t("heavy weapons", "重装武器", "talent type")
-t("Wield powerful steamtech tools of destruction.", "装备用来毁灭的强大蒸汽科技工具。", "_t")
+t("Wield powerful steamtech tools of destruction.", "驾驭强大的毁灭性蒸汽科技工具。", "_t")
 t("turrets", "炮台", "talent type")
 t("Deploy steam powered turrets to assist you in combat.", "部署蒸汽驱动的炮台，在战斗中为你提供协助。", "_t")
 t("The various kinds of turrets.", "各种类型的炮台。", "_t")
@@ -5840,7 +5840,7 @@ t("Advanced explosive weaponry.", "高级爆炸武器。", "_t")
 t("mecharachnid", "机械蜘蛛", "talent type")
 t("Build and deploy a powerful mechanical arachnid to assist you.", "建造和部署强大的机械蜘蛛来帮助你。", "_t")
 t("chemical warfare", "化学武器", "talent type")
-t("Unleash toxic steamtech weaponry on your enemies.", "对你的敌人释放剧毒的蒸汽武器。", "_t")
+t("Unleash toxic steamtech weaponry on your enemies.", "动用剧毒的蒸汽武器打击你的敌人。", "_t")
 t("#VIOLET#EUREKA!", "#VIOLET#我发现了！", "log")
 t("#VIOLET#EUREKA!#WHITE# Schematic learnt: #LIGHT_BLUE#%s", "#VIOLET#我发现了！#WHITE# 已学习配方：#LIGHT_BLUE#%s", "saySimple")
 t("This talent is required for the following tinkers (you still need to learn/find the schematics):", "该技能是制造下列配件的必要条件（你仍然需要找到/学会相应配方）：", "_t")
@@ -5870,7 +5870,7 @@ t([[You cleanse your mind of %d mental debuffs.
 		每项被清除的效果都会随机转移给附近一名敌人（射程 5；目标可用精神豁免抵抗）。]], "tformat")
 t("Mind Injection", "精神注射", "talent name")
 t("#LIGHT_BLUE#Mind Injection selected to be used first by salves.", "#LIGHT_BLUE#已将精神注射设置为药剂的首选注射器。", "saySimple")
-t("This medical injector will now be used first if available when using medical salves.", "使用医疗药剂时，如果可用，将优先使用此医疗注射器。", "logPlayer")
+t("This medical injector will now be used first if available when using medical salves.", "使用医疗药剂时，若此医疗注射器可用，将优先使用它。", "logPlayer")
 t("By using a direct psionic link to your body you can use even more therapeutics. This talent acts as an extra medical injector with %d%% efficiency and %d%% cooldown mod.", "通过与身体建立直接的灵能链接，你可以使用更多药剂。此技能相当于一个额外的医疗注射器，效率为 %d%%， 冷却修正为 %d%%。", "tformat")
 
 ------------------------------------------------
@@ -5904,7 +5904,7 @@ t("Turret", "炮台", "_t")
 t("Deploy a turret mounted with a steamgun that fires at foes within range for %d%% steamgun damage. The turret gains +%d Dexterity, Constitution and Cunning and %0.2f Steamgun Mastery.", "部署一个装备蒸汽枪的炮台，会自动射击射程内的敌人，造成 %d%% 蒸汽枪伤害。炮台具有 +%d 额外敏捷、体质、灵巧值和 %0.2f 蒸汽枪掌握。", "tformat")
 t("Rocket Launcher", "火箭发射器", "talent name")
 t("You require a steamgun for this talent.", "你需要一把蒸汽枪才能使用这一技能。", "logPlayer")
-t("Fire a missile dealing steamgun damage as fire in radius 2.", "发射导弹，在 2 格范围内造成火焰蒸汽枪伤害。", "tformat")
+t("Fire a missile dealing steamgun damage as fire in radius 2.", "发射导弹，在半径 2 格内造成火焰属性的蒸汽枪伤害。", "tformat")
 t("Dual Steamgun", "炮台双枪", "talent name")
 t("Gain a second steamgun that deals %d%% damage.", "获得第二把蒸汽枪，这把枪可以造成 %d%% 伤害。", "tformat")
 t("Flame Turret", "火焰炮台", "talent name")
@@ -5913,7 +5913,7 @@ t("An automated turret equiped with a flamethrower.", "一个装备火焰喷射�
 t("Deploy a turret mounted with a flamethrower, scorching nearby targets. The turret gains +%d Dexterity, Constitution and Cunning.", "部署一个装备喷火器的炮台，会灼烧周围的敌人。炮台具有 +%d 额外敏捷、体质和灵巧值。", "tformat")
 t("Flamethrower", "火焰喷射器", "talent name")
 t([[Throw a cone of flame with radius %d, dealing %0.2f fire damage.
-		The damage will increase with your Steampower.]], [[喷射出半径 %d 格扇形的火焰，造成 %0.2f 火焰伤害。
+		The damage will increase with your Steampower.]], [[喷射出半径 %d 格的扇形火焰，造成 %0.2f 点火焰伤害。
 		伤害受蒸汽强度加成。]], "tformat")
 t("Flame Vortex", "火焰旋涡", "talent name")
 t([[Project a radius %d vortex of superheated air, dealing %0.2f fire damage and pulling targets towards you.
@@ -5939,7 +5939,7 @@ t("Hunker Down", "炮台守卫", "talent name")
 t("guardian turret", "守卫炮台", "_t")
 t("An advanced turret equipped with dual steamguns.", "一个装备双蒸汽枪的高级炮台。", "_t")
 t([[Deploy a defensive emplacement around you, summoning 2 guardian turrets in adjacent tiles for %d turns. Guardian turrets redirect %d%% of all damage taken by other adjacent allies (other than fellow guardian turrets) to themselves, and each is armed with a powerful turret capable of firing piercing bullets.
-			Guardian Turrets gain %0.2f ranks in Steamgun Mastery based on your Hunker Down talent level.]], [[在身边部署防御阵地，在相邻格召唤 2 个守卫炮台，持续 %d 回合。守卫炮台会将身边其他盟友（不含其他守卫炮台）所受全部伤害的 %d%% 转移到自己身上，并且各自装备有能发射贯穿子弹的强力炮台。
+			Guardian Turrets gain %0.2f ranks in Steamgun Mastery based on your Hunker Down talent level.]], [[在身边部署防御阵地，在相邻格召唤 2 个守卫炮台，持续 %d 回合。守卫炮台会将身边其他盟友（不含其他守卫炮台）所受全部伤害的 %d%% 转移到自己身上，并且各自配备能发射贯穿子弹的强力炮塔。
 			守卫炮台获得 %0.2f 级蒸汽枪掌握，等级取决于你的炮台守卫技能等级。]], "tformat")
 t("Gauss Cannon", "电磁炮", "talent name")
 t("Fire your twin-linked gauss cannons, dealing 100%% steamgun damage as lightning in a piercing beam that bypasses all armor. This does not harm friendly targets.", "用双联电磁炮发射一道贯穿光束，造成 100%% 闪电属性的蒸汽枪伤害，无视所有护甲。此攻击不会伤害友方目标。", "tformat")
@@ -5962,11 +5962,11 @@ t([[You are adept at wreaking havoc onto your foes!
 		Any time you deal damage to a creature you apply the Incoming Disasters effect for 20 turns.
 		Each time you (or any others) would try to apply a cross-tier effect to this creature, you also try to apply the other two.
 		In addition your physical, steam, spell and mind powers are increased by %d.
-		The powers increase scales of your Cunning.]], [[你很擅长给你的敌人带来灾难！
-		任何时候你对一个生物造成伤害，你会对它施加灾祸临近效果，持续20回合。
-		每次你（或其他任何人）尝试对这个生物施加越层效果时，也将尝试施加其他两个越层效果。
-		此外，你的物理，蒸汽，法术和精神强度增加 %d。
-		强度增加值受灵巧值加成。]], "tformat")
+		The powers increase scales of your Cunning.]], [[你擅长给敌人降下灾祸！
+		每当你对生物造成伤害时，都会对其施加持续 20 回合的灾祸临近效果。
+		每当你（或其他人）尝试对该生物施加越层效果时，也将一并尝试施加另外两种越层效果。
+		此外，你的物理、蒸汽、法术和精神强度提高 %d 点。
+		强度提高值受灵巧值加成。]], "tformat")
 t("Rak'Shor's Cunning", "拉克·肖的狡诈", "talent name")
 t("Quaffed the Blood of Undeath, not already undead and not antimagic.", "已喝下不死之血，并非不死族，且非反魔者。", "_t")
 t("Rak'Shor's Cunning", "拉克·肖的狡诈", "_t")
@@ -5984,8 +5984,8 @@ t([[Set up some cunning contingency plans in case of death.
 		If you die you will have the option to raise back from the dead once, by becoming a ghoul or a skeleton (you can choose which).
 		When rising this way you will keep access to your racial tree and gain access to the ghoul or skeleton racial tree with 2 levels of each talents already learnt.
 		As undead will not able to use infusions anymore.
-		If you choose to become a skeleton, the Re-assemble talent will consider that you already used your resurrection.]], [[准备一个应对死亡的应急方案。
-		如果你死了，你可以选择从死亡中归来一次，方式是成为骷髅或食尸鬼（由你选择）。
+		If you choose to become a skeleton, the Re-assemble talent will consider that you already used your resurrection.]], [[预先准备应对死亡的狡诈后手。
+		一旦死亡，你可以选择化作食尸鬼或骷髅（任选其一），从死亡中归来一次。
 		以这种方式复活时，你会保留原有的种族技能树，并获得食尸鬼或骷髅的种族技能树，其中每项技能均已习得 2 级。
 		成为不死族后，你将无法再使用纹身。
 		如果选择成为骷髅，重组技能会视为你已经使用过一次复活。]], "tformat")
@@ -5997,7 +5997,7 @@ section "tome-orcs/data/talents/uber/dex.lua"
 t("Automated Reflex System", "自动化反射系统", "talent name")
 t("Have gained the #{italic}#Matrix Style#{normal}# achievement with this or any previous character for the current difficulty & permadeath settings.", "当前或之前的角色在当前难度与模式下解锁过 #{italic}#黑客帝国#{normal}# 这个成就。", "_t")
 t([[A small automatic detection system is always looking for incoming projectiles, when one is about to hit you it injects drugs into your system to boost your reactivity, granting you a free turn.
-		This effect can not happen more than once every 5 turns.]], [[在身上安装一个小型自动投射物监测系统。每当一个投射物即将击中你时，它会注射药物来强化你的反应能力，给你一个额外回合。
+		This effect can not happen more than once every 5 turns.]], [[在身上安装一套小型投射物自动监测系统。每当有投射物即将击中你时，它会向你体内注射药物以提升反应能力，使你获得一个额外回合。
 		该效果每 5 回合最多触发一次。]], "tformat")
 
 ------------------------------------------------
@@ -6012,7 +6012,7 @@ t("arcane amplification drone", "奥术增幅装置", "_t")
 t("Any spell damage you deal to it will ripple around in radius 4 as 160% arcane damage.", "你对其造成的法术伤害会化为波纹，对半径 4 内的目标造成等同于该伤害 130% 的奥术伤害。", "_t")
 t([[You create an Arcane Amplification Drone at the selected location for 3 turns.
 		When you cast a spell that damages the drone it will ripple the damage as 130%% arcane damage of the initial hit in radius 4.]], [[你在目标地点放置一个持续 3 回合的奥术增幅装置。
-		每当你释放的法术对其造成伤害时，增幅装置把伤害转化为波纹对半径 4 内的目标造成等同于该伤害 130%% 的奥术伤害。]], "tformat")
+		每当你施放的法术对其造成伤害时，增幅装置会将该伤害化为波纹，对半径 4 内的目标造成等同于该伤害 130%% 的奥术伤害。]], "tformat")
 t("Technomancer", "科技法师", "talent name")
 t("Unlocked the Technomancer evolution", "解锁科技法师职业进阶", "_t")
 t("Technomancer", "科技法师", "_t")
@@ -6022,7 +6022,7 @@ t("Galvanic Technomancy", "科技法术：放电", "_t")
 t("These talents focus on fire and lightning damage, strategically placing galvanic rods to create fields of death and stuns.", "这一系技能专注于火焰和闪电伤害，通过放置放电柱来创造电击力场，震慑并杀死敌人。", "_t")
 t("Terrene Technomancy", "科技法术：寒岩", "_t")
 t("These talents focus on cold and physical damage, summoning micro spiderbots to harass and pin their foes or protect themselves.", "这一系技能专注于寒冷和物理伤害，召唤微型蜘蛛机器人，干扰并定身敌人，或是用于保护自己。", "_t")
-t("Choose your free Technomancy unlock?", "选择你免费解锁的科技法术？", "_t")
+t("Choose your free Technomancy unlock?", "选择要免费解锁的科技法术系？", "_t")
 t([[Available talents:
 ]], [[可用技能：
 ]], "_t")
@@ -6041,20 +6041,20 @@ t([[Technomancers are Archmages that dabble in steam technology to enhance their
 		Once put in a robe, the Arcane Dynamo will regenerate Steam each time mana is spent and increase Spellpower based on current steam level.
 
 		#{bold}#As soon as this evolution is used you will need to craft the Arcane Dynamo to place in a robe to benefit from all the powers of the Technomancer.#{normal}#]], [[科技法师是涉猎蒸汽科技的元素法师，他们用科技来强化自己本已强大的法术武库。
-		当你选择这一项进阶职业的时候，你获得以下能力：
+		选择此进阶职业后，你将获得以下内容：
 		- 奥术发电机配件配方
-		- 蒸汽科技/物理系 （已解锁）
-		- 蒸汽科技/化学系 （未解锁）
+		- 蒸汽科技/物理系（已解锁）
+		- 蒸汽科技/化学系（未解锁）
 		- 一个便携式自动材料提取仪（A.P.E.）
-		- 物理系技能铁匠 1 个技能点，机械与电力各 2 个技能点。
-		- 法术/科技法术：放电系 （未解锁）- 使用火焰和闪电
-		- 法术/科技法术：寒岩系 （未解锁）- 使用土和水
-		- 法术/科技法术：玄机系 （未解锁）- 使用时间和奥术
-		- 你可以免费解锁三个科技法术系的其中之一。
+		- 物理系技能铁匠 1 点，机械与电力各 2 点
+		- 法术/科技法术：放电系（未解锁）- 使用火焰和闪电
+		- 法术/科技法术：寒岩系（未解锁）- 使用土和水
+		- 法术/科技法术：玄机系（未解锁）- 使用时间和奥术
+		- 免费解锁上述三个科技法术系之一的机会
 
 		奥术发电机装入长袍后，每当你消耗法力值时都会产生蒸汽，并根据当前蒸汽值提升法术强度。
 
-		#{bold}#一旦使用此进阶，你就需要制作奥术发电机并装入长袍，才能获得科技法师的全部能力。#{normal}#]], "tformat")
+		#{bold}#选择此进阶后，你需要尽快制作奥术发电机并装入长袍，才能发挥科技法师的全部能力。#{normal}#]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/uber/str.lua"
@@ -6069,8 +6069,8 @@ section "tome-orcs/data/talents/uber/wil.lua"
 t("Range Amplification Device", "射程增幅装置", "talent name")
 t("Have a light radius of 10 or more", "光照范围为10或以上", "_t")
 t([[Activate a special focusing device that extends all your ranged spells and psionic powers range by 3 (only works on those with range 2 or more and up to 10 max).
-		The use of this device is very strenuous, increasing fatigue by 20%% while active.]], [[启动一个特殊的聚焦装置来使你的所有远程法术和灵能技能射程延长 3 （仅对射程至少为 2 的技能生效，且上限为 10）。
-		使用这个装置非常费力，开启期间会增加 20%% 疲劳值。]], "tformat")
+		The use of this device is very strenuous, increasing fatigue by 20%% while active.]], [[启动一个特殊的聚焦装置，使你所有远程法术与灵能技能的射程延长 3（仅对射程至少为 2 的技能生效，最高不超过 10）。
+		使用该装置非常费力，开启期间会增加 20%% 疲劳值。]], "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents.lua"
