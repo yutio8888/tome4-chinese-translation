@@ -118,7 +118,7 @@ t("Special", "特殊", "birth facial category")
 t("Orc", "兽人", "birth descriptor name")
 t("Orcs have a long and sad history. They are seen, and are, as an aggressive race that more than one time managed to imperil all of Maj'Eyal.", "兽人拥有久远而悲伤的历史。他们被视为（也确实如此）一个侵略性种族，曾不止一次危及整个马基·埃亚尔世界。", "_t")
 t("But one year ago the Scourge from the West came and wiped four of the five Prides. And a hundred years ago King Toknor wiped all traces of orcs from Maj'Eyal.", "但是一年前，西方天灾到来，消灭了五个兽人部落中的四个。一百年前，图库纳国王消灭了马基·埃亚尔本土的所有兽人。", "_t")
-t("The orc race is dangerously on the brink of destruction. One wrong move is all that is needed.", "兽人种族正危险地处于毁灭边缘。只需走错一步，就足以令其毁灭。", "_t")
+t("The orc race is dangerously on the brink of destruction. One wrong move is all that is needed.", "兽人一族已濒临灭绝边缘，只要走错一步，便会彻底覆灭。", "_t")
 t("But they are strong and will face whatever is needed to ensure a future of their own!", "但他们意志强大，敢于直面任何磨难，来创造属于他们的未来！", "_t")
 t("Skin Color 1", "皮肤颜色1", "_t")
 t("Skin Color 2", "皮肤颜色2", "_t")
@@ -254,7 +254,7 @@ t("Demonic Horns 8", "恶魔角8", "_t")
 t("Bikini / Mankini", "比基尼/男性比基尼", "_t")
 t("Kruk Yeti", "克鲁克雪人", "birth descriptor name")
 t("Yetis are a towering mass of muscle. While normal yetis are non-sentient beasts this kind is special.", "雪人身躯高大，肌肉发达。普通雪人只是缺乏智慧的野兽，但这一种有所不同。", "_t")
-t("A few orcs of the Kruk pride have mastered techno-psionics, allowing them to literally hijack a yeti's mind and transfer their own mind inside.", "少数克鲁克部落的兽人掌握了科技灵能，能够真正劫持一只雪人的心智，并把自己的心智转移进去。", "_t")
+t("A few orcs of the Kruk pride have mastered techno-psionics, allowing them to literally hijack a yeti's mind and transfer their own mind inside.", "少数克鲁克部落的兽人掌握了科技灵能，能够直接劫持雪人的心智，并将自身意识移入其中。", "_t")
 t("Doing so drains their old knowledge and they need to start afresh, gaining considerable strength in the process; for the good of the Prides.", "这样做会耗尽他们旧有的知识，必须重新开始，但在此过程中能获得强大的力量；这一切都是为了部落的利益。", "_t")
 t("They possess the #GOLD#Algid Rage#WHITE# talent which allows them to encase their foes in blocks of ice.", "他们拥有#GOLD#寒冰之怒#WHITE#技能，让他们能将敌人封在冰块中。", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#属性修正：", "_t")
@@ -3280,25 +3280,25 @@ this is the first day of a new existence
 #CRIMSON#阿马克泰尔#LAST#的荣光将至
 罪人的清算将至
 异端、背教者、腐朽者
-#CRIMSON#阿马克泰尔#LAST#的愤怒将甘美可口
-对抗入侵他的世界的渣滓
-对抗拒绝他的愿景之人
-对抗那些#CRIMSON#徒劳挣扎的蠢材#LAST#，他们妄图#CRIMSON#干涉#LAST#
+#CRIMSON#阿马克泰尔#LAST#的怒火将无比甘美
+倾泻于擅闯他世界的渣滓
+倾泻于拒绝他愿景之人
+倾泻于那些#CRIMSON#徒劳挣扎的蠢材#LAST#——那些妄图#CRIMSON#干涉#LAST#之辈
 
 改变它吧，#CRIMSON#阿马克泰尔#LAST#
 改变你所见的一切，使之合乎你的构想
-玩弄它，改变腐朽者，看看会发生什么，从中学习
+玩弄它，改造腐朽者，看看会发生什么，从中领悟
 这个世界不过是一块大理石，而你是雕刻者
 你的愿景将再次显现于埃亚尔
-且#CRIMSON#再无人会说出%s这个名字#LAST#
-它甚至不配被拿来当作儆戒的例子
+且#CRIMSON#再无人会提及%s这个名字#LAST#
+它甚至不配沦为警示后人的反例
 
 当这个世界成为你的杰作
 我们将一起找出异端
 
-#{italic}#有好几页反复写满了“他们将被焚烧”。你把它们扔掉。你把#CRIMSON#自己也扔掉。你将被焚烧。你将被焚烧你将被焚烧你将被焚烧你将被#LAST##{normal}#
+#{italic}#有好几页反复写满了“他们必将焚灭”。你把它们扔掉。你把#CRIMSON#自己也扔掉。你必将焚灭。你必将焚灭你必将焚灭你必将焚灭你必将#LAST##{normal}#
 
-这是崭新存在的第一日
+这是新生的第一日
 #{italic}##CRIMSON#而你不配见到它的黎明#LAST##{normal}#
 ]], "tformat")
 
@@ -3729,8 +3729,8 @@ t("place the bomb on the structural weakness.", "将炸弹放在建筑的弱点�
 t("Sewer Detonator", "下水道炸弹", "_t")
 t("You must first locate the structural weakness in the Dominion's port tower.", "你需要先找到塔楼的结构弱点。", "_t")
 t([[You place the detonator, you have 100 turns to get out or be destroyed by the explosion.
-Use your #{bold}##GOLD#Rod of Recall#LAST##{normal}#!]], [[你安置了炸弹；你有 100 回合撤离，否则会被爆炸摧毁。
-使用#{bold}##GOLD#回归之杖#LAST##{normal}#！]], "_t")
+Use your #{bold}##GOLD#Rod of Recall#LAST##{normal}#!]], [[你安置好了炸弹，只有 100 回合的时间撤离，否则将被爆炸吞没。
+快使用#{bold}##GOLD#回归之杖#LAST##{normal}#！]], "_t")
 -- untranslated text
 --[==[
 t("", "", "_t")
@@ -3764,8 +3764,8 @@ t("#LIGHT_GREY#* You must place the bomb at the end of the tunnel to destroy it.
 t("Cave Detonator", "洞穴炸弹", "_t")
 t("This bomb was tailored to crumble the tunnel used by the Steam Giants to invade Kruk Pride.", "这枚炸弹是为粉碎蒸汽巨人用来入侵克鲁克部落的隧道而特制的。", "_t")
 t([[You place the detonator, you have 220 turns to get out or be destroyed by the explosion.
-Use your #{bold}##GOLD#Rod of Recall#LAST##{normal}#!]], [[你安置了炸弹；你有 220 回合撤离，否则会被爆炸摧毁。
-使用 #{bold}##GOLD#回归之杖#LAST##{normal}#！]], "_t")
+Use your #{bold}##GOLD#Rod of Recall#LAST##{normal}#!]], [[你安置好了炸弹，只有 220 回合的时间撤离，否则将被爆炸吞没。
+快使用 #{bold}##GOLD#回归之杖#LAST##{normal}#！]], "_t")
 t("#LIGHT_GREEN#Kruk Pride is safe for now. Now is time for revenge!", "#LIGHT_GREEN#克鲁克部落暂时安全了。现在是复仇的时刻！", "saySimple")
 
 ------------------------------------------------
@@ -5386,8 +5386,8 @@ t([[When you fire your metalstar, your also establish a psionic bloodlink with t
 t("Steamstar", "蒸汽灵晶", "talent name")
 t([[Your bloodstar effect also burns part of your victim's flesh, dealing %0.2f fire damage.
 		The intensity of the fire generates steam which you psionically absorb through gestalt, providing %d steam each turn (each additional victim steam generation is reduced by 66%%).
-		This damage does not break daze and increases with your Steampower.]], [[你的血液灵晶效果还会灼烧受害者的部分血肉，造成 %0.2f 火焰伤害。
-		火焰的强度会产生蒸汽，你通过格式塔以灵能吸收这些蒸汽，每回合获得 %d 蒸汽（每多一名受害者，蒸汽生成量减少 70%%）。
+		This damage does not break daze and increases with your Steampower.]], [[你的血液灵晶效果还会灼烧受害者的部分血肉，造成 %0.2f 点火焰伤害。
+		炽烈的火焰会产生蒸汽，你通过格式塔以灵能吸收这些蒸汽，每回合获得 %d 点蒸汽（每多一名受害者，蒸汽生成量减少 70%%）。
 		该伤害不会打断眩晕效果，受蒸汽强度加成。]], "tformat")
 t("Deathstar", "死亡灵晶", "talent name")
 t("When you use a shoot class talent to hit a creature affected by bloodstar an other shoot talent will have its current cooldown reduced by %d turns.", "每次你使用射击类技能命中一个被血液灵晶影响的目标时，随机另一项冷却中的射击类技能冷却时间减少 %d 回合。", "tformat")
@@ -6958,7 +6958,7 @@ section "tome-orcs/data/zones/gates-of-morning/npcs.lua"
 t("humanoid", "人形生物", "entity type")
 t("human", "人类", "entity subtype")
 t("High Sun Paladin Aeryn", "高阶太阳骑士艾琳", "entity name")
-t("A beautiful woman, clad in shining plate armour. Power radiates from her.", "一位身披闪亮板甲的美女。力量从她身上散发出来。", "_t")
+t("A beautiful woman, clad in shining plate armour. Power radiates from her.", "一位身披闪亮板甲的美丽女子，周身散发着强大的力量。", "_t")
 t("#LIGHT_RED#%s concentrates and casts a powerful shield!", "#LIGHT_RED#%s集中力量，召唤出强力的护盾！", "_t")
 t("#GOLD#Before she falls, Aeryn manages to cast a powerful shield!", "#GOLD#在她倒下前，艾琳召唤出强力的护盾！", "saySimple")
 t("halfling pyremaster", "半身人火魔导师", "entity name")
@@ -8152,7 +8152,7 @@ t("You may not shoot while using a heavy weapon.", "使用重装武器的时候�
 t("lost tinker", "迷路的工匠", "_t")
 t("Please help me! I am afraid I lost myself in this place while testing some new steamtech. I know there is a recall portal left around here by a friend, but I have fought too many battles, and I fear I will not make it. Would you help me?", "帮帮我！我在测试一种新的蒸汽科技时，在这地方迷路了。我有个朋友在这附近给我留下了一个召回传送门，不过我打了太多仗，恐怕靠我自己是到不了那里了，你能帮我一下吗？", "_t")
 t("%s, the experimenting tinker", "%s，做实验的工匠", "_t")
-t("She looks tired and wounded.", "她看起来疲惫又受伤。", "_t")
+t("She looks tired and wounded.", "她看起来很疲惫，还受了伤。", "_t")
 t("[Ask where to learn tinkers crafting]", "[询问哪里可以学习配件制作]", "_t")
 t("Reveal the location of a teacher.", "揭示工匠大师的位置。", "_t")
 t("Tinker's Master", "工匠大师", "_t")

@@ -198,8 +198,8 @@ t("You too!", "你也是！", "_t")
 section "tome-cults/data/chats/godfeaster-malyu.lua"
 
 t("#DARK_SEA_GREEN##{italic}#As you move you suddenly find yourself entrapped in a hidden digestive sack that seems to void all your abilities!#{normal}##LAST#", "#DARK_SEA_GREEN##{italic}#在你向前移动的时候，你突然发现自己掉进了一个隐藏的消化袋里，它似乎让你所有的能力都失效了！#{normal}##LAST#", "_t")
-t("[try to kick your way out]", "[试着踢出一条路逃出去]", "_t")
-t("[try to cut your way out]", "[试着砍出一条路逃出去]", "_t")
+t("[try to kick your way out]", "[试着踹破它逃出去]", "_t")
+t("[try to cut your way out]", "[试着割破它逃出去]", "_t")
 t("[try to shout your way out]", "[试着喊救命]", "_t")
 t([[#DARK_SEA_GREEN##{italic}#As were starting to lose hope you hear some kind of cutting.#{normal}##LAST#
 There's someone else in here?]], [[#DARK_SEA_GREEN##{italic}#在你快要放弃希望的时候，你听到了切开东西的声音。#{normal}##LAST#

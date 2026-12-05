@@ -1142,7 +1142,7 @@ t([[Payment accepted.
 %s]], [[支付已确认。
 %s]], "tformat")
 t("Connecting to Steam", "正在连接到Steam", "_t")
-t("Steam Overlay should appear, if it does not please make sure it you have not disabled it.", "Steam 覆盖层应该出现，如果没有出现，请确认你并没有禁用该功能。", "_t")
+t("Steam Overlay should appear, if it does not please make sure it you have not disabled it.", "Steam 覆盖层应该已经弹出了，如果没有出现，请确认你未禁用该功能。", "_t")
 t("Finalizing transaction with Steam servers...", "正在完成与 Steam 服务器的交易……", "_t")
 t("Payment refused, you have not been billed.", "付款被拒绝，你未被扣款。", "_t")
 t("Connecting to server", "正在连接到服务器", "_t")

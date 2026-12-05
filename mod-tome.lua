@@ -394,10 +394,10 @@ section "mod-tome/class/EscortRewards.lua"
 
 t("Please help me! I am afraid I lost myself in this place. I know there is a recall portal left around here by a friend, but I have fought too many battles, and I fear I will not make it. Would you help me?", "帮帮我！我在这地方迷路了，我有个朋友在这附近给我留下了一个召回传送门，不过我打了太多仗，恐怕靠我自己是到不了那里了，你能帮我一下吗？", "_t")
 t("%s, the lost warrior", "%s，迷路的战士", "_t")
-t("He looks tired and wounded.", "他看起来疲惫又受伤。", "_t")
+t("He looks tired and wounded.", "他看起来很疲惫，还受了伤。", "_t")
 t("Please help me! I am afraid I lost myself in this place. I know there is a recall portal left around here by a friend, but I will not be able to continue the road alone. Would you help me?", "帮帮我！我在这地方迷路了，我有个朋友在这附近给我留下了一个召回传送门，不过恐怕靠我自己是到不了那里了，你能帮我一下吗？", "_t")
 t("%s, the injured seer", "%s，受伤的先知", "_t")
-t("She looks tired and wounded.", "她看起来疲惫又受伤。", "_t")
+t("She looks tired and wounded.", "她看起来很疲惫，还受了伤。", "_t")
 t("%s, the repented thief", "%s，忏悔的盗贼", "_t")
 t("%s, the lone alchemist", "%s，落单的炼金术士", "_t")
 t("%s, the lost sun paladin", "%s，迷路的太阳骑士", "_t")
@@ -409,7 +409,7 @@ t([[Oh but you are ... are you ?! ME?!
 		看来我想的没错，这里已经不是我所在的时间线了！
 		帮帮我！我在这地方迷路了，我有个朋友在这附近给我留下了一个时空传送门，不过我打了太多仗，恐怕靠我自己是到不了那里了，你能帮我一下吗？你能……帮自己一下吗？]], "_t")
 t("%s, temporal explorer", "%s，时空旅行者", "_t")
-t("She looks tired and wounded. She is so similar to you and yet completely different. Weird.", "她看起来疲惫又受伤。她跟你是如此的相像，但完全不一样。好奇怪。", "_t")
+t("She looks tired and wounded. She is so similar to you and yet completely different. Weird.", "她看起来很疲惫，还受了伤。她和你如此相像，却又截然不同。真奇怪。", "_t")
 t("%s, the worried loremaster", "%s，担忧的贤者", "_t")
 t("mental", "精神", "save name")
 t("spell", "法术", "save name")
@@ -2570,11 +2570,11 @@ t("Stopped a demonic invasion by closing their portal.", "关闭传送门来阻�
 t("Invasion from the Depths", "海底入侵", "achievement name")
 t("Stopped a naga invasion by closing their portal.", "关闭传送门来阻止娜迦入侵。", "_t")
 t("The Restless Dead", "永不安息", "achievement name")
-t("Disturbed an old battlefield and survived the consequences.", "惊扰了古战场，并在由此引发的后果中幸存下来。", "_t")
+t("Disturbed an old battlefield and survived the consequences.", "惊扰古战场，并从随之而来的灾祸中生还。", "_t")
 t("The Rat Lich", "鼠巫妖", "achievement name")
 t("Killed the terrible Rat Lich.", "杀死可怕的鼠巫妖。", "_t")
 t("Shasshhiy'Kaish", "莎西·凯希", "achievement name")
-t("Killed Shasshhiy'Kaish after letting her grow as powerful as possible.", "在莎西·凯希成长到尽可能强大之后杀死她。", "_t")
+t("Killed Shasshhiy'Kaish after letting her grow as powerful as possible.", "在放任莎西·凯希成长至最强后再杀死她。", "_t")
 t("Bringer of Doom", "厄运使者", "achievement name")
 t("Killed a Bringer of Doom.", "杀死一名厄运使者。", "_t")
 t("A living one!", "居然还有人活着！", "achievement name")
@@ -2656,7 +2656,7 @@ t("Killed 1000 reproducing vermin.", "杀死1000个自行繁殖的害虫。", "_
 t("Reaver", "收割者", "achievement name")
 t("Killed 1000 humanoids.", "杀死1000个人形怪物。", "_t")
 t("Backstabbing Traitor", "背后伤人", "achievement name")
-t("Killed 6 escorted adventurers while you were supposed to save them.", "杀死6名本该由你拯救的护送冒险者。", "_t")
+t("Killed 6 escorted adventurers while you were supposed to save them.", "在护送任务中杀死6名本该由你拯救的冒险者。", "_t")
 t("Bad Driver", "路痴", "achievement name")
 t("Failed to save any escorted adventurers.", "在护送任务中未成功护送任何冒险者。", "_t")
 t("Guiding Hand", "最佳护卫", "achievement name")
@@ -2766,7 +2766,7 @@ t("Aeryn survived the last battle.", "太阳骑士艾琳在最后一战存活。
 t("Selfless", "无私奉献", "achievement name")
 t("Won ToME by closing the Void portal using yourself as a sacrifice.", "以自身为祭品关闭虚空传送门，通关ToME。", "_t")
 t("Triumph of the Way", "维网的凯歌", "achievement name")
-t("Won ToME by sacrificing yourself to forcefully spread the Way to every other sentient being on Eyal.", "牺牲自己，将维网强行传播给埃亚尔上每一个其他有知觉的生命，通关ToME。", "_t")
+t("Won ToME by sacrificing yourself to forcefully spread the Way to every other sentient being on Eyal.", "牺牲自己，强行将维网扩散至埃亚尔上其余所有智慧生命，通关ToME。", "_t")
 t("No Way!", "我拒绝！", "achievement name")
 t("Won ToME by closing the Void portal and letting yourself be killed by Aeryn to prevent the Way to enslave every sentient being on Eyal.", "关闭虚空传送门并让自己被艾琳杀死，以防止维网奴役埃亚尔上每一个有知觉的生命，通关ToME。", "_t")
 t("This is how the world ends: swallowed in fire, but not in darkness.", "这就是世界终结的方式：并非被黑暗，而是被火焰吞噬。", "achievement name")
@@ -3327,7 +3327,7 @@ section "mod-tome/data/birth/races/dwarf.lua"
 t("Dwarf", "矮人", "birth descriptor name")
 t("Dwarves are a secretive people, hailing from their underground home of the Iron Throne.", "矮人是一支隐秘的种族，来自他们的地下家园——钢铁王座。", "_t")
 t("They are a sturdy race and are known for their masterwork, yet they are not well loved, having left other races to fend for themselves in past conflicts.", "他们是一支强健的种族，以大师级手艺而闻名，但由于在过去的冲突中任由其他种族自生自灭，他们并不受人喜爱。", "_t")
-t("All dwarves are united under the Empire and their love of money.", "所有矮人都团结在帝国之下，也团结在对金钱的热爱之下。", "_t")
+t("All dwarves are united under the Empire and their love of money.", "所有矮人都凝聚在帝国的旗帜下，也因对金钱的热爱而团结在一起。", "_t")
 t("Skin", "皮肤", "birth facial category")
 t("Hairs", "发型", "birth facial category")
 t("Facial features", "脸部特征", "birth facial category")
@@ -3935,7 +3935,7 @@ t("Good adventurer, I am an alchemist, and quite a good one. This year, for the 
 t("How can I help?", "我该如何帮你？", "_t")
 t("I require ingredients for three potent mixtures. Obviously, since I seek your aid, none of them is to be found by simply strolling to the local herbalist's. No, they will need to be forcibly parted from their owners who will, just as obviously, put up a fight. I've yet to encounter a naga who would be persuaded to hand over his tongue! Ha! Oh, I am droll at times.", "我需要用于配制三种强效药剂的原料。显而易见，既然我向你求助，这些东西就绝非在本地草药铺随便逛逛就能弄到的。不，它们必须从原主身上强行剥离下来，而同样显而易见的是，对方一定会奋起抵抗。我还没遇到过哪只肯被说服乖乖交出舌头的娜迦呢！哈！噢，我有时候还真挺幽默的。", "_t")
 t("I specialize in separating vital body parts from monsters. What do you offer in return?", "从怪物身上剥离关键身体部位正是我的专长。你拿什么作为回报？", "_t")
-t("Why, I will let you share in the fruits of my labors! Each of the three mixtures I shall produce in a quantity sufficient to create three doses: one for me, one for the Brotherhood and their confounded trial... and one for you. I must tell you that time is of the essence. I am not the only one who the Brotherhood invited this year, yet they will accept only one applicant-- the first to complete their trials. I know of at least three others laboring furiously to take my rightful place. Should your aid see me through, then I will reward you beyond even the remarkable elixirs. I've an ancient Lifebinding Emerald that grants great powers of health and healing when used properly. What say you?", "哎呀，我会让你分享我的劳动成果！这三种药剂，我每种都会配制出足够三份的剂量：一份归我，一份交给兄弟会去应付他们那该死的考验……还有一份归你。我必须告诉你，时间至关重要。我并非兄弟会今年邀请的唯一人选，而他们只录取一名申请者——最先完成考验的那位。我知道至少还有其他三个人在拼命劳作，想抢夺本该属于我的席位。若在你的帮助下我得以胜出，我给予你的报酬甚至会超越那些非凡的药剂。我有一块古老的生命之心，妥善使用时能赋予强大的生命与治疗力量。你意下如何？", "_t")
+t("Why, I will let you share in the fruits of my labors! Each of the three mixtures I shall produce in a quantity sufficient to create three doses: one for me, one for the Brotherhood and their confounded trial... and one for you. I must tell you that time is of the essence. I am not the only one who the Brotherhood invited this year, yet they will accept only one applicant-- the first to complete their trials. I know of at least three others laboring furiously to take my rightful place. Should your aid see me through, then I will reward you beyond even the remarkable elixirs. I've an ancient Lifebinding Emerald that grants great powers of health and healing when used properly. What say you?", "这还用说，我会让你共享我的心血成果！这三种药剂，我每种都会配制出足足三份：一份归我，一份拿去应付兄弟会那该死的考验……还有一份归你。必须告诉你的是，时间非常紧迫。今年受兄弟会邀请的不止我一个，而他们只录取最先完成考验的那一位。据我所知，至少还有另外三个人正在拼命赶工，想抢走本该属于我的席位。要是你能帮我顺利胜出，除了这些非凡的药剂之外，我还有更丰厚的报酬。我有一块古老的生命之心，妥善使用能赋予强大的生命与治疗力量。怎么样，你意下如何？", "_t")
 t("I accept.", "我接受了。", "_t")
 t("I cannot aid you at this time.", "我现在没空帮你。", "_t")
 t("Excellent. Now then, I've three elixirs I'm working on. I'll burden you with only one at a time, since I've learned the hard way about the hazards of overloading an adventurer's brain. Here are your options: the elixir of the fox, which makes you as nimble and cunning as a fox; the elixir of avoidance, which sharpens your natural inclinations to get out of the way of incoming harm; or the elixir of precision, which grants intuitive understanding of an enemy's most sensitive spots. Which would you like to aid me with?", "太好了。那么，我目前正在研制三种药剂。我每次只交给你一项，毕竟我曾吃过苦头，深知让冒险者的大脑负荷过重有多危险。以下是你的选择：狡诈药剂，能让你如狐狸般敏捷狡黠；闪避药剂，能磨砺你躲避来袭伤害的本能；或是精准药剂，能让你凭直觉洞悉敌人最脆弱的要害。你想协助我制作哪一种？", "_t")
@@ -4040,7 +4040,7 @@ t("How is it that you speak?", "你怎么会开口说话？", "_t")
 t("I want to change your appearance (one-time only).", "我想修改你的外观（仅限一次）。", "_t")
 t("Nothing, let's go.", "没事，我们走吧。", "_t")
 t("What's the good of immortality if you can't even speak? No archmage worth his salt is going to concoct some immoral life-after-death scheme without including some sort of capacity for making his opinions known. And, by the way, your energy manipulation techniques are on the same level as those of my average pair of shoes. Though I guess you are making up for it with your golem crafting skills.", "要是连话都说不了，永生还有什么用？任何一个称职的大法师在谋划某种不道德的死后复生方案时，都必定会给自己留下某种表达见解的能力。顺带一提，你操纵能量的技术水平跟我随便一双鞋子差不多。不过我猜，你在傀儡制作手艺上弥补了这一点。", "_t")
-t("Change my name? I'm quite happy being 'Telos' thankyou. Though I wouldn't mind being 'Telos the Great and Powerful'. Do that actually. Yes!", "修改我的名字？叫“泰勒斯”我就挺满意的了，谢谢。不过我倒也不介意被称为“伟大而强大的泰勒斯”。实际上，就这么改吧。对！", "_t")
+t("Change my name? I'm quite happy being 'Telos' thankyou. Though I wouldn't mind being 'Telos the Great and Powerful'. Do that actually. Yes!", "修改我的名字？叫“泰勒斯”我就挺满意的了，谢谢。不过我倒也不介意你叫我“伟大而强大的泰勒斯”。干脆就这么改吧，没错！", "_t")
 t([[I'm a golem. How droll!
 Oh, did you want something?]], [[我是个傀儡。多滑稽啊！
 噢，你有什么事吗？]], "_t")
@@ -4276,8 +4276,8 @@ t([[#LIGHT_GREEN#You take a look at the ranking boards before entering.
 t("Enter the arena (60 waves)", "进入竞技场（60 波）", "_t")
 t("Enter the arena (shorter mode, 30 rounds)", "进入竞技场（较短模式，30 波）", "_t")
 t("#LIGHT_RED#[Reset all arena save data]", "#LIGHT_RED#[重置所有竞技场存档数据]", "_t")
-t("Enter the arena for 60 rounds", "进入竞技场，进行 60 波", "_t")
-t("Enter the arena for 30 rounds", "进入竞技场，进行 30 波", "_t")
+t("Enter the arena for 60 rounds", "进入竞技场，进行 60 波战斗", "_t")
+t("Enter the arena for 30 rounds", "进入竞技场，进行 30 波战斗", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/chats/arena-unlock.lua"
@@ -4959,7 +4959,7 @@ t("asked the Eidolon to let %s die in peace", "请求艾德隆让%s安息", "tfo
 t("her", "她的", "_t")
 t("him", "他", "_t")
 t("brought down by Eidolon", "被艾德隆杀死", "_t")
-t("No actually, perhaps life is still worth it!", "不，其实或许依然值得活下去！", "_t")
+t("No actually, perhaps life is still worth it!", "不，其实……也许还是值得活下去的！", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/chats/elisa-orb-scrying.lua"
@@ -5032,7 +5032,7 @@ t("Thank you.", "谢谢。", "_t")
 ------------------------------------------------
 section "mod-tome/data/chats/fallen-aeryn.lua"
 
-t("%s grabs her amulet and disappears in a whirl of arcane energies.", "%s抓紧她的护身符，在一阵奥术能量的漩涡中消失了。", "logPlayer")
+t("%s grabs her amulet and disappears in a whirl of arcane energies.", "%s抓紧她的护身符，在奥术能量的漩涡中消失了。", "logPlayer")
 t([[#LIGHT_GREEN#*She lies nearly dead at your feet*#WHITE#
 So, now you will kill me and complete the cycle of destruction?]], [[#LIGHT_GREEN#*她奄奄一息地倒在你的脚边*#WHITE#
 那么，现在你要杀了我，彻底完成这场毁灭的轮回吗？]], "_t")
@@ -5328,7 +5328,7 @@ t("\
 I eventually plan to arrange a truly unique service for the most discerning of customers. If you come back later when I'm fully set up I shall be able to order for you something quite marvellous. For a perfectly #{italic}#suitable#{normal}# price, of course.", "\
 我计划日后为最具眼光的顾客提供一项真正独特的服务。等我彻底布置停当，你日后再来的话，我将能为你订制一件绝妙的物品。当然，价格也会十分#{italic}#公道#{normal}#。", "_t")
 t("Yes please, let me see your wares.", "好的，让我看看你的货物。", "_t")
-t("What about the unique object?", "关于那件独一无二的物品呢？", "_t")
+t("What about the unique object?", "那件独一无二的物品呢？", "_t")
 t("Ambush Trap?  Sounds useful.", "伏击陷阱？听上去挺有用。", "_t")
 t("Smelly Toxin?  What kind of smell?", "恶臭毒素？什么样的气味？", "_t")
 t("Sorry, I have to go!", "抱歉，我要走了！", "chat_last-hope-lost-merchant")
@@ -5422,7 +5422,7 @@ t("Thanks!", "谢谢！", "_t")
 t("You wish to join our noble crusade against magic? Wonderful! I will talk to them for you.", "你想加入我们对抗魔法的高尚圣战？太棒了！我会替你去和他们说说的。", "_t")
 t("That would be very nice!", "那真是太好了！", "_t")
 t("I happen to be welcome among the people of Angolwen, I could say a word for you.", "我恰好在安格利文挺受欢迎，我可以替你美言几句。", "_t")
-t("What?!? Just because you rescued me from a moderately-to-extremely gruesome death, you think that entitles you to take liberties?!", "什么？！就因为你把我从相当乃至极其凄惨的死亡中救了出来，你就觉得有权对我放肆了？！", "_t")
+t("What?!? Just because you rescued me from a moderately-to-extremely gruesome death, you think that entitles you to take liberties?!", "什么？！就因为你救了我一命，让我免于相当——甚至极其——凄惨地死去，你就觉得可以对我放肆了？！", "_t")
 t("WHY AREN'T WOMEN ATTRACTED TO ME I'M A NICE %s.", "为什么女人就是不喜欢我呢？我明明是个大好%s啊。", "tformat")
 t("GIRL", "女孩", "_t")
 t("GUY", "男人", "_t")
@@ -5861,7 +5861,7 @@ Rrrrrrrrrrrr.
 ]], [[#LIGHT_GREEN#*它蹭着你的腿，打起了呼噜。*#WHITE#
 呼噜噜噜噜噜。
 ]], "_t")
-t("Hey maybe you would like some of this delicious lookin troll intestines? #LIGHT_GREEN#[Feed him the intestines]#WHITE#", "嘿，想不想来点这看起来很美味的巨魔肠子？#LIGHT_GREEN#[把肠子喂给它]#WHITE#", "_t")
+t("Hey maybe you would like some of this delicious lookin troll intestines? #LIGHT_GREEN#[Feed him the intestines]#WHITE#", "嘿，这巨魔肠子看着挺美味的，想不想来点？#LIGHT_GREEN#[把肠子喂给它]#WHITE#", "_t")
 t("Sorry little fellow, I can't help you.", "小猫，抱歉，我帮不了你。", "_t")
 t("#LIGHT_GREEN#*It eats it all and looks happy. After a while it strolls away. Somehow you feel you have not seen the last of it.*#WHITE#", "#LIGHT_GREEN#*它全部吃光了，看起来很开心。过了一会，它溜达着离开了。不知为何，你感觉你还会再见到它。*#WHITE#", "_t")
 t("#LIGHT_GREEN#[Leave]", "#LIGHT_GREEN#[离开]", "_t")
@@ -5906,7 +5906,7 @@ You possess a control rod. You are the master.]], [[*#LIGHT_GREEN#那个生物�
 t("Err... ok.", "哦……好吧。", "_t")
 t([[*#LIGHT_GREEN#The creature glares at you.#WHITE#*
 You are the master; you have the rod. I am created to speak to the master.]], [[*#LIGHT_GREEN#那个生物瞪着你。#WHITE#*
-你是主人；你有那根棒。我被创造出来，就是为了与主人交谈。]], "_t")
+你是主人；你持有那根魔杖。我被创造出来，就是为了与主人交谈。]], "_t")
 t([[*#LIGHT_GREEN#The creature glares at you with intensity. You 'see' images in your head.
 You see titanic wars in an age now forgotten. You see armies of what you suppose are Sher'Tuls since they look like the shadow.
 They fight with weapons, magic and other things. They fight gods. They hunt them down, killing or banishing them.
@@ -7471,7 +7471,7 @@ t("Do you wish to inspect the pedestal?", "你想要检查基座吗？", "_t")
 t("inspecting", "正在检查", "_t")
 t("inspected", "检查了", "_t")
 t("As you inspect it a shadow materializes near you, and suddenly it is no more a shadow!", "当你检查这个基座时，一团阴影出现在你身旁，突然间它凝成了实体！", "_t")
-t("#rng# the Invoker", "#rng#祈唤者", "_t")
+t("#rng# the Invoker", "祈唤者#rng#", "_t")
 t("He shall come!", "他终将降临！", "_t")
 t("You are dooooommmed!!", "你注定毁灭！", "_t")
 t("He will consume all!", "他将吞噬一切！", "_t")
@@ -8013,7 +8013,7 @@ t("bear", "熊", "entity subtype")
 t("brown bear", "棕熊", "entity name")
 t("The weakest of bears, covered in brown shaggy fur.", "熊中最弱的一种，浑身覆盖着棕色蓬乱的皮毛。", "_t")
 t("black bear", "黑熊", "entity name")
-t("Do you smell like honey? 'Cause this bear wants honey.", "你闻起来像蜂蜜吗？因为这只熊想要蜂蜜。", "_t")
+t("Do you smell like honey? 'Cause this bear wants honey.", "你闻起来像蜂蜜吗？这头熊可正馋蜂蜜呢。", "_t")
 t("cave bear", "穴居熊", "entity name")
 t("It has come down from its cave foraging for food. Unfortunately, it found you.", "它从洞穴中下来觅食。不幸的是，它找到了你。", "_t")
 t("war bear", "战熊", "entity name")
@@ -8094,7 +8094,7 @@ section "mod-tome/data/general/npcs/crystal.lua"
 
 t("immovable", "静态类", "entity type")
 t("crystal", "水晶", "entity subtype")
-t("A shining crystal formation charged with magical energies.", "一簇闪耀的水晶结构，其中充盈着魔法能量。", "_t")
+t("A shining crystal formation charged with magical energies.", "一簇闪耀的水晶，其中充盈着魔法能量。", "_t")
 t("wisp", "鬼火", "entity name")
 t("elemental", "元素", "entity type")
 t("light", "轻甲", "entity subtype")
@@ -8165,7 +8165,7 @@ t("A large black cat, slender and muscular.", "一只体型硕大、身形修长
 t("tiger", "老虎", "entity name")
 t("A truly magnificent beast, with fur striped black and yellow.", "一只真正威风凛凛的巨兽，长着黄黑相间的条纹皮毛。", "_t")
 t("sabertooth tiger", "剑齿虎", "entity name")
-t("This cat is simply enormous, and has fangs with the size and sharpness of short swords.", "这只猫简直大得惊人，长着短剑般大小和锋利度的犬齿。", "_t")
+t("This cat is simply enormous, and has fangs with the size and sharpness of short swords.", "这只猫简直大得惊人，獠牙宛如短剑般粗长锋利。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/general/npcs/fire-drake.lua"
@@ -8408,7 +8408,7 @@ t("Only the most powerful spellcasters raised to unlife become liches. Doomed to
 t("lich", "巫妖", "entity name")
 t("Having thought to discover life eternal, these beings have allowed undeath to rob them of the joys of life. Now they seek to destroy it as well.", "这些存在本以为能求得永生，却让不死之身夺走了生之乐趣。现在，他们也试图毁灭生命。", "_t")
 t("ancient lich", "远古巫妖", "entity name")
-t("An elder being from a now-forgotten age, filled and fueled by its hate and rage toward all things living, it seeks to deprive all others of a prize it cannot have... life.", "一个来自早已被遗忘的时代的古老存在，对一切生者的仇恨与怒火充斥并驱动着它；它试图剥夺其他一切存在所拥有、而它无法拥有的珍宝……生命。", "_t")
+t("An elder being from a now-forgotten age, filled and fueled by its hate and rage toward all things living, it seeks to deprive all others of a prize it cannot have... life.", "来自被遗忘时代的古老存在。对一切生灵的仇恨与怒火充斥着它的身躯，驱使着它去剥夺众生拥有、而自己却无法得到的珍宝……生命。", "_t")
 t("archlich", "高阶巫妖", "entity name")
 t("Blacker than the deepest night, this cold cruel form of darkness approaches.  Long ago it laid aside its mortality, but it has not forgotten its power; rather, its malice and hate have bent this undead entity on the destruction of all things living.", "比最深沉的暗夜还要漆黑，这个冰冷残忍的黑暗形体正在逼近。很久以前它抛弃了自己的凡躯，但并未忘却自身的力量；恰恰相反，它的恶意与仇恨驱使这个不死存在一心毁灭所有活物。", "_t")
 t("blood lich", "血巫妖", "entity name")
@@ -8844,7 +8844,7 @@ t("elf", "精灵", "entity subtype")
 t("human sun-paladin", "人类太阳骑士", "entity name")
 t("A human in shiny plate armour.", "一位穿着闪耀板甲的人类。", "_t")
 t("elven sun-mage", "精灵太阳法师", "entity name")
-t("An elf dressed in glowing robes.", "一位穿着荧光长袍的精灵。", "_t")
+t("An elf dressed in glowing robes.", "一位身着发光长袍的精灵。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/general/npcs/swarm.lua"
@@ -11065,7 +11065,7 @@ t("large, clawed paw", "巨大的、长有利爪的脚掌", "_t")
 t("Large and hairy with flesh-rending claws. It smells slightly of fish.", "这只熊掌又大又多毛，长着能撕裂血肉的利爪，闻起来略带鱼腥味。", "_t")
 t("ice wyrm tooth", "冰霜巨龙的牙齿", "entity name")
 t("tooth", "牙齿", "_t")
-t("This tooth has been blunted with age, but still looks more than capable of doing its job.", "这颗牙齿已随岁月磨钝，但看起来仍然完全足以胜任它的工作。", "_t")
+t("This tooth has been blunted with age, but still looks more than capable of doing its job.", "这颗牙齿已随岁月磨钝，但看起来依然足以胜任它的差事。", "_t")
 t("red crystal shard", "红色水晶碎片", "entity name")
 t("red crystal shard", "红色水晶碎片", "_t")
 t("Tiny flames still dance ethereally inside this transparent crystal, though its heat seems to have faded... you hope.", "小巧的火焰依然在这颗透明的水晶里轻盈舞动，尽管它的热量似乎已经消退……你希望如此。", "_t")
@@ -11619,7 +11619,7 @@ t([[The orb projects images of distant places, some that seem to be not of this 
 If used near a portal it could probably activate it.]], "这个球体投射出远方的景象，并快速地切换着，有些景象似乎不属于这个世界。\n如果你在传送门附近使用它，它也许能激活传送门。", "_t")
 t("activate a portal", "激活一个传送门", "_t")
 t("There is no portal to activate here.", "这里没有可用的传送门。", "logPlayer")
-t("#VIOLET#The world twists sickeningly around you and you find yourself someplace unexpected! It felt nothing like your previous uses of the Orb of Many Ways. Tannen must have switched the Orb out for a fake!", "#VIOLET#你周围的世界令人作呕地扭曲起来，你发现自己出现在了意料之外的地方！这和之前你使用多元水晶球时的情形完全不同，泰恩肯定用假水晶球掉了包！", "_t")
+t("#VIOLET#The world twists sickeningly around you and you find yourself someplace unexpected! It felt nothing like your previous uses of the Orb of Many Ways. Tannen must have switched the Orb out for a fake!", "#VIOLET#周围的世界剧烈扭曲，令你一阵反胃，转眼间你已置身于意料之外的地方！这和你之前使用多元水晶球时的感觉完全不同，泰恩肯定用假水晶球调了包！", "_t")
 t("Demonic Orb of Many Ways", "恶魔多元水晶球", "_t")
 t("It felt nothing like your previous uses of the Orb of Many Ways. Tannen must have switched the Orb out for a fake!", "这和之前你使用多元水晶球时的情形完全不同，泰恩肯定用假水晶球掉了包！", "_t")
 t("Orb of Undeath (Orb of Command)", "指令水晶球（亡灵）", "entity name")
@@ -12326,7 +12326,7 @@ t("Kinetic Spike", "灵能钉刺", "entity name")
 t("bladeless hilt", "无刃剑柄", "_t")
 t("A simple, rudely crafted stone hilt, this object manifests a blade of wavering, nearly invisible force, like a heat haze, as you grasp it. Despite its simple appearance, it is capable of shearing through solid granite, in the hands of those with the necessary mental fortitude to use it properly.", "这是一只粗糙雕琢的石制剑柄，当你握住它时，它会显现出一道摇曳的、近乎无形的力场刀刃，如同热浪一般。尽管外观简陋，但在意志足够坚定、懂得正确使用它的人手中，它可以切穿坚硬的花岗岩。", "_t")
 t("fire a bolt of kinetic force (range %d), dealing 150%% (physical) weapon damage", "射出一道动能之力（范围 %d），造成150%%（物理）武器伤害。", "tformat")
-t("The %s fires a bolt of kinetic force!", "%s发射了一发动能之力！", "logSeen")
+t("The %s fires a bolt of kinetic force!", "%s发出一股动能冲击！", "logSeen")
 t("Rod of Sarrilon", "萨瑞伦之杖", "entity name")
 t("ceremonial staff", "礼仪用的法杖", "_t")
 t("A plain looking ceremonial rod. It has connections with Time that even chronomancers do not yet understand.", "看上去普普通通的法杖，但是它和时间的神秘联系连时空法师都不清楚。", "_t")
@@ -12637,7 +12637,7 @@ t("Two large pieces of leather designed to be wrapped about the hands and the fo
 t("This would be great with a mighty matching belt.", "如果有一条相衬的腰带就好了。", "_t")
 t("Mighty Girdle", "巨人腰带", "entity name")
 t("massive, stained girdle", "硕大而肮脏的腰带", "_t")
-t("This girdle is enchanted with mighty wards against expanding girth. Whatever the source of its wondrous strength, it will prove of great aid in the transport of awkward burdens.", "这条腰带附有强大的守护魔法，可以抵御腰围的膨胀。无论它神奇的力量源自何处，它都会在搬运笨重的负担时大有助益。", "_t")
+t("This girdle is enchanted with mighty wards against expanding girth. Whatever the source of its wondrous strength, it will prove of great aid in the transport of awkward burdens.", "这条腰带附有强大的守护魔法，可以抵御腰围膨胀。无论这份神奇的力量源自何处，在搬运笨重物件时都能助你一臂之力。", "_t")
 t("Some giant wraps would make you feel great.", "要是再有一副巨人护手，你会感觉棒极了。", "_t")
 t("#GOLD#You grow to immense size!", "#GOLD#你身躯巨大化！", "logPlayer")
 t("#LIGHT_BLUE#You feel a lot smaller...", "#LIGHT_BLUE#你感觉变小了……", "logPlayer")
@@ -13660,7 +13660,7 @@ t("bear paw", "熊掌", "entity name")
 t("Large and hairy with flesh-rending claws. It smells slightly of fish.", "这只熊掌又大又多毛，长着能撕裂血肉的利爪，闻起来略带鱼腥味。", "_t")
 t("You'd think I could get one of these from a local hunter, but they've had no luck. Don't get eaten.", "你大概以为我能从本地猎户手上弄到一个，可他们一直没那个运气。可别被吃掉了。", "_t")
 t("ice wyrm tooth", "冰霜巨龙的牙齿", "entity name")
-t("This tooth has been blunted with age, but still looks more than capable of doing its job.", "这颗牙齿已随岁月磨钝，但看起来仍然完全足以胜任它的工作。", "_t")
+t("This tooth has been blunted with age, but still looks more than capable of doing its job.", "这颗牙齿已随岁月磨钝，但看起来依然足以胜任它的差事。", "_t")
 t("Ice Wyrms lose teeth fairly often, so you might get lucky and not have to do battle with one. But dress warm just in case.", "冰霜巨龙经常掉牙，所以你运气好的话，可以捡到几颗而不必和它战斗。不过保险起见，还是穿得暖和点。", "_t")
 t("red crystal shard", "红色水晶碎片", "entity name")
 t("Tiny flames still dance ethereally inside this transparent crystal, though its heat seems to have faded... you hope.", "小巧的火焰依然在这颗透明的水晶里轻盈舞动，尽管它的热量似乎已经消退……你希望如此。", "_t")
@@ -13947,15 +13947,15 @@ I know you think yourself "above" such "petty politics" like how vital this faci
 #{italic}#(Some coordinates are enclosed, along with a large, magic-infused key.  You think you can figure out, roughly, where this sealed Conclave facility is.)#{normal}#
 ]], [[#{italic}#致：研究主管红帕兰——#{bold}#最高优先级#{normal}#
 
-我们的一支侦察队打了孔克雷夫一名中尉所率小队一个措手不及，因此找到了通往一座值得注意的地下实验室的路线；那里如今刚成为纳格尔领土。不幸的是，这帮长腿在我们到达前就破坏了入口。即使我们能把大地法师从前线召回来动工——而我们做不到——要挖进去也得花上好几年。
+多亏我们的一支侦察队突袭了孔克雷夫一名中尉的小队，打得他们措手不及，我们才找到了通往一座重要隐秘地下实验室的路线——那片区域如今刚划归纳格尔领土。不幸的是，这帮长腿在我们赶到前就毁掉了入口。就算能把大地法师从前线抽调回来动工——而我们根本抽不出人手——要挖进去也得花上好几年。
 
-你的新目标是找出办法，把一支回收小队传送进去搜集物资，然后让他们带着资料安全返回。对方可能已经想出防止传送的封禁手段；随信附上一枚钥匙，万一有必要，可以用它瞄准阻碍与入口之间的一点。我不想听你胡扯什么目标附近没有相连的传送门，所以这事“不可能”；三十年前，你会把如今每天都在做的几乎每件事都说成不可能。
+你的新任务是想办法把一支回收小队传送进去搜刮物资，再让他们带着资料安全撤回。对方可能已经设下了防止传送的封禁手段；随信附上一把钥匙，必要时你可以将传送点定在塌方障碍与入口之间的空隙。我可不想听你拿目标附近没有相连传送门当借口，跟我胡扯什么“不可能”；你如今每天都在做的事，放到三十年前，几乎件件你都会说不可能。
 
-我知道你自认为“超脱于”这类“琐碎政治”，比如这座设施对我们的生存有多重要，所以我就不强调它的重要性，免得让你厌烦了。那么，我换个你能听懂的说法：这是命令，你平时那套借口不管用。你的职位能不能保住，就看这件事了。#{bold}#把。它。做。成。#{normal}#
+我知道你自视甚高，觉得自己“超脱于”这类“琐碎政治”——哪怕事关这座设施对我们生死存亡的重要性也一样——所以我不再多费口舌强调它有多要紧，免得让你厌烦。那我就换个你能听懂的说法：这是命令，你平时那些用烂了的借口不管用。你的职位能不能保住，就看这一遭了。#{bold}#给。我。办。成。#{normal}#
 
 ——马特勒普将军
 
-#{italic}#（信中附有一些坐标，还有一枚灌注了魔力的大钥匙。你觉得自己能大致推断出那座被封锁的孔克雷夫设施在哪里。）#{normal}#
+#{italic}#（信中附有一些坐标，还有一把灌注了魔力的大钥匙。你觉得自己能大致推断出那座被封锁的孔克雷夫设施在哪里。）#{normal}#
 ]], "_t")
 t("Door to an old Conclave vault", "一座孔克雷夫古老宝库的大门", "_t")
 t("Conclave Vault", "孔克雷夫宝库", "_t")
@@ -14223,7 +14223,7 @@ Aye, and humility is what I teach to ye now. Know ye well that there are forces 
 
 Our mission is to help the world. Our penance is to act in secret. Old wounds remain and new threats do arise, but all must be dealt with from behind our cloak of silence. The mistrust of our ilk still lies deep in people's minds, and there are even those who hate us with a violent passion. But the world is changing, and perhaps one day we shall be accepted again in society. Until then remember well this lesson of humility, and in the open world keep ye secret, and keep ye safe.]], [[我们最聪慧的两名学生因不满我们隐秘行事、默默履责的规矩，离开安格利文已有数年。想到他们若留在我们这秘密的圈子里能有何种成就，我心头依然沉重。我只希望他们终有一日归来，并理解我们为何肩负这项庄严的使命。
 
-但我必须思考未来，我遥远的过去已有太多憾事，长期背负它们只会被压垮。我必须想到你们——这些刚开始学习我们知识的年轻学徒。我必须向你们解释我们的使命、目的与理由，让你们明白我们做的一切以及为何要做。我们在秘密中行动，试图治愈过去造成的伤害，试图建立更美好的未来。我们肩负着沉重的赎罪之责，整个埃亚尔都永不应忘记魔法大爆炸的恐怖。
+但我必须思考未来，我遥远的过去已有太多憾事，长期背负它们只会被压垮。我必须为你们着想——你们这些刚开始研习我们学识的年轻学徒。我必须向你们解释我们的使命、目的与理由，让你们明白我们做的一切以及为何要做。我们隐秘行事，努力弥合过去造成的创伤，缔造更美好的未来。我们肩负着沉重的赎罪之责，整个埃亚尔都永不应忘记魔法大爆炸的恐怖。
 
 我对此无比了解，因为那时我就在现场。那时我还只是个年轻法师，却也并非毫无天赋。我听说了永恒精灵法师在夏·图尔遗迹上的实验。是的，我对他们将发掘出的力量感到无比的嫉妒。年少轻狂的我满脑子都是机遇和荣誉的诱惑，一点也不明白谨慎与小心的重要。你们要牢记我当时的念头，引以为戒……
 
@@ -14231,13 +14231,13 @@ Our mission is to help the world. Our penance is to act in secret. Old wounds re
 
 那天我失去了许多所爱之人，而且绝不只有我。无数人死于各地，更有无数人死于随后的混乱。之后魔法狩猎开始，民众奋起反抗法师的傲慢，毫不留情地屠杀我们。魔法大爆炸后，我们的能力陷入紊乱，法力通道也被切断。我们几乎毫无防卫能力，历尽艰辛才聚集众多法师，建立隐藏城市安格利文。随后的暴乱中，许多法师被杀，也有许多无辜者死去；当时猜忌遍地，嗜血欲望吞噬了一切。但不幸的是，苦难并未到此结束。
 
-魔法大爆炸的影响今日仍随处可见：土地扭曲，大地枯萎。黄昏纪时，情况还要糟得多。新疾病不断出现，瘟疫席卷各座城市，文明化为乌有。所有种族都接近灭绝，知识与启蒙堕入黑暗时代。封建领主和强盗团伙为剩下的少数健康土地争战，枯萎病却继续蹂躏尚存的自由人民。正是在那时，我开始秘密行动，修复世界，弥补我们行为的过错。我们悄然来到满目疮痍的土地，用力量疗愈创伤，而非制造毁灭。这耗费了数个世纪，但魔法大爆炸的后果终于开始减退，人们也开始重建。
+魔法大爆炸的影响今日仍随处可见：土地扭曲，大地枯萎。黄昏纪时，情况还要糟得多。新疾病不断出现，瘟疫席卷各座城市，文明化为乌有。所有种族都接近灭绝，知识与启蒙堕入黑暗时代。封建领主与强盗团伙为仅存的几片完好土地争战，枯萎病却继续蹂躏尚存的自由民。正是在那时，我开始秘密行动，修复世界，弥补我们行为的过错。我们悄然来到满目疮痍的土地，用力量疗愈创伤，而非制造毁灭。这耗费了数个世纪，但魔法大爆炸的后果终于开始减退，人们也开始重建。
 
-啊，那时我心中充满希望。可我竟愚蠢地以为事情会如此简单。埃亚尔的伤口比表面的疾病深得多。毒素渗入了更深处，裂缝撕开了我们世界的根基。一个黑暗的风暴日，一场大灾变从东方席卷而来，大地升至天空五百里格之高。整座城市、整个种族被卷入海中，我们只能惊恐地倒吸凉气。各片大陆被生生切开，整个埃亚尔从此永远改变。那番景象，足以令最伟大的大法师也心生谦卑。
+啊，那时我心中充满希望。可我竟愚蠢地以为事情会如此简单。埃亚尔的伤口比表面的疾病深得多。毒素渗入了更深处，裂缝撕开了我们世界的根基。在一个阴沉的暴风雨之日，一场大灾变从东方席卷而来，大地被抬升至五百里格的高空。整座城市、整个种族被卷入大海，我们束手无策，只能惊骇失声。各片大陆被生生切开，整个埃亚尔从此永远改变。那番景象，足以令最伟大的大法师也心生谦卑。
 
 是的，谦卑正是我如今要教给你们的。你们须明白，世间有些力量足以令你们显得微不足道。也须明白，这些力量无关荣耀与自豪，它们是毁灭一切的力量，只会带来恐惧与痛苦。
 
-我们的使命是帮助世界。我们的赎罪是在秘密中行动。旧伤仍在，新威胁又不断出现，但一切都必须在沉默的掩护下处理。人们心中对我们同类的不信任依然根深蒂固，甚至有人狂热而暴力地憎恨我们。但世界正在改变，也许终有一日，我们会重新被社会接纳。在此之前，牢记这节谦卑之课；踏入外界时保守秘密，保护好自己。]], "_t")
+我们的使命是帮助世界。我们的赎罪之道，便是隐秘行事。旧伤仍在，新威胁又不断出现，但一切都必须在沉默的掩护下处理。人们心中对我们同类的不信任依然根深蒂固，甚至有人对我们怀有狂热而暴烈的仇恨。但世界正在改变，也许终有一日，我们会重新被社会接纳。在此之前，牢记这节谦卑之课；踏入外界时保守秘密，保护好自己。]], "_t")
 t("Lecture on the nature of magic by Archmage Tarelion", "大法师泰尔兰关于魔法本质的演讲", "_t")
 t([[#{bold}#"What is Magic?"
 #{italic}#A study by Archmage Tazimar Tarelion#{normal}#
@@ -19970,7 +19970,7 @@ t("scroll", "卷轴", "_t")
 t("How to Summon a Phoenix", "如何召唤凤凰", "_t")
 t("An old and singed scroll, the bottom half burnt off.", "一卷烧焦的旧卷轴，下半部分烧坏了。", "_t")
 t("#rng# the Flamebringer", "火焰使者#rng#", "_t")
-t("#rng# the Invoker", "#rng#祈唤者", "_t")
+t("#rng# the Invoker", "祈唤者#rng#", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/maps/vaults/renegade-undead.lua"
@@ -20341,7 +20341,7 @@ t("You discovered a sect worshipping a demon named Kryl-Feijan in a crypt.", "�
 t("They were trying to bring it back into the world using a human sacrifice.", "他们试图用献祭活人来召唤恶魔到这个世界上。", "_t")
 t("You defeated the acolytes and saved the woman. She told you she is the daughter of a rich merchant of Last Hope.", "你打败了那些侍僧并救下了这个女人。她告诉你，她是最后的希望城中一位富商的女儿。", "_t")
 t("You failed to protect her when escorting her out of the crypt.", "你没能在护送她离开这个地窖时保护好她。", "_t")
-t("You failed to defeat the acolytes in time - the woman got torn apart by the demon growing inside her.", "你没能及时杀死那些侍僧，那个女人被在她体内成长的恶魔撕成了碎片。", "_t")
+t("You failed to defeat the acolytes in time - the woman got torn apart by the demon growing inside her.", "你没能及时击败那些侍僧，那个女人被体内孕育的恶魔撕成了碎片。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/quests/lichform.lua"
@@ -20353,7 +20353,7 @@ t("You will need:", "你需要：", "_t")
 t("#LIGHT_GREEN#* You are experienced enough.#WHITE#", "#LIGHT_GREEN#* 你有足够的经验。#WHITE#", "_t")
 t("#SLATE#* The ceremony will require that you are worthy, experienced, and possessed of a certain amount of power (level 25, Magic over 50, Willpower over 25 and one prodigy point available).#WHITE#", "#SLATE#* 仪式要求你具备资格、经验丰富，并拥有足够的力量（达到 25 级、魔力至少 50、意志至少 25，且有 1 点可用的觉醒点）。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have 'extracted' the heart of one of your fellow necromancers.#WHITE#", "#LIGHT_GREEN#* 你已经“取出”了一位死灵法师同类的心脏。#WHITE#", "_t")
-t("#SLATE#* The beating heart of a powerful necromancer.#WHITE#", "#SLATE#* 一颗强大死灵法师跳动的心脏。#WHITE#", "_t")
+t("#SLATE#* The beating heart of a powerful necromancer.#WHITE#", "#SLATE#* 一名强大死灵法师仍在跳动的心脏。#WHITE#", "_t")
 t("#LIGHT_GREEN#* Yiilkgur the Sher'tul Fortress is a suitable location.#WHITE#", "#LIGHT_GREEN#* 夏·图尔堡垒伊克格是个合适的地方。#WHITE#", "_t")
 t("#LIGHT_GREEN#* Yiilkgur has enough energy.#WHITE#", "#LIGHT_GREEN#* 伊克格有足够的能量。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You are now on the path of lichdom.#WHITE#", "#LIGHT_GREEN#* 你已经做好了成为巫妖的准备。#WHITE#", "_t")
@@ -20509,7 +20509,7 @@ section "mod-tome/data/quests/paradoxology.lua"
 
 t("The Way We Weren't", "穿越时空", "_t")
 t([[You have met what seems to be a future version of yourself.
-]], [[你遇到了一个似乎是未来的自己的人。
+]], [[你遇到了似乎来自未来的自己。
 ]], "_t")
 t([[You tried to kill yourself to prevent you from doing something, or going somewhere... you were not very clear.
 ]], [[你尝试杀掉自己，以阻止自己做某件事，或去往某个地方……你说得不太清楚。
@@ -20613,7 +20613,7 @@ t("A portal appears right under you, and Rashim rushes through.", "一道传送�
 section "mod-tome/data/quests/staff-absorption.lua"
 
 t("A mysterious staff", "神秘的法杖", "_t")
-t("Deep in the Dreadfell you fought and destroyed the Master, a powerful vampire.", "在恐惧王座深处你与领主——一个强大的吸血鬼——战斗并消灭了他。", "_t")
+t("Deep in the Dreadfell you fought and destroyed the Master, a powerful vampire.", "在恐惧王座深处，你与强大的吸血鬼“领主”交战并消灭了他。", "_t")
 t("On your way out of the Dreadfell you were ambushed by a band of orcs.", "当你走出恐惧王座时，你遭到一队兽人伏击。", "_t")
 t("They asked about the staff.", "他们问起了法杖的事。", "_t")
 t("On your way out of the Dreadfell you were ambushed by a band of orcs and left for dead.", "当你走出恐惧王座时，你遭到一队兽人伏击，并被他们丢下等死。", "_t")
@@ -20674,7 +20674,7 @@ t("Reknor is lost!", "瑞库纳沦陷了！", "_t")
 t("You were part of a group of dwarves sent to investigate the situation of the kingdom of Reknor.", "你是一支矮人小分队的一员，这支小分队被派往瑞库纳王国调查情况。", "_t")
 t("When you arrived there you found nothing but orcs, well organized and very powerful.", "当你到达那里时，你只发现了组织严密且非常强大的兽人。", "_t")
 t("Most of your team was killed there and now you and Norgan (the sole survivor besides you) must hurry back to the Iron Council to bring the news.", "你队伍中大多数人被杀死，现在你和诺尔甘（除你以外的唯一幸存者）必须赶紧回到钢铁议会去汇报这里的情况。", "_t")
-t("Let nothing stop you.", "别让任何东西阻挡你。", "_t")
+t("Let nothing stop you.", "别让任何阻碍拦住你的去路。", "_t")
 t("Both Norgan and you made it home.", "你和诺尔甘都回到了家。", "_t")
 t("Norgan", "诺尔甘", "_t")
 
@@ -20745,7 +20745,7 @@ section "mod-tome/data/quests/start-yeek.lua"
 
 t("Following The Way", "追随维网", "_t")
 t([[You have been tasked to remove at least one of the threats to the yeeks.
-]], [[你被派去至少清除一个对夺心魔的威胁。
+]], [[你受命为夺心魔清除至少一个威胁。
 ]], "_t")
 t([[Protect the Way, and vanquish your foes.
 ]], [[守护维网，征服你的敌人。
@@ -20840,7 +20840,7 @@ t("Tutorial Finished", "教程已完成", "_t")
 section "mod-tome/data/quests/tutorial.lua"
 
 t("Tutorial", "教程", "_t")
-t("You must venture in the heart of the forest and kill the Lone Wolf, who randomly attacks villagers.", "你必须深入森林的中心地带，杀死那头会随机袭击村民的孤狼。", "_t")
+t("You must venture in the heart of the forest and kill the Lone Wolf, who randomly attacks villagers.", "你必须深入森林腹地，杀死那头肆意袭击村民的孤狼。", "_t")
 t("Tutorial: Movement", "教程：移动", "_t")
 
 ------------------------------------------------
@@ -21008,7 +21008,7 @@ t([[You have learned to sing the praises of the Sun, in the form of three defens
 			你同时只能激活一种赞歌。]], "tformat")
 t("Chant Illuminate", "初现光芒", "talent name")
 t([[Your Chants now bathe you in a cloak of light, which increases your stamina and mana regenerations by %0.2f per turn and does %0.2f light damage to anyone who hits you in melee.
-		These values scale with your Spellpower.]], [[咏唱赞歌使你沐浴在光辉斗篷中，使你的体力与法力每回合回复量提高 %0.2f， 并对任何近战命中你的敌人造成 %0.2f 点光系伤害。
+		These values scale with your Spellpower.]], [[咏唱赞歌为你披上光辉斗篷，使你的体力与法力每回合回复量提高 %0.2f ，并对所有近战命中你的敌人造成 %0.2f 点光系伤害。
 		效果受法术强度加成。]], "tformat")
 t("Chant Adept", "赞歌专家", "talent name")
 t("%s is cured!", "%s被治愈！", "logSeen")
@@ -21606,7 +21606,7 @@ t([[Creates a shadowy copy of a hostile target. The copy will attack its progeni
 		复制体拥有目标 %d%% 的生命值、+50%% 暗影抗性和 -50%% 光系抗性，造成的伤害降低 50%%。
 		持续时间和生命值随你的灵巧属性提高。]], "tformat")
 t("Jumpgate Two", "跃迁之门II", "talent name")
-t("Create a second shadow jumpgate at your location. As long as you sustain this spell, you can use 'Jumpgate: Teleport' to instantly travel to the jumpgate, as long as you are within %d tiles of it.", "在你当前位置创造第二个暗影跃迁之门。只要你维持本法术，便可使用「跃迁之门II：传送」立即传送至该跃迁之门，只要你在其 %d 格范围内。", "tformat")
+t("Create a second shadow jumpgate at your location. As long as you sustain this spell, you can use 'Jumpgate: Teleport' to instantly travel to the jumpgate, as long as you are within %d tiles of it.", "在你当前位置创造第二个暗影跃迁之门。维持本法术期间，只要处于该跃迁之门 %d 格范围内，便可使用「跃迁之门II：传送」立即传送至此。", "tformat")
 t("Jumpgate Two: Teleport To", "跃迁之门II：传送", "talent name")
 t("You must sustain the Jumpgate Two spell to be able to teleport.", "你必须开启跃迁之门II技能才能传送。", "logPlayer")
 t("Instantly travel to your second jumpgate, as long as you are within %d tiles of it.", "立即将你传送至先前创造的第 2 个跃迁之门，距离不超过 %d 格。", "tformat")
@@ -21848,7 +21848,7 @@ t("Call upon the force of gravity to crush, push, and pull your foes.", "召唤�
 t("matter", "物质", "talent type")
 t("Change and shape matter itself.", "改变物质的形态和性质。", "_t")
 t("Spacetime Folding", "时空折叠", "talent type")
-t("Mastery of folding points in space.", "精通折叠空间中的点。", "_t")
+t("Mastery of folding points in space.", "精通折叠空间各点之术。", "_t")
 t("Speed Control", "速度控制", "talent type")
 t("Control how fast objects and creatures move through spacetime.", "控制物体和生物在时空中前进的速度。", "_t")
 t("stasis", "静态时空", "talent type")
@@ -23207,7 +23207,7 @@ t("Smokescreen Mastery", "烟雾弹精通", "talent name")
 t("Your Smokescreen is infused with chokedust. Enemies in the smoke take %0.2f nature damage and may be silenced.", "你的烟雾弹中加入了窒息粉尘。每回合烟雾中的敌人将受到 %0.2f 自然伤害并有几率被沉默。", "tformat")
 t("You infuse your smoke bomb with chokedust. Each turn, enemies in the smoke take %0.2f nature damage and are 50%% likely to be silenced.", "你的烟雾弹中加入了窒息粉尘。每回合烟雾中的敌人将受到 %0.2f 自然伤害并有 50%% 几率被沉默。", "tformat")
 t("Dart Launcher", "飞镖发射器", "talent name")
-t("%s resists the sedation!", "%s抵抗了镇静！", "logSeen")
+t("%s resists the sedation!", "%s抵抗了镇静药效！", "logSeen")
 t("Fire a poisoned dart dealing %0.2f physical damage that puts the target to sleep for 4 turns. 10 turn cooldown.", "发射毒镖，造成 %0.2f 物理伤害，沉睡 4 回合。10 回合冷却时间。", "tformat")
 t([[Fire a poisoned dart from a silent, concealed launcher on your person that deals %0.2f physical damage and puts the target (living only) to sleep for 4 turns, rendering them unable to act. Every %d points of damage the target takes brings it closer to waking by 1 turn.
 This can be used without breaking stealth.
@@ -26458,7 +26458,7 @@ t("Each time one of your foes bites the dust, you feel a surge of power, increas
 t("Martyrdom", "殉难", "talent name")
 t("Designate a target as a martyr for 10 turns. When the martyr deals damage, it also damages itself for %d%% of the damage dealt.", "将目标标记为殉难者，持续10回合。当殉难者造成伤害时，自身也会受到相当于该伤害 %d%% 的伤害。", "tformat")
 t("Overpower", "强力压制", "talent name")
-t("You require a weapon and a shield to use this talent.", "你的盾牌或武器装备不符合这个技能的施展要求。", "logPlayer")
+t("You require a weapon and a shield to use this talent.", "使用此技能需要同时装备武器和盾牌。", "logPlayer")
 t("You cannot use Overpower without a shield!", "必须装备一面盾牌施展该技能！", "logPlayer")
 t([[Hits the target with your weapon doing %d%% damage and two shield strikes doing %d%% damage each, trying to overpower your target.
 		If the last attack hits, the target is knocked back 4 grids. The chance for knockback increases with your Accuracy.]], [[用武器攻击目标，造成 %d%% 武器伤害，再用盾牌攻击两次，每次造成 %d%% 伤害，试图压倒目标。
@@ -26709,7 +26709,7 @@ t("The target has a %d%% chance (stacking to a maximum of %d%%) to fail to cast 
 t("Battle Trance", "战意勃发", "talent name")
 t("You overdose on the honeyroot sap!", "你服用蜜根汁过量了！", "logPlayer")
 t([[You enter into a fighting trance, gaining 15%% resist all, losing 15 mindpower, but gaining 20 mental save. However, each turn after the fifth that this talent is active, there is a chance that you will be overcome and become confused.
-This does not take a turn to use.]], [[你进入战斗狂热状态，获得 15%% 全体伤害抗性，精神强度降低 15 点，但精神豁免提高 20 点。然而，从技能生效后的第 6 回合起，你每回合都有一定几率被压倒而陷入混乱。
+This does not take a turn to use.]], [[你进入战斗狂热状态，获得 15%% 全体伤害抗性，精神强度降低 15 点，但精神豁免提高 20 点。然而，从技能生效后的第 6 回合起，你每回合都有一定几率难以自持而陷入混乱。
 使用此技能不消耗回合。]], "tformat")
 t("Soul Purge", "解放灵魂", "talent name")
 t("Remove any talent Morrigor has absorbed.", "除去摄魂剑·莫瑞格吸收的所有技能。", "tformat")
@@ -26912,9 +26912,9 @@ t("A wayist that came to help.", "赶来帮忙的维网信徒。", "_t")
 t([[Reach through the collective psionic gestalt of the yeeks, the Way, to call for immediate help.
 		Summons up to 3 yeek mindslayers to your side for 6 turns.
 		All their primary stats will be set to %d (based on your Willpower and Talent Level).
-		Your increased damage, damage penetration, and many other stats will be inherited.]], [[通过夺心魔的集体灵能格式塔——维网——寻求紧急援助。
+		Your increased damage, damage penetration, and many other stats will be inherited.]], [[通过夺心魔的集体灵能共同体“维网”，迅速呼唤援手。
 		在你身边召唤最多 3 名夺心魔心灵杀手，持续 6 回合。
-		他们的所有主要属性将设为 %d （数值随你的意志和技能等级提高）。
+		他们的所有主要属性将设为 %d （基于你的意志与技能等级）。
 		他们会继承你的伤害加成、伤害穿透及许多其他属性。]], "tformat")
 t("Knowledge of the Way", "维网之识", "talent name")
 t([[You merge your mind with the rest of the Way for a brief moment; the sum of all yeek knowledge gathers in your mind
@@ -27041,9 +27041,9 @@ t("Mindhook", "心灵钩爪", "talent name")
 t("The target is out of range", "目标距离太远", "logPlayer")
 t([[Briefly extend your telekinetic reach to grab an enemy, haul them towards you and daze them for 1 turn.
 		Works on enemies up to %d squares away.
-		The cooldown decreases, and the range increases, with additional talent points spent.]], [[短暂延伸你的灵能触及以抓住一名敌人，将其拖向你并使其眩晕 1 回合。
-		可作用于至多 %d 格外的敌人。
-		每投入额外的技能点，冷却时间下降、射程提升。]], "tformat")
+		The cooldown decreases, and the range increases, with additional talent points spent.]], [[短暂延伸念力将远处的敌人拉向身前，并使其眩晕 1 回合。
+		最多可作用于 %d 格外的敌人。
+		投入额外技能点可缩短冷却时间并提升射程。]], "tformat")
 t("Telekinetic Leap", "灵能跳跃", "talent name")
 t("@Source@ performs a telekinetically enhanced leap!", "@Source@在灵能的帮助下跳跃！", "_t")
 t("You can not jump onto a creature.", "你不能跳到另一个生物上。", "logPlayer")
@@ -28516,7 +28516,7 @@ t([[Summon a Dread of level %d that will annoyingly blink around, hexing your fo
 		- 相位之门等级 %d
 		]], "tformat")
 t("Souleater", "噬魂者", "talent name")
-t("#GREY#%s has fed on enough minions and starts to randomly hex foes!", "#GREY#吞噬 %s 的能量后，噩灵吸取了足够多的随从能量，开始随机对敌人释放邪术！", "logSeen")
+t("#GREY#%s has fed on enough minions and starts to randomly hex foes!", "#GREY#%s吞噬了足够多的随从，开始随机向敌人施放邪术！", "logSeen")
 t([[Any time one of your minions dies or expires, and even if it is resurrected by a boneyard, the dread feeds on it.
 		Each time it feeds it gets healed for %d and reduces remaining cooldown of its spells by %d.
 		Every 10 minion deaths it casts a random hex on up to %d foes at once, instantly and without triggering a cooldown.]], [[每当你的一个死灵随从死亡或超时的时候，噩灵会吸收它的能量，即使它被大墓地复活了仍然会如此。
@@ -29096,9 +29096,9 @@ t([[Sends out a surge of undeath energies into your aura.
 t("Recall Minions", "召回随从", "talent name")
 t([[Tighten the ethereal leash to some of your minions currently within your aura of undeath, pulling them to you and swapping place with any eventual foes in the way.
 		Up to %d minions are affected.
-		When recalling a minion the spell tries to prioritize a spot where there is already a foe, to push it away.]], [[拉紧你与当前处于你不死光环内的部分死灵随从之间的虚幻连接，将它们拉到你的身边，并与落点处的敌人交换位置。
+		When recalling a minion the spell tries to prioritize a spot where there is already a foe, to push it away.]], [[收紧与不死光环内部分死灵随从之间的虚幻牵绊，将它们拉到你身边，并与落点处的敌人交换位置。
 		最多召回 %d 个随从。
-		当你召回随从的时候，会优先选择已有敌人占据的格子，将其推开。]], "tformat")
+		召回随从时，会优先选择已有敌人占据的格子，将其推开。]], "tformat")
 t("Suffer For Me", "替死鬼", "talent name")
 t("#GREY#(%d to minion: %s)#LAST#", "#GREY#(%d 伤害转移给随从：%s)#LAST#", "tformat")
 t([[By creating an arcane link with your minion army you are able to redirect parts of any damage affecting you to them.
@@ -30201,7 +30201,7 @@ t([[You focus your strikes, reducing your attack speed by %d%% and increasing yo
 t("Perfect Strike", "完美打击", "talent name")
 t("You have learned to focus your blows to hit your target, granting +%d accuracy and allowing you to attack creatures you cannot see without penalty for the next %d turns.", "你已经学会集中精神，使攻击准确命中目标，增加 %d 命中并使你在攻击你看不见的目标时不再受到额外惩罚，持续 %d 回合。", "tformat")
 t("Blinding Speed", "急速", "talent name")
-t("Through rigorous training, you have learned to focus your actions for a short while, increasing your speed by %d%% for 5 turns.", "通过严格的训练，你学会了在短时间内集中行动，速度提高 %d%%， 持续 5 回合。", "tformat")
+t("Through rigorous training, you have learned to focus your actions for a short while, increasing your speed by %d%% for 5 turns.", "通过严格的训练，你学会了在短时间内爆发速度，使速度提高 %d%% ，持续 5 回合。", "tformat")
 t("Quick Recovery", "快速恢复", "talent name")
 t("Your combat focus allows you to keep your hatred burning (%0.1f hate refunded after spending hate on a talent)", "你专注于战斗，使你每次使用消耗仇恨且需要行动时间的主动技能后，恢复 %0.1f 仇恨。", "tformat")
 t("Your combat focus allows you to regenerate stamina faster (+%0.1f stamina/turn).", "你专注于战斗，使得你可以更快地回复体力 （+%0.1f 体力/回合）。", "tformat")
@@ -30532,7 +30532,7 @@ The mark lasts for 5 turns, grants you visibility of the target (even through wa
 标记持续 5 回合，使你即使隔着墙壁或其他遮蔽物也能看见目标，并使其更容易受到爆头、齐射和精准射击的影响。]], "tformat")
 t("First Blood", "第一滴血", "talent name")
 t([[You take advantage of unwary foes (those at or above 90%% life). Against these targets, Shoot, Steady Shot and Headshot bleed targets for %d%% additional damage over 5 turns and have a 50%% increased chance to mark (if capable of marking).
-In addition, your Steady Shot, Shoot and Headshot now restore %0.1f stamina on hit.]], [[你会利用毫无戒备的敌人（生命值不低于 90%% 的目标）。仅对这些目标，射击、稳固射击和爆头会使其流血，在 5 回合内造成额外 %d%% 伤害，并使标记概率提高 50%%（若能标记）。
+In addition, your Steady Shot, Shoot and Headshot now restore %0.1f stamina on hit.]], [[你趁敌人毫无防备（生命值不低于 90%% 的目标）施展攻击。仅对这些目标，射击、稳固射击和爆头会使其流血，在 5 回合内额外造成 %d%% 伤害，并使标记概率提高 50%%（若能标记）。
 此外，你的稳固射击、射击和爆头现在会在命中时回复 %0.1f 体力。]], "tformat")
 t("Flare", "闪光弹", "talent name")
 t([[Fire a shot at the target tile that blinds enemies for %d turns, marks them for 2 turns and illuminates the area within radius %d for %d turns. Enemies within the illuminated area lose %d defence and stealth power and cannot benefit from concealment.
@@ -31099,7 +31099,7 @@ t([[Your battle cry shatters the will of your foes within a radius of %d, loweri
 section "mod-tome/data/talents/techniques/weaponshield.lua"
 
 t("Shield Pummel", "盾牌连击", "talent name")
-t("You require a weapon and a shield to use this talent.", "你的盾牌或武器装备不符合这个技能的施展要求。", "logPlayer")
+t("You require a weapon and a shield to use this talent.", "使用此技能需要同时装备武器和盾牌。", "logPlayer")
 t("You cannot use Shield Pummel without a shield!", "必须装备一面盾牌施展该技能！", "logPlayer")
 t("%s resists the shield bash!", "%s抵抗了盾牌猛击！", "logSeen")
 t([[Hits the target with two shield strikes, doing %d%% and %d%% shield damage. If it hits a second time, it stuns the target for %d turns.
@@ -32817,9 +32817,9 @@ section "mod-tome/data/texts/tutorial/stats-calc/calc2.lua"
 t([[If you were wearing your #GOLD#Helmet of Accuracy (+6)#WHITE#, then you should have #LIGHT_GREEN#38 Accuracy#WHITE#, while the orc has #LIGHT_GREEN#48 Defense#WHITE#. The difference is ten in the orc's favor, which is apparently too much for you to be able to hit him.
 
 There's another orc ahead with slightly lower defense. Go get him!
-]], [[如果你戴上了你的 #GOLD#命中之头盔（+6）#WHITE#，那么你应该拥有 #LIGHT_GREEN#38 命中#WHITE#，而兽人拥有 #LIGHT_GREEN#48 闪避#WHITE#。两者的差值是对兽人有利的 10 点，这显然相差过大，导致你无法命中它。
+]], [[如果你装备了 #GOLD#命中之头盔（+6）#WHITE#，那么你现在应该有 #LIGHT_GREEN#38 命中#WHITE#，而兽人有 #LIGHT_GREEN#48 闪避#WHITE#。兽人比你高出 10 点，差距显然太大，你根本无法命中他。
 
-前面还有另一个闪避稍低一些的兽人。去搞定它！
+前面还有另一个闪避略低的兽人，去搞定他！
 ]], "_t")
 
 ------------------------------------------------
@@ -33391,16 +33391,16 @@ Either press 'R' or right-click on yourself to rest. You will rest until fully r
 
 Now take a few steps back so you only have to fight one snake at a time, and you should survive.
 Remember to use your talents, infusions and runes to win the fight.
-]], [[你发现了一个蛇窝！如果任由它们包围你，你可能会陷入麻烦！
-一个基本战术是绝不要被包围，毫不犹豫地稍稍后退到一个更安全的位置。
+]], [[你发现了一个蛇窝！要是被它们团团围住，可就麻烦了！
+一条基本战术就是绝不要让自己陷入包围——该往回退到安全位置时，千万不要犹豫。
 
-#GOLD#始终掌控战斗。#WHITE#
+#GOLD#始终掌控战局。#WHITE#
 
-战斗结束后你的生命值可能所剩无几，你可以休息片刻以恢复失去的生命值和资源。
-按“R”键或右键点击自己进行休息。你将持续休息，直到完全恢复或有生物打扰你。
+战斗结束后，你的生命值可能所剩无几，可以休息片刻来恢复损失的生命值和资源。
+按“R”键或右键点击自己即可休息。你会一直休息到完全恢复，或被其他生物打断为止。
 
-现在后退几步，这样你每次只需对付一条蛇，你应该就能存活下来。
-记住使用你的技能、纹身和符文来赢得战斗。
+现在往后退几步，让你每次只需对付一条蛇，应该就能安然脱险。
+别忘了善用你的技能、纹身和符文来赢得战斗。
 ]], "_t")
 
 ------------------------------------------------
@@ -36585,7 +36585,7 @@ t("Slimy floor", "黏滑地面", "_t")
 t("Zone-wide effect: +10% nature damage, -10% nature resistance, -10% ranged defense, -20% poison immunity.", "区域效果：+10% 自然伤害，-10% 自然抗性，-10% 远程闪避，-20% 毒素免疫。", "_t")
 t("vault", "宝库", "effect subtype")
 t("In Vault", "在宝库中", "_t")
-t("The target is part of a vault and cannot act until it has been openend.", "目标属于宝库的一部分，在宝库被打开之前无法行动。", "_t")
+t("The target is part of a vault and cannot act until it has been openend.", "目标位于宝库之中，除非宝库被打开，否则无法行动。", "_t")
 t("fire", "火焰", "effect subtype")
 t("Cauterize", "灼烧", "_t")
 t("Your body is cauterizing, burning for %0.2f damage each turn.", "你的躯体开始灼烧，每回合受到 %0.2f 伤害。", "tformat")
@@ -37407,7 +37407,7 @@ t("#Target# is free from the slippery moss.", "#Target#摆脱了光滑苔藓。"
 t("-Slippery Moss", "-光滑苔藓", "_t")
 t("superiority", "优势", "effect subtype")
 t("Juggernaut", "战场主宰", "_t")
-t("Reduces physical damage received by %d%% and provides a %d%% chance to ignore critical hits.", "减少 %d%% 物理伤害并使受到的直接暴击的额外伤害降低 %d%%。", "tformat")
+t("Reduces physical damage received by %d%% and provides a %d%% chance to ignore critical hits.", "受到的物理伤害降低 %d%%，受到的直接暴击额外伤害降低 %d%%。", "tformat")
 t("#Target# hardens its skin.", "#Target#的皮肤变得坚硬。", "_t")
 t("+Juggernaut", "+战场主宰", "_t")
 t("#Target#'s skin returns to normal.", "#Target#的皮肤恢复了正常状态。", "_t")
@@ -38542,7 +38542,7 @@ section "mod-tome/data/zones/grushnak-pride/objects.lua"
 t("draft note", "草稿笔记", "entity name")
 t("A note.", "一份笔记。", "_t")
 t("The Legend of Garkul", "加库尔的传说", "entity name")
-t("The Legend of Garkul the Devourer, mightiest of all orcs.", "吞噬者加库尔——所有兽人中最强大者——的传说。", "_t")
+t("The Legend of Garkul the Devourer, mightiest of all orcs.", "所有兽人中最强者——吞噬者加库尔的传说。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/zones/grushnak-pride/zone.lua"
@@ -38662,7 +38662,7 @@ t("Renegade mages from Angolwen, the Sorcerers have set up in the Far East, slow
 t("human", "人类", "entity subtype")
 t("Argoniel", "艾格尼尔", "entity name")
 t("Fallen Sun Paladin Aeryn", "堕落太阳骑士艾琳", "entity name")
-t("A beautiful woman, clad in shining plate armour. Power radiates from her.", "一位身披闪亮板甲的美女。力量从她身上散发出来。", "_t")
+t("A beautiful woman, clad in shining plate armour. Power radiates from her.", "一位身披闪亮板甲的美丽女子，周身散发着强大的力量。", "_t")
 t("High Sun Paladin Aeryn", "高阶太阳骑士艾琳", "entity name")
 t("Caldizar", "凯尔帝勒", "entity name")
 t("A creature stands before you, with long tentacle-like appendages and a squat bump in place of a head. An intense aura of power radiates from this being unlike anything you've ever felt before. It can only be a Sher'Tul. A living Sher'Tul!", "一个生物站在你面前，它有着长长的、类似触须的附肢，头部的位置只有一个矮墩墩的突起。一股强烈的力量从它身上散发出来，与你以往感受过的任何力量都截然不同。它只可能是夏·图尔人。一名活生生的夏·图尔人！", "_t")
@@ -40245,7 +40245,7 @@ section "mod-tome/data/zones/town-gates-of-morning/npcs.lua"
 t("humanoid", "人形生物", "entity type")
 t("human", "人类", "entity subtype")
 t("High Sun Paladin Aeryn", "高阶太阳骑士艾琳", "entity name")
-t("A beautiful woman, clad in shining plate armour. Power radiates from her.", "一位身披闪亮板甲的美女。力量从她身上散发出来。", "_t")
+t("A beautiful woman, clad in shining plate armour. Power radiates from her.", "一位身披闪亮板甲的美丽女子，周身散发着强大的力量。", "_t")
 t("You find a note containing the location of the Orc Prides on Aeryn's body.", "你在艾琳的尸体上找到了一张纸条，上面写着兽人部落的位置。", "logPlayer")
 
 ------------------------------------------------
@@ -41372,7 +41372,7 @@ t("All damage    : #00ff00#%s", "所有伤害：#00ff00#%s", "tformat")
 t("vs ", "对", "_t")
 t([[#GOLD#Restance Penetration#LAST#
 Ability to reduce opponent resistances to your damage]], [[#GOLD#抗性穿透#LAST#
-降低对手对你伤害的抗性的能力。]], "_t")
+降低敌人对你造成伤害的抗性。]], "_t")
 t("#LIGHT_BLUE#Damage penetration:", "#LIGHT_BLUE#抗性穿透：", "_t")
 t("#LIGHT_BLUE#Additional Melee Damage:", "#LIGHT_BLUE#近战附加伤害：", "_t")
 t("#LIGHT_BLUE#Additional Ranged Damage:", "#LIGHT_BLUE#远程附加伤害：", "_t")
@@ -41453,7 +41453,7 @@ t("#LIGHT_RED#From the brink of death you seem to be yanked to another plane.", 
 t("Message Log", "消息日志", "_t")
 t("#LIGHT_BLUE#You resurrect! CHEATER!", "#LIGHT_BLUE#你复活了！作弊者！", "logPlayer")
 t("#LIGHT_RED#The Blood of Life rushes through your dead body. You come back to life!", "#LIGHT_RED#生命之血在你的尸体里流淌。你复活了！", "logPlayer")
-t("#YELLOW#Your bones magically knit back together. You are once more able to dish out pain to your foes!", "#YELLOW#你的骨头魔法般重新拼合在一起。你再次能够向敌人倾泻痛苦了！", "logPlayer")
+t("#YELLOW#Your bones magically knit back together. You are once more able to dish out pain to your foes!", "#YELLOW#你的骸骨在魔力下重新拼合在一起。你又能继续痛击敌人了！", "logPlayer")
 t("#YELLOW#Your %s is consumed and disappears! You come back to life!", "#YELLOW#你的%s耗尽并消失了！你复活了！", "logPlayer")
 t("You managed to die on the eidolon plane! DIE!", "你成功死于艾德隆位面！安息吧！", "logPlayer")
 t("Resurrect by cheating", "使用作弊复活", "_t")
@@ -41844,7 +41844,7 @@ t("Stat is at the maximum for your level", "该属性已达到当前等级上限
 t("You cannot increase this stat further until next level!", "在升级之前，你无法再次提升这项属性！", "_t")
 t("Stat is at the maximum", "该属性已达到上限", "_t")
 t("You cannot increase this stat further!", "你不能继续提升该属性！", "_t")
-t("You cannot take out more points!", "你不能取出更多点数！", "_t")
+t("You cannot take out more points!", "你不能再撤回更多点数！", "_t")
 t("unknown", "未知", "_t")
 t("not enough stat", "属性值不足", "_t")
 t("class", "职业", "_t")
@@ -42068,7 +42068,7 @@ t("You have no stat points left!", "你的属性点不足！", "_t")
 t("Stat is at the maximum", "该属性已达到上限", "_t")
 t("You can not increase this stat further!", "你无法进一步提升此项属性！", "_t")
 t("Impossible", "不可能", "_t")
-t("You cannot take out more points!", "你不能取出更多点数！", "_t")
+t("You cannot take out more points!", "你不能再撤回更多点数！", "_t")
 t("Stats points left: #00FF00#%s", "剩余属性点：#00FF00#%s", "tformat")
 t("Strength", "力量", "_t")
 t("Dexterity", "敏捷", "_t")
@@ -42269,7 +42269,7 @@ t("You must wear this object to use it!", "你必须装备这件物品才能使�
 t("Drop how many?", "丢下多少？", "_t")
 t("1 to %d", "1 到 %d", "tformat")
 t("Attach to item", "安装到物品", "_t")
-t("You do not have any equipped items that it can be attached to.", "你没有可供安装它的已装备物品。", "_t")
+t("You do not have any equipped items that it can be attached to.", "你没有装备任何可以安装它的物品。", "_t")
 t("Select which item to attach it to:", "选择要安装到哪件物品上：", "_t")
 t("Really %s %s", "真的要 %s %s", "tformat")
 t("Tag object (tagged objects can not be destroyed or dropped)", "标记物品（被标记的物品无法丢下或摧毁）", "_t")
@@ -43017,7 +43017,7 @@ t("In deep places dark things dwell beyond description or understanding. None kn
 t("Who knows what dark thoughts drive people to necromancy? Its art is as old as magic itself, and its creations have plagued all the races since the earliest memories.", "天知道是怎样的堕落思想才能使一个人成为死灵法师。这门艺术就像魔法一样历史悠久，它的造物自最早的记忆以来就一直困扰着所有种族。", "init.lua load_tips")
 t("Some say that in their early days the Shaloren kings experimented with necromancy to preserve their flesh after death, but with little success. The Shaloren vehemently deny this.", "传说永恒精灵的王侯们早年曾用死灵法术做实验，试图在死后保存自己的肉身，但收效甚微。永恒精灵对此矢口否认。", "init.lua load_tips")
 t("120 years ago Toknor and Mirvenia united the human and halfling kingdoms and wiped out the orcish race, thus establishing the Age of Ascendancy.", "120年前，图库纳与米雯尼雅将人类与半身人的王国联合起来，将兽人一族彻底消灭，自此开启了卓越纪。", "init.lua load_tips")
-t("\"The Spellblaze tore Eyal apart and nearly brought about the end of all civilisation. Two thousand years on its shadow still hangs over many lands, and the prideful mages have never been forgiven their place in bringing it about.", "魔法大爆炸撕裂了埃亚尔，整个文明差点被彻底摧毁。两千年岁月已过，爆炸的阴影依然笼罩着很多地区。而那些高傲的法师们，也从未因其在促成此事中所扮演的角色而获得宽恕。", "init.lua load_tips")
+t("\"The Spellblaze tore Eyal apart and nearly brought about the end of all civilisation. Two thousand years on its shadow still hangs over many lands, and the prideful mages have never been forgiven their place in bringing it about.", "魔法大爆炸撕裂了埃亚尔，整个文明险些彻底毁灭。两千年岁月已过，这场灾祸的阴影依然笼罩着许多土地，而那些高傲的法师也从未因自己酿成浩劫而得到宽恕。", "init.lua load_tips")
 t("Some are cursed with mental powers beyond their full control, turning them to a dark life powered by hatred.", "某些人被诅咒，获得了超出自身完全掌控的精神力量，从此堕入由仇恨驱动的黑暗生涯。", "init.lua load_tips")
 t("Dreadfell has always been shunned for its haunted crypts, but of late rumours tell of a darker and more terrible power in residence.", "恐惧王座一直以来都因其闹鬼的地宫而为人所避讳，但最近有流言传出，此地盘踞着一股更加黑暗可怖的力量。", "init.lua load_tips")
 t("Some Sher'Tul artifacts can still be found in hidden places, but it is said they are not to be trifled with.", "虽然有人说还能在某些隐秘之地找到夏·图尔的神器，但据说不可轻慢它们。", "init.lua load_tips")

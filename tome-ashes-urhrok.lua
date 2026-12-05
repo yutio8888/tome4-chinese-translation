@@ -35,7 +35,7 @@ t("#LIGHT_BLUE# * +4 Strength, +0 Dexterity, +2 Constitution", "#LIGHT_BLUE# * +
 t("#LIGHT_BLUE# * +2 Magic, +0 Willpower, +1 Cunning", "#LIGHT_BLUE# * +2 魔力，+0 意志，+1 灵巧", "_t")
 t("#GOLD#Life per level:#LIGHT_BLUE# +3", "#GOLD#每等级生命加值：#LIGHT_BLUE# +3", "_t")
 t("Demonologist", "恶魔使者", "birth descriptor name")
-t("Most simply run, but I understand: a distant planet, ravaged and damned. Burnt creations seek righteous vengeance, Urh'Rok's ashes, now destruction's engines. Harness their power! Capture and tame! I call on you, demons - UNLEASH THE FLAMES!", "多数人只会逃跑，但我明白：遥远的星球，饱受蹂躏，深陷诅咒。焦灼的造物寻求正义的复仇，乌鲁洛克的余烬，如今已成毁灭的工具。驾驭他们的力量！捕获并驯服他们！我召唤你们，恶魔——释放烈焰！", "_t")
+t("Most simply run, but I understand: a distant planet, ravaged and damned. Burnt creations seek righteous vengeance, Urh'Rok's ashes, now destruction's engines. Harness their power! Capture and tame! I call on you, demons - UNLEASH THE FLAMES!", "多数人只顾逃跑，唯有我明白真相：遥远的星球，饱受蹂躏，惨遭诅咒；饱经焚灼的造物，渴望正义的复仇；乌鲁洛克之烬，如今已成毁灭机器。驾驭他们的力量！捕获并驯服！在此召唤——恶魔们，释放烈焰！", "_t")
 t("Contrary to popular beliefs Demonologists are not the pawns of demons, they enact pacts with them but always very carefully.", "与众人的看法不同，恶魔使者并非恶魔的走卒。他们只是小心谨慎地与恶魔签订契约。", "_t")
 t("They use those demonic powers for their own purpose, often evil but a few have been known to use demonic powers to fight demons.", "他们利用恶魔之力达成自己的目的，往往用于作恶，但也有少数人会用恶魔之力对抗恶魔。", "_t")
 t("Demonologists are melee fighters, bashing their foes skulls with their shields while calling down rains of fire and darkness.", "恶魔使者是近身格斗的战士，用盾牌击碎敌人的头颅，同时能呼唤黑暗与火焰之力。", "_t")
@@ -828,7 +828,7 @@ t([[Whenever you are on an unlit grid you can meld with the shadows, gaining %d 
 		移动会取消该效果。
 		潜行强度受法术强度加成。]], "tformat")
 t("Blood Shield", "鲜血护盾", "talent name")
-t("You require a weapon and a shield to use this talent.", "你的盾牌或武器装备不符合这个技能的施展要求。", "logPlayer")
+t("You require a weapon and a shield to use this talent.", "使用此技能需要同时装备武器和盾牌。", "logPlayer")
 t([[By channeling doom forces in your shield you constantly apply 15%% of its block value as a flat damage reduction against all damage.
 		Whenever you are hit in melee your shield retaliates automatically for %d%% of its block value as fire and darkness damage.]], [[在盾牌中引导毁灭之力，使你受到的全体伤害固定减少，减少量相当于盾牌格挡值的 15%%。
 		每次你被近战攻击命中时，你的盾牌会自动反击，造成相当于格挡值 %d%% 的火焰暗影混合伤害。]], "tformat")
@@ -977,7 +977,7 @@ t("#CRIMSON#You extract a %s and add it to your inventory.", "#CRIMSON#你提取
 t("#CRIMSON#You extract a %s and bind it to your %s.", "#CRIMSON#你提取了一个%s并将其附着于你的%s。", "logPlayer")
 t("#CRIMSON#You feed vim into your %s, increasing its level to %d and healing it.", "#CRIMSON#你将活力注入你的 %s，将其等级提升到 %d，并治疗了它。", "logPlayer")
 t("Demon Seed", "恶魔之种", "talent name")
-t("You require a weapon and a shield to use this talent.", "你的盾牌或武器装备不符合这个技能的施展要求。", "logPlayer")
+t("You require a weapon and a shield to use this talent.", "使用此技能需要同时装备武器和盾牌。", "logPlayer")
 t([[Strike a blow with your weapon for %d%% blight damage.
 		If the attack hits a demonic seed tries to take hold inside your foe and you follow up with a shield strike dealing %d%% damage and dazing your target for %d turns.
 		
@@ -1115,7 +1115,7 @@ t([[When Dread End creates pools of darkness you can focus your raging thoughts 
 section "tome-ashes-urhrok/data/talents/corruptions/doom-shield.lua"
 
 t("Osmosis Shield", "渗透护盾", "talent name")
-t("You require a weapon and a shield to use this talent.", "你的盾牌或武器装备不符合这个技能的施展要求。", "logPlayer")
+t("You require a weapon and a shield to use this talent.", "使用此技能需要同时装备武器和盾牌。", "logPlayer")
 t("#SLATE#(%d turned into osmosis)#LAST#", "#SLATE#(%d 转化为渗透)#LAST#", "tformat")
 t([[You infuse your shield with the energies of Urh'Rok, bringing about a magical shield that heals you for the first points of all damage you receive (based on your shield's block value) over 3 turns. This effect stacks.
 		Amount is 5 + %d%% of your shield block value (currently %d).
@@ -1215,7 +1215,7 @@ t([[Using demonic forces you create a link of pain from a source creature to a v
 		每次源生物受到伤害时，受害者也会受到该伤害的 %d%%。
 		当受害者因此效果死亡时，你将获得能量，减少所有技能冷却时间 1 回合。]], "tformat")
 t("Demon Horns", "恶魔之角", "talent name")
-t("You require a weapon and a shield to use this talent.", "你的盾牌或武器装备不符合这个技能的施展要求。", "logPlayer")
+t("You require a weapon and a shield to use this talent.", "使用此技能需要同时装备武器和盾牌。", "logPlayer")
 t("%s resists the shield bash!", "%s抵抗了盾牌猛击！", "logSeen")
 t([[Demon horns temporarily grow on your shield as you bash a foe with it for %d%% damage.
 		If the attack hits the creature is impaled by the horns, causing it to bleed black blood for 50%% of the damage done as darkness over 5 turns.
@@ -1656,7 +1656,7 @@ t("quasit squad leader", "夸塞魔队长", "entity name")
 t("A small, heavily armoured demon, rushing toward you.", "一只装备了重甲的小恶魔，它向你发起冲锋。", "_t")
 t("Rogroth, Eater of Souls", "罗格洛斯，灵魂吞噬者", "entity name")
 t("major", "大恶魔", "entity subtype")
-t("Fire and blight arcane surges randomly appear on this spider-like dark metallic skin. There are no definite head but a single huge mouth onto its body.", "火焰与枯萎的奥术涌动随机出现在这蜘蛛般的深色金属皮肤上。它没有明确的头部，只有一个位于身体上的巨大嘴巴。", "_t")
+t("Fire and blight arcane surges randomly appear on this spider-like dark metallic skin. There are no definite head but a single huge mouth onto its body.", "火焰与枯萎的奥术能量不时在它蜘蛛般的深色金属表皮上涌动闪现。它没有明显的头部，只在躯干上长着一张巨口。", "_t")
 t("and raised as a demonic husk", "并将其复生为恶魔尸傀", "_t")
 
 ------------------------------------------------
