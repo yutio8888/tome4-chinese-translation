@@ -270,8 +270,8 @@ t("%s is too heavily armoured to use this talent.", "%s身穿板甲，无法使�
 t("%s can't use this talent while holding a weapon or shield.", "%s在装备武器或盾牌的时候，无法使用该技能。", "logSeen")
 t("%s is sleeping and unable to do this.", "%s正处于睡眠中，不能这样做。", "logPlayer")
 t("You %s %s to activate %s.", "你的%s%s使用%s。", "logPlayer", {2,1,3})
-t("have too much committed", "预留了过多的", "_t")
-t("do not have enough uncommitted", "没有足够的未预留", "_t")
+t("have too much committed", "已预留量过多，无法", "_t")
+t("do not have enough uncommitted", "可用（未预留）量不足，无法", "_t")
 t("You do not have enough feedback to use %s.", "你的反馈值不足，无法使用%s。", "logPlayer")
 t("You do not have enough fortress energy to use %s.", "你的堡垒能量不足，无法使用%s。", "logPlayer")
 t("You have too much %s to use %s.", "你的%s过高，无法使用%s。", "logPlayer")
@@ -2778,13 +2778,13 @@ t("Won ToME thanks to a Sher'tul stopping you at the last moment from opening a 
 t("Tactical master", "战术大师", "achievement name")
 t("Fought the two Sorcerers without closing any invocation portals.", "在未关闭任何召唤传送门的情况下与两名巫师交战。", "_t")
 t("Portal destroyer", "传送门毁灭者", "achievement name")
-t("Fought the two Sorcerers and closed one invocation portal.", "与两名巫师交战并关闭了1扇召唤传送门。", "_t")
+t("Fought the two Sorcerers and closed one invocation portal.", "击败两名巫师并关闭了 1 扇召唤传送门。", "_t")
 t("Portal reaver", "传送门收割者", "achievement name")
-t("Fought the two Sorcerers and closed two invocation portals.", "与两名巫师交战并关闭了2扇召唤传送门。", "_t")
+t("Fought the two Sorcerers and closed two invocation portals.", "击败两名巫师并关闭了 2 扇召唤传送门。", "_t")
 t("Portal ender", "传送门终结者", "achievement name")
-t("Fought the two Sorcerers and closed three invocation portals.", "与两名巫师交战并关闭了3扇召唤传送门。", "_t")
+t("Fought the two Sorcerers and closed three invocation portals.", "击败两名巫师并关闭了 3 扇召唤传送门。", "_t")
 t("Portal master", "传送门主宰者", "achievement name")
-t("Fought the two Sorcerers and closed four invocation portals.", "与两名巫师交战并关闭了4扇召唤传送门。", "_t")
+t("Fought the two Sorcerers and closed four invocation portals.", "击败两名巫师并关闭了 4 扇召唤传送门。", "_t")
 t("Never Look Back And There Again", "从未回头", "achievement name")
 t("Win the game without ever setting foot on Maj'Eyal.", "在从未踏足马基·埃亚尔的情况下通关游戏。", "_t")
 t("Bikining along!", "比基尼胜利！", "achievement name")
@@ -3031,7 +3031,7 @@ t("#GOLD#Life per level:#LIGHT_BLUE# -4", "#GOLD#每等级生命加值：#LIGHT_
 t("Necromancer", "死灵法师", "birth descriptor name")
 t("The road to necromancy is a macabre path indeed. Walk with the dead, and drink deeply of their black knowledge.", "通往死灵法术的道路确实阴森可怖。与死者同行，尽情汲取他们的黑暗知识。", "_t")
 t("While most magic is viewed with suspicion since the Spellblaze, the stigma surrounding the black art of Necromancy has been around since time immemorial.", "尽管自魔法大爆炸以来，大多数魔法都受到质疑，但死灵法术这项黑暗技艺自远古以来便始终背负着骂名。", "_t")
-t("These dark spellcasters extinguish life, twist death, and raise armies of undead monsters to sate their lust for power and pursue their ultimate goal: Eternal life.", "这些黑暗施法者泯灭生命、扭曲死亡，唤起不死亡灵大军以满足对力量的渴求，并追逐终极目标：永生。", "_t")
+t("These dark spellcasters extinguish life, twist death, and raise armies of undead monsters to sate their lust for power and pursue their ultimate goal: Eternal life.", "这些黑暗施法者泯灭生命、扭曲死亡，唤起亡灵大军以满足对力量的渴求，并追逐终极目标：永生。", "_t")
 t("#GOLD#Life per level:#LIGHT_BLUE# -3", "#GOLD#每等级生命加值：#LIGHT_BLUE# -3", "_t")
 
 ------------------------------------------------
@@ -14353,7 +14353,7 @@ Impossible; how could spiders have grown to such an immense size? Not only that,
 
 #{bold}#第五篇#{normal}#
 
-不可能；蜘蛛怎么会长到如此巨大？不仅如此，它们的斑纹和身体特征也与我先前见过的任何蛛形生物截然不同。我遇到的第一只在初轮扑击时就险些夺走我的左臂；要是反应再慢半拍，恐怕后果不堪设想。如果晨曦之门不仅要面对兽人的进攻，还要抵御这种新发现的蛛形生物，我担心一切希望都将破灭。为了整个埃亚尔，我必须继续深入这座蛛群盘踞的洞穴，摧毁这场入侵的源头。
+不可能；蜘蛛怎么会长到如此巨大？不仅如此，它们的斑纹和身体特征也与我先前见过的任何蛛形生物截然不同。我碰上的第一只蜘蛛，一扑过来就险些要了我的左臂；要是反应再慢半拍，恐怕后果不堪设想。如果晨曦之门不仅要面对兽人的进攻，还要抵御这种新发现的蛛形生物，我担心一切希望都将破灭。为了整个埃亚尔，我必须继续深入这座蛛群盘踞的洞穴，摧毁这场入侵的源头。
 ]], "_t")
 t("Rashim Journal (3)", "拉希姆的日记（3）", "_t")
 t([[#{bold}#Journal Entry VI#{normal}#
@@ -14442,7 +14442,7 @@ Nothing but hatchlings so far. Honestly, if this keeps up we won't have enough d
 到目前为止只遇上了幼龙。老实说，照这样下去，我们得到的龙皮连一条龙都盖不住，更别说弥补损失了。这次我也确实不惜血本：高岚是我认识的最优秀的巡林客之一；至于苏达罗斯特……他的要价高得离谱，不过钢铁王座那群贪财的矮人还能是什么样？我得承认，自己并不了解希安。当地人说这一带没有比她更出色的龙战士，而她在战斗中确实不同凡响。现在只盼她能把操控龙族力量的本事用来找出几条龙！]], "_t")
 t([[#{bold}#Sodelost, Dwarf Rogue#{normal}#
 Can't believe I agreed to this expedition. I suppose it's because I've known Relle for a while. We've crossed paths many times at Derth's trading post. I even gave her a special rate for my services. Sentimental fool! All it's got me is boots filled with snow and a light coinpurse. I still don't understand why these Kingdom types are so enamoured with drakeskin... makes superior armour they say. Pah! If you can't handle metal armour, what business do you have even wearing armour? Leather has about as much use as a halfling tied to a... noises up ahead, must stop writing.]], [[#{bold}#矮人盗贼，苏达罗斯特#{normal}#
-真不敢相信我居然答应参加这次远征。大概是因为我和瑞丽相识已久吧。我们曾多次在德斯镇的贸易站碰面，我甚至还给她算了友情价。真是个念旧的蠢货！结果只换来满靴子的雪和空瘪的钱袋。我还是不明白联合王国那些人为什么如此迷恋飞龙皮……他们说能制成上好的护甲。呸！连金属护甲都穿不动，还有什么资格穿护甲？皮革的用处就跟半身人被绑在……前面有动静，得停笔了。]], "_t")
+真不敢相信我居然答应参加这次远征。大概是因为我和瑞丽相识已久吧。我们曾多次在德斯镇的贸易站碰面，看在老交情上，我连佣金都少收了。怪我心软！结果只换来满靴子的雪和空瘪的钱袋。我还是不明白联合王国那些人为什么如此迷恋飞龙皮……他们说能制成上好的护甲。呸！连金属护甲都穿不动，还有什么资格穿护甲？皮革的用处就跟半身人被绑在……前面有动静，得停笔了。]], "_t")
 t([[#{bold}#Gorran, Cornac Archer#{normal}#
 That snake. That addlepated beardling. That coin-hounding, blackhearted, stump-kneed dwarf! A scout he calls himself! The finest eyes of the Iron Throne, able to read the sign of the tavern in Last Hope from the tavern in Derth! Surely someone with such grandiose praise for his own eyesight would have spotted that cold drake waiting in ambush for us! Damnable thing, I'll be lucky if I can ever use my left arm again. I can't use my bow now ... I'm effectively dead wood to the team. I'm beginning to think that Sodelost has ulterior motives... I wouldn't put it past a dwarf to lead us up this forsaken mountain to die just so he could rifle through our pockets! I keep telling Relle, but she won't listen. The fool...]], [[#{bold}#科纳克人弓箭手，高岚#{normal}#
 那条毒蛇。那个没脑子的胡子小子。那个见钱眼开、黑心肠、两腿短粗的矮人！还自称斥候！还说自己是钢铁王座眼力最好的家伙，坐在德斯镇的酒馆里就能看清最后的希望城酒馆的招牌！把自己的眼力吹得天花乱坠，按理早该发现那条埋伏我们的冰龙才对！该死的东西，我这辈子左臂还能用就算走运了。现在我拉不了弓……在队伍里简直成了累赘。我开始怀疑苏达罗斯特另有所图……矮人为了搜刮我们的口袋，故意把我们领上这座鬼山送死，也不是干不出来！我一再提醒瑞丽，她却听不进去。这个蠢货……]], "_t")
@@ -23231,7 +23231,7 @@ t("You must anchor the hook to something solid.", "你需要将钩爪固定在�
 t("Throw a grappling hook up to range %d that drags you towards the target or the target towards you. 8 turn cooldown.", "向最远 %d 格处发射钩爪，将你拉向目标，或将目标拉向你。冷却 8 回合。", "tformat")
 t([[Toss out a grappling hook to a target within range %d.  If this strikes either a wall or a creature that is immovable or larger than you, you will pull yourself towards it, otherwise, you will drag the target towards you.  Creatures struck by the hook will be pinned for 2 turns.
 		Your grapple target must be at least 2 tiles from you.
-#YELLOW#Prepared with: %s#LAST#]], [[朝 %d 格范围内的目标发射钩爪。如果击中墙壁，或是无法被拉动、体型比你更大的生物，你会将自己拉向目标；否则会将目标拉向你。被钩爪击中的生物会被定身 2 回合。
+#YELLOW#Prepared with: %s#LAST#]], [[朝 %d 格范围内的目标发射钩爪。如果钩爪击中墙壁，或击中的生物体型比你大或无法被拉动，你会被拉向目标；否则将目标拉向自己。被钩爪击中的生物会被定身 2 回合。
 		钩爪目标必须距离你至少 2 格。
 #YELLOW#准备于：%s#LAST#]], "tformat")
 t("Grappling Hook Mastery", "钩爪强化", "talent name")
@@ -24443,7 +24443,7 @@ This strength comes at a cost: you lose %d%% of your maximum life every turn.  T
 
 #{italic}#If you're lucky, this will take everything you've got.#{normal}#]], [[唤起体内最深处的潜能，不惜一切代价取胜。
 开启时及维持期间的每回合，你的负面效果持续时间和技能冷却时间都会额外减少 1 回合。
-即使你的技能原本不会冷却，此效果依然能缩短其冷却时间。
+即使技能此时无法正常冷却，此效果依然生效。
 此技能在休息时自动关闭。
 这股力量的代价是你每回合失去相当于最大生命值 %d%% 的生命，且可能会杀死你。
 
@@ -24699,7 +24699,7 @@ t("%s resists the freeze!", "%s抵抗了冻结！", "logSeen")
 t([[You breathe ice in a frontal cone of radius %d. Any target caught in the area will take %0.2f cold damage and be frozen for 3 turns.
 		The damage will increase with your Strength, the critical chance is based on your Mental crit rate, and the Freeze apply power is based on your Mindpower.
 		Each point in cold drake talents also increases your cold resistance by 1%%.]], [[向前方半径 %d 格的锥形范围喷出寒冰吐息，范围内所有目标受到 %0.2f 点寒冷伤害，并被冻结 3 回合。
-		伤害受力量值加成，暴击率基于精神暴击率计算，冻结强度受精神强度影响。
+		伤害受力量值加成，暴击率基于精神暴击率，冻结几率受精神强度影响。
 		每投入一点冰龙系技能，你的寒冷抗性也会提高 1%%。]], "tformat")
 
 ------------------------------------------------
@@ -31005,7 +31005,7 @@ t([[You go all out, trying to burn down your foes as fast as possible.
 section "mod-tome/data/talents/techniques/tireless-combatant.lua"
 
 t("Breathing Room", "喘息间隙", "talent name")
-t("Any time you do not have an opponent in a square adjacent to you, you gain %0.1f Stamina regeneration. At talent level 3 or more, you also gain an equal amount of life regen when Breathing Room is active.", "当没有敌人与你相邻时，你获得 %0.1f 体力回复。技能等级达到 3 级及以上时，该技能还会为你提供等量的生命回复。", "tformat")
+t("Any time you do not have an opponent in a square adjacent to you, you gain %0.1f Stamina regeneration. At talent level 3 or more, you also gain an equal amount of life regen when Breathing Room is active.", "身边没有相邻敌人时，你获得 %0.1f 体力回复；技能 3 级及以上时，生效期间还会获得等量生命回复。", "tformat")
 t("Pace Yourself", "调整步伐", "talent name")
 t([[Control your movements to increase your defenses. This allows you to shrug off minor damage and, if you have a shield equipped, preemptively Block in reaction to incoming damage.  
 		While this talent is activated, you are globally slowed by %0.1f%% and all damage you take is reduced by a flat %0.1f.
@@ -35089,7 +35089,7 @@ t("#Target#'s awareness returns to normal.", "#Target#的感知恢复了正常�
 t("-Prescience", "-预知", "_t")
 t("regeneration", "回复", "effect subtype")
 t("Invigorate", "鼓舞", "_t")
-t("The target is regaining %d life per turn and refreshing talents at twice the normal rate.", "目标每回合回复 %d 点生命值，且技能刷新速度翻倍。", "tformat")
+t("The target is regaining %d life per turn and refreshing talents at twice the normal rate.", "目标每回合回复 %d 点生命值，技能冷却速度翻倍。", "tformat")
 t("#Target# is invigorated.", "#Target#受到鼓舞。", "_t")
 t("+Invigorate", "+鼓舞", "_t")
 t("#Target# is no longer invigorated.", "#Target#不再受到鼓舞。", "_t")

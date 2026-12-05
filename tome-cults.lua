@@ -695,7 +695,7 @@ t("I nee ..err.. you need more souls. Yes you...", "我需……呃，你需要�
 t("Pain and misery, spread them!", "散播痛苦和不幸吧！", "_t")
 t("I love the smell of a fresh corpse.", "我最喜欢新鲜尸体的味道了。", "_t")
 t("Splatter me with the blood of our foes!", "把敌人的血溅到我身上！", "_t")
-t("That one wasn't such an impressive kill...", "这一杀可真不够精彩……", "_t")
+t("That one wasn't such an impressive kill...", "这次杀得可不怎么样……", "_t")
 t("Getting a bit sloppy on the kills no?", "在杀人这件事上是不是有点马虎了？", "_t")
 t("Forbidden Tome: \"Of Knowledge And Horrors\"", "禁忌之书：《知识与恐怖》", "entity name")
 t("A gross tome of lost knowledge. Even touching it makes you feel sick.", "一本记载失落知识、令人作呕的书。光是触摸它就足以让你感到不适。", "_t")

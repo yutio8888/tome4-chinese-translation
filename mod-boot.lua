@@ -36,7 +36,7 @@ A usual problem is shaders and thus should be your first target to disable.]], [
 在安全模式下，所有图形选项均已关闭，帧率也被限制得很低。不建议在这种状态下进行游戏（体验会很糟糕，画面也很难看）。
 
 请进入视频选项，尝试开关各项设置并重启游戏，直到不再弹出此提示。
-常见原因通常与着色器有关，你可以优先尝试将其关闭。]], "_t")
+着色器常会引发这个问题，可以先尝试关闭着色器。]], "_t")
 t("Message", "消息", "_t")
 t("Duplicate Addon", "重复的插件", "_t")
 t([[Oops! It seems like you have the same addon/dlc installed twice.
