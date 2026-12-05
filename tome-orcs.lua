@@ -46,7 +46,7 @@ t("Wield the Annihilator as an Annihilator.", "作为歼灭者（职业），装
 section "tome-orcs/data/achievements/story.lua"
 
 t("Across the Narrow Sea", "跨越狭海", "achievement name")
-t("Destroyed the Sunwall Outpost to secure a way to the mainland.", "消灭太阳堡垒前哨站，以确保通往大陆的道路。", "_t")
+t("Destroyed the Sunwall Outpost to secure a way to the mainland.", "摧毁太阳堡垒前哨站，确保通往大陆的道路畅通。", "_t")
 t("Reclaiming Garkul's Heritage", "夺回加库尔的遗产", "achievement name")
 t("Freed the remnants of the Prides from the Internment Camp.", "从拘留营中解救了各兽人部落的残部。", "_t")
 t("The High Lady's Destiny (Finale)", "至高女士的命运（终章）", "achievement name")
@@ -1858,7 +1858,7 @@ t("A still living brain of a powerful psionic creature.", "强大灵能生物的
 t("mechanical core", "机械核", "entity name")
 t("The core unit of the Automated Defense System.", "自动防御系统的核心元件。", "_t")
 t("primal core", "原始之核", "entity name")
-t("The core wood of a great tree.", "伟大树木的核心之木。", "_t")
+t("The core wood of a great tree.", "巨树的心材。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/lore/destructicus.lua"
@@ -1935,7 +1935,7 @@ t([[DISCIPLINARY REPORT:
 -Swabbie Grapeshot, improper use of a mop.  Fifty lashes, demotion.
 ]], [[纪律报告：
 
--“盛气凌人的”黑角，偷窃个人用量的气之部族苦艾酒。二十鞭刑。
+-“盛气凌人的”黑角，偷窃个人用量的气之部族苦艾酒。鞭笞二十下。（文中其余“十二/三/十一/五十/一千/三十/十/三十五鞭刑”同改，如“鞭笞三下”“鞭笞一千下”；“鞭刑以及降职”改为“鞭笞……下并降职”）
 -水手哥罗博，偷窃个人用量的永恒精灵葡萄酒。十二鞭刑。
 -大副葡萄弹，不当使用加农炮。二十鞭刑以及降职。
 -塔洛格格斯，无视客户的意愿，杀害目标补给船上的船员。三鞭刑。[i]注：尽管如此仍然收到了付款，所有货物收发无误。[/i]
@@ -1946,16 +1946,16 @@ t([[DISCIPLINARY REPORT:
 -上尉葡萄弹，不当使用加农炮。三十鞭刑以及降职。
 -拉果女士，贪污战利品销售利润。三十鞭刑，降职做惩罚性杂务。
 -鬼祟，不遵守命令。十鞭刑。
--水手掺水酒之息，擦拭不够。取消饮酒特权。
+-水手掺水酒之息，擦洗甲板不力。取消饮酒特权。
 -炮手葡萄弹，不当使用加农炮。三十鞭刑以及降职。
 -办事员皮尔果，把葡萄弹重新调到炮手职位。三十五鞭刑。[i]注：继续笑吧，你这个不遵守命令的小瘪三[/i]
--烟熏，在可燃的船上过量用火。帽子着火时受的伤不准治疗。
--水手掺水酒之息，违反禁酒令。免除惩罚。[i]注：他找到的发酸的烈酒本身就足以作为惩罚[/i]
+-烟熏，在易燃的船上过度用火。帽子着火时受的伤不准治疗。
+-水手掺水酒之息，违反禁酒令。免除惩罚。[i]注：他找来的劣质馊酒本身就够作惩罚了[/i]
 -棒子，企图叛变。绑在船底拖行。
 -蟹皮，支持未遂的叛变。绑在船底拖行。
 -佩格拳波加，未报告未遂叛变。绑在船底拖行。
 -枪手舱底打嗝，与企图叛变者交好。绑在船底拖行。
--大副布拉卡，绑在船底拖行的企图叛变者人数不足。绑在船底拖行。
+-大副布拉卡，未能对足够多的企图叛变者处以船底拖行。绑在船底拖行。
 -船长血色龙骨，过度实施船底拖行。绑在船底拖行两次。
 -水手葡萄弹，不当使用拖把。五十鞭刑以及降职。
 ]], "_t")
@@ -2135,15 +2135,15 @@ t([["...thing on? Okay, good. This is Haze Commander Parmor of the Geothermal Ex
 
 #{italic}#(The door closes.)#{normal}#
 
-"...Yeah, Councillor Tantalos is getting his tea as soon as he can un-kick the hornet's nest that got us into this chaos.  Moving on...  departure was on time, projected journey to the Loyalist's last known position is underway, making a tunnel there from right under the palace.  All systems functioning, except for the tea-maker, and I can't give a slag about that.  End log."]], [[“……这玩意开着吗？好，好的。我是地热探测鼹鼠（G.E.M.）的阴霾指挥官帕默，我们正在执行的任务是…”她叹了一口气。“‘寻找忠诚者，将我们安全地运送到他的避难所，并向他提出按他先前开出的条件达成协议。’如果不用官腔的话，就是‘在恐惧中逃跑，逃向唯一能够把我们从这片混乱中解救出来的家伙那里，别忘了把“眼”带走。’就我个人而言，我可不想把我们的命运交到某个生活在地底下的狂人手里，而且…”她含糊不清地抱怨着。“…这根本他妈的不是我的工作，我可不是某些政治家的仆人——”
+"...Yeah, Councillor Tantalos is getting his tea as soon as he can un-kick the hornet's nest that got us into this chaos.  Moving on...  departure was on time, projected journey to the Loyalist's last known position is underway, making a tunnel there from right under the palace.  All systems functioning, except for the tea-maker, and I can't give a slag about that.  End log."]], [[“……这玩意开着吗？好，行了。我是地热探测鼹鼠（G.E.M.）的阴霾指挥官帕默，我们正在执行的任务是……”她叹了口气。“‘寻找忠诚者，安排将我们安全护送到他的避难所，并按他先前开出的条件达成协议。’把议会官腔翻译成人话就是：‘吓破胆地逃到唯一能帮我们收拾烂摊子的家伙那儿，还得把“眼”带上。’就我个人而言，我可不想把大家的命运交到某个钻在地底下的疯子手里，而且……”她含糊地嘟囔着。“……这他妈根本不是我的活儿，我可不是来给哪个政客当跟班的——”
 
-#{italic}#（你听到了开门的声音，有另一个人的声音响起）#{normal}#
+#{italic}#（你听到门开了，另一个声音响起。）#{normal}#
 
-“船长，沏茶机坏了！快叫人来处理，马上！”
+“船长，沏茶机坏了！快派人来修，马上！”
 
-#{italic}#（关门声）#{normal}#
+#{italic}#（关门声。）#{normal}#
 
-“……是啊，坦塔洛斯议员什么时候把他捅的、害我们落到这般境地的马蜂窝收拾好，什么时候就能喝上茶。继续……我们准时出发，正按计划前往忠诚者最后已知的位置，从宫殿正下方一路挖隧道过去。所有系统工作正常，除了沏茶机，去你妈的沏茶机。日志结束。”]], "_t")
+“……是啊，坦塔洛斯议员捅出这么大个马蜂窝害我们落到这般田地，等他什么时候收拾干净了，什么时候再喝茶吧。言归正传……我们准时出发，正按计划从宫殿正下方一路掘进，前往忠诚者最后现身的位置。除沏茶机外，所有系统运转正常——至于沏茶机，我可懒得管。日志结束。”]], "_t")
 t("strange black disk (2)", "奇怪的黑色碟片 (2)", "_t")
 t([["...for posterity!  Let's make sure future generations can hear the moments of history being made!" You hear the voice of Councillor Tantalos again... and then you hear a very strange voice, one that's all too clear. Even with the device playing it, it sounds like it's coming from inside your own head.#{normal}#
 
@@ -2189,10 +2189,10 @@ t([[#{italic}#(You hear loud, mechanical rumbling; in the distance, you hear sou
 t("erratic scribblings", "潦草的字迹", "_t")
 t("why is it down there why is it ANYWHERE", "它怎么会在下面？这东西怎么会存在啊？！", "_t")
 t("If anyone finds this, tell the Jarsovi brothers their father lov", "如果有人能找到这张纸，请告诉贾索维兄弟，他们的父亲爱…", "_t")
-t("Too many of them.  Couldn't pull more Atmos back in, wasn't safe, couldn't tell them from the others.  Hope we've got enough fuel to get us to the surface.", "他们太多了！我们没法救回更多的同胞，这太危险了，已经没法分辨哪些是他们，哪些是那些家伙了。希望还有足够的燃料让我们可以钻出地面。", "_t")
+t("Too many of them.  Couldn't pull more Atmos back in, wasn't safe, couldn't tell them from the others.  Hope we've got enough fuel to get us to the surface.", "它们太多了！我们没法把更多同胞拉回来了，太危险了，已经分不清哪些是自己人、哪些是那些东西了。希望燃料还够我们钻出地面。", "_t")
 t("What have we done...  why didn't I stop it?", "我们到底做了什么…为什么我没有阻止这一切！", "_t")
 t("nothing living should have that many", "任何生物都不应该有这么多只…", "_t")
-t("so that's what it looks like.  what THEY look like.  now I see why so many depictions were destroyed", "所以这就是它的样子。这就是它们的样子。我现在明白了，为什么那么多描绘它们的图像都被毁掉了。", "_t")
+t("so that's what it looks like.  what THEY look like.  now I see why so many depictions were destroyed", "原来这就是它的样子。这就是它们的样子。我现在终于明白，为什么那么多描绘它们的图像都被毁掉了。", "_t")
 -- untranslated text
 --[==[
 t("G.E.M", "G.E.M", "newLore category")
@@ -2452,15 +2452,15 @@ Look, to the south, at Frostgraze Mountain!  Do you see the hole through it?  TH
 Cheer!  CHEER, DAMN YOU!
 
 Now...  as your new Lord, you are lucky that I am a merciful one.  I grant you all a tremendous honor, the opportunity to serve me and personally witness the fall of all who would oppose me.  Gone are the days of hiding from the Steam Giants, gone are the days of treating those Kruk Orcs as equals.  Gone are the days of the living claiming dominion over this world; they shall bow to us for the mercy of being made undead, or I shall personally annihilate them.  The living - and those who would not join me - shall be crushed under our hooves, and the world shall be ours!
-]], [[克里布尔部族的男女们！我今天到你们面前来，是因为我的觉醒将带来更伟大的命运，那是我们所有人都将共享的命运。新时代的黎明已经到来，你们若在沉睡中错过它，可不会有什么好结果。让我使你们睁开眼睛，然后带领你们走向终极的天命！
+]], [[克里布尔部族的族人们！我今天到你们面前来，是因为我的觉醒将带来更伟大的命运，那是我们所有人都将共享的命运。新时代的黎明已经到来，你们若在沉睡中错过它，可不会有什么好结果。让我为你们擦亮双眼，然后带领你们走向终极的天命！
 
 独角兽！我想，你们都听过这种奇妙生物的传说，知道它们的美丽与力量。人类知道，兽人也知道，蒸汽巨人同样知道——他们各有一套说法，但都提到一种拥有惊人魔法潜力、却踪迹难寻的独角生物。在这么多年里，我一直告诉你们，我和卡巴萨是这种“传奇”种族的后裔，但你们却不相信我！在很长时间里，我都没有办法证明这一切……但一台飞行的机器坠入湖中的那一天，一切都改变了。你们这些愚蠢的懦夫，谁也不敢亲自潜到水中去查看，没有人——所以，只好由我潜下去查看究竟。
 
-幸好，你们的无知倒带来了好处。没有你们这些废物在场把它们吓走，那些过去因为你们靠得太近而一直躲着我的传说独角兽，终于在无人打扰时找上我并赐予祝福。尽管它们没有直接出现在我的面前……但它们用自己的方式，唤醒了这份在我的身体中潜伏已久的力量，这份我一直拥有的力量。我的力量觉醒了！
+幸好，你们的无知倒带来了好处。没有你们这些废物在场把它们吓走，传说中的独角兽过去因你们靠得太近而一直避着我，如今终于趁无人打扰时找上了我，赐予了我祝福。尽管它们没有直接出现在我的面前……但它们用自己的方式，唤醒了这份在我的身体中潜伏已久的力量，这份我一直拥有的力量。我的力量觉醒了！
 
 看啊，看南边的霜寒山脉！你们看到贯穿山体的那个洞了吗？那就是我的力量！有个傲慢的蠢货胆敢质疑这股力量，那个洞不过是他为此付出代价时造成的附带破坏！这就是我一直拥有、理应拥有的力量，它如今将带领我登上应有的位置，凌驾于巨人、兽人乃至自然本身之上！
 
-欢呼吧！欢呼吧，去你们妈的！
+欢呼吧！该死的，快给我欢呼！
 
 现在……我是你们新的领袖，你们应该庆幸我如此仁慈啊。我会带给你们无尽的荣耀，带给你们一个机会，亲自跟随我，见证所有反对我的人在我强大的力量面前倒下。我们也再不需要在蒸汽巨人面前东躲西藏，再也不需要让那些克鲁克兽人和我们平起平坐。生者占据着这个世界的时代已经过去了，他们很快会向我们臣服，而我会给他们选择，是接受我的仁慈成为不死者，还是被我亲自毁灭。一切生者，以及一切不肯加入我的人，都会被我们的铁蹄碾碎，这个世界是我们的！
 ]], "_t")
@@ -2732,23 +2732,23 @@ Our forefathers say this creature gave them a means of contacting it again, but 
 
 Perhaps political discourse has gotten a bit...  muddier in recent years.  With the bickering and sniping of modern-day debates, it can be hard to believe that past Councilors had ideas other than their careers in mind, that a vehement display of emotion would be something other than political posturing.  But even if those Councilors were just as petty and selfish as we are, they did not let it affect the Official Histories, not once.
 
-I intend to trust the only advice our ancestors gave us in the Official Histories.  I beg of you all to do so as well.]], [[议员同志们：
+I intend to trust the only advice our ancestors gave us in the Official Histories.  I beg of you all to do so as well.]], [[诸位议员同僚：
 
-如今出气口枯竭日益加剧，我们很容易想走捷径摆脱困境。我明白，目前我已经无力阻止我们的新议长去夺取克鲁克兽人地盘底下的那些有前景的出气口，但是一旦我们失败了，你们也许会试图去接近那个……自称“忠诚者”的个体来补救这一切。我个人认为这会是个愚蠢的决定。
+如今出气口枯竭日益加剧，我们很容易想走捷径摆脱困境。我明白，目前我已经无力阻止我们的新议长去夺取克鲁克兽人地盘底下的那些有前景的出气口，但是一旦我们失败了，你们也许会试图去接触那个……自称“忠诚者”的存在来挽回局面。我个人认为这会是个愚蠢的决定。
 
 你们还记得，在正史中我们第一次与那些下等种族接触时的记载吗？上面写着，他们是一群有趣又快活的人，是我们的朋友和同伴。我们那时可真是天真啊……但是当我们的祖先们看清了他们的真实本性、看到他们能做出何等残暴的事之后，便把这些行径详尽地记录了下来。然而他们没有明确地告诉我们不要信任兽人。他们没有直接告诉我们这个种族是要远离的害虫，或是一个要消灭的祸害，或是一个可悲的、堕落的活例证，提醒我们让那些下等种族使用我们的发明创造只会导致悲剧。祖先们只是把了解到的事情记录下来，让后人结合自己的观察得出这些结论——而我们的祖父母辈，是凭不幸的亲身经历得出这些结论的。即使当时他们痛苦不已，感到遭了背叛，即使面对下等种族的野蛮，他们的情绪从愤怒到悲伤各不相同，负责记录事件的议员们也没有一个在记述中掺入个人评论。假如他们当时发表了这样的评论，或许我们就不会重蹈他们轻信的覆辙，处境也会更好，但他们仍然坚持公正地记述。
 
 再往前追溯，祖先们谈论过我们与今日的远亲——风暴部族——之间的关系。尽管这些纪录中描述了我们与他们紧张的关系，对他们粗野举动的记述却是完全实事求是的。这些记述之间还穿插着对他们先进冶金技术的介绍，以及我们与他们合作获得的其他益处。尽管一场巨大的火风暴后，他们至今流亡于马基·埃亚尔的群山中，让与他们打交道的想法不太可能实现，但如果我们能以某种方式与他们交易，正史仍能提供可靠的参考，至少能告诉我们他们[i]曾经[/i]如何行事。
 
-这样的例子还有许多；正史一直以来都是冷静而不偏不倚的，是做决定的一个可靠标尺。前人们从来不让个人的偏见影响他们的纪录。狂热的政治运动也从未损害这些记录的公正性。在这些文字中，没有任何一章能被确凿地认定为某个占据主导地位的政党主观而不公的记述，或是受某种陈腐哲学风潮影响的运动所留下的胡言乱语，从而全盘否定。
+这样的例子还有许多；正史一直以来都是冷静而不偏不倚的，是做决定的一个可靠标尺。前人们从来不让个人的偏见影响他们的纪录。狂热的政治运动也从未损害这些记录的公正性。这些典籍中，没有任何一章能被轻易全盘否定，斥作执政党派偏颇主观的私言，或是某种陈腐哲学风潮催生出的狂热妄语。
 
 （显然，特拉格拉玛王的统治时期除外，幸好那段统治十分短暂；但这为何属于特例、不值得进一步讨论，应该很清楚。）
 
 我想说的是，正史的可靠性已经得到了充分验证。除了一次以外，他们都对证据进行了可靠的分析；除了一次以外，他们都克制住自己，没有直接给出行动方案。只有这一次，他们在报告中透露出了本能感受这样主观的东西。
 
-你们知道他们怎样描述与“忠诚者”的会面吗？正史简述了那次会面的经过——一个奇怪的生物接近了当时的议会，用一根小小的魔杖炸出一个深洞，深度竟达到地表至埃亚尔地心距离的一半，以此展示自己的力量（随后它把魔杖交给议会成员，仿佛那只是儿童的廉价玩具），并声称它可以为我们提供近乎无穷的能源，只需用一件颇为麻烦的魔法古物交换。在他们拒绝后，那个生物发表了看法，原文如下：“这不怎么要紧。我有的是时间，等着你们的人民因自己的狂妄而摔得粉身碎骨。如果你们不让我拯救你们，我只需翻检你们城市的废墟，就能找到它。”
+你们知道他们怎样描述与“忠诚者”的会面吗？正史简述了那次会面的经过——一个奇怪的生物接近了当时的议会，用一根小小的魔杖炸出一个深洞，深度竟达到地表至埃亚尔地心距离的一半，以此展示自己的力量（随后它把魔杖交给议会成员，仿佛那只是儿童的廉价玩具），并声称它可以为我们提供近乎无穷的能源，只需用一件颇为麻烦的魔法古物交换。在他们拒绝后，那个生物说了一番话，正史一字不差地记录了下来：“这无关紧要。我有的是时间，等着你们的人民因自己的狂妄而摔得粉身碎骨。如果你们不让我拯救你们，我只需翻检你们城市的废墟，就能找到它。”
 
-我们的祖先记载，这个生物给了他们再次与它联络的方式，却坚决不肯写明具体方式；我们至今仍知道怎样与它联系，全靠每年被丢在烟雾宫殿前门台阶上的讯息。在提到这以后，他们写道：
+我们的祖先记载，这个生物给了他们再次与它联络的方式，却坚决不肯写明具体方式；我们至今仍知道怎样与它联系，全靠每年被丢在烟雾宫殿前门台阶上的讯息。提到此事后，他们写道：
 
 “别相信这个‘忠诚者’。当我们看着他时，内心深处就有某种比我们自身更古老的东西告诉我们，他的存在本身就……[i]不对劲[/i]。‘眼’是一件拥有惊人力量的古物，我们至今未能成功掌控这股力量；他对它的企图不可能给任何人带来好处，尤其是我们自己。永远别给他‘眼’，并继续寻找销毁‘眼’的方法。永远别接受他提出的任何其他交易。如果你们有一天也不幸见到他，就会立即明白我们为什么这么说。”
 
@@ -2926,17 +2926,17 @@ TANTALOS: "As I thought.  Nashal, prepare the G.E.M. and a retinue of guards and
 
 坦塔洛斯：“……我认为是时候了。”从讲台后拿出一个手提箱，打开给其他议员看里面的东西，随后合上箱子，重新拿在手里。帕拉奎、托马克和纳沙尔议员都倒吸一口气。删除记录中所有关于箱内物品描述的动议以3比2通过。
 
-托马克：“你别开玩笑吧！这东西怎么能改善现在的情况？”
+托马克：“你不是认真的吧！这东西怎么能改善现在的情况？”
 
 帕拉奎：“它不能。”
 
-纳沙尔：“我不能同意这样做，坦塔洛斯议员，您的前任的观点确实有道理————”
+纳沙尔：“我不能同意这样做，坦塔洛斯议员，您前任说得确实有道理————”
 
-坦塔洛斯：一拳砸下，砸坏了讲台。“那个走不稳路的老懦夫什么也不知道！”停顿；叹气。“我们也都不知道。我们知道的是，这只眼睛几乎肯定还有别的用途，不只是用它的泪水来做清淤药水，而想要它的人，能随手挖出通向埃亚尔地心的洞。我们已经试过了所有方案；是时候动用最后的手段了，我们急需一个奇迹。这个……‘忠诚者’是我们身边唯一可能创造奇迹的人，如果他能提供无限能源、在星球上打出贯穿的洞，那么处理掉那群野蛮人应该非常简单。”
+坦塔洛斯：一拳砸下，砸坏了讲台。“那个老迈昏聩的懦夫什么也不懂！”停顿；叹气。“我们也都不知道。我们知道的是，这只眼睛几乎肯定还有别的用途，不只是用它的泪水来做清淤药水，而想要它的人，能随手挖出通向埃亚尔地心的洞。我们已经试过了所有方案；是时候动用最后的手段了，我们急需一个奇迹。这个……‘忠诚者’是我们身边唯一可能创造奇迹的人，如果他能提供无限能源、在星球上打出贯穿的洞，那么处理掉那群野蛮人应该非常简单。”
 
-帕拉奎：“如果我们的祖先可信的话，这可能比我们自身的毁灭更糟糕————”
+帕拉奎：“如果祖先的警告可信，这可能会招致比自身毁灭更可怕的下场————”
 
-坦塔洛斯：“你们这些想不出#{italic}#更好#{normal}#主意的人，能不能在我来#{italic}#帮你们#{normal}#闭上之前，先闭上叽叽喳喳的嘴？”
+坦塔洛斯：“你们这些想不出#{italic}#更好#{normal}#主意的人，能不能赶紧闭上叽叽喳喳的嘴，别等我#{italic}#帮你们#{normal}#闭嘴？”
 
 [沉默。]
 
@@ -3018,15 +3018,15 @@ The three of them clashed in a fight for the fate of Eyal.  Even with Argoniel's
 None on Eyal would ever know of <?=Lore.pocket_time_winner.hisher?> sacrifice, or that they were ever in danger...  but thanks to our champion, they could live happily ever after.
 <? end ?>
 <? if Lore.pocket_time_winner.is_yeek then ?>[i]...Well, let's just assume that's how it went, anyway.  The alternative would make it quite difficult to tell the next story.[/i]<? end ?>
-]], [[<? Lore.init_pocket_time_data() ?>从前，有一位名叫<?=Lore.pocket_time_winner.name?>的<?=Lore.pocket_time_winner.race?><?=Lore.pocket_time_winner.class?>。<?=Lore.pocket_time_winner.heshe?>出身平凡，起初只是对付一些微不足道的威胁，比如发狂的自然守护者诺尔格斯，或是又一次转生的卡·普尔；但随着<?=Lore.pocket_time_winner.heshe?>游历各地，<?=Lore.pocket_time_winner.heshe?>变得愈发强大纯熟，开始迎战越来越可怕的对手。<?=Lore.pocket_time_winner.heshe?>肃清了伊克格那些腐化的恐魔，将这座被遗忘已久的飞行堡垒收归<?=Lore.pocket_time_winner.heshe?>自己所有，但这在通往恐惧王座高塔的征途上也不过是一块垫脚石。“领主”——一名力量骇人、施虐成性更是骇人的死灵法师——率领亡灵大军在那里等待着<?=Lore.pocket_time_winner.heshe?>，手中紧握着一件威力惊人的远古武器……但<?=Lore.pocket_time_winner.name?>勇敢地一路向前，杀穿成群的骷髅与食尸鬼，在无数前人折戟之地取得了胜利。最终，<?=Lore.pocket_time_winner.heshe?>以胜利者的姿态伫立在这具吸血鬼的尸身之上，将吸能法杖带在<?=Lore.pocket_time_winner.heshe?>身上，使其安然脱离亡灵之手。马基·埃亚尔重获安全。
+]], [[<? Lore.init_pocket_time_data() ?>从前，有一位名叫<?=Lore.pocket_time_winner.name?>的<?=Lore.pocket_time_winner.race?><?=Lore.pocket_time_winner.class?>。<?=Lore.pocket_time_winner.heshe?>出身平凡，起初只是对付一些微不足道的威胁，比如发狂的自然守护者诺尔格斯，或是又一次转生的卡·普尔；但随着<?=Lore.pocket_time_winner.heshe?>游历各地，<?=Lore.pocket_time_winner.heshe?>的实力愈发强横、技艺愈发纯熟，开始迎战越来越可怕的对手。<?=Lore.pocket_time_winner.heshe?>肃清了伊克格那些腐化的恐魔，将这座被遗忘已久的飞行堡垒划归<?=Lore.pocket_time_winner.heshe?>所有，但这在通往恐惧王座高塔的征途上也不过是一块垫脚石。“领主”——一名力量骇人、残忍嗜虐更甚的死灵法师——率领亡灵大军在那里等待着<?=Lore.pocket_time_winner.heshe?>，手中紧握着一件威力惊人的远古武器……但<?=Lore.pocket_time_winner.name?>勇敢地一路向前，杀穿成群的骷髅与食尸鬼，在无数前人折戟之地取得了胜利。最终，<?=Lore.pocket_time_winner.heshe?>以胜利者的姿态伫立在这具吸血鬼的尸身之上，将吸能法杖带在<?=Lore.pocket_time_winner.heshe?>身上，使其安然脱离亡灵之手。马基·埃亚尔重获安全。
 
-不幸的是，接下来等待着<?=Lore.pocket_time_winner.heshe?>的是一场干系更为重大的使命。兽人——这一曾被认为早已覆灭的威胁——竟在马基·埃亚尔大举重现！尽管<?=Lore.pocket_time_winner.name?>竭尽全力将法杖妥善安放在安全之处，兽人还是将它盗走，迫使<?=Lore.pocket_time_winner.name?>一路追随他们穿过一座古老而先进得不可思议的远行传送门，以夺回法杖。当<?=Lore.pocket_time_winner.name?>举起多元水晶球激活传送门时，传送门噼啪作响、飞速旋转；<?=Lore.pocket_time_winner.heshe?>深吸一口气，闭上<?=Lore.pocket_time_winner.hisher?>双眼，片刻之后，<?=Lore.pocket_time_winner.heshe?>便成了数个世纪以来第一个从马基·埃亚尔前往遥远的远东大陆——瓦·埃亚尔的人。
+不幸的是，接下来等待着<?=Lore.pocket_time_winner.heshe?>的是一场干系更为重大的使命。兽人——这一曾被认为早已覆灭的威胁——竟在马基·埃亚尔大举重现！尽管<?=Lore.pocket_time_winner.name?>竭尽全力将法杖妥善安放在安全之处，兽人还是将它盗走，迫使<?=Lore.pocket_time_winner.name?>一路追踪他们穿过一座古老而先进得不可思议的远行传送门，以夺回法杖。当<?=Lore.pocket_time_winner.name?>举起多元水晶球激活传送门时，传送门噼啪作响、飞速旋转；<?=Lore.pocket_time_winner.heshe?>深吸一口气，闭上<?=Lore.pocket_time_winner.hisher?>双眼，片刻之后，<?=Lore.pocket_time_winner.heshe?>便成了数个世纪以来第一个从马基·埃亚尔前往遥远的远东大陆——瓦·埃亚尔的人。
 
-一群失联已久的盟友——太阳堡垒的居民——在那里等待着<?=Lore.pocket_time_winner.heshe?>，但一同等待着的还有四支兽人大军！然而，当世界的命运再一次握在<?=Lore.pocket_time_winner.hisher?>手中时，<?=Lore.pocket_time_winner.name?>依然拒绝退缩。带着高阶太阳骑士艾琳的祝福，<?=Lore.pocket_time_winner.heshe?>动身前往兽人部落夺回吸能法杖。前往挑战大魔导师沃尔时，烈焰与寒冰的风暴在<?=Lore.pocket_time_winner.hisher?>征途上向<?=Lore.pocket_time_winner.heshe?>猛烈袭来；那名强敌甚至能呼唤苍穹之力将<?=Lore.pocket_time_winner.heshe?>碾作齑粉，但他的陨石并不足以阻挡<?=Lore.pocket_time_winner.heshe?>；加伯特部落的驯龙师们虽然是对自然之力有着无上掌控的龙战士大师，却也只是为<?=Lore.pocket_time_winner.name?>送上了成为世间最伟大屠龙者的契机。当<?=Lore.pocket_time_winner.heshe?>让拉克·肖部落白骨堡垒中的居者归于安息时，整座堡垒也随之轰然崩塌；哪怕在格鲁希纳克部落，兽人们拦在<?=Lore.pocket_time_winner.hisher?>面前，施展出兽人最拿手的本领，他们凭借力量与钢铁发起的蛮力猛攻也依然不够强大。
+一群失散已久的盟友——太阳堡垒的居民——在那里等待着<?=Lore.pocket_time_winner.heshe?>，但一同等待着的还有四支兽人大军！然而，当世界的命运再一次握在<?=Lore.pocket_time_winner.hisher?>手中时，<?=Lore.pocket_time_winner.name?>依然拒绝退缩。带着高阶太阳骑士艾琳的祝福，<?=Lore.pocket_time_winner.heshe?>动身前往兽人部落夺回吸能法杖。前往挑战大魔导师沃尔时，烈焰与寒冰的风暴在<?=Lore.pocket_time_winner.hisher?>征途上向<?=Lore.pocket_time_winner.heshe?>猛烈袭来；那名强敌甚至能呼唤苍穹之力将<?=Lore.pocket_time_winner.heshe?>碾作齑粉，但他的陨石并不足以阻挡<?=Lore.pocket_time_winner.heshe?>；加伯特部落的驯龙师们虽然是对自然之力有着无上掌控的龙战士大师，却也只是为<?=Lore.pocket_time_winner.name?>送上了成为世间最伟大屠龙者的契机。当<?=Lore.pocket_time_winner.heshe?>让拉克·肖部落白骨堡垒中的居者归于安息时，整座堡垒也随之轰然崩塌；哪怕在格鲁希纳克部落，兽人们拦在<?=Lore.pocket_time_winner.hisher?>面前，施展出兽人最拿手的本领，他们凭借力量与钢铁发起的狂猛攻势，依然远远不够。
 <? if not Lore.pocket_time_winner.sacrifice then ?>
-但就在<?=Lore.pocket_time_winner.heshe?>动身准备攀登高塔之时，<?=Lore.pocket_time_winner.heshe?>收到了高阶太阳骑士艾琳发来的紧急传讯！<?=Lore.pocket_time_winner.heshe?>火速横穿艾露安荒原，抵达了另一座远行传送门。<?=Lore.pocket_time_winner.name?>奉她之命，想也没想传送门通往何方就冲了进去；<?=Lore.pocket_time_winner.heshe?>发现<?=Lore.pocket_time_winner.heshe?>自己身处一片烈火与岩浆交织的广袤平原，唯有狭长的一道陆地通向远方。在<?=Lore.pocket_time_winner.heshe?>身后，<?=Lore.pocket_time_winner.heshe?>听到了刀剑铿锵与激烈冲撞的声响——兽人竟然一路追杀<?=Lore.pocket_time_winner.heshe?>到了这里，而太阳骑士们正英勇地死守防线，将敌军挡在后面。他们只嘱咐<?=Lore.pocket_time_winner.heshe?>做一件事：快跑！于是<?=Lore.pocket_time_winner.heshe?>发足狂奔，沿途不断劈开或闪避数不清的巨型红龙，赤红发光的岩浆在险峻石桥的两侧不住喷溅冒泡。在尽头，<?=Lore.pocket_time_winner.heshe?>自离开马基·埃亚尔以来第一次见到了法杖——而令人惊讶的是，幕后元凶竟然是一名人类与一名精灵！这两名巫师在善意、彻头彻尾的疯狂以及悲剧恋情的共同驱使下，操纵兽人部落为他们盗走了法杖——至于目的何在，<?=Lore.pocket_time_winner.heshe?>依然不得而知。尽管如此，他们正在引导的法术还是被挫败了，<?=Lore.pocket_time_winner.heshe?>得胜返回远东，准备强攻巫师们位于巅峰的巢穴。
+但就在<?=Lore.pocket_time_winner.heshe?>动身准备攀登高塔之时，<?=Lore.pocket_time_winner.heshe?>收到了高阶太阳骑士艾琳发来的紧急传讯！<?=Lore.pocket_time_winner.heshe?>火速横穿艾露安荒原，抵达了另一座远行传送门。<?=Lore.pocket_time_winner.name?>奉她之命，想也没想传送门通往何方就冲了进去；<?=Lore.pocket_time_winner.heshe?>定睛望去，<?=Lore.pocket_time_winner.heshe?>已身处一片烈火与岩浆交织的广袤平原，唯有狭长的一道陆地通向远方。在<?=Lore.pocket_time_winner.heshe?>身后，<?=Lore.pocket_time_winner.heshe?>听到了刀剑铿锵与激烈冲撞的声响——兽人竟然一路追杀<?=Lore.pocket_time_winner.heshe?>到了这里，而太阳骑士们正英勇地死守防线，将敌军挡在后面。他们只嘱咐<?=Lore.pocket_time_winner.heshe?>做一件事：快跑！于是<?=Lore.pocket_time_winner.heshe?>发足狂奔，沿途一边斩杀一边闪避数不清的巨型红龙，赤红发光的岩浆在险峻石桥的两侧不住喷溅冒泡。在尽头，<?=Lore.pocket_time_winner.heshe?>自离开马基·埃亚尔以来第一次见到了法杖——而令人惊讶的是，幕后元凶竟然是一名人类与一名精灵！这两名巫师在善意、彻头彻尾的疯狂与悲剧恋情的交织驱使下，操纵兽人部落为他们盗走了法杖——至于目的何在，<?=Lore.pocket_time_winner.heshe?>依然不得而知。尽管如此，他们正在引导的法术还是被挫败了，<?=Lore.pocket_time_winner.heshe?>得胜返回远东，准备强攻巫师们位于巅峰的巢穴。
 
-比<?=Lore.pocket_time_winner.heshe?>以往面对过的任何对手还要可怕的威胁，正在那里等待着<?=Lore.pocket_time_winner.heshe?>。高塔本身正试图阻止<?=Lore.pocket_time_winner.heshe?>，每一层都在变幻环境以冲击<?=Lore.pocket_time_winner.hisher?>防御，更有包罗万象的强敌组成大军层层围剿；但<?=Lore.pocket_time_winner.heshe?>绝不会受阻，在<?=Lore.pocket_time_winner.hisher?>最后攀登之路上冲破了一切阻碍。在顶层，<?=Lore.pocket_time_winner.heshe?>终于与那两名巫师——艾格尼尔和埃兰达——正面相对。他们向<?=Lore.pocket_time_winner.heshe?>道出了利用法杖的计划，其危险程度远超单纯的统治世界——不，他们企图召回一个唯有早已消逝的夏·图尔一族才能应对的威胁。那是一个被遗忘已久、迷失并翻滚于群星之间的威胁：盖里克，一位因长久孤绝而陷入疯狂的神明。必须阻止他们！
+比<?=Lore.pocket_time_winner.heshe?>以往面对过的任何对手还要可怕的威胁，正在那里等待着<?=Lore.pocket_time_winner.heshe?>。高塔本身正试图阻止<?=Lore.pocket_time_winner.heshe?>，每一层都在变幻环境以冲击<?=Lore.pocket_time_winner.hisher?>防御，更有世间所能想见的各路强敌组成大军层层围剿；但<?=Lore.pocket_time_winner.heshe?>势不可挡，在<?=Lore.pocket_time_winner.hisher?>最后的登顶之路上冲破了一切阻碍。在顶层，<?=Lore.pocket_time_winner.heshe?>终于与那两名巫师——艾格尼尔和埃兰达——正面相对。他们向<?=Lore.pocket_time_winner.heshe?>道出了利用法杖的计划，其危险程度远超单纯的统治世界——不，他们企图召回一个唯有早已消逝的夏·图尔一族才能应对的威胁。那是一个被遗忘已久、迷失在群星间沉浮漂泊的威胁：盖里克，一位因长久孤绝而陷入疯狂的神明。必须阻止他们！
 
 幸运的是，<?=Lore.pocket_time_winner.name?>并非孤身投入这场战斗。高阶太阳骑士艾琳赶来在<?=Lore.pocket_time_winner.hisher?>身旁并肩作战，四人围绕埃亚尔的命运展开了激烈交锋。即便艾格尼尔身边有可怖的骨甲飞旋环绕，即便埃兰达惊人的法术在半空中呼啸纵横，即便传送门源源不断地召唤出形形色色的敌人加入战局……最终，正义的力量依然取得了胜利。两名巫师被击败了，传送门也被永久封印。
 
@@ -3051,13 +3051,13 @@ And what then?  A master of battle has nothing to do once the battle is won.  <?
 
 Of course, a character like that can't simply be thrown away.  The story may be over, but it can be told again and again, and as such there would be as many Heroes of Maj'Eyal as there were people who'd listen to the story, each hearing it and imagining it slightly differently from the next.  Even the storyteller would dream up more situations for the Hero of Maj'Eyal, always wondering - what if I found an even match for this first warrior?  Don't I owe <?=Lore.pocket_time_winner.himher?> the reward of a fight <?=Lore.pocket_time_winner.heshe?> would be eager to participate in, and one that would give <?=Lore.pocket_time_winner.himher?> the challenge <?=Lore.pocket_time_winner.heshe?> craved so dearly?  Wouldn't such a duel be worth writing about?  And so, it kept <?=Lore.pocket_time_winner.name?> in mind, promising to remember <?=Lore.pocket_time_winner.himher?> whenever it found or created a threat worthy of <?=Lore.pocket_time_winner.himher?>.
 
-[b]<?=player.name?>[/b], you crave the thrill and tension of a close fight as much as <?=Lore.pocket_time_winner.heshe?> does.  I owe this opportunity to you in life, and the Scourge from the West in <?=Lore.pocket_time_winner.hisher?> legend; all I ask in return is that the two of you give me a battle that the people of Eyal will sing songs about.]], [[<? Lore.init_pocket_time_data() ?>从前，有一个名为艾德隆的灵体，它比埃亚尔上的一切都要古老。有人称它为救世主，是带来秩序与正义的使者；也有人称它为黑暗之神，只为自娱自乐而散播恐惧。凡人的这类归类，根本不足以形容一个几乎与时间本身同样古老的存在那深远得难以理解的动机……但如果你去问艾德隆，它会自称为一个讲故事的人。
+[b]<?=player.name?>[/b], you crave the thrill and tension of a close fight as much as <?=Lore.pocket_time_winner.heshe?> does.  I owe this opportunity to you in life, and the Scourge from the West in <?=Lore.pocket_time_winner.hisher?> legend; all I ask in return is that the two of you give me a battle that the people of Eyal will sing songs about.]], [[<? Lore.init_pocket_time_data() ?>从前，有一个名为艾德隆的灵体，它比埃亚尔上的一切都要古老。有人称它为救世主，是带来秩序与正义的使者；也有人称它为黑暗之神，只为自娱自乐而散播恐惧。一个几乎与时间本身同样古老的存在，其深远莫测的动机，绝非凡人的这类归类所能形容……但如果你去问艾德隆，它会自称为一个讲故事的人。
 
-这个故事究竟只存在于它的脑海之中，还是映照在整个珊德拉星系里，无人知晓——但艾德隆的故事需要英雄，一如既往。如今，它所需要的英雄是一位战斗大师，一位自吞噬者加库尔的时代以来便再未出现过的大师。它考量了几个不同的人选，认定其中许多都是失败品，有些在宽恕几处失误后或许勉强够格，而最终选定的只有一个。它所选中的主角迎战了摆在<?=Lore.pocket_time_winner.heshe?>面前的每一项挑战，有时游刃有余，常常历经苦战，偶或仅凭运气死里逃生，但最终站在了巅峰之顶，将埃亚尔从它所面临过的最大威胁中拯救了出来<? if Lore.pocket_time_winner.sacrifice then ?>——通过牺牲<?=Lore.pocket_time_winner.heshe?>自己，关闭了巫师们的远行传送门<? end ?>。
+这个故事究竟只存在于它的脑海之中，还是映照在整个珊德拉星系里，无人知晓——但艾德隆的故事需要英雄，一如既往。如今，它所需要的英雄是一位战斗大师，一位自吞噬者加库尔的时代以来便再未出现过的大师。它考量了几个不同的人选，认定其中许多都是失败品，有些只要宽容几处失误或许便勉强够格，而最终选定的只有一个。它所选中的主角迎战了摆在<?=Lore.pocket_time_winner.heshe?>面前的每一项挑战，有时游刃有余，常常历经苦战，偶或仅凭运气死里逃生，但最终站在了巅峰之顶，将埃亚尔从有史以来最大的威胁中解救了出来<? if Lore.pocket_time_winner.sacrifice then ?>——不惜牺牲<?=Lore.pocket_time_winner.heshe?>自己，关闭了巫师们的远行传送门<? end ?>。
 <? if not Lore.pocket_time_winner.sacrifice then ?>
-那之后呢？一旦战役获胜，战斗大师便无事可做了。<?=Lore.pocket_time_winner.heshe?>本可以去寻找更难对付的强敌，但<?=Lore.pocket_time_winner.heshe?>可能找到的对手，要么交手起来毫无意义，要么会直接危及埃亚尔的民众；它们不会为故事增添任何内容。艾德隆本可以引入一个强大到足以最终毁灭<?=Lore.pocket_time_winner.heshe?>的敌人，但那又算是什么结局呢？于是，艾德隆决定让它的主角按<?=Lore.pocket_time_winner.heshe?>的心愿隐退……无论<?=Lore.pocket_time_winner.heshe?>是选择深入无尽地下城走向注定的毁灭，尝试去讨伐阿塔玛森和莱娜尼尔那样不可能战胜的强敌，还是干脆卸甲归田，在收复的夏·图尔堡垒中度过<?=Lore.pocket_time_winner.hisher?>余生。无论如何，故事已经结束；其中已不再有篇幅留给<?=Lore.pocket_time_winner.name?>的余生了。<? end ?>
+那之后呢？一旦战役获胜，战斗大师便无事可做了。<?=Lore.pocket_time_winner.heshe?>本可以去寻找更难对付的强敌，但<?=Lore.pocket_time_winner.heshe?>可能找到的对手，要么交手起来毫无意义，要么会直接危及埃亚尔的民众；这些都无法为故事增添任何色彩。艾德隆本可以安排一个强大到足以彻底终结<?=Lore.pocket_time_winner.heshe?>的强敌，但那又算是什么结局呢？于是，艾德隆决定让它的主角按<?=Lore.pocket_time_winner.heshe?>的心愿隐退……无论<?=Lore.pocket_time_winner.heshe?>是选择深入无尽地下城走向注定的毁灭，尝试去讨伐阿塔玛森和莱娜尼尔那样不可能战胜的强敌，还是干脆卸甲归田，在收复的夏·图尔堡垒中度过<?=Lore.pocket_time_winner.hisher?>余生。无论如何，故事已经结束；其中已不再有篇幅留给<?=Lore.pocket_time_winner.name?>的余生了。<? end ?>
 
-当然，这样一个角色可不能随随便便就被抛弃。故事或许已经结束，但它还可以一遍又一遍地传颂下去；如此一来，有多少愿意倾听这个故事的人，就会有多少位马基·埃亚尔的英雄，每个人听到的、想象出的英雄都与下一个人略有不同。就连讲故事的人自己，也会为这位马基·埃亚尔的英雄构想出更多的情境，心里总在琢磨——要是我能为这第一位战士找到一个旗鼓相当的对手呢？我难道不欠<?=Lore.pocket_time_winner.heshe?>一份奖赏——一场<?=Lore.pocket_time_winner.heshe?>会迫不及待想要参与、又能为<?=Lore.pocket_time_winner.heshe?>带来<?=Lore.pocket_time_winner.heshe?>所苦苦渴求的挑战的战斗吗？那样一场对决，难道不值得书写一番吗？于是，它将<?=Lore.pocket_time_winner.name?>记在心中，许诺每当自己找到或创造出配得上<?=Lore.pocket_time_winner.heshe?>的威胁时，就会想起<?=Lore.pocket_time_winner.heshe?>。
+当然，这样一个角色可不能随随便便就被抛弃。故事或许已经结束，但它还可以一遍又一遍地传颂下去；如此一来，有多少愿意倾听这个故事的人，就会有多少位马基·埃亚尔的英雄，每个人听到的、想象出的英雄都与旁人略有不同。就连讲故事的人自己，也会为这位马基·埃亚尔的英雄构想出更多的情境，心里总在琢磨——要是我能为这第一位战士找到一个旗鼓相当的对手呢？我难道不欠<?=Lore.pocket_time_winner.heshe?>一份奖赏吗——一场<?=Lore.pocket_time_winner.heshe?>迫不及待想要迎战的较量，一场能赐予<?=Lore.pocket_time_winner.heshe?>所苦苦渴求之挑战的战斗？那样一场对决，难道不值得书写一番吗？于是，它将<?=Lore.pocket_time_winner.name?>记在心中，许诺每当自己找到或创造出配得上<?=Lore.pocket_time_winner.heshe?>的威胁时，就会想起<?=Lore.pocket_time_winner.heshe?>。
 
 [b]<?=player.name?>[/b]，你和<?=Lore.pocket_time_winner.heshe?>一样，渴望着一场势均力敌的苦战所带来的刺激与紧张。这个机会，我既欠现世之中的你，也欠身处<?=Lore.pocket_time_winner.hisher?>传说之中的西方天灾；作为回报，我只求你们二人为我献上一场会让埃亚尔人传唱的战斗。]], "_t")
 
@@ -3191,9 +3191,9 @@ t("steam quarry", "蒸汽采石场", "newLore category")
 t("a very old journal (1)", "非常古老的日志 (1)", "_t")
 t([[This is a matter most vexing.  Our digging was going well (if not particularly productively), and those fellows over in Geothermal Surveying told us they'd found a possible heat source, quite near an existing tunnel - but the miners started refusing to go there.  Copious complaints about assorted lesser maladies - nosebleeds, tremors, and general feelings of fear and unease.  On the other hand, a couple claim the vapors down there have done wonders for their clogged pores.
 
-Firing one as an example didn't work, and I have neither the time nor the inclination to get a bunch of layabouts to do their jobs.  I'm bringing in a yeti handler and excavating the whole area.]], [[这是最令人烦恼的事情。我们的挖掘工作进展顺利，尽管谈不上特别有成效。那些进行地热勘测的同事告诉我们，他们找到了一个潜在的热源，就在一个现有的隧道附近——但是矿工们都拒绝去那里，他们纷纷抱怨自己得了各种小病——流鼻血、哆嗦，还有普遍的恐惧和不安。不过，有两个人声称那里的蒸汽对疏通他们堵塞的毛孔大有奇效。
+Firing one as an example didn't work, and I have neither the time nor the inclination to get a bunch of layabouts to do their jobs.  I'm bringing in a yeti handler and excavating the whole area.]], [[眼下这事真是令人头疼至极。我们的挖掘工作原本进展顺利，尽管算不上特别有成效；地热勘测组那帮家伙告诉我们，他们在一条现有隧道附近发现了一处潜在的热源——可矿工们却拒绝去那儿了。他们纷纷抱怨自己闹了各种小毛病——流鼻血、发抖，还有莫名的恐惧和不安。不过，倒有两个人声称底下的蒸汽对疏通堵塞的毛孔大有奇效。
 
-光靠解雇一个人来杀鸡儆猴是没有用的，我既没有时间也没有意愿让这群懒鬼好好干完他们的工作。我准备叫来一个雪人操纵师，把整片区域挖开。]], "_t")
+解雇一个人杀鸡儆猴根本不管用，我既没时间也没兴致去逼着这群懒鬼干好本职工作。我准备叫个雪人操纵师过来，把整片区域挖开。]], "_t")
 t("a very old journal (2)", "非常古老的日志 (2)", "_t")
 t([[Now I've had to fire a yeti handler as well.  The other workers tell me that the yetis would clutch their heads and hurl themselves into the chasm after no more than a few minutes of work in the promising area; we tried replacing the yetis, but then the handler developed a nosebleed as well, and then refused to do more work.
 
@@ -3218,7 +3218,7 @@ section "tome-orcs/data/lore/slumbering-caves.lua"
 
 t("slumbering caves", "沉睡洞穴", "newLore category")
 t("a journal (1)", "一份日志 (1)", "_t")
-t("O #CRIMSON#AMAKTHEL#LAST#!  Rightful ruler of all touched by the sun's light or the core's warmth!  In the era of gods, You innovated when others remained stagnant.  The others were content to work with the same mold - a head, thin skin, a jointed endoskeleton - but You, You had scores of ideas, and even the common threads between them were testaments to flexibility, invention, and adaptability!  The others struggled with stiff, fragile limbs, an easily obstructed windpipe, and one huge mass of vulnerabilities above their torso; You found this form wanting, and proved Your place as the supreme deity by continuing to improve on it.  You gave us arms and legs we could twist into any useful shape we could dream of, and instead of dreadfully fragile eyes and throats, we can see, eat, and breathe through our skin, skin laden with neurons rather than one centralized brain.  Even today, even when unconscious and dismembered, You continue to invent, Your Magic of Creativity tweaking the other gods' creations to see what results.  You are not merely a god of light - You are a god of enlightenment, and all who create owe it to You.", "啊，#CRIMSON#阿马克泰尔#LAST#！凡受阳光照耀或地核温暖的一切，你都是其正统主宰！在诸神的纪元中，你在其他人停滞不前之时开启了伟大的创新。其他诸神满足于同样的模板——一个头、薄薄的皮肤、有关节的内骨骼——但是你，你有无数创意，就连这些创意之间的共同之处，也体现着灵活性、创造性和适应性！当其他诸神还在为僵硬脆弱的四肢、容易堵塞的气管以及躯干上方那一大团脆弱部位苦苦挣扎时，你发现这种形体并不理想，并通过不断改进它证明了自己至高神的地位。你赋予我们四肢，让我们能将它们扭曲成任何想得到的有用形状。我们不必依靠极其脆弱的眼睛和喉咙，而是通过皮肤看见、进食和呼吸；神经元遍布我们的皮肤，而非集中在一个大脑中。即使在今天，即使你已经被肢解，失去意识，你仍然在继续着创造，你的创造之魔法仍在摆弄其他神祇的造物，看看会产生什么结果。你不仅是光明之神——你是启蒙之神，所有的造物者都受到了你的启迪。", "_t")
+t("O #CRIMSON#AMAKTHEL#LAST#!  Rightful ruler of all touched by the sun's light or the core's warmth!  In the era of gods, You innovated when others remained stagnant.  The others were content to work with the same mold - a head, thin skin, a jointed endoskeleton - but You, You had scores of ideas, and even the common threads between them were testaments to flexibility, invention, and adaptability!  The others struggled with stiff, fragile limbs, an easily obstructed windpipe, and one huge mass of vulnerabilities above their torso; You found this form wanting, and proved Your place as the supreme deity by continuing to improve on it.  You gave us arms and legs we could twist into any useful shape we could dream of, and instead of dreadfully fragile eyes and throats, we can see, eat, and breathe through our skin, skin laden with neurons rather than one centralized brain.  Even today, even when unconscious and dismembered, You continue to invent, Your Magic of Creativity tweaking the other gods' creations to see what results.  You are not merely a god of light - You are a god of enlightenment, and all who create owe it to You.", "啊，#CRIMSON#阿马克泰尔#LAST#！凡受阳光照耀或地核温暖的一切，您皆是其正统主宰！在诸神的纪元中，当其他诸神停滞不前之时，唯有您锐意革新。其他诸神满足于沿用同一套模板——一颗头颅、一层薄皮、一副带关节的内骨骼——唯独您胸怀无穷构想，即便这些构想之间的共通之处，也无不彰显着灵变、巧思与适应之力！当其他诸神还在为僵硬脆弱的四肢、容易堵塞的气管，以及躯干上方那一大团要害部位苦苦挣扎时，您看出了这种形体的不足，并以持续的改良证明了自己至高神明的地位。您赐予我们四肢，让我们能将其随心扭转成所能想象的任何实用形态；我们不必依赖极其脆弱的双眼与喉咙，而是凭借皮肤视物、进食与呼吸，神经元遍布周身肌肤，而非集中在一颗大脑之中。即便到了今天，即便您已被肢解、失去意识，您依然未曾停止创造——您的创造魔法仍在微调其他神祇的造物，探寻将会结出何种成果。您不仅是光明之神——您更是启蒙之神，世间一切创造者皆受惠于您。", "_t")
 t("a journal (2)", "一份日志 (2)", "_t")
 t([[Great #CRIMSON#AMAKTHEL#LAST#, forgive me, for I could not prevent the actions of my brethren.  I tried.  We tried.  When they spoke of committing the Great Sin, we argued ferociously, until Caldizar and his apostates did it before we could react in time.  We did our best to avenge this foul deed, and used the Magic of Creativity on as many as we could, blessing them with new forms, and blessing ourselves such that we could do battle with their fortresses; alas, it was nonetheless a war we eventually lost, for what chance did we have against weaponry, power, and mercilessness to which even You fell?  Please, Your Brilliance, understand that we did everything we could.  
 
@@ -3424,11 +3424,11 @@ You want your revenge on my father's people, foul cur?  #{italic}#Come and get i
 
 我不会再犯同样的错误。
 
-你让我看到，兽人之心除了对死亡和毁灭的渴望外空无一物；不论眼前铺开怎样美好的未来，你们都会为了享受与那些希望实现这一未来的理性之人交战的刺激，将其舍弃。你让我看到，我努力超越的偏见从一开始就是对的。你让我看到，父亲唯一的错误，是做得还不够彻底——仅让一个大陆摆脱兽人，并不足以保障我们的安全。必须把你们这一族从整个埃亚尔彻底清除；而这场战争无可避免，因为无论我们怎样努力保留和平的可能，你们都会不断把事态推向战争。然而……你也让我理解了你们为何用这种方式看待世人，把其他所有人都当作威胁自身存续的无理敌人——因为这正是我们对待你们的唯一正确方式。
+你让我看到，兽人之心除了对死亡和毁灭的渴望外空无一物；不论眼前铺开怎样美好的未来，你们都会轻易将其抛弃，只为享受与那些期盼这一未来的理性之人厮杀的快感。你让我看到，我努力超越的偏见从一开始就是对的。你让我看到，父亲唯一的错误，是做得还不够彻底——仅让一个大陆摆脱兽人，并不足以保障我们的安全。必须把你们这一族从整个埃亚尔彻底清除；而这场战争无可避免，因为无论我们怎样努力保留和平的可能，你们都会不断把事态推向战争。然而……你也让我理解了你们为何用这种方式看待世人，把其他所有人都视作毫无理性的生存威胁——因为这正是我们对待你们的唯一正确方式。
 
-我们不会再给你第二次机会。相反，我们会给你一直想要的唯一东西：一场战斗。传送门另一侧，联合王国的军队正等着你。我们过去或为仇敌，或只是勉强共居，如今却因怀有你们永远无法理解的和平与合作愿望而成为真正盟友。我们在开阔战场上列阵，准备展示联合起来的力量。埃尔瓦拉的永恒精灵准备法术，食人魔握紧棍棒；德斯镇与最后的希望城的半身人和人类已经忘却古老敌对，携手调制炼金炸弹、建造巨型傀儡，或带着弓与投石索各就各位；钢铁王座的矮人和夏特尔的自然精灵此前甚至算不上我们的正式盟友，如今也意识到你们的威胁不容忽视。我们的阵线中满是能召唤无数野兽与树人的野性系能力者，以及#{italic}#绝不#{normal}#退让的勇猛战士。就连太阳堡垒也加入了我们，派出一支精锐增援阵线，并迅速训练士兵掌握他们多年来磨炼的魔法技艺——而你们这些无可救赎的野蛮人，正是他们的磨刀石。
+我们不会再给你第二次机会。相反，我们会给你一直想要的唯一东西：一场战斗。传送门另一侧，联合王国的军队正等着你。我们过去或为仇敌，或只是勉强共居，如今却因怀有你们永远无法理解的和平与合作愿望而成为真正盟友。我们在开阔战场上列阵，准备展示联合起来的力量。埃尔瓦拉的永恒精灵准备法术，食人魔握紧棍棒；德斯镇与最后的希望城的半身人和人类已经放下了积年的宿怨，携手调制炼金炸弹、建造巨型傀儡，或带着弓与投石索各就各位；钢铁王座的矮人和夏特尔的自然精灵此前甚至算不上我们的正式盟友，如今也意识到你们的威胁不容忽视。我们的阵线中满是能召唤无数野兽与树人的自然行者，以及#{italic}#绝不#{normal}#退让的勇猛战士。就连太阳堡垒也加入了我们，派出一支精锐增援阵线，并迅速训练士兵掌握他们多年来磨炼的魔法技艺——而你们这些无可救赎的野蛮人，正是他们的磨刀石。
 
-我会手持长剑，等在这光荣联盟的最前线。我，公正之王托拉克，曾把你们从马基·埃亚尔肃清的图库纳之子；我，曾为让你们免于奴役或灭绝而战，如今迫不及待要完成父亲开创的事业。若我战死，图库纳的血脉也将随我断绝；为了彻底决定埃亚尔所有文明人民的命运，我愿意——不，我#{italic}#期待#{normal}#——冒这个风险。
+我会手持长剑，等在这光荣联盟的最前线。我，公正之王托拉克，曾把你们从马基·埃亚尔肃清的图库纳之子；我，曾为让你们免于奴役或灭绝而战，如今迫不及待要完成父亲开创的事业。若我战死，图库纳的血脉也将随我断绝；为了彻底决定埃亚尔所有文明种族的命运，我愿意——不，我#{italic}#期待#{normal}#——冒这个风险。
 
 你这卑劣的恶犬，想向我父亲的人民复仇？#{italic}#那就来报仇吧。#{normal}#
 
@@ -3474,11 +3474,11 @@ t([[Fall.  Suffer.  Lose the hope that drives you, or whatever brutish instinct 
 
 When your shattered mind succumbs to the pain you gave me, I will take it for my own.  I'll give you back just a little of the hope and love I took, so when you're a mere passenger in your own body, I can watch that light grow dark, as you watch your own body finding everyone you love and killing them slowly and painfully.  Their last words will be cursing your name, and you will be both powerless to stop it, and all too aware that it's your own fault for not preventing it sooner.
 
-Then, and only then, will you fully understand what you did to me.]], [[沉沦吧。受苦吧。失去驱使你的希望，或者在你可憎的心智中充当希望的野蛮本能吧。感受你施加给我的痛苦，并明白这痛苦永无止境……你能感觉到它正在侵蚀你继续前行的意志，对吧？
+Then, and only then, will you fully understand what you did to me.]], [[沉沦吧。受苦吧。失去驱使你的希望吧——或者失去在你那可憎头脑里充当希望的任何野蛮本能。感受你带给我的痛苦，明白它永无止境……你能感觉到它正在侵蚀你撑下去的意志，对吧？
 
-当你破碎的心智屈服于你给我的痛苦时，我将把它据为己有。我会把你被我夺走的希望与爱稍微奉还一点，好让你沦为自己躯体中的看客时，我能看着那光芒逐渐黯淡，而你只能眼睁睁看着自己的身躯找到你所爱的每一个人，让他们在痛苦中慢慢死去。他们的遗言将是对你名字的诅咒，而你既无力阻止，又无比清楚这一切都怪你没能早点阻止。
+当你破碎的心智屈服于你加诸我的痛苦时，我将把它据为己有。我会把我夺走的希望与爱稍微还你一点，好在你沦为自己躯体里的旁观者时，我能看着那点微光渐渐熄灭，而你只能眼睁睁看着自己的躯壳找出你爱的每一个人，将他们在痛苦中慢慢折磨致死。他们临终前都会诅咒你的名字，而你既无力阻拦，又无比清楚这一切都怪你没能早点制止。
 
-那时，也唯有那时，你才会真正明白你究竟对我做了什么。]], "_t")
+那时，也唯有那时，你才会彻底明白你究竟对我做了什么。]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/lore/weissi.lua"
@@ -6637,7 +6637,7 @@ t("amethyst", "紫水晶", "_t")
 t("Shocking Touch", "电击之触", "_t")
 t("Gives you the Electric Touch. Higher tiers will chain.", "让你的碰触附带闪电。材质等级较高时，闪电可以连锁。", "_t")
 t("Deflection Field", "偏转力场仪", "_t")
-t("Protect yourself with the Power of Magnetism! Attach this device to your belt and watch those bullets miss every time! (not guaranteed to work every time)", "使用磁场的力量保护你！在你的腰带上安装这个设备，然后轻松躲过子弹吧！（不保证每次都奏效）", "_t")
+t("Protect yourself with the Power of Magnetism! Attach this device to your belt and watch those bullets miss every time! (not guaranteed to work every time)", "用磁场的力量保护自己！把这个装置装在腰带上，看子弹每次都打偏吧！（不保证每次都奏效）", "_t")
 t("Galvanic Retributor", "电力反击装置", "_t")
 t("Fortify your shield with electricity and prepare to unleash GALVANIC RETRIBUTION against your attackers!", "使用电力强化你的盾牌，准备向攻击你的人施放雷电的反击吧！", "_t")
 t("Shocking Edge", "电击之刃", "_t")
@@ -6727,7 +6727,7 @@ t("pearl", "珍珠", "_t")
 t("diamond", "钻石", "_t")
 t("bloodstone", "血滴石", "_t")
 t("Saw Projector", "链锯发射装置", "_t")
-t("A mechanical device for launching a spinning buzzsaw! What else could you want?", "这个机械装置可以发射出一个旋转的链锯飞盘！你还指望什么呢？", "_t")
+t("A mechanical device for launching a spinning buzzsaw! What else could you want?", "这个机械装置可以发射旋转的链锯飞盘！你还能奢求什么呢？", "_t")
 t("Kinetic Stabiliser", "动能稳定装置", "_t")
 t("Helps keep your feet on the ground, but still allows mobility.", "有助于让你站稳脚跟，同时仍能自如行动。", "_t")
 
@@ -7783,8 +7783,8 @@ Learn to master steam technology, battle the terrible Atmos Tribe and ensure dom
 -- untranslated text
 --[==[
 t([[Play as an orc of the Kruk Pride, located on an island near Var'Eyal.
-Learn to master steam technology, battle the terrible Atmos Tribe and ensure dominion of Var'Eyal for your race.]], [[Play as an orc of the Kruk Pride, located on an island near Var'Eyal.
-Learn to master steam technology, battle the terrible Atmos Tribe and ensure dominion of Var'Eyal for your race.]], "init.lua description")
+Learn to master steam technology, battle the terrible Atmos Tribe and ensure dominion of Var'Eyal for your race.]], [[扮演来自克鲁克部落的兽人，该部落位于瓦·埃亚尔附近的一座岛屿上。
+学习掌握蒸汽科技，对抗可怕的气之部族，并确保你的种族统治瓦·埃亚尔。]], "init.lua description")
 --]==]
 
 
@@ -8090,17 +8090,17 @@ Class features:#YELLOW#
 - Enter a psionic gestalt with your steam generators, boosting them#WHITE#
 
 All Tinker classes use Steam for their powers.
-]], [[你找到了一些由先进灵能与科技驱动的极其古老的机器。没有生命心智的灵能从未被认为可能存在。
+]], [[你发现了一些极其古老的机器，它们由先进的灵能与科技驱动。人们从未想过，脱离活体心智的灵能竟能存在。
 现在你可以在创建人物时选择新的职业：#LIGHT_GREEN#灵能射手#WHITE#。
 
-灵能射手是融合灵能与蒸汽科技、形成致命组合的工匠职业，一手持蒸汽枪一手持灵晶。
+灵能射手是将灵能与蒸汽科技致命融合的工匠职业，一手持蒸汽枪，一手持灵晶。
 职业特色：#YELLOW#
-- 将灵晶的攻击投射到你发射的子弹中。
-- 激发敌人的恐惧，削弱敌人，使他们难以抵挡你的枪法。
-- 操纵你的受害者身边的空气。
-- 与你的蒸汽发生器进入灵能格式塔，从而强化它们。#WHITE#
+- 将灵晶攻击投射到你发射的每一发子弹中
+- 激发恐惧以削弱敌人，令他们难以抵挡你的枪火
+- 操纵猎物周遭的空气
+- 与你的蒸汽发生器进入灵能格式塔状态，从而强化它们#WHITE#
 
-所有工匠系职业使用蒸汽作为能量。
+所有工匠系职业都使用蒸汽作为能量。
 ]], "_t")
 
 ------------------------------------------------
@@ -8282,16 +8282,16 @@ Steam is created by special generators and is used to power most technological t
 It is very hard to increase your maximum steam capacity, but it regenerates quickly.
 Use it or lose it fast.
 ]], [[#GOLD#蒸汽#LAST#
-蒸汽是由特殊的发生器产生的，用来为大多数科技产品提供动力。
-增加最大蒸汽容量是非常困难的，但它再生很快。
-要么使用它，要么很快失去它。
+蒸汽由特殊发生器产生，用于驱动大多数科技装置。
+提升最大蒸汽储量十分困难，但它的回复速度很快。
+不抓紧用掉，它很快就会散失。
 ]], "_t")
 t([[#GOLD#Steampower#LAST#
 Your steampower represents how powerful and effective your steamtech abilities are.
 It is similar to Physical Power but is improved with Cunning.
 ]], [[#GOLD#蒸汽强度#LAST#
-你的蒸汽强度表现了你的蒸汽科技能力有多强力。
-这和物理强度机制类似，但是蒸汽强度随灵巧值提升。
+蒸汽强度决定了你的蒸汽科技能力的威力与效果。
+它与物理强度类似，但随灵巧值提升。
 ]], "_t")
 t([[#GOLD#Steamtech critical chance#LAST#
 Each time you deal damage with a steamtech - based attack you may have a chance to perform a critical hit that deals extra damage.

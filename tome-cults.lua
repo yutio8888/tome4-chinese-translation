@@ -872,7 +872,7 @@ t("Portal", "传送门", "_t")
 t("You feel this portal leads to a place from where you are likely to not come back.", "你觉得这个传送门通向一个你可能无法回来的地方。", "_t")
 t("Enter", "进入", "_t")
 t("Save your life and stay!", "保命要紧，留下来吧！", "_t")
-t("#PURPLE#A portal appears inside the Occult Egress, this is likely where the adventurer went!", "#PURPLE#一个传送门在神秘的出口里出现了，大概这里就是那个冒险家所去的地方！", "_t")
+t("#PURPLE#A portal appears inside the Occult Egress, this is likely where the adventurer went!", "#PURPLE#神秘的出口里出现了一道传送门，那个冒险家大概就是去了那里！", "_t")
 t("splattered remains of an adventurer", "一名冒险家被击碎的血肉残骸", "_t")
 t("log entry", "日志条目", "_t")
 t("A paper scrap.", "一张碎纸片。", "_t")
@@ -889,13 +889,13 @@ section "tome-cults/data/lore/dremwarves.lua"
 
 t("Forbidden Cults", "禁忌邪教", "newLore category")
 t("our origins (1)", "我们的起源 (1)", "_t")
-t("I do not remember anything from before. My earliest memories are of these ruins. My people are known as the Drem to the surface dwellers of this world. We are seen as monsters, and perhaps that is not an unfair presumption. We were once mindless creatures roaming the underground, capable only of violence and acting on instinct. \n\nIt is only after these ruins were found that thought finally manifested in our bodies. I am fortunate in that the ruins have gifted me with sublime intelligence. For some, it did not help at all. For others, it barely raised them above mindlessness. Whatever grants us intelligence in these ruins seems to work on a case-by-case basis. Since our self awareness is only a recent thing, we have much we need to learn about the world around us and about ourselves as well.\n\nThere is one question which keeps coming back to me. Why do we exist? Where did we come from? There are many strange things which dwell below the surface, but we are somehow different. The dwarven race bears similarities to us, but they possess a face where we do not. Are we cast from the same mold, but the process went awry somehow?\n\nI strongly believe that Drem and Dwarf do share a common origin. But, what is that origin? Could this simply have been the result of our different environments over the years? I could speculate all day about this, but that would not produce any concrete evidence. I intend to explore these caverns until I can find some clue or fragment of knowledge which will point me in the right direction. I need to know the truth.", [[我不记得以前的事了。我最早的记忆都和这些废墟有关。我的族人被地上的居民称为德瑞姆。我们被视为怪物，也许这并非是一个不公的评价。我们曾经是在地下游荡的无意识生物，只会施暴并凭本能行动。
+t("I do not remember anything from before. My earliest memories are of these ruins. My people are known as the Drem to the surface dwellers of this world. We are seen as monsters, and perhaps that is not an unfair presumption. We were once mindless creatures roaming the underground, capable only of violence and acting on instinct. \n\nIt is only after these ruins were found that thought finally manifested in our bodies. I am fortunate in that the ruins have gifted me with sublime intelligence. For some, it did not help at all. For others, it barely raised them above mindlessness. Whatever grants us intelligence in these ruins seems to work on a case-by-case basis. Since our self awareness is only a recent thing, we have much we need to learn about the world around us and about ourselves as well.\n\nThere is one question which keeps coming back to me. Why do we exist? Where did we come from? There are many strange things which dwell below the surface, but we are somehow different. The dwarven race bears similarities to us, but they possess a face where we do not. Are we cast from the same mold, but the process went awry somehow?\n\nI strongly believe that Drem and Dwarf do share a common origin. But, what is that origin? Could this simply have been the result of our different environments over the years? I could speculate all day about this, but that would not produce any concrete evidence. I intend to explore these caverns until I can find some clue or fragment of knowledge which will point me in the right direction. I need to know the truth.", [[我不记得以前的事了。我最早的记忆都与这些废墟有关。地表居民称我的族人为德瑞姆。我们被视为怪物，也许这种看法并非不公——我们曾经只是在地下游荡、毫无心智的生物，只会施暴并凭本能行事。
 
-直到我们发现这些废墟之后，我们的身体中才浮现了智慧与思想。我很幸运，废墟赋予了我非凡的智慧，而有一些人就没有那么幸运了，他们没有任何变化。对另一些人来说，它只是让他们勉强摆脱了无意识的状态。无论废墟中赋予我们智慧的是什么，它的作用似乎都因人而异。因为我们是刚刚才获得自我意识的，我们有很多需要去了解的东西。我们需要了解我们周围的世界，以及了解我们自己。
+直到发现这些废墟，我们体内才终于萌生了思想。我很幸运，废墟赋予了我非凡的智慧；有些人则毫无变化，另一些人也只是勉强摆脱了浑浑噩噩的状态。无论这废墟中赐予我们智慧的究竟是什么，它的效果似乎因人而异。由于我们刚刚获得自我意识，无论对周遭的世界还是对我们自己，都还有太多需要了解的东西。
 
-有一个问题不断浮现在我的脑海中。我们是从哪里来的？我们为什么存在？在地表之下有许多奇怪的生物，但我们却和它们有所不同。矮人种族与我们有相似之处，但他们有一张脸，而我们没有。也许我们是从同一个模子中铸造出来的，但是这个过程不知何故出错了？
+有一个问题始终萦绕在我心头：我们为何存在？我们从何而来？地表之下栖息着许多奇异的生物，但我们却与它们截然不同。矮人一族与我们颇有几分相似，只是他们有面孔，而我们没有。莫非我们本是同一个模子铸造出来的，只是过程中不知何故出了差错？
 
-我坚信，德瑞姆和矮人确实有共同的起源。但是，我们究竟起源于什么？我们之间的差异，难道仅仅是多年来生活在不同环境中造成的吗？我可以整天猜测这个问题的答案，但这并不能带来任何确凿的证据。我打算探索这些洞穴，直到找到一些能指明研究方向的线索或零星知识。我需要知道真相。]], "_t")
+我坚信德瑞姆与矮人同源。可那源头究竟是什么？我们之间的差异，难道仅仅是漫长岁月中所处环境不同所致？就算我整日揣测，也得不出任何确凿的证据。我打算探索这些洞穴，直到找到能指明方向的线索或只言片语。我必须知道真相。]], "_t")
 t("our origins (2)", "我们的起源 (2)", "_t")
 t([[There were some cave-ins recently around the ruins. After it was safe to investigate, said cave-ins have revealed previously unexplored tunnels. Since I had not made much headway with my research, it was a welcome distraction.
 
@@ -1016,23 +1016,23 @@ How stupid I thought. I'd heard of the halflings being proud but even they weren
 
 I was awestruck at this, this indifferent tone, but I held my tongue as I heard more coughing from the wounded shalore. Deciding what's best for now would be to treat the wounded shaloren I simply walked over to the lean-to. In no time at all I removed the bandages and began to treat their wounds. Quickly the gaps in their skin closed and their bodies began to mend as I used my infusions. While not fully healed as my infusions were used up, the two I treated looked far better off then they were before.
 
-Reaching into my pack to pull out some more infusions to finish my job I heard the leaders voice call out "That's enough." Snapping my head back in amazement I held my tongue no longer saying "Did you not wish for me to treat them?" Diplomatically I received the reply "They don't look like they are going to die anymore now do they? Those infusions you have, they are a finite resource. Maybe you should save them for those who are nearer to death." Calming down a bit I wondered what the shalore was getting at. So I asked the question "What do you mean, save them for who?"]], [[[i]我真的不明白，为什么人们这么容易说出自己的名字。在自然精灵中，我几乎不知道任何人的名字，除了家人或那些被我看做和家人一样重要的人的名字。我记得一个矮人商人曾经来过我的家乡，他似乎认为他所拥有的一切头衔都是有意义的。其实名字毫无意义，我和人类或半身人商人做生意，与和那位矮人做生意没有什么区别。我不需要知道你的名字也能和你交流。[/i]
+Reaching into my pack to pull out some more infusions to finish my job I heard the leaders voice call out "That's enough." Snapping my head back in amazement I held my tongue no longer saying "Did you not wish for me to treat them?" Diplomatically I received the reply "They don't look like they are going to die anymore now do they? Those infusions you have, they are a finite resource. Maybe you should save them for those who are nearer to death." Calming down a bit I wondered what the shalore was getting at. So I asked the question "What do you mean, save them for who?"]], [[[i]我真的不明白，为什么人们这么容易说出自己的名字。在自然精灵之中，除了家人和视同家人者之外，我几乎不知道其他任何人的名字。我记得一个矮人商人曾经来过我的家乡，他似乎认为他所拥有的一切头衔都是有意义的。其实名字毫无意义，我与人类或半身人商人打交道，和跟那位矮人没什么两样。我不需要知道你的名字也能和你交流。[/i]
 
-我们又沉默了片刻。他似乎在心里琢磨那番话的含义，但似乎明白我想问什么。在他思考的时候，我打量着他的外貌。那个永恒精灵面容粗犷，衣着粗陋，腰侧带着箭袋和匕首。我本以为他是个猎人，但他说话的方式似乎有着很强的纪律性。他可能有军事背景，很可能是永恒精灵军队的侦察兵。我还注意到，他手臂上有一道未经处理的伤口，鲜血正顺着胳膊流下。
+我们又沉默了片刻。他似乎在心里琢磨着那番话的含义，但大概明白我的来意。趁他思索之际，我上下打量了他一番。那个永恒精灵面容粗犷，衣着粗陋，腰侧带着箭袋和匕首。我本以为他是个猎人，但他言谈间显得过于严谨克制。他可能有军事背景，很可能是永恒精灵军队的侦察兵。我还注意到，他手臂上有一道未经处理的伤口，鲜血正顺着胳膊流下。
 
-我说：“你应该赶紧处理它。”那人瞥了一眼他的胳膊，只是咕哝着说：“我很快就包扎好。”他所说的“包扎好”使我感到困惑，但我还没来得及问起，他很快就说：“跟我走吧，这里的动物很危险。”他从我身边走过，开始往南走，示意我跟着。听到远处的狼嚎声，我决定最好还是跟着他。我们离开了废弃的楼房。有一些动物注意到了我们，但它们只是看着我们离开这片定居点。
+我说：“你该赶紧处理一下伤口。”那人瞥了一眼自己的胳膊，只是咕哝着说：“我很快就包扎好。”他所说的“包扎好”使我感到困惑，但我还没来得及问起，他很快就说：“跟我走吧，这里的野兽很危险。”他从我身边走过，开始往南走，示意我跟着。听到远处的狼嚎声，我决定最好还是跟着他。我们离开了那些废弃的建筑。有几只野兽注意到了我们，但它们只是在一旁看着我们走出这片定居点。
 
-我们在一条饱经风霜的路上走了几个小时。一路上，那人做了自我介绍。他说出了自己的名字，其他种族似乎通常都会这样做。他说自己是一名游侠，被派去寻找任何留在首都城墙外的永恒精灵。不幸的是，当他聚集人们离开时，狼群袭来并杀死了那座定居点里的所有人。我到来时，他已经丢了弓，是唯一还活着的人；他来救的其他永恒精灵都被狼吃掉了。听完他的故事，我们心情沉重，继续默默前行。又走了一个小时，前方出现了一处有人活动的营地。
+我们在一条饱经风霜的路上走了几个小时。一路上，那人做了自我介绍。他像其他种族常做的那样报上了自己的名字，说自己是一名游侠，被派来搜寻滞留在首都城墙外的永恒精灵。不幸的是，当他聚集人们离开时，狼群袭来并杀死了那座定居点里的所有人。我到来时，他已经丢了弓，是唯一还活着的人；他来救的其他永恒精灵都被狼吃掉了。听完他的故事，我们心情沉重，继续默默前行。又走了一个小时，前方出现了一处有人活动的营地。
 
 当我们走近时，几个穿着斗篷的人从我们身后走出。又有几个手持长剑的人从前方向我们走来，他们停下来朝我的方向看了一会儿。最后又走出一名男性永恒精灵，似乎是这支小队的领队。那位领队声音嘶哑地说：“居民在哪里？”“死了，成了狼的食物。”侦察兵回答说，“我本来也会死的。”领队朝我的方向瞥了一眼，然后说：“我想，这个人和你能够平安回来有关。来吧，我们去营地谈谈。”
 
 领队转身走开了。侦察兵再次示意我跟着他，我们朝着一堆缓缓燃烧的篝火走去。一帮衣衫褴褛的永恒精灵围坐在火堆旁，一个和其他人一样披着厚斗篷的永恒精灵手持长弓在旁守卫。在附近，又有几个永恒精灵躺在看起来是匆忙搭建的简陋棚屋下。他们身上包扎伤口的绷带沾着点点血迹。领队走到附近的一个箱子旁，取出一把弓和一些新绷带递给侦察兵。我脸上很快又出现了困惑的表情，那位领队似乎注意到了这一点。
 
-领队问：“自然精灵，你有什么问题吗？”最终，我决定弄清楚他们为什么不用纹身，很快我就回答说：“怎么还在用绷带，你们没有纹身吗？”领队似乎对此颇感好笑，反驳道：“永恒精灵用纹身？”他笑了起来，好像我讲了什么笑话似的。我能听到一些穿着斗篷的人在背后咯咯笑。领队接着说：“虽说我理解你们可能会用纹身，但我们天性如此，力求超越此类造物。”
+领队问：“自然精灵，你有什么问题吗？”最终，我决定弄清楚他们为什么不用纹身，很快我就回答说：“怎么还在用绷带，你们没有纹身吗？”领队似乎对此颇感好笑，反驳道：“永恒精灵用纹身？”他笑了起来，好像我讲了什么笑话似的。我听到背后几个披着斗篷的人发出阵阵低笑。领队接着说：“虽说我理解你们可能会用纹身，但我们天性如此，力求超越此类造物。”
 
-我对这个反应感到困惑。听到附近受伤的永恒精灵发出的咳嗽，我克制住自己，礼貌地说：“即使可能会因不用而死，你们也坚持不用吗？”听到这句话，领队的脸上展露出凝重的神情，低头看了看棚屋下的永恒精灵。回过头来，领队平静地回答说：“当然不会。”我看向那位永恒精灵，用坚定的语调继续说：“那么，为什么那些受伤的永恒精灵还躺在那里？”听到这句话，他平静地给出了回应：“因为永恒精灵不会随身携带纹身。”
+我对这个反应感到困惑。听到附近受伤的永恒精灵发出的咳嗽，我克制住自己，礼貌地说：“即使可能会因不用而死，你们也坚持不用吗？”听到这句话，领队的脸色顿时变得凝重起来，低头看了看棚屋下的永恒精灵。回过头来，领队平静地回答说：“当然不会。”我看向那位永恒精灵，用坚定的语调继续说：“那么，为什么那些受伤的永恒精灵还躺在那里？”他平静地答道：“因为永恒精灵不会随身携带纹身。”
 
-真是一群愚蠢的家伙。我知道半身人以骄傲著称，但即使是他们也不会这样鲁莽。我把手伸进背包里，拿出了几支纹身，展现在手中。那些永恒精灵看着我手中的纹身，眼神中带着某种奇怪的鄙夷，但他们一句话也没说。最后，我身后的那位侦察兵发话了：“已经死了够多人了，以那两个人的伤势，恐怕撑不过今晚。”我看到领队脸上立刻浮现出不适的表情，但他闭上了眼睛，说道：“自然精灵，如果你希望治疗他们，就随你便吧。”
+真是一群愚蠢的家伙。我知道半身人以骄傲著称，但即使是他们也不会这样鲁莽。我把手伸进背包里，拿出了几支纹身，展现在手中。那些永恒精灵看着我手中的纹身，眼神中带着某种奇怪的鄙夷，但他们一句话也没说。最后，我身后的那位侦察兵发话了：“死的人已经够多了，以那两个人的伤势，恐怕撑不过今晚。”我看到领队脸上立刻掠过一丝不快，但他闭上了眼睛，说道：“自然精灵，如果你希望治疗他们，就随你便吧。”
 
 我被这样冷漠的语气惊到了，但听着那位受伤的永恒精灵的咳嗽声，我没有多说什么。我知道，现在最应该做的就是治疗受伤的永恒精灵，于是我径直走向简陋棚屋。我迅速拆掉了绷带，使用纹身治疗他们的伤口，他们皮肤上的创口很快就闭合了，身体也开始恢复。当我的纹身用完之后，尽管他们还没有完全痊愈，但是比起先前已经好了很多。
 
@@ -1096,27 +1096,27 @@ I don't know much about the arcane even now or how it works, but apparently some
 
 After a while the number of wounded soldiers began to dwindle as most of them didn't require rest after healing themselves. When their numbers began to reach more manageable amounts, the chief healer approached to thank me on behalf of the Shaloren for my efforts. Suddenly remembering the entire reason I had come here to begin with, I noted that I had been fulfilling my end of the bargain. Nodding to this the chief healer looked behind me as a soldier approached and responded "The lieutenant will escort you to the general." I was taken aback by this somewhat but assumed this general held the answers as to the events that had taken place.
 
-The soldier led me to the center of the city where a grand building lay. After meeting with a couple of the guards clad head to toe in shiny plate armor, we were let in. It took several minutes walking through the building’s halls, seemingly walking the building’s entire length to the end of it. Eventually I came to a luxurious looking room, decorations made of stralite and gold lining the walls and displayed pictures of what I assumed to be important figures in Shaloren history. Here I was told to wait, and left by the lieutenant as he entered a nearby room.]], [[[i]我仍然对永恒精灵反对纹身的程度感到十分震惊。似乎他们宁愿冒险赌命，也要避免使用它们。纹身的用途之一是帮助伤者恢复健康，可在永恒精灵看来，它更像是保命的最后手段。更重要的是，他们似乎不明白，拖着不用纹身，长此以往只会让他们用掉更多纹身，因为纹身除了修复他们的皮肉，还得抵御开放伤口的感染。[/i]
+The soldier led me to the center of the city where a grand building lay. After meeting with a couple of the guards clad head to toe in shiny plate armor, we were let in. It took several minutes walking through the building’s halls, seemingly walking the building’s entire length to the end of it. Eventually I came to a luxurious looking room, decorations made of stralite and gold lining the walls and displayed pictures of what I assumed to be important figures in Shaloren history. Here I was told to wait, and left by the lieutenant as he entered a nearby room.]], [[[i]永恒精灵对纹身的抗拒程度至今仍令我震惊。他们似乎宁可拿命去赌，也不愿使用纹身。纹身的用途之一是帮助伤者恢复健康，可在永恒精灵看来，它更像是保命的最后手段。更重要的是，他们似乎不明白，拖着不用纹身，长此以往只会让他们用掉更多纹身，因为纹身除了修复他们的皮肉，还得抵御开放伤口的感染。[/i]
 
-在接下来的几天里，我混合并制作了一些纹身，供永恒精灵使用。工作间里备齐了睡觉所需的一应设施，治疗师经常给我带来基本的主食和饮料。好吧，对永恒精灵来说，这或许只是基本的食物和饮料，但按照自然精灵的标准，我享受到了相当优厚的待遇。我是说，我知道矮人把酒当作日常饮食的一部分；从我拿到的葡萄酒数量来看，永恒精灵显然也一样。不管怎样，我受到的待遇比我预料的要好得多。
+在接下来的几天里，我混合并制作了一些纹身，供永恒精灵使用。工作间里备齐了睡觉所需的一应设施，治疗师常给我送来基本的食物和饮品。好吧，对永恒精灵来说这或许只是家常便饭，但按自然精灵的标准，我享受的待遇已相当优厚。我是说，我知道矮人把酒当作日常饮食的一部分；从我拿到的葡萄酒数量来看，永恒精灵显然也一样。不管怎样，我受到的待遇比我预料的要好得多。
 
 大约到了第四天，我已经做了大量纹身，他们便叫我上去帮忙使用它们。我治疗的许多人已濒临死亡，他们的伤口只做了包扎，没有得到其他处理，已经感染化脓。和在简陋棚屋中治疗那些永恒精灵时一样，我只用纹身把伤者从鬼门关拉回来便停手了。这并非因为纹身不够用，而是永恒精灵不知为何始终固执地排斥纹身。
 
-大约一个星期后，大多数难民都已接受治疗，这时传来消息：一支永恒精灵分遣队与兽人交战后归来了。据说，魔法大爆炸发生时，他们一直在大陆的东部和东部的人类王国并肩作战。事后少数仍然活着的人已经动身返回埃尔瓦拉，但由于无法直接穿越大陆中部而耽搁了。在那些幸存下来的人中，只有几百人设法活着回来。
+大约一个星期后，大多数难民都已接受治疗，这时传来消息：一支永恒精灵分遣队与兽人交战后归来了。据说，魔法大爆炸发生时，他们一直在大陆的东部和东部的人类王国并肩作战。事后少数仍然活着的人已经动身返回埃尔瓦拉，但由于无法直接穿越大陆中部而耽搁了。在那些幸存者中，最终只有几百人活着回到了这里。
 
-到了这时，我已治疗了数百人，至少对这些人有了些同情。但更吸引我注意的是他们所说的自己无法直接前往埃尔瓦拉这一点。米德瓦尔平原位于大陆中部，是一片广阔的平地，放眼望去真的只能看到一片开阔的原野。根据我对这片大陆的基本了解，这片平原是完全开放的，很容易穿越。除非有一支庞大的兽人军队幸存下来并封锁了他们的道路，否则根本没有必要向北绕过这一地区。
+到了这时，我已治疗了数百人，至少对这些人有了些同情。但更引起我注意的是，他们说自己无法直接返回埃尔瓦拉。米德瓦尔平原位于大陆中部，是一片广阔的平地，放眼望去真的只能看到一片开阔的原野。据我对这片大陆的了解，那片平原一马平川，极易通行。除非有一支庞大的兽人军队幸存下来并封锁了他们的道路，否则根本没有必要向北绕过这一地区。
 
 没等我想多久，一名助理治疗师走过来，递给我一个皮袋，里面装着许多奇怪的符片。我取出一片，发现上面刻着发光的印记，似乎有奥术力量在其中流转。当我转过身去问这些是干什么用的时候，却发现治疗师已不在身边，而是去照料进入大楼的士兵了。我正为不知该如何处理这些奇怪的符片而困惑，一名士兵拍了拍我的肩膀，引起了我的注意。随后，他伸手从袋中取出一片。
 
-我转过身去看那个士兵在干什么，注意到他穿的焦黑盔甲上有几道巨大的裂口。有一瞬间，我有些手足无措，因为我的手都拿着符文，无法抓起任何纹身，但随后，我注意到一个奇怪的现象。令人惊讶的是，符片上的印记似乎闪动着变换了形状，随后不知怎么就与士兵的手融为一体。一种淡蓝色的光芒似乎笼罩了士兵的双眼，一股奇怪的能量似乎在他的身体里流动。接下来发生的事情真的让我措手不及，士兵开始喃喃自语，他深深的伤口开始自行愈合。
+我转过身去看那个士兵在干什么，注意到他穿的焦黑盔甲上有几道巨大的裂口。有一瞬间我有些手足无措，因为我双手捧满了符文，腾不出手拿纹身；但紧接着，我注意到了奇特的一幕。令人惊讶的是，符片上的印记似乎闪动着变换了形状，随后不知怎么就与士兵的手融为一体。一种淡蓝色的光芒似乎笼罩了士兵的双眼，一股奇怪的能量似乎在他的身体里流动。接下来发生的事情真的让我措手不及，士兵开始喃喃自语，他深深的伤口开始自行愈合。
 
-我对于士兵身上发生的一切完全不知所措，这名士兵似乎正在我面前自我治愈。随着时间的流逝，淡蓝色的光芒从他的眼睛中消失，双眼恢复了正常的颜色，他的伤口不仅愈合了，而且完全没有受伤的迹象。这是我第一次目睹有人使用符文或治疗法术。我以前听说过法术的使用，但在那时，我甚至不知道符文的存在。我很快便得知，这些符片叫作法力风暴符文，能恢复人体内的法力通路。
+我完全摸不着头脑，这名士兵竟像是正在我眼前自行疗伤。片刻之后，淡蓝色的光芒从他眼中褪去，双眼恢复如常，他的伤口不仅完全愈合，甚至连一丝曾受过伤的痕迹都没留下。这是我第一次目睹有人使用符文或治疗法术。我以前听说过法术的使用，但在那时，我甚至不知道符文的存在。我很快便得知，这些符片叫作法力风暴符文，能恢复人体内的法力通路。
 
-直到现在，我对奥术魔法都不太了解，也不知道它是如何工作的，但据说魔法大爆炸中的某种变化从那时起永久改变了这个世界上魔法的运作方式，虽然通过训练仍然可以召唤魔法的力量，但这比以前困难得多。其他受伤的士兵也以同样的方式接受治疗，他们拿起法力风暴符文，让发光的印记嵌入手、胳膊、腿，或者任何他们想要的身体部位，然后开始施法，迅速治愈自己，有时也治愈其他士兵。
+直到现在，我对奥术魔法依旧所知甚少，也不明白它的运作原理；只听说魔法大爆炸引发了某种剧变，从此永久改变了世间魔法的运转方式，虽然通过训练仍然可以召唤魔法的力量，但这比以前困难得多。其他受伤的士兵也以同样的方式接受治疗，他们拿起法力风暴符文，让发光的印记嵌入手、胳膊、腿，或者任何他们想要的身体部位，然后开始施法，迅速治愈自己，有时也治愈其他士兵。
 
 过了一段时间，受伤的士兵开始减少，因为他们中的大多数人在痊愈后不需要休息。当伤员人数减少到可以应付的程度时，主治医师代表永恒精灵来感谢我的努力。我突然想起我来这里的全部原因，提醒对方我已履行了我这一方的约定。主治医师对此点了点头，并望向我身后；这时一名士兵正走近。主治医师回答说：“中尉会护送你去见将军。”我对此感到有些吃惊，但我猜想这位将军掌握着这些事件的答案。
 
-士兵把我带到市中心，那里有一座宏伟的建筑物。与几名全身穿戴着闪亮板甲的守卫交谈后，我们获准进入。我们沿着楼内的走廊走了几分钟，仿佛穿过了整座建筑，才来到尽头。最后，我来到了一个豪华的房间，墙壁上有着蓝锆石和黄金做成的装饰，并展示了一些我认为是永恒精灵历史上重要人物的画像。在这里，中尉让我等着，然后走进附近的一个房间。]], "_t")
+士兵把我带到市中心，那里有一座宏伟的建筑物。与几名全身穿戴着闪亮板甲的守卫交谈后，我们获准进入。我们沿着楼内的走廊走了几分钟，仿佛穿过了整座建筑，才来到尽头。最后，我来到了一个豪华的房间，墙壁上饰有蓝锆石与黄金打造的纹饰，还悬挂着几幅像是永恒精灵历史重要人物的画像。在这里，中尉让我等着，然后走进附近的一个房间。]], "_t")
 t("Escapades of Fay Willows [Book 1, Chapter 5] - General Aranion Gawaeil", "菲·维莉欧斯的冒险 [第1卷，第5章] - 艾伦尼恩·加威尔将军", "_t")
 t([[[i]General Aranion Gaweil, leader of the Grand Council of Elvala. This was perhaps the first name I ever learned from someone outside my family. While Aranion never gave his name to me personally, the rest of the shaloren certainly banter it around enough to the point that I eventually remembered it. While perhaps there is little to acknowledge from one who readily gives their name, I can perhaps respect Aranion whose name I learned from those around him, and the idolization and fondness that they seemed to speak it with.[/i]
 
@@ -1136,21 +1136,21 @@ Quietly I listened as I was told all of this until everything was relayed to me.
 
 The discomfort within my mind was obviously made clear across the desk, but the general refrained from saying anything, perhaps out of some underlying guilt for his part in the Spellblaze or just due to being unable to say anything that could aid in my aligning my thoughts. For a time we sat in silence, though before long he soon got up and headed towards the window. His back turned I couldn't see his expression, but I could tell he thought heavily in regards to how events had unfolded. [i]Aranion if you are reading this now, know that at least I have forgiven you.[/i] ]], [[[i]艾伦尼恩·加威尔将军，埃尔瓦拉最高议会领袖。这也许是我从家人以外的人口中得知的第一个名字。虽然艾伦尼恩从未亲自告诉我他的名字，但其他永恒精灵实在提起过太多次，以至于我最终记住了。主动报上姓名的人或许没什么值得称道，但艾伦尼恩的名字是我从他周围的人口中得知的，他们提起这个名字时似乎满怀憧憬和热爱，因此他或许值得我尊重。[/i]
 
-不久，士兵又出现了，我被领进了一个更朴素的房间。房间中央有一张桌子，后面有一排窗户，可以看到北面的森林。房间的一边放着一件看起来令人印象深刻的盔甲，中间摆着一件看起来凶悍的武器。走进办公室，我看见一名想来就是将军的人，正在房间角落的一张桌旁翻阅文件。他的周围似乎散发出一种明亮的光环，使周围的永恒精灵看起来黯然失色，尽管我能感觉到，他的心头似乎始终挂着某种沉重的东西。
+不久，士兵又出现了，我被领进了一个更朴素的房间。房间中央有一张桌子，后面有一排窗户，可以看到北面的森林。房间一侧陈列着一套气派非凡的盔甲，正中摆着一件样式凶悍的武器。走进办公室，我看见一名想来就是将军的人，正在房间角落的一张桌旁翻阅文件。他周身仿佛散发着耀眼夺目的气度，令其他永恒精灵相形见绌，尽管我能感觉到，他的心头似乎始终挂着某种沉重的东西。
 
-他用一种严肃而敏锐的目光上下打量着我，然后把我引向房间中间桌子旁边的一个座位。他朝中尉的方向点了点头，护送我前来的中尉便悄悄地离开了房间，关上了门，让我们两个人呆着。我依言坐下，而那个人坐在另一边的另一张椅子上。几乎就在他坐下的同时，他开始说道：“根据治疗师告诉我的情况，和游侠们给我的报告，你花了几天时间帮助照顾许多受伤的永恒精灵，为此我向你表示真诚的感谢。”
+他用一种严肃而敏锐的目光上下打量着我，然后把我引向房间中间桌子旁边的一个座位。他朝中尉的方向点了点头，护送我前来的中尉便悄悄地离开了房间，关上门，留下我们二人独处。我依言坐下，他则在桌子的另一侧落座。几乎就在他坐下的同时，他开始说道：“根据治疗师告诉我的情况，和游侠们给我的报告，你花了几天时间帮助照顾许多受伤的永恒精灵，为此我向你表示真诚的感谢。”
 
-我还没来得及说什么，那位永恒精灵又接着说了下去，“我不得不说，当我得知你的消息时，我有些难以置信。我的几个顾问提出要见你，但得知来了一个自然精灵，我决定亲自来看看你。据我所知，在过去的四千年里，你们中很少有人踏出森林。你可能是我有生之年见到的唯一一个自然精灵，我可不会错过亲眼见一见你们自然精灵的机会。”说完这句话，永恒精灵轻轻笑了起来，但我感到十分恼火。如果我来这里是有原因的话，这原因显然不是被别人当做珍奇动物一样盯着看。
+我还没来得及说什么，那位永恒精灵又接着说了下去，“我不得不说，当我得知你的消息时，我有些难以置信。我的几个顾问提出要见你，但得知来了一个自然精灵，我决定亲自来看看你。据我所知，在过去的四千年里，你们中很少有人踏出森林。你可能是我有生之年见到的唯一一个自然精灵，我可不会错过亲眼见一见你们自然精灵的机会。”说完这句话，永恒精灵轻轻笑了起来，但我感到十分恼火。就算我来这里真有什么理由，也绝不是为了让人像看珍奇异兽一般盯着打量。
 
-将军深吸一口气，继续说道：“然而，在继续讨论之前，我觉得有必要问，为什么？是什么迫使你离开了森林，来到永恒精灵的土地？”他的问题使我停顿了一会儿。初见魔法大爆炸的惨状时，我曾满心渴望杀戮，如今那份嗜血的冲动早已消退。真的，我已经再也没有理由来这里了。过了一会儿，我用严厉的语气回答说：“我需要说明什么理由吗？”这个相当直截了当的回答，似乎让他迅速露出一丝坏笑。
+将军深吸一口气，继续说道：“然而，在继续讨论之前，我觉得有必要问，为什么？是什么迫使你离开了森林，来到永恒精灵的土地？”他的问题使我停顿了一会儿。初见魔法大爆炸的惨状时，我曾满心渴望杀戮，如今那份嗜血的冲动早已消退。说真的，我已再无留在这里的理由。过了一会儿，我用严厉的语气回答说：“我需要说明什么理由吗？”这个相当直截了当的回答，似乎让他迅速露出一丝坏笑。
 
-他狡黠地说：“好吧，我想如果一个自然精灵有任何理由离开你的森林来到这里，那就是血腥屠杀他们遇到的任何一个永恒精灵。”我想那时的我就像一本摊开的书，他透过我的外表，把我内心的想法看得一清二楚。我退缩了一点，似乎证实他看透了我内心的想法。对此，他似乎放松了一点，然后说：“很明显，有些事情改变了你的想法，因为据我所知，你没有杀害任何永恒精灵，事实上还为我的人民提供了珍贵的帮助。为此，我会告诉你我所知道的一切。”
+他狡黠地说：“嗯，我想，若说有什么理由能让一名自然精灵离开你们的森林来到这里，那多半是为了对沿途遇见的永恒精灵大开杀戒吧。”我想那时的我就像一本摊开的书，他透过我的外表，把我内心的想法看得一清二楚。我退缩了一点，似乎证实他看透了我内心的想法。对此，他似乎放松了一点，然后说：“很明显，有些事情改变了你的想法，因为据我所知，你没有杀害任何永恒精灵，反而为我的族人提供了宝贵的帮助。为此，我会告诉你我所知道的一切。”
 
-随后，永恒精灵向我讲述了导致眼下局面的那些事情。我了解到，在陆地上发生的灾难的名字叫做魔法大爆炸，最初的目的是为了打败那些劫掠整片大陆的兽人。虽然永恒精灵们有着美好的意图，但负责施法的法师们没能控制住他们试图驾驭的巨大能量，并在一股毁灭性的能量浪潮中烧毁了兽人、他们自己和整个马基·埃亚尔。各种各样毁灭性的灾害席卷了整个大陆，其中一些或许甚至并非来自我们的世界。
+随后，永恒精灵向我讲述了导致眼下局面的那些事情。我了解到，席卷大地的这场灾祸名为“魔法大爆炸”，最初是为了击退肆虐大陆的兽人而发动的。尽管永恒精灵初衷良善，负责施法的法师们却没能驾驭住那股磅礴的能量，最终令毁灭性的能量狂潮吞噬了兽人、他们自己，乃至整个马基·埃亚尔。各种各样毁灭性的灾害席卷了整个大陆，其中一些或许甚至并非来自我们的世界。
 
-我静静地听着，直到他把这一切讲完。当他给我讲完魔法大爆炸的故事时，对于该如何评价永恒精灵的行为，我心情复杂。一方面，魔法大爆炸的破坏在世界各地蔓延开来，留下了或许永远无法愈合的伤疤，但我明白，他们采取行动是为了阻止他所认为的前所未有的威胁。由于他们的行为，我知道所有的永恒精灵现在都在承受着极其巨大的困难，我想，这样的惩罚对于他们已经足够了。
+我静静地听着，直到他把这一切讲完。当他给我讲完魔法大爆炸的故事时，对于该如何评价永恒精灵的行为，我心情复杂。一方面，魔法大爆炸的破坏在世界各地蔓延开来，留下了或许永远无法愈合的伤疤，但我明白，他们采取行动是为了阻止他所认为的前所未有的威胁。我也明白，他们此举已令所有永恒精灵陷入深重的苦难，我想，这样的惩罚对他们而言已然足够。
 
-坐在桌子另一边的将军显然看出了我心里的不安，但是将军什么也没说。也许，这是因为他在魔法大爆炸中所扮演的角色带来的潜在的内疚感，或者，这仅仅是因为他不能说任何有助于我理顺思路的话。我们沉默地坐了一会儿，不久他就站起来朝窗户走去。他背对着我，我看不到他的表情，却能察觉他正心情沉重地思索着事态如何演变至此。[i]艾伦尼恩，如果你现在正在读这本书的话，请知道，至少我已经原谅了你。[/i] ]], "_t")
+坐在桌子另一边的将军显然看出了我心里的不安，但是将军什么也没说。或许是因自己在魔法大爆炸中难辞其咎而心怀愧疚，又或许只是找不到什么话能帮我理清思绪。我们沉默地坐了一会儿，不久他就站起来朝窗户走去。他背对着我，我看不到他的表情，却能察觉他正心情沉重地思索着事态如何演变至此。[i]艾伦尼恩，如果你现在正在读这本书的话，请你明白，至少我已经原谅了你。[/i] ]], "_t")
 t("Escapades of Fay Willows [Book 1, Chapter 6] - Leaving Elvala", "菲·维莉欧斯的冒险 [第1卷，第6章] - 离开埃尔瓦拉", "_t")
 t([[[i]At the time I had thought Aranion to be quite paranoid, but his ability to perceive the thoughts of others and the activities taking place in the world can be described as unnaturally accurate. While the group that instigates the Spellhunt remains unknown while I write this, they were out there and I would witness their activities firsthand.[/i]
 
@@ -1174,23 +1174,23 @@ Thanking the general, I was then escorted to a small circle in which a runic des
 
 Putting the chest in my pack, I began to make my way towards the road leading to the gates as well. I did not know this but what I thought would be a brief stop on my way back to my home forests would soon herald the start of another adventure for me. I would find atrocities within the home of the Nargols that would only be dwarfed by the devastation caused by the Spellblaze. Such were the earlier events of what would soon be called the Spellhunt, which even now spreads over the face of Maj'Eyal, and threatens to throw all the races ever closer to oblivion.]], [[[i]当时我认为艾伦尼恩相当偏执，但他洞察他人想法和世间动向的能力，可以说准确得异乎寻常。虽然在我写下这些文字时，煽动魔法狩猎的组织仍然不为人知，但他们确实存在，而我也将亲眼目睹他们的活动。[/i]
 
-过了一会儿，永恒精灵终于问：“现在，你打算怎么办？”我想，这是一个好问题。“我还没有真正想过，”我回答。尽管他仍然背对着我，我能感觉到他后脑勺传来的笑意。他转向我，似乎在问：“我想你很可能会回到你的森林，但也许在路上你可以做些什么来帮助我们永恒精灵。你愿意替我们运送一些援助物资吗？”看来我又要被利用了，我想，不过我随即对这个请求有些疑惑。
+过了一会儿，永恒精灵终于问：“现在，你打算怎么办？”我想，这是一个好问题。“我还没有真正想过，”我回答。尽管他仍背对着我，我却仿佛能隔着他的后脑勺察觉到那抹得意的笑意。他转过身来，试探着问道：“我想你多半是要回森林去了，不过或许顺路能帮我们永恒精灵一个小忙。你愿意替我们运送一批援助物资吗？”看来我又要被利用了，我想，不过我随即对这个请求有些疑惑。
 
-出于好奇，我问道：“我想，在你告诉我这些之后，你会尽力争取人们对永恒精灵尚存的善意。援助物资由一位永恒精灵官方使者送去，不是更好吗？”将军郑重地回答说：“我不介意这么做，但现在对于任何永恒精灵来说，离开埃尔瓦拉都太危险了。在你到达埃尔瓦拉之前，一群来自西部的人类愤怒地进攻了我们的边境。你从边远居民点救出的那些永恒精灵中，许多人并非因魔法大爆炸而遭殃，而是遭到了科纳克人平民和农民的愤怒袭击。”
+出于好奇，我问道：“听你说了这么多，我本以为你会设法为永恒精灵挽回仅存的善意。援助物资由一位永恒精灵官方使者送去，不是更好吗？”将军郑重地回答说：“倒不是我不想这么做，只是眼下对任何永恒精灵而言，离开埃尔瓦拉都太过危险。在你到达埃尔瓦拉之前，一群来自西部的人类愤怒地进攻了我们的边境。你从边远居民点救出的那些永恒精灵中，许多人并非因魔法大爆炸而遭殃，而是惨遭愤怒的科纳克平民与农夫袭击。”
 
-我能感觉到他的语气变得沉重，他继续说：“然后他们来到埃尔瓦拉，想要对我们做同样的事情。也许你穿过埃尔瓦拉帷幕进来时，已经看到了他们的一些尸体。”他沉默了片刻，我也渐渐体会到了他这番话的分量。紧接着，他又用正常的语气继续说：“当然，让我无法派出特使的，并不只是人们一时的愤怒，还有人在煽动其他地方的人民采取行动。我不知道是谁，也不知道是什么组织在这么做，但是我听到了那些人类高喊着的口号，所以深感忧虑。”
+我能感觉到他的语气变得沉重，他继续说：“然后他们来到埃尔瓦拉，想要对我们做同样的事情。也许你穿过埃尔瓦拉帷幕进来时，已经看到了他们的一些尸体。”他沉默了片刻，我也渐渐体会到了他这番话的分量。紧接着，他又用正常的语气继续说：“当然，让我无法派出特使的，并不只是人们一时的愤怒，还有人在煽动其他地方的人民采取行动。我不知道是谁，也不知道是什么组织在这么做，但我听闻那些人类高喊的口号，对此深感忧虑。”
 
-将军的视线和我交汇，他严肃的态度吸引了我。我迫不及待地问：“他们喊了什么？”他用和之前一样严肃的语气说：“他们高喊，‘永恒精灵要为魔法大爆炸付出代价！’”我有些不解地问：“他们对你发怒本就有理由，你为什么要害怕几句表达愤怒的话呢？”对此，我得到了坚定的回答，“因为只有少数人知道，我们把我们的宏伟计划称为‘魔法大爆炸’。对于其他种族的领袖，甚至是你的国王和王后，我们只提到，我们将利用夏·图尔废墟来完成一项伟大的魔法壮举。有人告诉那些人类平民是我们干的，可那人说漏了嘴，用了这个名字。我看得出，有人正在针对我的族人进行某种秘密行动。”
+将军的目光与我交汇，那份凝重让我移不开眼。我迫不及待地问：“他们喊了什么？”他用和之前一样严肃的语气说：“他们高喊，‘永恒精灵要为魔法大爆炸付出代价！’”我有些不解地问：“他们对你发怒本就有理由，你为什么要害怕几句表达愤怒的话呢？”他斩钉截铁地答道：“因为只有极少数人知道，我们把那项宏大计划称作‘魔法大爆炸’。对于其他种族的领袖，甚至是你的国王和王后，我们只提到，我们将利用夏·图尔废墟来完成一项伟大的魔法壮举。有人告诉那些人类平民是我们干的，可那人说漏了嘴，用了这个名字。我看得出，有人正在针对我的族人进行某种秘密行动。”
 
-我沉默了一会儿，最后才从座位上站起来。我做出了最后的决定，坚定地说：“那我就替你运输你的援助物资。你要我怎么办？”将军放松下来，马上回答我说：“想必你也清楚，永恒精灵并不常用纹身或其他任何自然疗法。不过，我们确实储存了不少原料，把它们送去援助其他地方，更能派上用场。我会采购一个特殊的箱子，可以用来储存所有能匀出来的原料，让你把它送到附近的纳格尔王国。现在，许多来自其他种族的难民涌入他们的首都，他们可能没有足够的原料来制造他们需要的所有纹身。”
+我沉默了一会儿，最后才从座位上站起来。我做出了最后的决定，坚定地说：“那我就替你运送这批援助物资吧。你要我怎么做？”将军放松下来，马上回答我说：“想必你也清楚，永恒精灵并不常用纹身或其他任何自然疗法。不过，我们确实储存了不少原料，把它们送去援助其他地方，更能派上用场。我会备好一个特制的箱子，装下所有能匀出来的原料，由你送往附近的纳格尔王国。眼下许多外族难民正涌入他们的首都，他们恐怕缺乏足够的原料，难以调配出所需的全部纹身。”
 
 我点头示意，准备离开，但将军举起手示意我停下。他走回我进门时他所在的那张桌子旁。永恒精灵先看了我一眼，再转身拿了些东西，随后走近我，把一个符文紧紧地压在我的手掌上，使它发出粉红色的光芒，然后说：“无论你身在何处，都可以用这个返回符文重新进入埃尔瓦拉。我们随时都会欢迎你回来。”将军点了点头，又递给我一张申请单，让我从他的游侠那里领取一些旅行装备。
 
-第二天，在见过游侠军需官并做好准备后，我朝着城门走去，在那里，我最后一次见到了将军，随行的还有一小队法师，以及各种全副武装、身穿重甲的保镖。当我接近他们时，将军说法师们会把我传送到一个靠近半身人城市的地方。然后，他递给我一个小巧、几乎没有重量的箱子，和一些上面有永恒精灵官方徽章的文件。尽管我意识到这些文件可能是一份外交文书，但我仍摸不着头脑：这个箱子是做什么用的？我被指派运送的纹身材料又在哪里？
+第二天，在见过游侠军需官并做好准备后，我朝着城门走去，在那里，我最后一次见到了将军，随行的还有一小队法师，以及数名全副武装、披挂重甲的护卫。当我接近他们时，将军说法师们会把我传送到一个靠近半身人城市的地方。然后，他递给我一个小巧、几乎没有重量的箱子，和一些上面有永恒精灵官方徽章的文件。尽管我意识到这些文件可能是一份外交文书，但我仍摸不着头脑：这个箱子是做什么用的？我被指派运送的纹身材料又在哪里？
 
-当我问起这个问题时，其中一个法师走近我，从我身上取下这个箱子，并展示了它的用途。他拿出了一些储存在里面的纹身材料——看起来远远超过了箱子本身的容量。当他把装满的箱子还给我的时候，将军告诉我，当我到达纳格尔王国的大门时，我所要做的就是出示文件，纳格尔的卫兵会拿走箱子。我很可能会被允许进入他们的首都，并可以从那里购买任何我可能需要的额外用品。说完，将军就递给我一袋金币。
+当我问起这个问题时，其中一个法师走近我，从我手中接过箱子，示范起它的用途。他拿出了一些储存在里面的纹身材料——看起来远远超过了箱子本身的容量。当他把装满的箱子还给我的时候，将军告诉我，到了纳格尔王国城门前，我只需出示文书，纳格尔卫兵便会收下箱子。他们多半会放我进城，我也可以在城里采买所需的其他补给。说完，将军就递给我一袋金币。
 
-我感谢将军，然后被护送到一个画有符文图案的小圆圈中。法师们开始吟诵，双手交织比划。我的视线模糊起来，四周的景物仿佛也在舞动。随后，随着埃尔瓦拉的景象渐渐消散，枯死的树木和附近一条黑色的河流在我眼前逐渐清晰起来。当我的视力恢复时，我听到了完全不同的声音，意识到自己到了一个全新的地方。我走出去，走进一片空地，下面是一片被炸毁的山坡。当我环顾四周寻找方向时，我可以看到许多矮人、人类和半身人朝着一座大城市的破败城门涌去，看来这座城市就是纳格尔王国的首都。
+我感谢将军，然后被护送到一个画有符文图案的小圆圈中。法师们开始吟诵，双手交织比划。我的视线模糊起来，四周的景物仿佛也在舞动。随后，随着埃尔瓦拉的景象渐渐消散，枯死的树木和附近一条黑色的河流在我眼前逐渐清晰起来。当视线重新清晰时，耳畔传来迥然不同的声响，我意识到自己已置身于一处全新的地方。我走出去，走进一片空地，下面是一片被炸毁的山坡。当我环顾四周寻找方向时，我可以看到许多矮人、人类和半身人朝着一座大城市的破败城门涌去，看来这座城市就是纳格尔王国的首都。
 
 我把箱子放进背包里，开始朝通往大门的路走去。我原以为这只是我回到家乡森林的路途中的短暂停留，却不知道这预示着我又一次冒险的开始。我在纳格尔王国境内目睹了种种暴行，其规模也只有魔法大爆炸造成的破坏能够盖过。这便是后来被称为魔法狩猎的事件的开端；它至今仍在马基·埃亚尔蔓延，并有可能把各个种族推向毁灭的边缘。]], "_t")
 t("Escapades of Fay Willows [Book 2, Chapter 1] - At The Gates", "菲·维莉欧斯的冒险 [第2卷，第1章] - 大门口", "_t")
@@ -1210,23 +1210,23 @@ Inside a motley collection of halflings, humans, and dwarves sat at various tabl
 
 I clenched my teeth a bit. I wondered if I might be in trouble. Again however the human made another quick statement, "Don't worry, I don't think you'll find anyone disagreeing with what you did to him and I was thinking of doing the same anyway. He would have eventually been lynched for saying things as he did. Someone would have silenced him sooner or later." Curious as to what the messenger just said I cautiously replied, "What do you mean?" To this the messenger raised an eyebrow before stating, "What? You think that any of the guards here would stop someone like that halfling from being killed? Such incidents have become common place nowadays."
 
-Soon smiling at me, the messenger began to gesture towards a nearby seat. I wasn't much interested in chatting with him, but thinking perhaps he may be able to inform me a bit of events I decided to accept his offer. I moved to sit down, ordering some food to eat. The messenger began making small talk, noting the devastation wrought from the Spellblaze, viciously attacking 'the mages' within each of his sentences, and lamenting the loss of some of his friends. For a time I let him talk as I ate my food. Oddly enough, the messenger didn't give me his name or ask for my own; perhaps being at least somewhat knowledgeable of Thaloren customs in that regard. I didn't actually notice this when I talked to him initially, only realizing it due to later events that would unfold.]], [[[i]表面上，纳格尔人似乎完全掌控着局势，实际上却远非如此。为了减少麻烦，他们竭力没收进城难民身上一切能找到的魔法物品，并把他们的领袖们藏起来，以免这些人因在魔法大爆炸中所扮演的角色而遭到暗杀。军队中的施法者也被送到地下，既是顾虑自身处境的危险，也是不愿进一步激怒已经愤怒的市民。[/i]
+Soon smiling at me, the messenger began to gesture towards a nearby seat. I wasn't much interested in chatting with him, but thinking perhaps he may be able to inform me a bit of events I decided to accept his offer. I moved to sit down, ordering some food to eat. The messenger began making small talk, noting the devastation wrought from the Spellblaze, viciously attacking 'the mages' within each of his sentences, and lamenting the loss of some of his friends. For a time I let him talk as I ate my food. Oddly enough, the messenger didn't give me his name or ask for my own; perhaps being at least somewhat knowledgeable of Thaloren customs in that regard. I didn't actually notice this when I talked to him initially, only realizing it due to later events that would unfold.]], [[[i]表面上，纳格尔人似乎完全掌控着局势，实际上却远非如此。为了减少麻烦，他们竭力没收进城难民身上一切能找到的魔法物品，并把领袖们藏匿起来，以免他们因卷入魔法大爆炸而遭暗杀。军队中的施法者也转入地下，既是顾虑自身处境危险，也不愿进一步激怒群情激愤的市民。[/i]
 
 我沿着被炸毁的山坡缓慢而小心地走下去，又踩着露出水面的几块岩石过了河。我穿过烧焦的草地，加入了向城门走去的难民队伍。我等了很久，守卫缓慢地检查马车，盘问过关的人。看起来似乎没人被拒之门外；走近后，我看到一个矮人因为守卫没收了他的一件物品而大声叫嚷。即使获准进城，他仍不停叫嚷，每走一步都喷出一串矮人脏话。
 
 等前面十来个人接受守卫检查后，终于轮到我了。我立即递出将军给我的文件，离我最近的守卫注意到上面的徽章，便示意另一名守卫过来。两人一起看过文件，低声交谈了几句，随后其中一人拿着文件快步跑向附近的塔楼。不久，那名守卫回来了，身后还跟着另一个半身人。从他那完美无瑕的盔甲来看，我很快意识到此人一定是他们的上级。
 
-他缓缓而有条不紊地走向我，他的目光似乎把我看穿了。他站在我面前，抬头看着我的眼睛，我则低头望着他。然后，他突然转过身，示意其中一个士兵过来。那名士兵立即上前并伸出了双手，意味着我现在应该交出那个箱子了。我打开背包，把箱子交给了他。在拿到箱子之后他立即点头示意，然后迅速带着箱子离开。只看见他冲进大门，绕过墙之后，就消失在视野之外了。另一名士兵走向我，然后用礼貌的口吻说道，“欢迎来到纳格尔王国”。
+他缓缓而有条不紊地走向我，他的目光似乎把我看穿了。他站在我面前，抬头看着我的眼睛，我则低头望着他。然后，他突然转过身，示意其中一个士兵过来。那名士兵立即上前并伸出了双手，意味着我现在应该交出那个箱子了。我打开背包，把箱子交给了他。接过箱子后，他立刻点头示意，随即带着箱子匆匆离去。只见他冲进城门，绕过城墙便没了踪影。另一名士兵走上前来，礼貌地说道：“欢迎来到纳格尔王国。”
 
 随后，我被领进了大门，守卫们继续搜查并询问我身后的难民。环顾四周，我看到许多帐篷和仓促搭建的棚屋，很可能是用来安置涌入城市的难民。难民们无所事事地坐着，仿佛失去了所有目标。一些人死气沉沉地望向西方，很可能望着他们被迫离开的定居点；另一些人茫然地望着天空，仿佛还在等待更多死亡像魔法大爆炸时那样从天而降。
 
-眼前的景象和空气中弥漫的失落感让我心生悲伤，我决定继续前进。我朝着居民的房屋走去，街道上散落着建筑物的废墟，一些房子的屋顶和墙壁都倒塌了。我能从一幢损坏的房屋的石缝中看到一户半身人人家。再往前走，地上有一个酒馆的木招牌。这时我感到有点饿了，就朝招牌旁边的房子走去，希望能够买些食物。
+眼前的景象和空气中弥漫的失落感让我心生悲伤，我决定继续前进。我朝着居民的房屋走去，街道上散落着建筑物的废墟，一些房子的屋顶和墙壁都倒塌了。透过一幢破损房屋的石缝，我看到里面有一户半身人。再往前走，地上有一个酒馆的木招牌。这时我感到有点饿了，就朝招牌旁边的房子走去，希望能够买些食物。
 
 酒馆里，形形色色的半身人、人类和矮人分坐在各张桌旁。这里比外面的难民营热闹一些，有人在交谈，有人在赌博。我走进酒馆时，一个人类立刻注意到我，走过来说：“嘿，你不就是之前那个自然精灵吗？没错，就是你。”我不知道这个人类是谁，不由得怀疑他是不是疯了。他似乎察觉到我的疑惑，赶紧说道：“啊，你大概不认识我了。我就是当时在北边那家酒馆里的信使。你或许还记得，我之前和那个艾德瑞尔半身人蠢货争论过。”
 
 我微微咬紧牙关，心想自己会不会惹上麻烦。然而，那个人类又赶紧补充道：“别担心，我觉得这里不会有人反对你对他做的事，反正我本来也打算这么干。他迟早会因为那些话被人处以私刑，早晚会有人让他闭嘴。”我对信使的话感到好奇，谨慎地问：“你是什么意思？”信使挑了挑眉，说：“怎么？你觉得这里的守卫会阻止别人杀掉那种半身人吗？如今这种事已经司空见惯了。”
 
-随后，信使微笑着看向我，对着附近的座位打手势。我不是很想和他聊天，但是考虑到他或许能够告诉我一些情报，我决定接受他的邀请。我走过来坐下，点了一些吃的充饥。信使开始闲聊，谈起魔法大爆炸造成的破坏，句句都在恶毒地攻击“法师们”，还为失去一些朋友而哀叹。我一边吃饭，一边听他讲了一阵。奇怪的是，这位信使并没有告诉我他的名字，也没有问我的，或许他至少在这方面对自然精灵的风俗有一定的了解。一开始和他交谈时，我并没有注意到这一点，直到后来发生了一些事，我才意识到。]], "_t")
+随后，信使朝我笑了笑，伸手示意我坐到旁边的位子上。我不是很想和他聊天，但是考虑到他或许能够告诉我一些情报，我决定接受他的邀请。我走过来坐下，点了一些吃的充饥。信使开始闲聊，谈起魔法大爆炸造成的破坏，句句都在恶毒地攻击“法师们”，还为失去一些朋友而哀叹。我一边吃饭，一边听他讲了一阵。奇怪的是，这位信使并没有告诉我他的名字，也没有问我的，或许他在这方面多少了解一点自然精灵的习俗。一开始和他交谈时，我并没有注意到这一点，直到后来发生了一些事，我才意识到。]], "_t")
 t("Escapades of Fay Willows [Book 2, Chapter 2] - Exchange of Information", "菲·维莉欧斯的冒险 [第2卷，第2章] - 交换情报", "_t")
 t([[[i]You know, it is really hard to know someone. The messenger was a good example of this, as I would soon find out. I had pegged him for being a disgruntled human that had suffered greatly because of the Spellblaze. In reality he was much more than just disgruntled, and I believe he may have been a member of the group instigating the Spellhunt. I'm sure he and the others who had left after with that human in the dark cloak died taking part in a nefarious plot that I would learn the day after. But did he die willingly? That's the real question I think about now in regards to him.[/i]
 
@@ -1246,25 +1246,25 @@ Cautiously I asked in as angry of a voice as I could muster, "Spellblaze, is tha
 
 Obviously the messenger was likely part of whatever group the shalore general had feared. I could tell that the messenger most definitely was in whatever schemes were being orchestrated too, and possibly ones that required secrecy as confirmed from the cloaked man from before. I considered going to his little gathering of friends, but I wasn't really interested in participating in whatever scheme they were going to partake in, and I could sense a feeling of danger as well. "I thank you for the offer, but I must decline" I finally said. To this I got a raised eyebrow as he quickly stated back, "Really, I would think a thalore such as yourself would jump at a chance to exact retribution against any who defile nature as has been done?"
 
-His words made me think for a moment, but I simply got up and left. I remember him calling out that should I change my mind, that I would be 'welcomed as a new initiate for sure'. The sun had begun to set in the sky as I left the building. Figuring I should look for a place to stay for the night I found an inn and purchased a room. I figured that in the morning I would go to the market and buy some food and supplies for my journey home. I slept soundly until early in the morning before the sun had begun to rise when the sounds of screaming filled my ears. Wondering what was going on I looked out the window of my room to see fire and smoke rising from a large building in the distance.]], [[[i]你知道吗，了解一个人真的很难。我很快就发现那个信使就是一个很好的例子。我原来以为他是一个因为遭受了魔法大爆炸而心怀不满的人。实际上，他不仅仅是内心不满，我相信他或许还是那个煽动魔法狩猎的组织的成员。我很确信，他以及其他随那个披着深色斗篷的人类离开的人，都因参与一场我次日才得知的邪恶阴谋而死。但他是自愿死去的吗？这是我如今想到他时真正思考的问题。[/i]
+His words made me think for a moment, but I simply got up and left. I remember him calling out that should I change my mind, that I would be 'welcomed as a new initiate for sure'. The sun had begun to set in the sky as I left the building. Figuring I should look for a place to stay for the night I found an inn and purchased a room. I figured that in the morning I would go to the market and buy some food and supplies for my journey home. I slept soundly until early in the morning before the sun had begun to rise when the sounds of screaming filled my ears. Wondering what was going on I looked out the window of my room to see fire and smoke rising from a large building in the distance.]], [[[i]你知道吗，了解一个人真的很难。我很快就发现那个信使就是一个很好的例子。我原以为他只是个因魔法大爆炸而饱受苦难、心怀不满的人。实际上，他不仅仅是内心不满，我相信他或许还是那个煽动魔法狩猎的组织的成员。我很确信，他和后来随那名身披深色斗篷的人类一同离开的几人，都死于一场我次日才得知的邪恶阴谋。但他是自愿赴死的吗？如今每当想起他，这才是真正萦绕在我心头的问题。[/i]
 
 吃完饭，我决定向这个信使打探消息。他结束最后一通激昂斥责后，我问道：“这里的情况怎么样？”那人叹了口气，回答说：“纳格尔人看起来把一切都控制住了。他们设法为不断涌入的所有难民弄到了足够的食物，甚至还给那些矮人弄了些酒。不得不说，在这里看到他们真让人意外。我不知道除了钢铁王座之外，他们在大陆其他地方是不是还有家园。不过矮人如此守口如瓶，实在很难弄清楚。”
 
 虽然我对矮人并不是很感兴趣，但最后那句话与我对他们的了解颇有出入。据我所知，矮人全都生活在钢铁王座，至少也住在附近的城市。我追问信使，他很快解释道：“你现在看到的这些矮人原本住在西边的山里。科纳克人完全不知道他们就住在那么近的地方，而矮人原本很可能会一直保守这个秘密。可惜，那些该死的法师让他们的家园在头顶坍塌，逼得他们不得不现身。”
 
-我对这个答案感到满意，又想起进城时那个大声叫嚷的矮人，不禁猜想信使是否知道内情。我提起此事，问道：“你是否碰巧知道，矮人可能携带的哪些物品会被城门守卫没收？”信使耸了耸肩，回答道：“大概是某件带有奥术性质、很久以前由该死的法师附魔过的东西吧。那些矮人在这方面似乎受到了最糟的待遇，谁让他们根本不在乎物品是否被魔法污染。”
+我对这个答案感到满意，又想起进城时那个大声叫嚷的矮人，不禁猜想信使是否知道内情。我提起此事，问道：“你可知道，城门守卫会没收矮人随身携带的哪些东西吗？”信使耸了耸肩，回答道：“大概是某件带有奥术性质、很久以前由该死的法师附魔过的东西吧。那些矮人在这方面似乎受到了最糟的待遇，谁让他们根本不在乎物品是否被魔法污染。”
 
 他摇摇头，继续自言自语道：“纳格尔人正积极没收魔法物品，想借此安抚住在这里的半身人。他们说，平民携带这种物品太危险了。我倒觉得任何人携带都太危险，包括他们自己。当然，他们傲慢得懒得要求城里原有的半身人交出这类东西，只指望那些人‘自愿’上缴。实际上，被夺走财物的只有矮人、城外来的半身人难民，还有我们人类。”那个人类说完便笑了起来。
 
 一个披着深色斗篷的人走近，俯身对他说了些什么，信使便止住笑声，向那人点头答道：“我晚点赶上。等我们准备好时，把计划传回来给我。”那披着深色斗篷的人鞠了一躬，匆匆走到另一张坐着两个半身人的桌旁，又去了一个矮人的桌旁，随后离开酒馆，不见踪影。两个半身人和那个矮人吃完食物，收拾好东西，也悄悄离开了。我正琢磨这个信使究竟是什么人，瞥向他时却看到一双审视的眼睛也正望着我。信使用轻松的语气说道：“别管他们，我们聊得这么愉快，可别让别人搅了兴致。”
 
-那一刻，我意识到这个信使远不止我最初以为的那么简单，也许比我估计的更加危险。我有些冒失地决定试探他究竟知道多少，于是低声问道：“你们是否碰巧有对付永恒精灵的计划？”信使的站姿几乎立刻改变了，他换了种语气说道：“啊，要是能把那些可悲的混账从埃亚尔表面抹去，该有多好。我猜你离开森林，是因为知道他们才是罪魁祸首，只想沐浴在他们的鲜血里。我们大多数人不都如此吗？迟早他们要为在马基·埃亚尔引发魔法大爆炸付出全部代价。”
+那一刻，我意识到这个信使远不止我最初以为的那么简单，也许比我估计的更加危险。我有些冒失地决定试探他究竟知道多少，于是低声问道：“你们该不会有什么对付永恒精灵的计划吧？”信使的姿态几乎立刻变了，他换了种语气说道：“啊，要是能把那些可悲的混账从埃亚尔大地上抹去，该有多好。我猜你离开森林，是因为知道他们才是罪魁祸首，只想沐浴在他们的鲜血里。我们大多数人不都如此吗？迟早他们要为在马基·埃亚尔引发魔法大爆炸付出全部代价。”
 
-我小心翼翼地尽可能用愤怒的语气问道：“魔法大爆炸，他们是这么叫的？”他迅速肯定了这一说法：“是的，至少别人是这样告诉我的。”这个男人看起来很愿意聊天，我等着他吐露更多的消息。“我告诉你，或许你应该和我一起去参加那个小型的朋友聚会，一起讨论这个问题。我们已经有了一个计划，很快就会付诸行动，确保大自然不再遭受如此深重的苦难。我相信，身为自然精灵，你一定能感受到它的痛苦。你知道，永恒精灵无疑要对此负责，但其他种族也不是对他们所谓的伟大计划一无所知。或许除了矮人，每一个种族都对魔法大爆炸有一定了解。”
+我小心翼翼地试探着，尽可能装出愤怒的语气问道：“魔法大爆炸，他们是这么叫的？”他迅速肯定了这一说法：“是的，至少别人是这样告诉我的。”这个男人看起来很愿意聊天，我等着他吐露更多的消息。“要不这样，你不如跟我一起去参加个小型的朋友聚会，好好聊聊这事。我们已经有了一个计划，很快就会付诸行动，确保大自然不再遭受如此深重的苦难。我相信，身为自然精灵，你一定能感受到它的痛苦。你知道，永恒精灵无疑要对此负责，但其他种族也不是对他们所谓的伟大计划一无所知。或许除了矮人，每一个种族都对魔法大爆炸有一定了解。”
 
-很显然，这个信使很可能就是永恒精灵将军所担心的那个组织的一员。我看得出，信使也确实参与了正在筹划的某些阴谋，而且可能参与的是需要保密的阴谋——先前那个披着深色斗篷的人的举动印证了这一点。我考虑过参加他的朋友聚会，但并不想卷入他们准备实施的任何阴谋，也感到一丝危险。“感谢你的邀请，但是我必须拒绝。”我最终说道。听到这个回答，信使挑了下眉，立刻回答：“说真的，像你这样的自然精灵，难道不想抓住机会，报复任何像这样玷污自然的人吗？”
+很显然，这个信使很可能就是永恒精灵将军所担心的那个组织的一员。我看得出，信使也确实参与了正在筹划的某些阴谋，而且可能参与的是需要保密的阴谋——先前那个披着深色斗篷的人的举动印证了这一点。我考虑过参加他的朋友聚会，但并不想卷入他们准备实施的任何阴谋，也感到一丝危险。“感谢你的邀请，但是我必须拒绝。”我最终说道。听到这个回答，信使挑了下眉，立刻回答：“说真的，像你这样的自然精灵，难道不想抓住机会，报复那些如此玷污自然的人吗？”
 
-他的话让我想了一会儿，但是我最终站起来，然后离开了。我记得他大声喊道，如果我改变主意，就“肯定会作为新成员受到欢迎”。当我离开酒馆时，太阳已经开始落山了。考虑到我应该找一个地方过夜，我找到一个旅店然后开了一个房间。我打算早上的时候去市场买一些食物和补给为回家做准备。我一直睡得很沉，直到清晨太阳还没升起时，被阵阵尖叫声惊醒。我不知出了什么事，便朝房间窗外望去，只见远处一栋大楼燃起大火，冒着浓烟。]], "_t")
+他的话让我沉思了片刻，但我最终还是起身离开了。我记得他在身后高声喊道，倘若我回心转意，他们“肯定欢迎我作为新成员加入”。当我离开酒馆时，太阳已经开始落山了。想着该找个地方过夜，我找了一家旅店开好房间，打算明早去市场采买食物和补给，为返程做准备。我一直睡得很沉，直到清晨太阳还没升起时，被阵阵尖叫声惊醒。我不知出了什么事，便朝房间窗外望去，只见远处一栋大楼燃起大火，冒着浓烟。]], "_t")
 t("Escapades of Fay Willows [Book 2, Chapter 3] - Blazing Madness", "菲·维莉欧斯的冒险 [第2卷，第3章] - 燃烧的疯狂", "_t")
 t([[[i]In the market I purchased several items to help me for when I forged my way back towards Thaloren lands. I bought about three weeks worth of rations for myself as I had planned to perhaps 'explore' a little bit before finally arriving home. I also procured a fine steel utility knife and a steel hatchet. I wasn't sure I would really need this much for my journey, I could likely have explored the entirety of Maj'Eyal with it, but I never imagined what role everything I bought in that market would soon come to play in the future.[/i]
 
@@ -1286,15 +1286,15 @@ Moving away from the market I wondered what other scenes of chaos I might see if
 
 当火势逐渐减弱时，一些士兵前去检查烧毁的房屋，搜寻可能没能逃出火海的人。在那之后，他们继续调查起火的那栋楼。我看见几名士兵进了大楼，随后从里面搬出几团用毯子包裹的东西。后来我才知道，毯子里裹着的，是那些涉嫌引发火灾之人的遗骸。无论是意外还是故意，他们都是被自己的纵火行为烧死的。我还得知，被烧死的是一个人类、两个半身人和一个矮人。我真庆幸自己当时就离开了那个信使。
 
-这段时间我一直呆在房间里。当我最后离开时，我和店主谈了这件事，得知这栋楼里存放着许多从难民手中没收的财物。当我离开旅馆时，我能听到街上许多居民的谈话，他们都在说，仓库里的魔法物品几乎全被摧毁了。他们还低声议论，说附近一些住户，以及几名最初前来帮忙灭火的居民，可能已被大火烧死。
+这段时间我一直呆在房间里。后来离开房间时，我向店主问起此事，得知那栋楼里存放着许多从难民手中没收的财物。走出旅馆，我听见街上许多居民都在议论，说仓库里的魔法物品几乎全毁了。他们还低声议论，说附近一些住户，以及几名最初前来帮忙灭火的居民，可能已被大火烧死。
 
-在我去纳格尔市场的路上，人们不断地谈论这场火灾。就连市场里的许多商人和顾客，也还在谈论这件事。在我买完东西后，我想起另一位顾客提到过难民们相当不满。我转身走向那位顾客，说：“难民们为什么会心烦意乱呢？”这位顾客是一个半身人，穿着相当漂亮的衣服，但看样子是干普通营生的；他转过身来，一脸惊愕地看着我。我叹了口气，很快就说：“是的，我是自然精灵，难民怎么了。”“还真是，”半身人立刻说道：“我不知道他们为什么这么不高兴。我以为他们会满足于得到食物和饮水，以及被允许在城市里搭起那些可怜的帐篷。可是，刚才那场火灾似乎把他们惹火了。”
+在我去纳格尔市场的路上，人们不断地谈论这场火灾。就连市场里的许多商人和顾客，也还在谈论这件事。在我买完东西后，我想起另一位顾客提到过难民们相当不满。我转身走向那位顾客，问道：“难民们究竟为什么不满？”这位顾客是一个半身人，穿着相当漂亮的衣服，但看样子是干普通营生的；他转过身来，一脸惊愕地看着我。我叹了口气，随即说道：“没错，我是自然精灵。难民们到底怎么了？”“还真是，”半身人立刻说道，“我也不知道他们为什么这么不满。我还以为有吃有喝、又获准在城里搭起那些寒酸的帐篷，他们就该知足了呢。可是，刚才那场火灾似乎把他们惹火了。”
 
-那半身人停止说话，神色忧虑地抬头看着某样东西，然后转过身，突然跑了起来。在半身人逃跑时，我很快就听到身后的喊声。我转过身来，看到一大群衣衫褴褛的难民冲过摊位，商人们开始逃跑。难民们所过之处，摊位的木头被砸碎，布也被撕破。我朝相反的方向离开了他们，但是那些走不开的顾客和商人被暴民撞倒和践踏。一些人试图反抗暴民或保护他们的摊位，结果被推倒在地，打得遍体鳞伤。
+那半身人停下话头，神色忧虑地抬头望向某处，接着猛地转身跑了起来。在半身人逃跑时，我很快就听到身后的喊声。我转过身来，看到一大群衣衫褴褛的难民冲过摊位，商人们开始逃跑。难民们所过之处，摊位的木头被砸碎，布也被撕破。我立刻朝反方向避开，可那些来不及逃走的顾客和商人却被暴民撞倒在地，惨遭践踏。一些人试图反抗暴民或保护他们的摊位，结果被推倒在地，打得遍体鳞伤。
 
-这种情况持续了几分钟，第一批守卫才赶来恢复秩序。守卫们花了几分钟才集合起来，在此期间，难民们继续肆意破坏，市场很大一部分都被捣毁了。当守卫们最终进场清理时，许多难民四散，到处都是瓦砾、受伤的商人和顾客。当现场的秩序终于恢复时，一些守卫来询问我是否没事，紧接着，其中一个守卫把我拉到一边，盘问我发生了什么事。我把我所看到的事情都告诉了守卫。听完我的叙述后，他们示意我离开这个地区。
+这种情况持续了几分钟，第一批守卫才赶来恢复秩序。守卫们花了几分钟才集合起来，在此期间，难民们继续肆意破坏，市场很大一部分都被捣毁了。当守卫们最终进场清理时，许多难民四散奔逃，满地都是残骸碎片，以及受伤的商人和顾客。当现场的秩序终于恢复时，一些守卫来询问我是否没事，紧接着，其中一个守卫把我拉到一边，盘问我发生了什么事。我把我所看到的事情都告诉了守卫。听完我的叙述后，他们示意我离开这片区域。
 
-离开市场后，我难以想象，如果我继续留在纳格尔城，我还会看到怎样混乱的景象。虽然我侥幸躲过了危险，但在那个市场里被践踏、被撞倒的很可能就是我。我决定开始往城门走。当我朝大门走去的时候，我注意到前面聚集着一群难民，甚至还有一些市民。我本该从他们身边走过，但在他们身后，我听到一个声音从高处传来。“现在是采取行动的时候了，我们必须把矛头指向造成这一切伤害的根源。”听到这番话，我停下脚步，转过头去。似乎有某种东西在迫使我留下来，听那个人所说的话。我被那声音吸引，开始向人群的边缘走去。]], "_t")
+离开市场后，我难以想象，如果我继续留在纳格尔城，我还会看到怎样混乱的景象。虽然我侥幸躲过了危险，但在那个市场里被践踏、被撞倒的很可能就是我。我当下决定动身返回城门。当我朝大门走去的时候，我注意到前面聚集着一群难民，甚至还有一些市民。我本该从他们身边走过，但在他们身后，我听到一个声音从高处传来。“现在是采取行动的时候了，我们必须把矛头指向造成这一切伤害的根源。”听到这番话，我停下脚步，转过头去。仿佛有某种力量驱使着我停下来，去听那人在说什么。我被那声音吸引，开始向人群的边缘走去。]], "_t")
 t("Escapades of Fay Willows [Book 2, Chapter 4] - Despicable Atrocities", "菲·维莉欧斯的冒险 [第2卷，第4章] - 卑鄙的暴行", "_t")
 t([[[i]Was it anger against magic that drove people to the acts of violence against mages in the aftermath of the Spellblaze or was it perhaps something else? While I can't say I am an expert on the humans, halflings, or dwarves; the depravity I would witness on the street leading out of the Nargol Kingdom would go beyond what I would expect to have been possible for any sentient being to do.[/i]
 
@@ -1318,25 +1318,25 @@ The horribleness of the act truly sickened me to my very being, but I was perhap
 
 A group of the Nargol Guards would eventual appear and they began to gather themselves to disperse the crowd and restore order. The crowd offered little resistance to the encroaching force of guards that rushed forward, and many fled into the dark alleys of buildings or through the tents of the refugees. As the guards took control of the area, their attention turned towards the simmering fire and the charred corpses. Cries of anguish came from individuals who I assumed to be loved ones and friends of those killed. At this point I could take no more of the events that were unfolding in front of me, and I turned to leave the area and the fiery carnage that had taken place. However as I passed by a tent a hand reached out of its opening, throwing me inside.]], [[[i]是对魔法的愤怒，驱使人们在魔法大爆炸后对法师施暴，还是其他原因？虽然我谈不上熟悉人类、半身人或矮人，但在通往纳格尔王国外的街道上，我将要目睹的恶行之残酷，远远超出了我对任何智慧生物的想象。[/i]
 
-当我凝视时，声音又响起了。“你们胡乱地把怒火指向不该受责难的人。我要说，你们应当把怒火指向造成所有悲剧的根源。”我开始在人群中挤过去，想知道谁在说话，他们在说什么。声音继续说：“无论魔法存在于何处，它迟早都会失控，带来灾难。今早发生的火灾就是一个例子，一群难民闯进仓库，试图取回他们被没收的魔法物品。因为他们的狂妄，他们借助其中物品蕴含的奥术力量烧毁了这座建筑。”
+我朝里面张望时，那个声音又响了起来。“你们胡乱地把怒火指向不该受责难的人。我要说，你们应当把怒火指向造成所有悲剧的根源。”我往人群里挤去，想知道是谁在说话，又在说些什么。声音继续说：“无论魔法存在于何处，它迟早都会失控，带来灾难。今早发生的火灾就是一个例子，一群难民闯进仓库，试图取回他们被没收的魔法物品。他们狂妄自大，竟因其中物品蕴含的奥术力量烧毁了整座建筑。”
 
 我朝中间走去，抬头看见一个半身人和一个人类正对着人群。他们都戴着面具，隐藏了身份，但我认出了人类穿的深色斗篷。见那个人类举起手臂，我猜是他在说话，但我不能肯定，因为面具遮住了他们的面部表情。声音又响了起来：“这场大火夺去了许多在附近家中熟睡的居民的生命——又是一批死于魔法的人。这件事唯一称得上好事的是，他们试图拿走的那些魔法物品，有许多在随后的大火中被焚毁，再也不会玷污这个世界。”
 
-那些话刺入我的脑海，随着那人继续说下去，我能感觉到他声音中的愤怒。我看到周围的人也被这些话及其中的情绪所左右。很多人开始高叫着：“魔法就是一切的罪魁祸首”和“消灭所有魔法”这样的话，声音又在继续，“当然，你们早已亲眼见识过那些灾难，何须我再多说。就像刚才那些导致仓库被烧毁的行为一样，是永恒精灵法师发动了魔法大爆炸，摧毁了土地，扭曲了天空。正如我一直在说的，无论魔法存在于何处，它迟早都会失控，带来灾难。”
+那些话刺入我的脑海，随着那人继续说下去，我能感觉到他声音中的愤怒。我看到周围的人也被这些话及其中的情绪所左右。许多人开始高喊“魔法就是罪魁祸首”“消灭所有魔法”之类的口号。此时那个声音仍在继续：“当然，你们早已亲眼见识过那些灾难，何须我再多说。就像刚才那些导致仓库被烧毁的行为一样，是永恒精灵法师发动了魔法大爆炸，摧毁了土地，扭曲了天空。正如我一直在说的，无论魔法存在于何处，它迟早都会失控，带来灾难。”
 
-那人继续说了下去，说话的速度越来越快，越来越有激情。“不可否认，摆脱魔法的影响，我们才能过得更好；我们必须这么做，免得这些灾难一再重演。纳格尔摄政者在搜寻时不会对这座城市内的半身人采取任何行动。如果我们要保护我们的世界，我们就必须自己承担这个任务。任何带有魔法性质的神器或物品都必须被识别并立即销毁，以防造成伤害。那些施展奥术魔法，或与这些可憎行径有任何牵连的人，我们也必须一并处置，以免他们因傲慢而引发另一场灾难。”
+那人继续说了下去，说话的速度越来越快，越来越有激情。“不可否认，摆脱魔法的影响，我们才能过得更好；我们必须这么做，免得这些灾难一再重演。纳格尔摄政者在搜寻时不会对这座城市内的半身人采取任何行动。若想保护我们的世界，就只能由我们自己来承担这份重任。凡是带有魔法性质的神器或物品，都必须查出来并立刻销毁，以防造成伤害。那些施展奥术魔法，或与这些可憎行径有任何牵连的人，我们也必须一并处置，以免他们因傲慢而引发另一场灾难。”
 
-这时，人群开始大喊“摧毁奥术魔法”、“杀光法师们！”和“结束一切魔法！”。我自己也开始感受到这种情绪，但还是克制住了加入他们的冲动。很快，这个声音开始发出指令，要求把木头运到街上，并开始审判。人群开始在附近的建筑物中散开，他们开始把木头堆在地上。更多戴面具的人开始向前走，肩上扛着木桩和一大捆绳子。我看着那些木桩被竖立在堆好的木头中，高高指向天空，心里充满了疑惑。
+这时，人群高喊起“摧毁奥术魔法！”“杀光法师！”和“终结一切魔法！”之类的口号。我自己也渐渐受到这种情绪的感染，但还是克制住了加入其中的冲动。很快，那个声音下达了指令，要求把木柴搬到街上，开始审判。人群四散涌入附近的建筑，随后把木柴堆在了街面上。更多蒙面人走上前去，肩上扛着木桩和一大捆绳子。我看着那些木桩被竖立在堆好的木头中，高高指向天空，心里充满了疑惑。
 
-在摆放木头时，那个声音开始报出城里那些涉嫌滥用魔法的人的名字。他颁布了新的指示，要把他们带到这里，并且带来所有能找到的魔法物品。不久，成群结队的群众冲进民房，甚至冲进难民的帐篷，带回了许多人，我猜他们就是刚才被点名的人。那些人被沿着地面拖过来，在困惑和恐惧中大声喊叫。然后，这个声音指示把他们绑在竖立的木桩上，把他们的魔法物品扔在脚下。听到这话，人群立即抓住绳子，把他们手脚绑在木头上。
+在摆放木头时，那个声音开始报出城里那些涉嫌滥用魔法的人的名字。接着又下达了新的指令，命人把他们押到这里，并搜出所有能找到的魔法物品。不久，一伙伙人群冲进民宅，甚至闯入难民的帐篷，押回许多人——我猜他们就是刚才被点名的人。那些人在地上被人一路拖来，在困惑与恐惧中大声哭喊。然后，这个声音指示把他们绑在竖立的木桩上，把他们的魔法物品扔在脚下。听到这话，人群立即抓住绳子，把他们手脚绑在木头上。
 
 仿佛受某种扭曲的力量驱使，蒙面人指控那些被捆绑的人滥用魔法。他们不时捡起某些物品，用某种扭曲的手法让它们发出病态的光芒。那些被人群认定有罪的人遭到拳打脚踢，却因仍被绑在木桩上而无法自卫。不久，其中几个戴着面具的人拿着未点燃的火把走了出来，他们点燃了火把，火焰随之起舞，就在这时，我开始意识到木头是用来干什么的。接下来发生的一切，我一直清楚地记在脑海里，那一幕仿佛被掷出的火把与蔓延在木头上的灼热火焰烙进了记忆。
 
-当灼热沿着身体蔓延、皮肤开始变黑并燃烧时，火刑的受害者立即发出一连串痛苦的尖叫。当这一切发生的时候，我听见那个煽动周围人实施这些暴行的声音发出一声凄厉的叫喊，在我的脑海中回荡。其他人也跟着呐喊起来，他们的高叫声逐渐增强，以至于在受害者慢慢死去的过程中，我只能听到他们的叫喊声。我记得，自己摇摇晃晃地走到一栋楼旁，控制不住地干呕起来。
+当灼热沿着身体蔓延、皮肤开始变黑并燃烧时，火刑的受害者立即发出一连串痛苦的尖叫。就在这时，我听见那个煽动众人行凶的声音发出一声凄厉的嚎叫，在我脑海中回荡。其他人也跟着呐喊起来，他们的高叫声逐渐增强，以至于在受害者慢慢死去的过程中，我只能听到他们的叫喊声。我记得，自己摇摇晃晃地走到一栋楼旁，控制不住地干呕起来。
 
-这种可怕的行为确实让我感到无比恶心，但那个声音接下来说的话，或许更令我感到反胃。“你们都做得很好，但要使我们的世界安全，我们还需要更多的努力，”那个声音说道：“如果你们愿意，可以和我一起为自然而战，让曾给我们带来苦难的那类奥术力量永远无法再威胁这个世界。来找我吧，我们欢迎你们成为新成员，为拯救埃亚尔而奋斗！”我看到许多蒙面人在此时消失在人群中，他们的目标实现了。我很快就会明白，这些话对我面前的暴徒也会产生多大的影响。
+这种可怕的行为确实让我感到无比恶心，但那个声音接下来说的话，或许更令我感到反胃。“你们都做得很好，但要想让我们的世界真正安全，仅靠这些还远远不够，”那个声音说道，“如果你们愿意，可以和我一起为自然而战，让曾给我们带来苦难的那类奥术力量永远无法再威胁这个世界。来找我吧，我们欢迎你们成为新成员，为拯救埃亚尔而奋斗！”我看到许多蒙面人在此时消失在人群中，他们的目标实现了。我很快就会明白，这些话对我面前的暴徒也会产生多大的影响。
 
-一群纳格尔王国的卫兵最终出现了，他们开始聚集起来驱散人群，恢复秩序。人群对冲锋而来的卫兵几乎没有抵抗，许多人逃到建筑物的黑暗小巷或难民的帐篷里。卫兵控制了这一地区，他们的注意力转向了尚有余火的火堆和烧焦的尸体。一些人发出了痛苦的哭声，我猜他们是死者的亲人和朋友。此时此刻，我再也无法忍受眼前发生的一切，我转身离开了这片区域，远离这场烈火中的屠杀。然而，当我经过一个帐篷时，一只手伸出帐篷的开口，把我抓了进去。]], "_t")
+一群纳格尔王国的卫兵最终出现了，他们开始聚集起来驱散人群，恢复秩序。人群对冲锋而来的卫兵几乎没有抵抗，许多人逃进建筑间的阴暗小巷，或钻进了难民的帐篷里。卫兵控制了这一地区，他们的注意力转向了尚有余火的火堆和烧焦的尸体。一些人发出了痛苦的哭声，我猜他们是死者的亲人和朋友。此时此刻，我再也无法忍受眼前发生的一切，我转身离开了这片区域，远离这场烈火中的屠杀。然而，当我经过一个帐篷时，一只手突然从帐篷口伸了出来，一把将我拽了进去。]], "_t")
 t("Escapades of Fay Willows [Book 2, Chapter 5] - Psionic Trickery", "菲·维莉欧斯的冒险 [第2卷，第5章] - 灵能诡计", "_t")
 t([[[i]I'm told that what I likely witnessed in the tent was the result of a psionic slaver. Using my own psyche against me, a manifested image of my own thoughts emerged for which the slaver could use against me. I had been lucky as I had managed to free myself from the slaver's hold, dispelling the image. Had I not done so, it was entirely possible that I could have become enthralled to the slavers will and made to do their bidding unquestioningly.[/i]
 
@@ -1426,23 +1426,23 @@ They were tall, even taller than me, and I could see their bulging mass of muscl
 
 "You aren't aligned at all with those zealots are you? My apologies for any distress we may have caused you." I merely shook me head as their words reached me, before proceeding to ask who they were and what had happened. "Never seen an ogre before I assume? We are, or we were, a nomadic tribe that wandered the lands as peddlers. Mostly we sold runes and infusions but we also sold other various small trinkets too. Then magic rained down from the sky and the earth opened up, destroying everything and killing many. We immediately went to help those we could in a nearby human city."
 
-At this point tears began to stream down the ogres face. Continuing to speak between sobs the ogre continued, "I'm not sure why, but a small band attack us." At this point the ogre began to cry to the point that it was unable to speak, and seeing this another ogre continued, "We were bound in chains and taken to a small settlement just beyond this path. There we were subjected to insane experiments, something about 'cleansing us', and we witnessed a great many ogres die in grotesque and horrible ways. Realizing we would meet a similar fate we broke out of our bonds and made to escape from our cages." The ogre paused for a bit, looking behind me at the devastated landscape, then stated, "Although I'm not exactly sure where we may run to."]], [[[i]的确，在整个埃亚尔，没有一个地方比它的南部海岸线受到更大的破坏。虽然我还没有去过大陆的东边，但我无法想象它会被破坏到这样的程度。这里的土地永远不会完全愈合，我真的希望它能提醒永恒精灵，不要再以这种方式肆无忌惮地使用魔法。[/i]
+At this point tears began to stream down the ogres face. Continuing to speak between sobs the ogre continued, "I'm not sure why, but a small band attack us." At this point the ogre began to cry to the point that it was unable to speak, and seeing this another ogre continued, "We were bound in chains and taken to a small settlement just beyond this path. There we were subjected to insane experiments, something about 'cleansing us', and we witnessed a great many ogres die in grotesque and horrible ways. Realizing we would meet a similar fate we broke out of our bonds and made to escape from our cages." The ogre paused for a bit, looking behind me at the devastated landscape, then stated, "Although I'm not exactly sure where we may run to."]], [[[i]的确，整个埃亚尔恐怕再没有哪个地方比南部海岸线遭受的破坏更惨重了。虽然我还未曾踏足大陆东部，但实在难以想象那里会被摧毁到如此地步。这片土地永远也无法彻底愈合，我真心希望它能警醒永恒精灵，切莫再如此肆无忌惮地滥用魔法。[/i]
 
-按照半身人给我的旅行指示，我向南走去。我不知道为什么我不去北方回家，也许我内心的愤怒驱使我找到这些蒙面狂热者的导师。当我往南走的时候，天空开始从蓝色变成紫色，然后变成了暗红色，不久我甚至看不到太阳了。一切迹象表明，我周围没有任何一片土地逃脱了魔法大爆炸的侵袭。经过一整天的旅行，我终于在一些被烧毁的树旁安营扎寨。在被毁的荒野里，几乎没有什么可供觅食的东西，但我找到了一些可食用的浆果和蘑菇充饥，节省了随身携带的粮食。
+按照半身人指明的路线，我一路向南走去。我不明白自己为何不干脆往北回家，或许是胸中翻涌的怒火驱使着我，非要找到这群蒙面狂热者的导师不可。随着我不断南行，天色由蓝转紫，又化作暗红，没过多久我甚至连太阳都看不见了。一切迹象表明，我周围没有任何一片土地逃脱了魔法大爆炸的侵袭。经过一整天的跋涉，我终于在几棵焦树旁扎下营来。在被毁的荒野里，几乎没有什么可供觅食的东西，但我找到了一些可食用的浆果和蘑菇充饥，节省了随身携带的粮食。
 
-第二天我继续旅行。几个小时后，我到达了南部海岸，周围是一片怪诞的景象。水面冒着泡，仿佛正在沸腾，地面则被烧得焦黑。那些仍然立着的树木和植物全都被烧死，毫无生气；没能逃走的野生动物也都死了，连虫豸都不曾啃食它们的尸体。抬头一看，只见乌云密布在漆黑的天空中。在东面，我注意到熔岩涌出地表，形成了小片熔岩池。一些熔岩形成了小湖泊或炽热的死亡溪流，我不得不谨慎避开。往北望去，我注意到嶙峋的大地不自然地向天空刺去。
+第二天我继续赶路。几个小时后，我到达了南部海岸，周围是一片怪诞的景象。水面冒着泡，仿佛正在沸腾，地面则被烧得焦黑。那些仍然立着的树木和植物全都被烧死，毫无生气；没能逃走的野生动物也都死了，连虫豸都不曾啃食它们的尸体。抬头一看，只见乌云密布在漆黑的天空中。在东面，我注意到熔岩涌出地表，形成了小片熔岩池。一些熔岩形成了小湖泊或炽热的死亡溪流，我不得不谨慎避开。往北望去，我注意到嶙峋的大地不自然地向天空刺去。
 
 走近那片隆起的地带时，我发现远处的岩层高耸如山。爬上一座小山，我看到这些不自然的岩石形成了曲折的深沟和尖锐的石刺，想要穿越它们几乎无异于自杀。想起我在埃尔瓦拉治疗过的永恒精灵士兵，我很快明白了他们为什么选择绕道北方返乡。米德瓦尔平原所在的大陆中心现在已经不复存在了。如今，平原已被这片致命的岩石迷阵取代，置身其中的人必死无疑，而大爆炸前生活在平原上的人也很可能尽数丧生。
 
-开始穿越这片荒芜的土地时，我必须小心。当我往东走的时候，太阳的光芒似乎被这片区域的烟雾和碎片遮住了，唯一能让我看清自己脚下的，就是附近散布在这片土地上的熔岩的光辉。我不知道自己会向东走多少天，但在这片荒芜的土地上，我前进得很慢。最后，我看到一条熔岩河流入大海，河的另一边是一片烧焦的残骸，我猜那里曾是一片森林。我觉察到路被堵住了，就往北看，注意到那里有一块空地，于是我继续往那儿走，看能否找到安全的通道。
+踏入这片满目疮痍的土地，我不得不步步小心。一路东行，四周弥漫的浓烟与碎屑仿佛吞没了天光，我只能借着附近零星散布的熔岩微光看清脚下的路。我记不清自己向东跋涉了多少天，但在这样一片焦土上，我行进得十分缓慢。最后，我看到一条熔岩河流入大海，河的另一边是一片烧焦的残骸，我猜那里曾是一片森林。我觉察到路被堵住了，就往北看，注意到那里有一块空地，于是我继续往那儿走，看能否找到安全的通道。
 
-我小心翼翼地向高原走去，看到前面突出的群峦中出现了一个小缺口。虽然我穿越的土地是丘陵地带，但在这片遍布致命落差与陷坑的土地上，我还是找到了稳妥的落脚点。我慢慢穿行其中，找到了一条向下延伸的小路，希望它能通向另一边。突然，我看到远处有一群身影正快速向我靠近。他们离我越来越近，其中一个人看见了我，向其他人高喊，他们放慢脚步，小心翼翼地前行。当他们走近时，我有些认不出这些家伙属于什么种族。
+我小心翼翼地向高原走去，看到前面突出的群峦中出现了一个小缺口。虽说途经之处丘陵起伏，遍布致命的陡坡与陷坑，但我还是找到了稳妥的落脚点。我慢慢穿行其中，找到了一条向下延伸的小路，希望它能通向另一边。突然，我看到远处有一群身影正快速向我靠近。他们离我越来越近，其中一个人看见了我，向其他人高喊，他们放慢脚步，小心翼翼地前行。当他们走近时，我有些认不出这些家伙属于什么种族。
 
-他们很高，甚至比我还高，我能从很远的地方看到他们身上隆起的肌肉。他们的皮肤上有着一些闪光的东西，当他们越来越近时，我注意到覆盖在他们身上的是闪光的纹样，和我在埃尔瓦拉的符文上看到的相似。到了能听清彼此声音的距离，其中一个终于大声喊道：“如果你打算把我们带回去，就要做好和我们战斗的准备！”那一刻，我意识到他们也是那些蒙面狂热者的受害者。为了表示我没有敌意，我把我的东西放在地上，然后退后。这一举动似乎让他们有些意外，尽管仍然和我对峙着，但他们采取了一种不那么咄咄逼人的姿态。
+他们很高，甚至比我还高，我能从很远的地方看到他们身上隆起的肌肉。他们皮肤上还闪烁着微光，等走近些我才看清，那是一道道发光的纹印，与我在埃尔瓦拉见过的符文颇为相似。到了能听清彼此声音的距离，其中一个终于大声喊道：“如果你打算把我们带回去，就要做好和我们战斗的准备！”那一刻，我意识到他们也是那些蒙面狂热者的受害者。为了表明自己并无敌意，我把随身物品放到地上，向后退开几步。这一举动似乎令他们颇感意外，虽然依旧与我对峙着，敌意却明显缓和了下来。
 
-“你和那些狂热分子不是一伙的，对吗？若是我们惊扰了你，还请见谅。”听到他们的话，我摇了摇头，然后问他们是谁，发生了什么事。“看来你以前从没见过食人魔？我们是，或者说我们曾经是一个游牧部落，作为小贩在这片土地上游荡。我们主要卖符文和纹身，但我们也卖其他各种小饰品。突然间，魔法从天而降，大地裂开，摧毁了一切，杀死了许多人。我们立即前去帮助附近一个人类城市的人们。”
+“你和那些狂热分子不是一伙的，对吗？若是我们惊扰了你，还请见谅。”听到他们的话，我摇了摇头，然后问他们是谁，发生了什么事。“看来你以前从没见过食人魔？我们是，或者说我们曾经是一个游牧部落，四处游荡行商。我们主要卖符文和纹身，但我们也卖其他各种小饰品。突然间，魔法从天而降，大地裂开，摧毁了一切，杀死了许多人。我们立刻赶去救助附近一座人类城里的居民。”
 
-这时，泪水开始顺着食人魔的脸流下来。食人魔继续啜泣着说，“我不知道为什么，但是一支小队袭击了我们。”这时食人魔哭得说不出话来，另一个食人魔继续说，“我们被他们用铁链铐住，被带到了一个小定居点，就在这条路的另一边。在那里，他们在我们的身上进行了疯狂的实验，他们声称这是要‘净化我们’。我们目睹了很多食人魔以怪异和可怕的方式死去。意识到我们也会遭遇类似的命运，我们挣脱了束缚，从笼子里逃了出来。”食人魔停了一会儿，看着我身后那片被毁坏的土地，然后说，“不过，我也不太清楚我们还能逃到哪里去。”]], "_t")
+这时，泪水开始顺着食人魔的脸流下来。食人魔继续啜泣着说，“我不知道为什么，但是一支小队袭击了我们。”这时食人魔哭得说不出话来，另一个食人魔继续说，“他们用铁链把我们锁起来，押到了这条路另一头的一处小定居点。在那里，他们拿我们做各种疯狂的实验，口口声声说这是在‘净化我们’。我们眼睁睁看着许多食人魔在诡异而惨烈的折磨中死去。意识到我们也会遭遇类似的命运，我们挣脱了束缚，从笼子里逃了出来。”食人魔停了一会儿，看着我身后那片被毁坏的土地，然后说，“不过，我也不太清楚我们还能逃到哪里去。”]], "_t")
 t("Escapades of Fay Willows [Book 3, Chapter 2] - The Fleeing Ogres", "菲·维莉欧斯的冒险 [第3卷，第2章] - 逃跑的食人魔", "_t")
 t([[[i]There is so little that is known of the ogres, and seemingly they know little of themselves either. This may have to do with my seclusion from the outside world, but I wonder if this race only recently came to Maj'Eyal? Viewing the Shaloren archives there is little mention of the ogres, and I don't believe even among the Thaloren we know much of them either. I wonder where the ogres truly come from?[/i]
 
@@ -1466,21 +1466,21 @@ Asking him what was wrong the dark blue glow went away from the ogres eyes and I
 
 我能感觉到那群人的目光从我身边掠过，注视着那荒凉的地貌。他们不知道自己还能跑到哪里去，只能继续自己的逃亡。为了确认他们逃离的是否正是那些蒙面狂热分子，我问道：“你们所说的狂热者，脸上戴着面具吗？”食人魔的目光立刻紧盯着我，他们眼中的紧张恐惧告诉我，他们所说的狂热者就是我遇到的那些蒙面狂热者。我立刻回想起心中的愤怒，因为我知道这些食人魔现在面对的，正是那群邪恶的狂热者；我最近才在纳格尔王国目睹了他们犯下的暴行。
 
-我立刻决定，如果能帮上忙，就要帮助这些疯子的受害者。我想起在埃尔瓦拉交给我的返回符文，抬起头问：“如果你们跟着我，我可以带你们去埃尔瓦拉。他们把自己与外界隔绝了，但我可以把你们带到永恒精灵的土地里，在那里，你们会安全的。”当我说这些话时，食人魔们立即抬头看着我，而他们脸上更多的是震惊和恼怒。“你竟然建议我们去找永恒精灵？他们不就是这一切——这场魔法大爆炸的罪魁祸首吗？如果不是因为他们把世界搞得天翻地覆，我们本来可以平静地过日子。”
+我当即决定，只要力所能及，就要帮一帮这些遭那群疯子迫害的人。我想起在埃尔瓦拉得到的返回符文，抬起头问：“如果你们跟着我，我可以带你们去埃尔瓦拉。他们把自己与外界隔绝了，但我可以把你们带进永恒精灵的领地，在那里，你们会安全的。”当我说这些话时，食人魔们立即抬头看着我，而他们脸上更多的是震惊和恼怒。“你竟然建议我们去找永恒精灵？他们不就是这一切——这场魔法大爆炸的罪魁祸首吗？如果不是因为他们把世界搞得天翻地覆，我们本来可以平静地过日子。”
 
 我保持冷静，决定试着劝说那些食人魔去埃尔瓦拉，回答说：“如果不去那里，你们还能去哪里生存呢？”对此，有几个人皱起了眉头，但有人想了想，问道：“他们真的会帮助我们吗，我们会安全吗？”听到第一个问题，我停顿片刻才答道：“正是因为那些俘虏你们的狂热者的所作所为，永恒精灵才无法帮助外界。不过，我知道他们对自己所做的一切深感忏悔。我相信，如果你们去他们那里，他们一定会给你们提供庇护所。如果你们无处可去，那就让我带你们去他们那里寻求庇护吧。”当我说完的时候，我注意到一个食人魔正回头望向身后。一些食人魔注意到了这一点，也看向那个食人魔，然后问：“是他们吗？”
 
-我仔细地看着那食人魔，看到一种深蓝色的光芒遮住了他的眼睛，仿佛这让他可以窥视到什么东西。突然，那个食人魔大声说：“我们必须得跑了。”一瞬间，我看到面前所有食人魔的脸上都浮现出严峻的神情。其中一个似乎慌了神，不断低声咕哝着：“…我们该怎么办”。我有点困惑，问道：“怎么了？”一直在回头看的那个食人魔迅速转身走向我，用方才发光的双眼紧盯着我的脸，仿佛在寻找什么。最后，他用一种深沉而不祥的声音说：“你最好不要试图欺骗我们，自然精灵。现在，带我们去埃尔瓦拉。我们得走了。现在！”
+我仔细地看着那食人魔，只见一层深蓝色的光芒笼罩着他的双眼，仿佛这让他可以窥视到什么东西。突然，那个食人魔大声说：“我们必须得跑了。”一瞬间，我看到面前所有食人魔的脸上都浮现出严峻的神情。其中一个似乎慌了神，不断低声咕哝着：“…我们该怎么办”。我有点困惑，问道：“怎么了？”一直在回头看的那个食人魔迅速转身走向我，用方才发光的双眼紧盯着我的脸，仿佛在寻找什么。最后，他压低声音，阴沉地说道：“你最好别想骗我们，自然精灵。现在就带我们去埃尔瓦拉。我们必须立刻动身，马上！”
 
 这突如其来的要求让我措手不及，只能结结巴巴地应道：“好、好……好的。”食人魔毫不迟疑地朝其他人喊道：“走吧！”很快他抓住我的胳膊，我们开始奔跑，其他食人魔雷鸣般的脚步声随即跟上。我们似乎不顾一切地冲过了这片土地上的死亡陷阱，跳过了小裂口，绕过了锋利的岩石。这段路我先前似乎走了整整一天，我们却仿佛只花了一个小时就走完了。食人魔抓住我的胳膊，不时把我举起来躲避地面上的危险。我们继续跑，直到我看到了海岸线。我用另一只胳膊指向我们该去的西边，整群人随即迅速转向，绕开地面上一片片熔岩。
 
 这时，抓着我手臂的食人魔开始气喘、脚步踉跄，终于放慢了速度。停下来后，他把头转向我们的后方，同样的深蓝色光芒再次出现在他的眼睛上。我抑制不住好奇的心情，终于问他在做什么。那个食人魔直视着我，深蓝色的光芒立刻消失了，随后他回答道：“看来你对符文不太了解。考虑到你们自然精灵有多排斥奥术，我想这也不奇怪。我使用的符文可以让我看到周围的地形，不过我现在不一定是为了这个目的才使用它。”那个食人魔停顿了一下，然后再次回头看去。
 
-另一个食人魔接着解释道：“他在回头看那些从营地追来的狂热者离我们还有多远。”“有人在追我们？”这正是那些憎恨魔法的狂热者会干的事。无论他们有什么邪恶的意图，看来现在他们非常想夺回食人魔。我开始回想起最近目睹他们犯下的恶行，以及事后那种无比恶心的感觉。我不禁想，这些食人魔在他们手中遭受过怎样的暴行。为了不让自己再想起那些可怕的记忆，我很快地向那食人魔追问他们是怎么知道我们被追赶的。
+另一个食人魔接着解释道：“他在回头看那些从营地追来的狂热者离我们还有多远。”“有人在追我们？”这正是那些憎恨魔法的狂热者会干的事。无论他们有什么邪恶的意图，看来他们现在一心想把这些食人魔重新抓回去。我开始回想起最近目睹他们犯下的恶行，以及事后那种无比恶心的感觉。我不禁想，这些食人魔在他们手中遭受过怎样的暴行。为了不让自己再想起那些可怕的记忆，我很快地向那食人魔追问他们是怎么知道我们被追赶的。
 
-“简单来说，他的视野符文能让他看到追捕我们的人的大致位置。实际情况更加复杂，但是他可以看清楚那些跟随我们的狂热者在哪里，他们与我们的位置有多接近，这对我们就足够了。”食人魔可以做到这一点令我印象深刻，我想知道符文还能让食人魔做些什么。我想，在我们相对安全的时候，也许我应该多向食人魔打听一下他们的符文。突然，我听到一声咒骂，转头看见那个食人魔双眼泛着深蓝色光芒，似乎正望向我们前方的什么东西。
+“简单来说，他的视野符文能让他看到追捕我们的人的大致位置。实际情况更加复杂，但是他可以看清楚那些尾随我们的狂热者身在何处、离我们还有多近，这对我们就足够了。”食人魔竟能做到这一点，令我暗自惊叹，我想知道符文还能让食人魔做些什么。我想，在我们相对安全的时候，也许我应该多向食人魔打听一下他们的符文。突然，我听到一声咒骂，转头看见那个食人魔双眼泛着深蓝色光芒，似乎正望向我们前方的什么东西。
 
-当我问他出了什么问题时，深蓝的光芒从食人魔的眼睛里消失了，我只听他严肃地低声答道：“我们面前有一群人，他们当中肯定也有狂热者。”这时，其他食人魔的脸上都露出了彻底绝望的神情。我能听到身后的喊声。有人说：“我们现在该怎么办？”另一个人说：“我不想回去！”每时每刻都有另一个食人魔吐出怯懦的话语，直到整群人似乎都陷入了恐惧之中。这可悲的一幕持续了片刻，直到那个抓住我手臂的食人魔放开了我，对其他人喊道：“你们哭够了！”其他的食人魔迅速沉默了下来，抬起头来，好像在等待下一步的指示。]], "_t")
+当我问他出了什么问题时，深蓝的光芒从食人魔的眼睛里消失了，我只听他严肃地低声答道：“我们面前有一群人，他们当中肯定也有狂热者。”这时，其他食人魔的脸上都露出了彻底绝望的神情。我能听到身后的喊声。有人说：“我们现在该怎么办？”另一个人说：“我不想回去！”接二连三的食人魔口中不断吐出怯懦的话语，直到整群人似乎都陷入了恐惧之中。这可悲的一幕持续了片刻，直到那个抓住我手臂的食人魔放开了我，朝其他人怒吼道：“都别哭哭啼啼的了，够了！”其他的食人魔迅速沉默了下来，抬起头来，好像在等待下一步的指示。]], "_t")
 t("Escapades of Fay Willows [Book 3, Chapter 3] - Battle Preparations", "菲·维莉欧斯的冒险 [第3卷，第3章] - 准备战斗", "_t")
 t([[[i]I had never seen a battle before in my life, let alone been a part of one. However I do not believe this is necessarily the case for the ogres. They say that they lived as nomadic peddlers but I wonder if perhaps that was just a cover story for themselves. Maybe they hired themselves out as mercenaries or other such adventures of combat? It is hard to know what lies within their past.[/i]
 
@@ -1500,19 +1500,19 @@ The words pierced through me, making me quite angry. Shouting back at the Comman
 
 The commander didn't give much more time for the other ogres to get themselves ready; likely mindful of the group coming from behind us. Giving a command for the ogres to gather, he formed them into several small groups. I was told to join the group closest to the sea while the commander assumed his position in one of the middle groups. When the ogres were assembled he gave the order to advance and we quickly began to forge ahead over the landscape. The hazards of the land prevented each group from keeping pace with each other, though each individual group moved in a fairly disciplined manner. I dodged lava, uneven ground, burnt foliage, and the crashing waves of boiling water as I tried to keep up with my group. This would continue until we could see the image of the group of fanatics in front us.]], [[[i]我这辈子从来没见过一场战斗，更别说亲自参加了。不过，我不认为食人魔都和我一样。他们说自己以游牧小贩的身份生活，但我不知道这是否只是他们用来掩饰身份的说辞。也许，他们是一群雇佣兵，或者参加过其他类似的战斗冒险？很难知道他们过去经历过什么。[/i]
 
-意识到眼前的处境后，那个直到刚才还一直抓着我胳膊的食人魔开始组织其他食人魔准备战斗。他走上前去，向其他人发表了讲话。“敌人现在两路夹击了我们，但我们现在还没有被围困住。我们身后的追兵必须穿过我们刚才走过的那片险恶地带，而我们前面的人离我们仍有一段距离。我们有时间制定一个计划，在任何一队追兵到达之前准备战斗。”那位食人魔说完后，另一个食人魔很快说道，“你要我们做什么，指挥官！”新任的指挥官咕哝着回答：“首先，我们需要一个进攻计划。”
+意识到眼前的处境后，那个直到刚才还一直抓着我胳膊的食人魔开始组织其他食人魔准备战斗。他走上前，向众人高声说道：“虽然前后都有敌人，但我们还没被困死。身后的追兵必须穿过刚才那片险恶地带，而前方的敌人离我们还有一段距离。我们有时间制定一个计划，在任何一队追兵到达之前准备战斗。”那位食人魔说完后，另一个食人魔很快说道，“你要我们做什么，指挥官！”新任的指挥官咕哝着回答：“首先，我们需要一个进攻计划。”
 
-另一个食人魔站了起来，说：“每一队敌人向我们移动的速度有多快，哪一队会先接近我们？”指挥官停顿了一会儿，然后看了看前面和后面两队接近的追兵。在看完后，他回答说：“我们后面的追兵更近，但看起来因为路途过于危险，他们只能缓慢穿越我们刚才通过的地形。另一组敌人正在快速接近。他们可能会先找到我们。战略家，你认为我们应该先攻击前面那队敌人吗？”我看到这位被称为战略家的食人魔抬起头，在被点名时微微一笑，然后说：“是的，长官！也许我们可以在后面的追兵到来之前，突破前方的敌人？”
+另一名食人魔站出来问道：“两队敌人推进得有多快？哪一队会先赶到？”指挥官停顿片刻，先后望向前方与后方逼近的两股追兵，随后答道：“后方的追兵离得更近，但因为一路险阻重重，他们正艰难地穿过我们刚才走过的地形。另一队敌人则在疾速逼近，很可能会先杀到我们面前。战略家，你认为我们应该先攻击前面那队敌人吗？”我看到这位被称为战略家的食人魔抬起头，在被点名时微微一笑，随即答道：“没错，长官！也许我们能在后方追兵赶到之前，先从前方杀出一条血路？”
 
-指挥官点点头，然后说：“我们没有任何武器，但我们可以利用环境取得优势。把他们撞进危险地带，利用地形中的狭窄通道，避免被人数众多的敌人压制。要使用一切卑劣的手段，把这些焦黑的泥土踢到他们脸上。”指挥官停下来喘口气，然后喊道：“我们不会回去的！”其他食人魔也齐声喊道：“我们不会回去的！”然后，所有的食人魔都爆发出一声响亮的吼叫，他们举起双臂高声喊叫，一边挥动双手，一边做着奇怪的手势，丝毫不见刚才那副懦弱的模样。
+指挥官点点头，然后说：“我们没有任何武器，但我们可以利用环境取得优势。把他们撞进危险地带，利用地形中的狭窄通道，避免被人数众多的敌人压制。要使用一切卑劣的手段，把这些焦黑的泥土踢到他们脸上。”指挥官停下来喘口气，随后高喊道：“我们绝不回去！”其他食人魔也齐声怒吼：“我们绝不回去！”紧接着，所有食人魔都举起双臂，爆发出一阵震耳欲聋的咆哮，一边挥动双手，一边做着奇怪的手势，丝毫不见刚才那副懦弱的模样。
 
-我立刻注意到，几个体型更大的食人魔离开队伍，走向几棵枯树，轻而易举地将树连根拔起，令人惊讶。他们折去树枝和树根，把树干当作巨大的棍棒挥舞起来。更聪明的食人魔小心地把衣服撕成条，再解下皮带，将两者绑在一起，制成简陋的投石索。其他的食人魔收集岩石并把它们堆在附近的地面上，作为投石索的弹药。其他的食人魔似乎两两结对，接连摆出奇怪的姿势，然后开始对着空气挥拳踢腿，我认为这是在练习徒手格斗。
+我立刻注意到，几个体型更大的食人魔离开队伍，走向几棵枯树，竟轻而易举地将树连根拔起，令人啧啧称奇。他们折去树枝和树根，把树干当作巨大的棍棒挥舞起来。更聪明的食人魔小心地把衣服撕成条，再解下皮带，将两者绑在一起，制成简陋的投石索。其他的食人魔收集岩石并把它们堆在附近的地面上，作为投石索的弹药。其他的食人魔似乎两两结对，接连摆出奇怪的姿势，然后开始对着空气挥拳踢腿，我认为这是在练习徒手格斗。
 
-我看到这些食人魔以他们惊人的能力迅速变成一支战斗部队，对此深感敬畏。我甚至没注意到指挥官什么时候向我走来。为了引起我的注意，他大声说：“自然精灵，集中注意力！”我猛地转头看向他，“什…什么？”我结结巴巴地应着，这才回过神来，意识到眼下的处境。“你有什么可以帮助我们的东西吗？”我听明白了食人魔的话，很快就把背包从肩上拿下来，伸手进去展示里面的东西。“我只有这些东西。”我说。指挥官朝包里看了看，随即伸手取出我在纳格尔王国买的斧头和工具刀。
+看着这些食人魔以惊人的效率迅速化作一支作战部队，我目瞪口呆，深感敬畏。我甚至没注意到指挥官什么时候向我走来。为了引起我的注意，他大声说：“自然精灵，集中注意力！”我猛地转头看向他，“什…什么？”我结结巴巴地应着，这才回过神来，意识到眼下的处境。“你有什么可以帮助我们的东西吗？”我听明白了食人魔的话，很快就把背包从肩上拿下来，伸手进去展示里面的东西。“我只有这些东西。”我说。指挥官朝包里看了看，随即伸手取出我在纳格尔王国买的斧头和工具刀。
 
-他每只手各拿一件东西，掂了掂重量，然后挥了几下斧头。他带着满意的表情把刀还给我说：“我不能用这个，它太小了，我拿着使不上劲。你拿着它自卫。”听到这些话，我很快意识到了一件事情：我要亲自参与这场战斗。虽然我过去曾经赶走一些饥饿的动物，但我没有任何实际的战斗经验，也没有对付过真正的敌人。指挥官看到我气馁的脸，就说：“你已经走到这一步，我看得出，你不是和那些狂热者一伙的。必要时，你就逃跑，保住自己的命。他们很可能会放你走，他们想要追的是我们这些食人魔，而不是你。”
+他每只手各拿一件东西，掂了掂重量，然后挥了几下斧头。他带着满意的表情把刀还给我说：“我不能用这个，它太小了，我拿着使不上劲。你拿着它自卫。”听到这些话，我很快意识到了一件事情：我要亲自参与这场战斗。虽然我过去曾经赶走一些饥饿的动物，但我没有任何实际的战斗经验，也没有对付过真正的敌人。指挥官看到我一脸沮丧的神色，就说：“你已经走到这一步，我看得出，你不是和那些狂热者一伙的。必要时，你就逃跑，保住自己的命。他们很可能会放你走，他们想要追的是我们这些食人魔，而不是你。”
 
-这些话刺痛了我，使我很生气。我冲着指挥官喊道：“不，我会和你一起战斗。”我不确定是不是我内心的愤怒让我说出了这些话，但我知道我不会让食人魔独自战斗。我可能会在战斗中死去，但我不会逃避。指挥官和其他食人魔很快朝我的方向瞥了一眼，虽然惊讶，但还是很高兴。一个食人魔欢快地喊了一声“加入战斗！”其他的食人魔很快也喊道：“加入战斗！”指挥官微笑着举起手来示意其他食人魔保持沉默，然后向我微微点头并对我说“加入战斗！”
+这些话刺痛了我，使我很生气。我冲着指挥官喊道：“不，我会和你一起战斗。”我不确定是不是我内心的愤怒让我说出了这些话，但我知道我不会让食人魔独自战斗。我可能会在战斗中死去，但我不会逃避。指挥官和其他食人魔很快朝我的方向瞥了一眼，虽然惊讶，但还是很高兴。一名食人魔振奋地高喊道：“出战！”其他食人魔也很快齐声呼喊：“出战！”指挥官微笑着抬手示意众人安静，随后朝我微微颔首，说道：“出战。”
 
 指挥官没有给其他食人魔太多准备时间，很可能是顾虑到身后的追兵。他命令食人魔聚集起来，把他们分成几个小组。我被告知要加入离海最近的小组，而指挥官站到了中间的一个小组里。食人魔集合完毕后，他一声令下，我们便迅速向前推进。险恶的地形让各组难以保持相同的步调，但每组人行动起来都颇有纪律。我躲避着熔岩、崎岖的地面、烧焦的草木和翻涌而来的沸水浪涛，努力跟上我的小组。我们就这样继续前进，直到前方那群狂热者映入眼帘。]], "_t")
 t("Escapades of Fay Willows [Book 3, Chapter 4] - To Battle!", "菲·维莉欧斯的冒险 [第3卷，第4章] - 加入战斗！", "_t")
@@ -1616,23 +1616,23 @@ I called out to the ogres to breakthrough now, before charging towards the terri
 
 Many of the ogres had fallen during the battle, many killed by that halfling's hands. Some ogres remained on the battlefield, alive but too injured to follow; or too demoralized in the case of some, like that female ogre I had witnessed collapsed to the ground, left to the whims of those zealots. There was no way for us to retrieve them, the other group of zealots had already caught up and had begun their pursuit of us, and wouldn't stop chasing us for a long time. Even after they disappeared from view we continued to run for a long while. When we did stop it was only after one of the ogres had fallen down due to wounds inflicted in the recent battle.
 
-Making my way over to the ogre I was quick to treat her wounds. The ogre commander had managed to survive the battle, though he also had injuries visible all over his body, and quickly came over to also be treated. The ogre strategist was quick to take charge at that point in the journey, telling me to only use the infusions enough to close their wounds so that we could get moving again. Eventually later on when we stopped again to gather our breath I would continue my treatment with my remaining infusions as best I could. After that we would run a distance, stop to rest, and run again several times. It felt as if we didn't stop running until after the sun became visible in the sky once more.]], [[[i]我不知道当我们与他们战斗时，狂热分子的队伍有多大，不过他们中只有大约二十人戴着面具。当我第一次看到那些食人魔的时候，他们有超过五十人。而当战斗结束后，我们逃跑时，只有九个人和我在一起。但这并不是说所有其他的食人魔都被杀了，我不知道那些幸存者在那些狂热分子手中遇到了什么残酷的结局。[/i]
+Making my way over to the ogre I was quick to treat her wounds. The ogre commander had managed to survive the battle, though he also had injuries visible all over his body, and quickly came over to also be treated. The ogre strategist was quick to take charge at that point in the journey, telling me to only use the infusions enough to close their wounds so that we could get moving again. Eventually later on when we stopped again to gather our breath I would continue my treatment with my remaining infusions as best I could. After that we would run a distance, stop to rest, and run again several times. It felt as if we didn't stop running until after the sun became visible in the sky once more.]], [[[i]我也不清楚交战时那伙狂热分子究竟有多少人，不过其中戴面具的只有二十人左右。我只知道初见那些食人魔时，他们有五十多个；可战后随我逃出来的却只剩九个。这并不意味着其余食人魔都已战死，只是不知被我们抛下的那些幸存者落在狂热分子手里，会遭遇怎样残酷的下场。[/i]
 
-与其他狂热者的话不同，那个半身人在战场上说过什么，我还记得几句：“我应该杀了你”，“饶了你是个错误”，等等。突然之间，我感觉到自己内心深处有什么东西出来了，半身人停止了说话，我似乎把压倒性的仇恨灌注进了半身人的身体。与此同时，我用另一条胳膊高高扬起斧头，以斧背猛击半身人的肩膀，试图挣脱他的控制。我能感觉到撞击的力量，那股力量在我们两个身体中回荡。我能听到半身人因这一击的疼痛而咬紧牙关的声音，随后我很快就被扔到了地上。
+与其他狂热者的话不同，那个半身人在战场上说过什么，我还记得几句：“我应该杀了你”，“饶了你是个错误”，等等。突然之间，我感觉到自己内心深处有什么东西出来了，半身人停止了说话，我似乎把压倒性的仇恨灌注进了半身人的身体。与此同时，我用另一条胳膊高高扬起斧头，以斧背猛击半身人的肩膀，试图挣脱他的控制。我能感觉到撞击的力量，那股冲击力震荡着我们两人的身躯。我听到半身人疼得咬紧了牙关，紧接着我便被狠狠摔翻在地。
 
-我几乎立刻站了起来，满心暴戾，随时准备发泄出来。我不知道接下来发生了什么，但我立刻击中了半身人的后背，不知怎么的，仿佛在一瞬间就移动到了那里。那一击命中时，半身人发出一阵痛苦的嚎叫。半身人试图挥拳猛击我，我却只用空着的那只手便挡开了这些软弱无力的攻击，随即展开猛攻。一次又一次的打击击中了我的猎物，在半身人的盔甲上留下了深深的裂口。这时，我记得我脸上的笑容以一种不自然的方式扯动着我的面部肌肉，每一次打击都会释放出我内心的仇恨。
+我几乎立刻站了起来，满心暴戾，随时准备发泄出来。我不知道接下来究竟发生了什么，只记得转眼间自己仿佛瞬移一般绕到了半身人身后，一击劈中了他的后背。那一击命中时，半身人发出一阵痛苦的嚎叫。半身人试图挥拳猛击我，我却只用空着的那只手便挡开了这些软弱无力的攻击，随即展开猛攻。一记又一记重击落在我的猎物身上，在半身人的盔甲上劈出深深的裂口。那时，我记得自己脸上咧开的笑容将面部肌肉扯得极不自然，每一次挥击都在倾泻着我心中的仇恨。
 
-半身人在我一连串的进攻面前，试图用一系列的踢腿反击。我记得我的身体受到了几次打击，但我几乎没有感觉到痛苦。我立即回击了半身人，但这一击被轻易躲开，随后一阵拳头向我袭来。我的心中充满怒火，疯狂地挥斧乱劈；当我的攻击命中、劈开皮甲并深深切入下面的血肉时，半身人的尖叫声令我无比快意。半身人身受重伤，开始咳血。我能感觉到我的仇恨在半身人的身体里燃烧，从我刚刚造成的伤口里撕裂他的内脏。这是一种令人陶醉的感觉。
+面对我一连串的猛攻，半身人试图用连环踢腿反击。我记得身上挨了好几下，却几乎感觉不到痛。我立刻挥斧回击，却被他轻松躲过，紧接着便是一阵狂风暴雨般的重拳朝我砸来。我的心中充满怒火，疯狂地挥斧乱劈；当我的攻击命中、劈开皮甲并深深切入下面的血肉时，半身人的尖叫声令我无比快意。半身人身受重伤，开始咳血。我能感觉到我的仇恨在半身人的身体里燃烧，从我刚刚造成的伤口里撕裂他的内脏。这是一种令人陶醉的感觉。
 
-当我开始毫不留情地挥舞斧头、根本不在乎砍中了什么时，我的情绪完全笼罩了我。那个半身人试图躲开我的打击，但有相当数量的攻击命中了目标。我挥斧砍向半身人，鲜血飞溅，可能也砍中了其他一些不幸挡在我面前的狂热分子。半身人终于受够了这一切，迅速地向另一个方向移动，想逃离我，试图逃避我带来的复仇。他伏低身子，几乎贴着地面，我造成的伤势已开始拖累他的行动。我也能听到周围的低语，注意到所有狂热分子，包括新兵和狂热者，都退后了。
+那时我彻底被情绪吞没，毫不留情地挥舞着战斧，根本不管劈中了什么。那半身人试图闪避，却还是挨了不少下。我挥斧砍向半身人，鲜血飞溅，可能也砍中了其他一些不幸挡在我面前的狂热分子。半身人终于受够了这一切，猛地向反方向疾退，想拉开距离，逃避我降下的复仇。他伏低身子，几乎贴着地面，我造成的伤势已开始拖累他的行动。我也能听到周围的低语，注意到所有狂热分子，包括新兵和狂热者，都退后了。
 
-当我正在想接下来该怎么办的时候，我感觉到有一只大手搭在我的肩膀上，我转过身来，看到了食人魔战略家的脸。战略家语速飞快地对我说：“我们不能再在这里逗留了，我们后面的其他狂热分子正在逼近，我们必须冲过前方，逃离这里。”我回头看去，只见一大群人影正在迅速逼近，人数远比前方的敌人多，武器和护甲恐怕也精良得多；他们身上的金属甲胄连成一堵墙，映出闪烁的光芒。然而，向前望去，我只看到少数的新兵和狂热者，我知道，如果我们突破他们，那么至少那些仍在战斗的食人魔可以安全逃离。
+正思索着接下来该怎么办时，我感到一只大手搭上肩头，转过身去，映入眼帘的是食人魔战略家的脸。战略家语速飞快地对我说：“我们不能再在这里逗留了，我们后面的其他狂热分子正在逼近，我们必须冲过前方，逃离这里。”我回头看去，只见一大群人影正在迅速逼近，人数远比前方的敌人多，武器和护甲恐怕也精良得多；他们身上的金属甲胄连成一堵墙，映出闪烁的光芒。然而，向前望去，我只看到少数的新兵和狂热者，我知道，如果我们突破他们，那么至少那些仍在战斗的食人魔可以安全逃离。
 
-我向食人魔高喊，命令他们立刻突围，然后冲向前面吓坏了的狂热者。其余仍在战斗的食人魔见状纷纷聚拢，向前冲去，争取逃出生天。那些狂热分子已无心抵抗，士气彻底崩溃。有些没来得及躲开的狂热者被奔跑的我们踩在脚下。回首战场，我瞥见了那个半身人，他凝视着我的眼神带着冰冷的仇恨，但同时也无能为力。挫败了那些狂热者，又帮助身边的这些食人魔逃了出来，至少保住了他们，这让我心中升起一丝满足感。
+我向食人魔高喊，命令他们立刻突围，然后冲向前面吓坏了的狂热者。其余仍在战斗的食人魔见状纷纷聚拢，向前冲去，争取逃出生天。那些狂热分子已无心抵抗，士气彻底崩溃。有些没来得及躲开的狂热者，在我们疾冲而过时被直接踩在了脚下。回首战场，我瞥见了那个半身人，他凝视着我的眼神带着冰冷的仇恨，但同时也无能为力。挫败了那些狂热者，又帮助身边的这些食人魔逃了出来，至少保住了他们，这让我心中升起一丝满足感。
 
-许多食人魔在战斗中倒下，其中许多死在那个半身人的手中。有些食人魔仍然留在战场上，活着，但受了重伤，无法跟上；有些人则士气低落，就像我亲眼看到的那个女食人魔倒在地上，任由那些狂热者摆布。我们已无法回去救人：另一队狂热者已赶到战场，开始追赶我们，而且久久不肯放弃。即使他们不见了，我们也继续跑了很长一段时间。直到一个食人魔因之前战斗中受的伤倒下后，我们才停了下来。
+许多食人魔倒在了战场上，其中大半都死在那个半身人手里。还有些食人魔虽然活着，却重伤难行，被迫留在了原地；另一些则早已斗志全无，就像我先前亲眼看到瘫倒在地的那个女食人魔一样，只能任由狂热者摆布。我们已无法回去救人：另一队狂热者已赶到战场，开始追赶我们，而且久久不肯放弃。即使他们不见了，我们也继续跑了很长一段时间。直到一个食人魔因之前战斗中受的伤倒下后，我们才停了下来。
 
-我走到食人魔跟前，很快为她处理伤口。食人魔指挥官在战斗中幸存了下来，尽管他身上到处都是可见的伤痕，他很快也过来接受治疗。食人魔战略家这时很快接手了指挥，告诉我只需用纹身将他们的伤口封住，这样我们就能继续赶路。最后，当我们再次停下来喘口气时，我尽我所能用剩下的纹身继续治疗。之后我们跑一段距离，停下来休息，再继续跑，如此反复了几次。感觉上，我们似乎一直跑到太阳再次出现在天空中才停下。]], "_t")
+我走到食人魔跟前，很快为她处理伤口。食人魔指挥官在战斗中幸存了下来，虽说浑身上下满是触目惊心的伤口，此刻也很快走了过来接受治疗。食人魔战略家随即迅速接管了大局，告诉我只需用纹身将他们的伤口封住，这样我们就能继续赶路。最后，当我们再次停下来喘口气时，我尽我所能用剩下的纹身继续治疗。之后我们跑一段距离，停下来休息，再继续跑，如此反复了几次。感觉我们仿佛一直跑到太阳重现天际，才终于停下脚步。]], "_t")
 t("Escapades of Fay Willows [Book 4, Chapter 1] - Exhaustive Travel", "菲·维莉欧斯的冒险 [第4卷，第1章] - 精疲力竭的旅途", "_t")
 t([[[i]The endurance of an ogre is quite astonishing. While I had collapsed from exhaustion, the ogres had persevered and managed to stay awake until we made it to an abandoned settlement. In particular, while many of the ogres had managed to acquire some sleep along with me, the commander and strategist would manage to make the entire journey to Elvala before they would finally collapse from exhaustion. I honestly don't believe any other race could possibly stay awake, let alone active, for that long.[/i]
 
@@ -1684,9 +1684,9 @@ With a smile I replied back "I'm sure you will be let in. Tell me what it is I n
 
 Then from behind me came a voice, "What is this about ogres?" I turned around to see a young female shalore, who I recognized as being one of the mages who saw me off from Elvala. Seeing me, she seemed to oddly cool a bit and address me saying "Ooo, you're that thalore. We've never personally met but I helped teleport you out of Elvala a short while ago. Welcome back to Elvala." Catching my breathe I explained the situation involving the ogres outside, the zealots chasing them, and how they were looking to seek refuge in Elvala. As I finished talking the young shalore stated, "Judging from what you have told me, it would likely be best if those ogres were brought in quickly."
 
-Approaching the guards to communicate something, their bewildered faces quickly became somewhat distressed both by the actions and words of the shalore woman. I don't know what the mage had said, but it seemed as if the guards were almost pleading with the young shaloren woman about something. Eventually she called for me to follow her and began to move in the direction I had come when I entered the city with the Rune of Return. I could tell that this shalore seemed to have some plan in mind, perhaps one that would allow the ogres passage into the city. Before turning to follow her, I noticed the two guards murmer something to each other before one of them rushed inside the building. The other seemed to look at worriedly in the direction of me and the mage as we walked away.]], [[[i]我想强调一点，我来自一个几乎没有魔法实践的社会，更别提符文这类魔法造物了。虽然也有自然精灵懂得使用魔法，但他们的知识全靠自学，且只能在暗中施展；更不必说，使用魔法的自然精灵通常会被族群里的其他人排斥，甚至被驱逐出自然精灵的领地。即便到了现在，我对移植在自己身上的这枚返回符文的内部原理依然知之甚少，不过我正在努力学习符文的基础知识，以及其背后奥术力量这门更宏大的学问。[/i]
+Approaching the guards to communicate something, their bewildered faces quickly became somewhat distressed both by the actions and words of the shalore woman. I don't know what the mage had said, but it seemed as if the guards were almost pleading with the young shaloren woman about something. Eventually she called for me to follow her and began to move in the direction I had come when I entered the city with the Rune of Return. I could tell that this shalore seemed to have some plan in mind, perhaps one that would allow the ogres passage into the city. Before turning to follow her, I noticed the two guards murmer something to each other before one of them rushed inside the building. The other seemed to look at worriedly in the direction of me and the mage as we walked away.]], [[[i]我想强调一点，我来自一个几乎无人施展魔法的社会，更别提符文这类魔法造物了。虽然也有自然精灵懂得使用魔法，但他们的魔法知识全靠自学，平时也只能在暗中施法；更不必说，使用魔法的自然精灵通常会被族群里的其他人排斥，甚至被驱逐出自然精灵的领地。即便到了现在，我对移植在自己身上的这枚返回符文的内部原理依然知之甚少，不过我正在努力学习符文的基础知识，以及其背后奥术力量这门更宏大的学问。[/i]
 
-我们继续向永恒精灵的领地深处行进，狂热者的侦察兵仍在一路尾随，但始终小心翼翼地缀在后面，从不靠得太近。又过了几天，我们才抵达帷幕的边缘。我寻路来到当初第一次穿过迷雾之墙进入城市的地方，把手伸进背包，取出那枚很久以前得到的返回符文。我伸出手，将它递向食人魔指挥官。我本以为他会接过去，可他只是点了点头，说道：“一枚返回符文。”接下来的片刻间，我就那样伸着手站在原地，指挥官对我们之间的这番互动似乎也和我一样满头雾水。直到战略家最后插话，事情才搞清楚：“你压根不知道手里拿的这枚符文是怎么运作的，对吧？”
+我们继续向永恒精灵的领地深处行进，狂热者的侦察兵仍在一路尾随，但始终小心翼翼地缀在后面，从不靠得太近。又过了几天，我们才抵达帷幕的边缘。我寻路来到当初第一次穿过迷雾之墙进入城市的地方，把手伸进背包，取出那枚很久以前得到的返回符文。我伸出手，将它递向食人魔指挥官。我本以为他会接过去，可他只是点了点头，说道：“一枚返回符文。”接下来的片刻间，我就那样伸着手站在原地，指挥官似乎也和我一样，对眼下这番情形满头雾水。直到战略家最后插话，事情才搞清楚：“你压根不知道手里拿的这枚符文是怎么运作的，对吧？”
 
 听到这话，指挥官眨了眨眼，随即反应过来，说道：“也对，你完全是个门外汉。”我能感觉到自己脸上挂着一副茫然的表情，而食人魔们显然也看出来了。“过来这边，自然精灵，”一个声音喊道。我转过头去看是谁在叫我，发现是我之前帮过的一名女食人魔，“让我看看你拿的那个符文。”我有些困惑，但还是走了过去，把符文递给她。她单手接过，仔细端详了一番，随后又交还给我。“好了，”这名食人魔开口道，“这枚符文已经和你绑定了，所以只有你自己能将它铭刻在身上。铭刻完之后，你就可以用它进入埃尔瓦拉，替我们请求通行。”
 
@@ -1696,11 +1696,11 @@ Approaching the guards to communicate something, their bewildered faces quickly 
 
 我微笑着回答：“我确信他们会放你们进去的。告诉我该怎么做吧。”她抬起头，拭去脸上的泪水，一步步教我如何激活符文。我向食人魔们郑重地点了点头，随后照着步骤亲自操作起来。转瞬之间，周遭的景象彻底变了，耳畔传来了永恒精灵熙熙攘攘的喧闹声。除了脖颈上铭刻着符文的地方有一股沉甸甸的感觉之外，我并没有感到其他异样。几个永恒精灵转头朝我这边看来，似乎对我的出现有些惊讶，但并没有我预想的那么吃惊。其中一个永恒精灵很快喊道：“你就是之前帮过我们的那个自然精灵吧？欢迎回来！”
 
-“哦，啊，谢谢你。”我回应道，一边慢慢适应自己突然来到埃尔瓦拉这一事实。我很快回过神来，食人魔们还在埃尔瓦拉外面等着我。我道了声失陪，便朝城中心跑去——我之前就是在那里见到的将军。那栋建筑外一如既往地站着几名卫兵，不过在我走近时，他们便认出了我。我跑得上气不接下气，先深呼吸了片刻平复气息，随后喘着粗气说道：“食人魔……寻求庇护……在……埃尔瓦拉。”面前的卫兵听到我蹦出的这句话，全都愣在了原地，似乎听懂了我的意思，却拿不定主意该怎么办。
+“哦，啊，谢谢你。”我回应道，一边慢慢适应自己突然置身埃尔瓦拉的状况。我很快回过神来，食人魔们还在埃尔瓦拉外面等着我。我道了声失陪，便朝城中心跑去——我之前就是在那里见到的将军。那栋建筑外一如既往地站着几名卫兵，不过在我走近时，他们便认出了我。我跑得上气不接下气，先深呼吸了片刻平复气息，随后喘着粗气说道：“食人魔……想在……埃尔瓦拉……寻求庇护。”面前的卫兵听到我蹦出的这句话，全都愣在了原地，似乎听懂了我的意思，却拿不定主意该怎么办。
 
 就在这时，我身后传来一个声音：“你说食人魔怎么了？”我转过身，看到一名年轻的女永恒精灵，我认出她是当初送我离开埃尔瓦拉的法师之一。看到是我，她的神色似乎莫名地缓和了几分，向我招呼道：“噢，你就是那个自然精灵。我们之前没正式认识过，但不久前把你传送出埃尔瓦拉的时候，我也出了一份力。欢迎回到埃尔瓦拉。”我喘匀了气，向她解释了外面的食人魔、追捕他们的狂热者，以及他们希望在埃尔瓦拉寻求庇护的情况。听完我的讲述，这名年轻的永恒精灵说道：“从你所说的情况来看，最好还是尽快把那些食人魔接进来。”
 
-这位永恒精灵女子走上前去和卫兵交谈了几句，她的一言一行很快让卫兵们原本迷茫的脸上显出几分焦急与为难。我不知道这位法师说了些什么，但看那架势，卫兵们简直像是在就某件事苦苦恳求这名年轻的永恒精灵女子。最终，她招呼我跟上她，随后便朝着我用返回符文进城时的来路走去。我看得出来，这个永恒精灵心里似乎有了某种盘算，或许正是能让食人魔获准进城的办法。在转身跟上她之前，我注意到那两名卫兵彼此低声交谈了几句，紧接着其中一人便匆匆冲进了建筑里。而当我们走远时，另一名卫兵似乎正朝我和法师离去的方向忧心忡忡地张望着。]], "_t")
+这位永恒精灵女子走上前去和卫兵交谈了几句，她的一言一行很快让卫兵们原本迷茫的脸上显出几分焦急与为难。我不知道这位法师说了些什么，但看那架势，卫兵们简直像是在为什么事苦苦恳求这名年轻的永恒精灵女子。最终，她招呼我跟上她，随后便朝着我用返回符文进城时的来路走去。我看得出来，这个永恒精灵心里似乎有了某种盘算，或许正是能让食人魔获准进城的办法。在转身跟上她之前，我注意到那两名卫兵彼此低声交谈了几句，紧接着其中一人便匆匆冲进了建筑里。而当我们走远时，另一名卫兵似乎正朝我和法师离去的方向忧心忡忡地张望着。]], "_t")
 t("Escapades of Fay Willows [Book 4, Chapter 3] - The Enchantress", "菲·维莉欧斯的冒险 [第4卷，第3章] - 女巫", "_t")
 t([[[i]Alreiwen Taeil the foolhardy enchantress. Easily the worst conversationalist I have ever met, and among all the shaloren I know of none that has a greater ego than hers. Still, I respect her sense of justice as well as her gifted abilities in the arcane. Who knows what fate may have happened to the ogres had she not been present when I made the request for their entry.[/i]
 
@@ -1756,23 +1756,23 @@ The enchantress intently examined me as she spoke, analyzing me for any hint or 
 
 Immediately I pulled every force of my being away from the enchantress. She instantly jumped out of the chair and scrambled away from me, gasping as the pressure I had exerted was lifted. Her eyes were wide now, catching a full glimpse of the darker me, and she wanted nothing more than to actively hide away. "I'm sorry" was all I could muster to say. She looked at me, seemingly now appearing much older than before. Shakily she made her way to the door to leave the room, to get to safety, to get away from me. Sometime after she was gone I would realize that a guard would be stationed outside my room, and I'm pretty sure that guard was not there before the enchantress had come.
 
-Eventually as I recovered enough to move around a bit I was finally released from the care of the healers. I was given a dwelling in a secluded part of Elvala and a pair of guards were stationed outside of it at all times. Although I never asked, I was sure they were there to confine me from the rest of the citizens of Elvala, and them from me. I didn't blame the shaloren for this as even now I could feel something driving me, influencing my thoughts, wanting to lash out. Who knows what sort of actions I might have been pushed to do, or whether I may have gone into a mad killing rage against the Shaloren; the irony of which is not lost on me considering my initial reasons for leaving Thaloren lands so long ago.]], [[[i]我不知道阿尔雷温是否已经原谅了我——原谅我曾加诸于她的恐惧，或是她必定感受到的我内心的仇恨。那虽只是短短一瞬间，但我看得出来，我所有的怒火都已倾注进了她的身心，那正是我先前灌入那些狂热者体内的同一股怒火。在那一刻，我看得出她意识到了我可能有多么危险。雷，如果你正在读这段文字，请相信我对当时发生的事感到无比愧疚。[/i]
+Eventually as I recovered enough to move around a bit I was finally released from the care of the healers. I was given a dwelling in a secluded part of Elvala and a pair of guards were stationed outside of it at all times. Although I never asked, I was sure they were there to confine me from the rest of the citizens of Elvala, and them from me. I didn't blame the shaloren for this as even now I could feel something driving me, influencing my thoughts, wanting to lash out. Who knows what sort of actions I might have been pushed to do, or whether I may have gone into a mad killing rage against the Shaloren; the irony of which is not lost on me considering my initial reasons for leaving Thaloren lands so long ago.]], [[[i]我不知道阿尔雷温是否已经原谅了我——原谅我曾施加于她的恐惧，或是她必定感受到的、我心底的仇恨。那虽只是短短一瞬间，但我看得出来，我所有的怒火都已倾注进了她的身心，那正是我先前灌入那些狂热者体内的同一股怒火。在那一刻，我看得出她意识到了我可能有多么危险。雷，如果你正在读这段文字，请相信我对当时发生的事感到无比愧疚。[/i]
 
 在接下来的两个小时里，那位女巫继续向我刨根问底，追问我离开埃尔瓦拉之后的遭遇。我详尽地向她讲述了自己在纳格尔王国的经历，以及随后沿着马基·埃亚尔南岸行进的旅程。这位好奇心重的永恒精灵时不时会向我发问，打听我所目睹的那些狂热者，询问我亲眼见他们实施、或是怀疑有他们插手的种种事件。坦白说，我分不清她究竟是为了满足自己的好奇心，还是艾伦尼恩确实托她打听、希望能对那些狂热者有更多了解。最终，当我们的交谈接近尾声时，整场谈话中或许最富波澜的部分才真正浮出水面。
 
-“好了，艾伦尼恩派我来打听的事，大抵就是这些了，”她先是这么说道，随后又接着讲下去，“不过，治疗师们还想让我问你几个关于你身体状况的问题。我不确定有没有人告诉过你，但你已经在这张病床上躺了好几个月了，尽管你身上的伤原本几周内就该痊愈。对此，你或许有什么解释吗？”我立刻暗自思忖，在那片焦黑的战场上发生的事，是否与我身体的缓慢恢复有关，因为到了那时，我终于开始意识到自己身上有些不对劲了。我实在没什么兴致去谈论那次经历，同样也不愿再去回想当时发生的一切。
+“好了，艾伦尼恩派我来打听的事，大抵就是这些了，”她先开了个头，接着又说道，“不过，治疗师们还想让我问你几个关于你身体状况的问题。我不确定有没有人告诉过你，但你身上的伤原本几周内就该痊愈，你却已经在这张病床上躺了好几个月。对此，你或许有什么解释吗？”我立刻暗自思忖，在那片焦黑的战场上发生的事，是否与我身体恢复得如此缓慢有关，因为到了那时，我终于开始意识到自己身上有些不对劲了。我实在没什么兴致去谈论那次经历，同样也不愿再去回想当时发生的一切。
 
 “我怎么会知道为什么。”我一边回答，一边转过头去避开女巫的视线。尽管看不到这位永恒精灵的脸，但我当下便能察觉，她瞬间就看穿了我。“这么说，你心里确实有数喽。”她兴致勃勃地回应道。我厌恶地瞥了她一眼，注意到她眼中正闪烁着心满意足的光芒，尽管我根本不明白她到底有什么好满足的。“从你的反应来看，我猜这事多半还与你最近的战斗经历有关。”我不由自主地飞快移开视线，随即意识到，这无异于直接告诉她，她多么轻易而又精准地看透了我的心思。见状，她似乎轻笑了几声，这只让我愈发恼火，更是巴不得她赶紧离开。
 
-“跟我交谈过的那些食人魔都大谈特谈你是如何带领他们来到埃尔瓦拉的，还说要是没有你的相助，他们多半没法在与追兵的战斗中活下来。然而，我们聊得越深入，其中的蹊跷就越发明显。奇怪的是，无论你们经历的究竟是怎样一场战斗，显然你对赢得胜利至关重要，却偏偏没有一个食人魔愿意多提你在其中的表现。据我了解，当时跟随你的食人魔数量也不少。在食人魔抵达这里的过程中，你究竟是如何起到这般决定性作用的？我听游侠们说，你曾独自抵挡住了几匹恶狼，可全副武装的战士显然比几头饥肠辘辘的野兽强得多，况且在我看来，你也实在不像有什么丰富的战斗经验。”
+“跟我交谈过的那些食人魔都大谈特谈你是如何带领他们来到埃尔瓦拉的，还说要是没有你的相助，他们多半没法在与追兵的战斗中活下来。然而，我们聊得越深入，其中的蹊跷就越发明显。奇怪的是，无论你们经历的究竟是怎样一场战斗，显然你对赢得胜利至关重要，却偏偏没有一个食人魔愿意多提你在其中的表现。据我了解，当时跟随你的食人魔数量也不少。食人魔能抵达这里，你究竟在其中起到了怎样的关键作用？我听游侠们说，你曾独自抵挡住了几匹恶狼，可全副武装的战士显然比几头饥肠辘辘的野兽强得多，况且在我看来，你也实在不像有什么丰富的战斗经验。”
 
-女巫一边说着，一边目不转睛地审视着我，仔细分析着我可能流露出的任何一丝暗示或线索。而我则极力想要压下对近期那些事件的记忆，不愿再去重温当时攫住我的那股复杂情绪，只想让它们就此沉寂。可女巫却执意要往我内心深处挖掘，继续步步紧逼，非要见识一番那个更为阴暗的我。“关于你自己，你究竟在隐瞒什么，以至于那些食人魔似乎都对你讳莫如深？为了帮助食人魔渡过劫难，你该不会是做了什么难以启齿的事吧？”女巫试探性的问题一个接一个地抛过来，没完没了，喋喋不休，直到最后，我断定必须让她停下来了。
+女巫一边说着，一边目不转睛地审视着我，仔细分析着我可能流露出的任何一丝暗示或线索。而我则极力想要压下对近期那些事件的记忆，不愿再去重温当时攫住我的那股复杂情绪，只想让它们就此沉寂。可女巫却执意要往我内心深处挖掘，继续步步紧逼，非要见识一番那个更为阴暗的我。“关于你自己，你究竟在隐瞒什么，以至于那些食人魔似乎都对你讳莫如深？为了帮助食人魔渡过劫难，你该不会是做了什么难以启齿的事吧？”女巫试探性的问题一个接一个地抛过来，没完没了，喋喋不休，直到最后，我决意必须让她停下来了。
 
-“立刻停止问我这些问题！”这句话猛地脱口而出，尽管我本无意说得如此突兀、如此强硬。这位年轻的永恒精灵顿时被我的话吓得一怔，她瞪大了双眼，那抹简直像是长在她脸上的笑容也瞬间消失得无影无踪。她猛然间浑身战栗、冷汗直流，随后才结结巴巴地挤出一句：“什……什么？”她坐在椅子上瑟瑟发抖，我能清晰地感受到恐惧正从她体内散发出来。我又停顿了片刻，心底竟涌起一股满足感。我所体会到的这种感觉，与先前的某种体验颇为相似。紧接着，我猛然惊觉发生了什么。我的情绪正再次开始操控我。
+“马上别再问我这些问题了！”这句话猛地脱口而出，尽管我本无意说得如此突兀、如此强硬。这位年轻的永恒精灵顿时被我的话吓得一怔，她瞪大了双眼，那抹简直像是长在她脸上的笑容也瞬间消失得无影无踪。她猛然间浑身战栗、冷汗直流，随后才结结巴巴地挤出一句：“什……什么？”她坐在椅子上瑟瑟发抖，我能清晰地感受到恐惧正从她体内散发出来。我又停顿了片刻，心底竟涌起一股满足感。这种感觉，与先前的某种体验颇为相似。紧接着，我猛然惊觉发生了什么。我的情绪正再次开始操控我。
 
-我当即把施加在女巫身上的全部力量撤了回来。她瞬间从椅子上弹了起来，狼狈地从我身边退开，随着我所施加的压迫感骤然消散而大口喘着粗气。此刻她双目圆睁，已然彻底窥见了那个阴暗的我，满心只想赶紧躲得远远的。我竭尽全力，也只挤出了一句“对不起”。她看着我，此刻看上去仿佛一下子苍老了许多。她步履蹒跚地朝房门走去，想要离开这个房间，去往安全的地方，远离我。她离开后过了一阵子，我才发觉房门外驻守了一名卫兵，而我十分肯定，在女巫到来之前那里并没有卫兵。
+我当即把施加在女巫身上的全部力量撤了回来。她瞬间从椅子上弹了起来，狼狈地从我身边退开，随着那股压迫感骤然消散，她大口喘着粗气。此刻她双目圆睁，已然彻底窥见了那个阴暗的我，满心只想赶紧躲得远远的。我竭尽全力，也只挤出了一句“对不起”。她看着我，此刻看上去仿佛一下子苍老了许多。她步履蹒跚地朝房门走去，想要离开这个房间，去往安全的地方，远离我。她离开后过了一阵子，我才发觉房门外驻守了一名卫兵，而我十分肯定，在女巫到来之前那里并没有卫兵。
 
-后来，当我的身体恢复到能够稍微走动时，我终于得以离开治疗师们的看护。他们将我安置在埃尔瓦拉一处僻静地段的居所里，门外时刻都有两名卫兵驻守。尽管我从未过问，但我十分确定，他们驻守在此是为了将我与埃尔瓦拉的其余居民隔离开来——既让我远离他们，也让他们远离我。对此我并不怪那些永恒精灵，因为哪怕到了现在，我依然能感觉到体内有什么东西正驱使着我、左右着我的思绪，想要肆意发作。谁知道我可能会被驱使着做出什么样的举动，又或者会不会陷入疯狂的杀戮暴怒、对永恒精灵大开杀戒；考虑到很久以前我离开自然精灵领地的初衷，这当中的讽刺意味我再清楚不过了。]], "_t")
+后来，当我的身体恢复到能够稍微走动时，我终于得以离开治疗师们的看护。他们将我安置在埃尔瓦拉一处僻静地段的居所里，门外时刻都有两名卫兵驻守。尽管我从未过问，但我十分确定，他们驻守在此是为了将我与埃尔瓦拉的其余居民隔离开来——既让我远离他们，也让他们远离我。对此我并不怪那些永恒精灵，因为哪怕到了现在，我依然能感觉到体内有什么东西正驱使着我、左右着我的思绪，想要肆意发作。谁知道我可能会被驱使着做出什么样的举动，又或者会不会陷入疯狂的嗜杀暴怒、对永恒精灵大开杀戒；考虑到很久以前我离开自然精灵领地的初衷，这当中的讽刺意味我再清楚不过了。]], "_t")
 t("Escapades of Fay Willows [Book 4, Chapter 5] - Festival of Happiness", "菲·维莉欧斯的冒险 [第4卷，第5章] - 快乐节", "_t")
 t([[[i]It is worth noting that there were many ogres in Elvala after my long period of seclusion, hundreds of them even. Apparently the ogres I had rescued had petitioned the Grand Council to seek out as many of their fellow ogres as they could and help them before they were all killed. Agreeing to the request, contact was made with the Nargol Kingdom as well as some Human Kingdoms in the Northwest of Maj'Eyal to secretly help relocate as many of the ogres that could be found to the shrouded Shaloren lands.[/i]
 
@@ -1830,11 +1830,11 @@ Eventually some veteran shaloren soldiers offered to spar with me too. From that
 
 It would also be within the military that I would get to learn a great deal about controlling my emotions. Enrolled in a program for those with unique abilities, I would slowly begin to learn more about the dark condition affecting my body and how I could use it to my advantage. I would learn about how I could effect my surroundings, both inanimate and living, and in some cases I would even be allowed to practice trying to use the dark thoughts inside me against others. I can't say I ever gained full control over the chaotic energies within me, but through concentration I would learn how to at least direct it away from others and prevent it from affecting people in my vicinity.
 
-When I look back at the many events the occurred after the Spellblaze, I wonder what life might have held for me had I not left to travel as I did. Much time has now passed since the time of my initial journey, but I consider whether now is the time that I will leave Elvala to explore distant lands and see what has become of everything in the world. I wonder how the rest of the people in Eyal are faring and whether the lands have shown any signs of healing, as well as wonder what has happened to my fellow thaloren back home. Whatever may lie in my future I know that I am ready to make my way through it. And when I do, my escapades will continue once more!]], [[[i]随着时间的推移，食人魔和永恒精灵慢慢适应了他们与世隔绝的生活。[/i]永恒精灵慢慢地从北方被遗弃的定居点秘密地集结起来，带上各自的物品，然后迅速着手打造永久性的装置，以确保隐藏埃尔瓦拉的帷幕能够维持下去。他们随后努力扩大帷幕，使其覆盖埃尔瓦拉周围的所有森林，将永恒精灵半岛与外界隔绝。在那之后，许多永恒精灵开始研究他们曾经释放出来的混乱能量，希望更多地了解它们造成的破坏，以及这些破坏会给埃亚尔留下什么影响。
+When I look back at the many events the occurred after the Spellblaze, I wonder what life might have held for me had I not left to travel as I did. Much time has now passed since the time of my initial journey, but I consider whether now is the time that I will leave Elvala to explore distant lands and see what has become of everything in the world. I wonder how the rest of the people in Eyal are faring and whether the lands have shown any signs of healing, as well as wonder what has happened to my fellow thaloren back home. Whatever may lie in my future I know that I am ready to make my way through it. And when I do, my escapades will continue once more!]], [[[i]随着时间的推移，食人魔和永恒精灵慢慢适应了他们与世隔绝的生活。[/i]永恒精灵逐渐从北方荒废的定居点秘密撤离，带上各自的财物聚集起来，然后迅速着手打造永久性的装置，以确保隐藏埃尔瓦拉的帷幕能够维持下去。他们随后努力扩大帷幕，使其覆盖埃尔瓦拉周围的所有森林，将永恒精灵半岛与外界隔绝。在那之后，许多永恒精灵开始研究他们曾经释放出来的混乱能量，希望更多地了解它们造成的破坏，以及这些破坏会给埃亚尔留下什么影响。
 
-[i]食人魔在半岛南部定居下来，为自己重建新的生活。[/i]他们帮助种植和收获食物来养活每一个人，并从事永恒精灵不适合从事的更辛苦的工作。许多人生下了孩子，大批年幼的食人魔让他们原本有限的人口得以增长。一些食人魔也从事与符文和纹身有关的职业，虽然我对符文的知识还相当有限，但我可以从他们的手艺中看出，他们的纹身知识和技能与我在家乡认识的许多自然精灵一样好。尽管食人魔也有过一些分歧，但他们还是设法与永恒精灵建立了良好的关系，我希望这种关系能长久持续下去。
+[i]食人魔在半岛南部定居下来，为自己重建新的生活。[/i]他们协助耕种和收获粮食以供养众人，并承担起永恒精灵难以胜任的繁重劳作。许多人生下了孩子，大批年幼的食人魔让他们原本有限的人口得以增长。一些食人魔也从事与符文和纹身有关的职业，虽然我对符文的知识还相当有限，但我可以从他们的手艺中看出，他们的纹身知识和技能与我在家乡认识的许多自然精灵一样好。尽管食人魔也有过一些分歧，但他们还是设法与永恒精灵建立了良好的关系，我希望这种关系能长久持续下去。
 
-[i]就我自己而言，我想有一天离开埃尔瓦拉，在这个世界上冒险。[/i]但我知道，如果我要离开，我需要知道如何正确地保护自己，以防我遇到那些狂热分子，或其他企图伤害我或他人的邪恶集团。我还想了解食人魔使用的符文魔法，以及我自己是否也可能想使用这种魔法。最后，我不能忽视那一直困扰我的病症，因为我知道，如果我失去控制，再次被情绪吞没，我可能会伤害那些我不想伤害的人。有鉴于此，我寻求周围人的帮助，希望能学到他们教我的一切。
+[i]就我自己而言，我想有一天离开埃尔瓦拉，在这个世界上冒险。[/i]但我知道，若要离开，就必须懂得如何妥善保护自己，以防遭遇那些狂热分子，或其他企图伤害我与他人的邪恶势力。我还想了解食人魔使用的符文魔法，看看自己是否也有意习得。最后，我不能忽视那一直困扰我的病症，因为我知道，如果我失去控制，再次被情绪吞没，我可能会伤害那些我不想伤害的人。有鉴于此，我寻求周围人的帮助，希望能学到他们教我的一切。
 
 我很惊讶地发现，当我为此向他们求教时，永恒精灵和食人魔都很愿意教我。在自然精灵那里，很少有人有兴趣与他人分享他们的知识，甚至在家庭成员之间也不愿传授。当然，在战争时期或其他灾难的时候，为了维持自然精灵社会的存续，也会出现一些例外，但即使如此，知识的分享也很有限。我注意到，我求教的永恒精灵往往要求一些东西作为交换，通常是要我付学费。另一方面，与我交谈过的食人魔则很乐意分享他们的知识，事实上，其中一位似乎热切得几乎有些过头。
 
@@ -1842,13 +1842,13 @@ When I look back at the many events the occurred after the Spellblaze, I wonder 
 
 我的老师也很乐意亲手示范符文的用法，以确保我真正理解它们的工作原理。我记得我们刚开始时，她突然从我面前消失；随后我茫然四顾，先听见她在我面前笑，才看到她再次现身。她还把我介绍给几个食人魔，他们向我展示了符文赋予他们的众多能力，并讲述自己过去如何在冲突或斗殴中使用符文。最后，我的老师提出送我一枚自用符文——热能射线符文。与她之前替我移植返回符文不同，这次我亲手把符文铭刻在左臂上，它直到今天仍伴随着我。
 
-从永恒精灵那里，我学习了各种技能，尤其是战斗装备方面的技能。一个武器匠给我上了一些基础课，教我如何在战斗中挥舞和操控武器，然后让我练习用从大剑和锤子到小匕首和棍棒的各种武器击打训练假人。一位铸甲师向我展示了各种衣物和盔甲，也让我看到了这些盔甲被武器击中时不同的防护效果。我甚至还穿着铸甲师借给我的一整套板甲跑了一段小型训练路线，学习如何活动和奔跑而不把自己彻底累垮。
+从永恒精灵那里，我学习了各种技能，尤其是战斗装备方面的技能。一个武器匠给我上了一些基础课，教我如何在战斗中挥舞和操控武器，随后让我轮番使用大剑、战锤、小匕首、棍棒等各种武器练习击打训练假人。一位铸甲师向我展示了各种衣物和盔甲，也让我看到了这些盔甲被武器击中时不同的防护效果。我甚至还穿着铸甲师借给我的一整套板甲跑了一段小型训练路线，学习如何活动和奔跑而不把自己彻底累垮。
 
-最后，一些永恒精灵的老兵也提出要和我交锋。从那一刻起，我把学到的一切都付诸实践。有一段时间，我会参加模拟战斗，学习如何分配体力，以及何时使用符文让自己在战斗中获得优势，或者弥补自身的劣势。不久之后，即使面对身经百战、训练有素的士兵，我也能在交手时不落下风。于是，他们很快便问我愿不愿意加入永恒精灵军队。因为我没有太多的事情要做，又觉得这将有助于提高我的战斗技能，我便接受了邀请，随后在埃尔瓦拉当了几年士兵。
+最后，一些永恒精灵的老兵也提出要和我交锋。从那一刻起，我把学到的一切都付诸实践。有一段时间，我会参加模拟战斗，学习如何分配体力，以及何时使用符文让自己在战斗中获得优势，或者弥补自身的劣势。不久之后，即使面对身经百战、训练有素的士兵，我也能在交手时不落下风。于是，他们很快便问我愿不愿意加入永恒精灵军队。反正我也没什么要紧事可做，又觉得这有助于精进战斗技艺，我便接受了邀请，随后在埃尔瓦拉当了几年士兵。
 
-我也在军队里学到很多控制情绪的方法。我参加了一个为那些有独特能力的人而设的项目，慢慢地开始更多地了解影响我身体的黑暗状况，以及如何让这种力量为我所用。我学习了如何影响周围的环境，包括无生命的物体和有生命的生物；在某些情况下，我甚至会被允许练习用内心的黑暗思想来对付别人。我不能说我已经完全控制了我内心的混乱能量，但通过集中注意力，我至少学会了如何把它从别人身边引开，防止它影响到我周围的人。
+我也在军队里学到很多控制情绪的方法。我加入了一个专为特殊能力者开设的项目，逐渐对侵扰我身体的这股黑暗异状有了更深了解，以及如何让这种力量为我所用。我学习了如何影响周围的环境，包括无生命的物体和有生命的生物；有时我甚至获准练习用内心的阴暗念头来对付他人。我不敢说自己已经完全掌控了体内的混乱能量，但通过集中注意力，我至少学会了如何把它从别人身边引开，防止它影响到我周围的人。
 
-当我回顾魔法大爆炸之后发生的许多事情时，我不知道如果我没有像以前那样离开家乡去旅行，我的生活会怎样。从我最初的旅程到现在，已经过去了很多时间，但我在考虑，现在是否正是我离开埃尔瓦拉，探索遥远土地、看看世间万物如今变成什么模样的时候。我想知道埃亚尔的其他人过得怎样，这片土地是否有了复苏的迹象，也想知道家乡的自然精灵同胞们如今境况如何。不管将来会发生什么，我知道我已经准备好了。到那时，我将会继续我的冒险！]], "_t")
+当我回顾魔法大爆炸之后发生的许多事情时，我不禁思忖，如果当初没有离开家乡踏上旅途，我的人生会是什么模样。距我最初启程已过去许久，我在想，如今是否正是离开埃尔瓦拉、探索远方、看看世间万物变成了什么模样的时候。我想知道埃亚尔的其他人过得怎样，这片土地是否有了复苏的迹象，也想知道家乡的自然精灵同胞们如今境况如何。不管将来会发生什么，我知道我已经准备好了。到那时，我将会继续我的冒险！]], "_t")
 t("Escapades of Fay Willows [Book 5, Chapter 1] - Dead On Arrival", "菲·维莉欧斯的冒险 [第5卷，第1章] - 亡者来袭", "_t")
 t([[[i]Truly there is nothing more horrid than the experience of encountering ghouls. You will likely smell them as they emit a horrible stench, else if you are lucky you'll just hear them as they groan in a low painful sounding tone. Casting your eyes upon them you will be presented with a truly horrible display as you witness rows of hanging flesh and dripping puss surrounding a vaguely humanoid figure. The worst of it though is the touch and feel of ghouls. I bet any ordinary individual would feel grossly unsettled just poking them with a stick, let alone engaging up close to them in combat as I did.[/i]
 
@@ -1868,21 +1868,21 @@ Realizing the danger that was headed to Elvala, I quickly activated the Rune of 
 
 I turned towards the soldier who nodded in the direction of the main battlement line facing towards Elvala's northern forests. Nodding back, I proceeded to make my way to the tower above the main gate where I suspected the watch captain would be. I quickly made my way through the host of gathering soldiers forming below the walls and made my way up along with the mages and archers who were climbing the stairs to get to their positions. Noticing me as I made my way up, the watch captain called out in my direction, and I hurried over to his position to relay to him what had occurred. The captain tensed his face as I gave him my report and cursed as he turned his head to look out towards the Shroud.]], [[[i]真的没有什么比遇到食尸鬼更可怕的了。如果你幸运的话，你只会听到它们低沉痛苦的呻吟声，否则你可能会闻到它们散发出的可怕臭味。看向它们，你会看到一幅真正可怕的景象：依稀有人形的躯体上垂挂着一条条腐肉，脓液不断滴落。但最糟糕的还是触碰食尸鬼时的感觉。我敢打赌，任何一个普通人哪怕只是用棍子戳它们，都会感到非常不安，更不用说像我那样与它们近身作战了。[/i]
 
-当我沿着树林边缘走的时候，我回想起了让我开始这些日常巡逻的往事。魔法大爆炸的灾变已经过去了三十三年，但这一刻的痛苦仍然在我的头脑和身体中燃烧。我在这场灾难和随后发生的事件中幸存了下来，来到了埃尔瓦拉，与这里的永恒精灵彼此关心、互相照顾。我爱上了一个和我一起训练的士兵，后来将他视作家人。然而，我仍惦记着埃尔瓦拉以外的人们正遭受怎样的苦难，家乡的自然精灵过得如何，也在想自己是否该像当初盼望的那样，再次离开这里去探索世界。
+当我沿着树林边缘走的时候，我回想起了让我开始这些日常巡逻的往事。魔法大爆炸的灾变已过去三十三年，但那一刻的烙印至今仍在我的脑海与身躯中灼烧。我在这场灾难和随后发生的事件中幸存了下来，来到了埃尔瓦拉，与这里的永恒精灵彼此关心、互相照顾。我爱上了一个和我一起训练的士兵，后来将他视作家人。然而，我仍惦记着埃尔瓦拉以外的人们正遭受怎样的苦难，家乡的自然精灵过得如何，也在想自己是否该像当初盼望的那样，再次离开这里去探索世界。
 
 巡逻返回时，我朝穿过森林的老路走去，注意到远处有两名埃尔瓦拉的官员和一队卫兵。走近他们时，我很快注意到他们脚下有一具腐烂的尸体。我瞥了一眼那具尸体，便感到一股寒意，察觉到一种黑暗的力量。它带来的感觉比我以往经历过的一切都更可怕，甚至超过了我体内的混沌能量。看到我，一个官员转向我，直截了当地说：“菲，你得赶快穿过帷幕到外面去，巡视一下周围，回来报告你看到的任何异常情况。”我察觉到这一请求颇为紧迫，于是立即转向帷幕，毫不犹豫地走了进去。
 
 在弥漫的烟雾中穿行时，我想起了第一次离开埃尔瓦拉的情景。我曾多次穿过这道魔法的屏障，去营救那些被困在墙外的人，或是为纳格尔的使者和商人充当护卫，但我能感觉到周围弥漫着强烈的紧张气氛。在接下来的两个小时里，我慢慢地穿过烟雾，只有自己的思绪与我作伴，直到最后到达另一边，看到前方的外部世界开始展现出来。快到烟雾边缘时，我听见附近传来一声低沉的吼叫，随即瞥见一个瘦削的人影朝我扑来，挥舞着双臂向我打来。
 
-我未能立即躲开攻击，一条手臂打向了我的胸口，以巨大的力量击中了我。那一击在我的钢制胸甲里回荡，震动了我的全身，使我完全失去了平衡。这生物似乎毫不停顿，猛地把脸凑向我的胳膊，用牙齿使劲咬住，不知怎的咬破了我的钢臂铠。我的左臂疼痛难忍，似乎还有某种东西在体内流动，消耗着我的力量，使我行动迟缓。我不知道袭击者是谁，但我能感觉到我内心的仇恨开始积聚。剩下要做的就是释放它。
+我未能及时避开，一只手臂携着巨力狠狠砸在我胸口。那一击震得我的钢制胸甲嗡嗡作响，令我全身剧震、彻底失去平衡。这生物丝毫没有停顿，猛地埋头死死咬住我的胳膊，竟不知怎的咬穿了我的钢制臂铠。我的左臂疼痛难忍，似乎还有某种东西在体内流动，消耗着我的力量，使我行动迟缓。我不知道袭击者是谁，但我能感觉到我内心的仇恨开始积聚。剩下要做的就是释放它。
 
-我准备开始反击，激活了左手的热能射线符文。那生物很快松开了我的手臂，浑身被火焰吞噬，开始大叫起来。紧接着，在它胡乱挥舞着手臂试图反击的时候，我用一阵狂风暴雨般的猛击迅速压制了它。我乘胜追击，使出毁灭性的一击，狠狠地划破了它的身体。我停了一会儿，以为那生物会倒下死去，却惊讶地发现它似乎又恢复过来，再次试图攻击我。不过，我轻松地躲过了这次袭击，用一记简单的斩击将它的头砍得与身体只剩部分相连，终于杀死了它。
+我准备开始反击，激活了左手的热能射线符文。那生物很快松开了我的手臂，浑身被火焰吞噬，开始大叫起来。紧接着，在它胡乱挥舞着手臂试图反击的时候，我用一阵狂风暴雨般的猛击迅速压制了它。我乘胜追击，使出毁灭性的一击，狠狠地划破了它的身体。我停了一会儿，以为那生物会倒下死去，却惊讶地发现它似乎又恢复过来，再次试图攻击我。不过，我轻松地躲过了这次袭击，简单一记斩击便将它的头颅砍得大半离颈，终于结果了它。
 
-终于，我有机会仔细观察这个生物。我注意到它的一只眼睛从其中一个眼窝向外瞪着。我眨着眼睛，看着它的其他部分，终于意识到我一直在和一具腐烂的尸体搏斗。我想知道周围是否还有不死生物，于是开始环顾周围。我看到周围零星游荡着几具死尸，它们还没有注意到我的存在。我决定干掉它们，便试着悄悄靠近，却发现这里满地泥泞，想要不出声地接近实在困难。就在这个时候，我开始思考为什么所有的地面都是泥泞的，然后我才发现许多足迹和脚印，都通向帷幕内。
+终于，我有机会仔细观察这个生物。我注意到它的一只眼睛从其中一个眼窝向外瞪着。我眨着眼睛，看着它的其他部分，终于意识到我一直在和一具腐烂的尸体搏斗。我想知道附近是否还有不死生物，便环顾四周，只见零星几具死尸正游荡着，它们还没有注意到我的存在。我决定干掉它们，便试着悄悄靠近，却发现这里满地泥泞，想要不出声地接近实在困难。就在这时，我才纳闷为何满地泥泞，随即辨认出许多足迹与脚印，全都通向帷幕之内。
 
-意识到埃尔瓦拉正面临它们逼近的危险，我很快启动了食人魔印刻在我脖子上的返回符文，一瞬间，我再次出现在城墙内。我还没来得及认清自己的方位，一个永恒精灵士兵就与我撞在一起，把我撞倒在地。士兵很快站起身来，说了声“我很抱歉”，然后在我的左肩下伸出一只手来扶我起来。注意到我手臂上的溃烂咬痕，士兵的眼神很快凝重起来，继续说道：“司令部希望你立即报告你遇到的不死生物。你在侦察的时候，又有几只不死生物穿过帷幕，游荡进了城。”
+意识到埃尔瓦拉正面临它们逼近的危险，我很快启动了食人魔印刻在我脖子上的返回符文，一瞬间，我再次出现在城墙内。我还没来得及认清自己的方位，一个永恒精灵士兵就与我撞在一起，把我撞倒在地。士兵很快站起身来，说了声“我很抱歉”，随即伸手托住我的左肩，将我扶了起来。注意到我手臂上的溃烂咬痕，士兵的眼神很快凝重起来，继续说道：“指挥部要你立刻汇报遭遇不死生物的情况。你在侦察的时候，又有几只不死生物穿过帷幕，游荡进了城。”
 
-我转向士兵，他朝着面向埃尔瓦拉北部森林的主城垛方向点了一下头。我点了点头，继续向大门上方的塔楼走去，守望队长应该就在那里。我很快穿过墙下聚集的士兵，和那些正在爬楼梯的法师和弓箭手们一起爬上去。当我走上前去时，守望队长注意到我，朝我的方向叫了一声，我急忙跑到他的位置，把发生的事转告他。听我汇报时，队长绷紧了脸，转头望向帷幕，骂了一句。]], "_t")
+我转向士兵，他朝着面向埃尔瓦拉北部森林的主城垛方向点了一下头。我点了点头，继续向大门上方的塔楼走去，守望队长应该就在那里。我很快穿过墙下聚集的士兵，随着正登梯而上的法师和弓箭手一同走了上去。我刚走上前，守望队长便注意到了我，朝我喊了一声，我急忙赶到他身旁，将发生的事转告给他。听我汇报时，队长绷紧了脸，转头望向帷幕，骂了一句。]], "_t")
 t("Escapades of Fay Willows [Book 5, Chapter 2] - Elvala Under Attack", "菲·维莉欧斯的冒险 [第5卷，第2章] - 被攻击的埃尔瓦拉", "_t")
 t([[[i]Looking past the gruesome nature of the undead, I can somewhat appreciate the brilliance of the tactics and strategy that they employed. Everything seemed to have been meticulously planned out beforehand and being undead they were able to act perfectly in a preordained manner. This allowed the necromancer controlling them to stay safely out of harms way and away for the duration of the battle.[/i]
 
@@ -2004,21 +2004,21 @@ Much like before in Elvala however, this bone giant too would shift its bones ar
 
 The bone giant quickly began to falter and become clumsy, my chaotic energies interfering with its ability to move. Trying to attack me while under the pressure of my hatred its attacks became slow and readable and I was able to dodge them. Now on the offensive I slashed heavily against the creature all over its body in an attempt to overwhelm it. Once again a barrier of bones formed to defend it, but not the least bit discouraged I relentlessly continued my attack, eventually breaking through. Unable to withstand my continual ferocity its bones flew in all directions as I tore through it from front to back. Now standing facing the necromancer, I could hear the bone giant behind me collapse back into a pile of bones once more.]], [[[i]战斗准则第一条，随时准备好逃跑计划，以防遇到麻烦。战斗准则第二条，要明白什么时候已经无路可逃。战斗准则第三条，不要让自己处在会遭到多面夹击的位置。战斗准则第四条，不要在战斗结束前精疲力尽。战斗准则第五条，不要死。[/i]
 
-不幸的是，这些骷髅不像我想象的那样愚蠢，它们懂得在转过拐角时与我保持距离。骷髅朝我接连施放法术，我咒骂着拔腿狂奔，想尽快拉近距离。这一刻，我的愤怒爆发了，一股混乱的能量涌向我的全身，在接下来的一刻，我从侧面用武器劈开了一个法师的身体。另一具骷髅没有错过机会，迅速地转向新的方向，释放出一道灼热的奥术能量射线，擦过我的肩膀。我正准备干掉另一具骷髅，但一支箭刺穿我的脚，把我钉在地上。
+不幸的是，这些骷髅不像我想象的那样愚蠢，它们懂得在转过拐角时与我保持距离。骷髅朝我接连施放法术，我咒骂着拔腿狂奔，想尽快拉近距离。此刻我怒火爆发，一股混乱能量涌遍全身，转瞬间我便从侧翼挥起武器，劈开了其中一名骷髅法师的身躯。另一具骷髅毫不迟疑，迅速转身面向我，释放出一道灼热的奥术能量射线，擦过我的肩膀。我正准备冲向这具骷髅，一支箭却突然刺穿了我的脚掌，将我钉在地上。
 
-意识到必须速战速决，我举起手臂，立即启动热能射线符文，将射线射向另一名法师，随即冲向刚才放箭的弓箭手。看到我冲过来，它又朝我的方向射出一支箭，我轻松地避开了。下一刻，我冲到弓箭手面前，疯狂地接连猛击，直到将它打倒。当弓箭手被干掉后，我再次转向骷髅法师的方向。我轻松走到它跟前，伸出胳膊，在它有机会施展另一个咒语之前，把它的头骨从骨架上敲了下来。
+意识到必须速战速决，我举起手臂，立即启动热能射线符文，将射线射向另一名法师，随即冲向刚才放箭的弓箭手。看到我冲过来，它又朝我的方向射出一支箭，我轻松地避开了。下一刻，我冲到弓箭手面前，疯狂地接连猛击，直到将它打倒。解决掉弓箭手后，我再次转向那名骷髅法师，径直走上前去，趁它还没来得及施放下一道法术，抬手一挥便将它的头骨从骨架上砸落下来。
 
-接下来的片刻里，我大口喘息着，心中的仇恨也渐渐平息。我慢慢缓过气来，忽然听到清晰的掌声，循声望去，发现死灵法师正披着斗篷站在附近。拍手声结束后，死灵法师开始说：“干得好，干得好。”我环顾四周，没有看到艾伦尼恩，不知道他到底怎么了。我决定询问艾伦尼恩的下落，问道：“艾伦尼恩在哪儿？”对此，我得到的回答是：“哦？你说艾伦尼恩·加威尔？嗯，将军现在正忙着，至少目前是这样。他很可能很快就会回来，不过现在我想先和你好好玩玩。”
+接下来的片刻里，我大口喘息着，心中的仇恨也渐渐平息。我慢慢缓过气来，忽然听到清晰的掌声，循声望去，发现死灵法师正披着斗篷站在附近。掌声停下后，死灵法师开口道：“干得好，干得好。”我环顾四周，却不见艾伦尼恩的踪影，不禁疑惑他遭遇了什么。我开口追问艾伦尼恩的下落：“艾伦尼恩在哪儿？”对方答道：“哦？你说艾伦尼恩·加威尔？嗯，将军现在正忙着，至少目前是这样。他很可能很快就会回来，不过现在我想先和你好好玩玩。”
 
-死灵法师说完这句话，突然喘息着咯咯笑起来，我立刻感到一阵寒意。我握着武器上前，正要挥击，死灵法师却把手伸进斗篷，传送到一堆碎骨旁。他拿出一样东西，一股黑暗的感觉顿时让我僵在原地。我知道，那东西蕴藏着强大而可怕的力量。我试着辨认出那东西，看到那是一根又短又细的法杖，但它的材质却不同于我以前见过的任何法杖。也许是察觉到我感知到了这根法杖的力量，死灵法师又对我说：“哦？你好像不是法师，但你能感觉到这种黑暗力量，不是吗？”
+死灵法师说完这句话，突然喘息着咯咯笑起来，我立刻感到一阵寒意。我握着武器上前，正要挥击，死灵法师却把手伸进斗篷，传送到一堆碎骨旁。他从中取出一样东西，一股阴暗诡异的气息顿时让我僵在原地。我知道，那东西蕴藏着强大而可怕的力量。我试着辨认出那东西，看到那是一根又短又细的法杖，但它的材质却不同于我以前见过的任何法杖。或许是察觉到我感应到了这根法杖的异样，死灵法师再次开口道：“哦？你好像不是法师，但你能感觉到这种黑暗力量，不是吗？”
 
-“骨头很有趣，你知道，它们能告诉你很多关于一个人的事情。你可以了解骨头主人的身份，他们生活的地点和年代，他们去世时的年龄，他们生前遭受的伤害和苦难，等等。真的很迷人，当然，研究它们很遭人非议，确实相当麻烦。”死灵法师咳嗽、喘息了几声，然后继续说道。“我碰到的一些最奇特的骨头，都被我装在了我的法杖里。而当我找到更多奇特的骨头时，我想，我会给我的法杖加上……”话说到这里便没了下文，死灵法师开始咯咯地笑起来。随后，一股寒意沿着我的脊背袭来，我能感觉到死灵法师的黑暗意图正指向我。
+“你知道吗，骨头真是很有意思的东西，它们能透露出关于一个人的一切。你可以从中得知骨头主人的身份、生活的年代与地方、逝世时的年纪，以及生前受过的伤痛与磨难，诸如此类。实在令人着迷——当然，研究骨头向来为人所不容，真够让人头疼的。”死灵法师咳嗽着喘息了几声，随后继续说道：“我生平所见最奇特的一些骨头，都镶在这根法杖里了。而每当我发现某些想添进法杖里的奇特骨头时……”话说到这里便没了下文，死灵法师开始咯咯地笑起来。随后，一股寒意顺着我的脊背直蹿而上，我能清晰感觉到死灵法师那股阴毒的恶意正锁定在我身上。
 
-死灵法师快速地将法杖指向骨头堆，使骨头堆中的所有骨头开始自行拼合，堆成一副高耸的骨架。形态各异、令人恐惧的致命肢体逐渐成形，一个新的骨巨人诞生了。死灵法师发出一阵刺耳的欢笑，然后用法杖指向我，示意骨巨人将我这个敌人击倒。骨巨人听从命令，开始朝我的方向移动。我想先下手为强，尽全力攻击那可憎之物，于是我向前冲去，攻击了它的一条腿，希望能使它失去平衡，并迅速占据优势。
+死灵法师朝骨堆迅速一挥法杖，整堆白骨便自行拼合起来，聚成一具高耸的骨架。形态各异、令人恐惧的致命肢体逐渐成形，一个新的骨巨人诞生了。死灵法师发出一阵沙哑而得意的尖笑，随后挥杖指向我，示意骨巨人将我击倒。骨巨人领命后便朝我逼近。我想先下手为强，朝这头怪物全力发难，于是纵身冲上前攻向它的一条腿，企图破坏它的平衡、抢占先机。
 
-不过，就像以前在埃尔瓦拉一样，在我攻击它的时候，这个骨巨人也会移动它的骨骼来强化自己，设法抵消我攻击的伤害。在接下来的一瞬间，它突然伸出一条肢体，击中了我的手臂，我根本来不及应对。尖刺和锋利的关节撕裂了我肩膀上的盔甲，造成了巨大的疼痛。为了还击，我再次向前逼近，但由于伤处疼痛，我无法使出全力。当我被沉重的打击打得连连踉跄时，仇恨开始在我心中沸腾，最后我把我混乱的能量释放到这个骨巨人身上，试图阻止它的动作。
+不过，就像先前在埃尔瓦拉时一样，这具骨巨人也会挪动骨骼加固受创处，设法将我的攻势化于无形。转瞬间，它猛地探出一只骨肢击中我的手臂，令我措手不及。骨刺与锋利如刃的关节撕开了我肩头的护甲，剧痛瞬间袭来。为了还击，我再次向前逼近，但由于伤处疼痛，我无法使出全力。一记记重击将我打得连连踉跄，仇恨在我胸中翻腾沸涌，最终我将体内的混乱能量倾泻到骨巨人身上，企图迟滞它的行动。
 
-骨巨人很快开始动摇，变得笨拙，我混乱的能量干扰了它的移动能力。骨巨人在我仇恨的压力下试图攻击我，但它的攻击变得缓慢且容易看穿，我成功地躲开了它们。我转守为攻，朝这个生物全身各处猛砍，试图压倒它。它再一次形成了一道骨头屏障来保护它，但我丝毫没有气馁，坚持不懈地继续进攻，最终击碎了它。它无法承受我连续不断的凶猛打击，当我从前到后撕开它时，它的骨头向四面八方飞去。现在，我站在死灵法师面前，听到身后的骨巨人再次轰然倒下，散成一堆骨头。]], "_t")
+我的混乱能量干扰了骨巨人的行动，它很快便脚步踉跄、动作笨拙起来。在我仇恨之力的压迫下，骨巨人的反击变得迟缓而破绽百出，被我一一闪避开来。我随即转守为攻，朝这头怪物全身各处狂劈猛砍，力图将其一举压垮。它周身再次聚起一道骸骨屏障护体，可我毫不气馁，攻势如潮、寸步不让，终于将屏障硬生生击碎。骨巨人再也承受不住我连绵不绝的猛攻，在我从正面一路杀穿它身躯的刹那，骸骨顿时向四面八方飞散。此刻我已立于死灵法师面前，耳边传来身后骨巨人再次轰然垮塌、散作一堆碎骨的声响。]], "_t")
 t("Escapades of Fay Willows [Book 5, Chapter 6] - Evil Malice", "菲·维莉欧斯的冒险 [第5卷，第6章] - 恶毒", "_t")
 t([[[i]There is truly no other way to describe the necromancer that I met but completely evil. One might consider the magic hating fanatics I had written about in my earlier books as evil, but even from them I could sense that they were attempting to bring about a better world, despite how twisted their actions might have been. This fiend of undeath though, I could sense no goodwill from, and the actions undertaken seemed to be only for the purpose of personal amusement. Judging from emotions that I could feel from the magic as well, I don't think that necromancy could ever be used by anyone other than those of an evil nature.[/i]
 
@@ -2038,25 +2038,25 @@ Forgetting about the necromancer though, I immediately felt my body go numb, and
 
 Continuing around me to stand in front before circling around to my right, necromancer continued to make "hmm, hmm" sounds. Proceeding to stop the necromancer began to muse aloud once more, "Quite surprising seeing you use runes. Are you a criminal exiled from the forests perhaps? Wait, what's this second rune you have inscribed?" While I couldn't see the necromancer I could feel the intent staring at the Rune of Return that had been inscribed on the back of my neck. From behind a remark rang out, "Ahh, interesting. A shaloren design but judging from the markings it appears an ogre's handiwork was involved in inscribing this rune if I am not mistaken. Quite intriguing."
 
-The necromancer continued to talk aloud for several moments as he circled around me again and again, which was fine by me. I could feel the arcane energy replenishing within my heat beam rune, and when I had the chance I would activate it and release myself from my icy imprisonment. Perhaps aware of my intent though the necromancer quickly glanced at my eyes before stating, "You are quite an oddity aren't you? However, you aren't much the conversationalist so there is little reason for me to keep you alive. I can easily study your corpse instead of leaving you alive you see." I could sense the magic beginning to accumulate in one of the necromancer's hands as he concluded by saying, "Farewell thalore." ]], [[[i]我遇到的死灵法师，除了完全邪恶之外，实在没有别的办法来形容。有人可能会认为我在早前的书中写的那些讨厌魔法的狂热分子是邪恶的，但即使是从他们身上，我也能感觉到他们试图带来一个更美好的世界，尽管他们的行为可能十分扭曲。不过，在这个不死之魔那里，我感觉不到任何善意，他所采取的行动似乎只是为了个人娱乐。从我在魔法中感受到的情绪来看，我认为死灵法术只会被完全邪恶之人使用。[/i]
+The necromancer continued to talk aloud for several moments as he circled around me again and again, which was fine by me. I could feel the arcane energy replenishing within my heat beam rune, and when I had the chance I would activate it and release myself from my icy imprisonment. Perhaps aware of my intent though the necromancer quickly glanced at my eyes before stating, "You are quite an oddity aren't you? However, you aren't much the conversationalist so there is little reason for me to keep you alive. I can easily study your corpse instead of leaving you alive you see." I could sense the magic beginning to accumulate in one of the necromancer's hands as he concluded by saying, "Farewell thalore." ]], [[[i]除了彻头彻尾的邪恶，实在找不到别的词来形容我遇到的那名死灵法师。有人可能会认为我在早前的书中写的那些讨厌魔法的狂热分子是邪恶的，但即使是从他们身上，我也能感觉到他们试图带来一个更美好的世界，尽管他们的行为可能十分扭曲。不过，在这个不死之魔那里，我感觉不到任何善意，他所做的一切似乎都只是为了自娱自乐。从我在魔法中感受到的情绪来看，我认为除了生性邪恶之辈，绝不会有人使用死灵法术。[/i]
 
-当我击倒这个骨巨人时，我又听到了死灵法师的鼓掌声。“很好，干得好，真是一番精彩的表演。你的骨头确实值得加到我的法杖上，”死灵法师用阴险的语气说。我把头转向死灵法师，大胆地说：“要杀死我，你的骨巨人还远远不够。”死灵法师似乎在琢磨我的话，回答道：“嗯，骨巨人，好个名字。对，就用这个名字再合适不过了。当然，你好像误解了什么。你所说的骨巨人还没完全死。”听到这些话，我还没来得及反应，就感觉到一记重击从侧面打中了我。
+当我击倒这个骨巨人时，我又听到了死灵法师的鼓掌声。“很好，干得好，真是一番精彩的表演。你的骨头确实值得加到我的法杖上，”死灵法师用阴险的语气说。我转头看向死灵法师，毫不畏惧地说道：“光凭你这具骨巨人，还远远杀不了我。”死灵法师似乎在琢磨我的话，回答道：“嗯，骨巨人，好个名字。对，就用这个名字再合适不过了。当然，你似乎搞错了一件事。你口中的骨巨人，还没彻底死透呢。”听到这些话，我还没来得及反应，就感觉到一记重击从侧面打中了我。
 
-我猛地看向击中我的东西，立刻意识到这个骨巨人并没有被打败，它走上前来站在我和死灵法师之间。更重要的是，它似乎已经重新组合成一个新的恐怖形态，准备好战斗。战斗再次开始，骨巨人逼近我，准备攻击，我听到了死灵法师从后方传来的声音：“你所说的这些骨巨人是很了不起的，不是吗。我从纳格尔人在厄流战争中对抗孔克雷夫的经历里得到了灵感。你看，很少有人知道这一点，但纳格尔人实际上利用死灵法术最终赢得了与孔克雷夫的战斗。”
+我猛地看向击中我的东西，立刻意识到这个骨巨人并没有被打败，它走上前来站在我和死灵法师之间。更重要的是，它似乎已经重新组合成一个新的恐怖形态，准备好战斗。战斗再次开始，骨巨人逼近我，准备攻击，我听到了死灵法师从后方传来的声音：“你口中这些骨巨人相当了得，不是吗？我从纳格尔人在厄流战争中对抗孔克雷夫的经历里得到了灵感。你看，很少有人知道这一点，但纳格尔人实际上利用死灵法术最终赢得了与孔克雷夫的战斗。”
 
 我听到死灵法师在后方喘息着，咯咯笑了一会儿，但我更在意的是正在攻击我的骨巨人。第一次击倒它让我有些疲惫，我已经没有力气再次突破它的防御，将它击倒。我慢慢地往后退，以便争取一些时间，并思考还有什么办法能击败它。旋转的骨头屏障已经环绕着它的身体，因此，我知道现在没法对它造成任何持久的伤害。迟早，我必须全力与它交战，而我也知道，我要选择对自己有利的时机。
 
-然而，令人沮丧的是，死灵法师不停地喋喋不休，让我更难找到机会：“你所说的这些骨巨人，它们可以组合成多种形态，来进行各式各样的杀戮。你可以看到它们非常耐用。我真的很感激你刚才那样把它撕开，我已经想到了改进下一个的方法。”在结束这句话后，死灵法师又开始大笑和喘息。这真是太让人恼火了，我甚至不知道为什么会把死灵法师的话记得如此清楚。然而，我不会被骨巨人打败，我决定背水一战，争取再次把它打倒。
+然而，令人沮丧的是，死灵法师不停地喋喋不休，让我更难找到机会：“你所说的这些骨巨人，它们可以组合成多种形态，来进行各式各样的杀戮。正如你所见，它们相当耐打。我真的很感激你刚才那样把它撕开，我已经想到了改进下一个的方法。”说完这句话，死灵法师又喘着粗气大笑起来。这真是太让人恼火了，我甚至不知道为什么会把死灵法师的话记得如此清楚。然而，我不会被骨巨人打败，我决定背水一战，争取再次把它打倒。
 
-我冲向骨巨人，迅速挥砍，打掉了几根骨头。注意到骨盾没有吸收我的攻击，我很快意识到它已经消散了。我意识到，我只有很短的时间，骨盾很快又会重新出现，我必须在下一次攻击中释放尽可能多的力量。我使出全力一击，很快就打掉了巨人身体中段的一大块骨头，让它踉跄了一下。它又像之前一样试图调整骨头的位置，以维持身体，但我的攻击仍在一点一点地削掉它的骨头。然而，骨巨人不会让自己这么容易被打败。
+我冲向骨巨人，迅速挥砍，打掉了几根骨头。注意到骨盾没有吸收我的攻击，我很快意识到它已经消散了。我意识到，我只有很短的时间，骨盾很快又会重新出现，我必须在下一次攻击中释放尽可能多的力量。我使出全力一击，很快就打掉了巨人身体中段的一大块骨头，让它踉跄了一下。它又像之前一样试图调整骨头的位置，以维持身体，但我的攻击仍在一点一点地削掉它的骨头。然而，骨巨人绝不会如此轻易地被击败。
 
-骨巨人迅速向我伸出一只骨爪，尖刺再一次撕开我的皮肉，带来剧痛。然而，我丝毫没有因此而气馁，启动了热能射线符文，点燃了它的骨头，更重要的是，这减轻了那一击造成的痛苦。我继续攻击时，听到死灵法师刺耳的声音，似乎是在评论：“嗯，符文……哦！我知道，我会把一些符文装在下一个骨巨人身上！你给了我这么多有趣的想法。”但我仍然专注于我的战斗，一次又一次地打击它，直到最后看到骨巨人崩溃。我不确定它是否会再次复活，于是继续攻击它，直到我完全将其打成粉碎。
+骨巨人迅速向我伸出一只骨爪，尖刺再一次撕开我的皮肉，带来剧痛。然而，我丝毫没有因此而气馁，启动了热能射线符文，点燃了它的骨头，更重要的是，这减轻了那一击造成的痛苦。我继续攻击时，听到后方传来死灵法师沙哑的评点声：“嗯，符文……哦！我知道，我会把一些符文装在下一个骨巨人身上！你给了我这么多有趣的想法。”但我仍然专注于我的战斗，一次又一次地打击它，直到最后看到骨巨人崩溃。我不确定它是否会再次复活，于是继续攻击它，直到我完全将其打成粉碎。
 
-不过，我忘记了死灵法师的存在。一瞬间，我突然感觉到身体麻木了，很快就注意到自己的身体周围结冰了。我被冻得动弹不得，只能转动眼睛四下搜寻，终于发现死灵法师正对着我伸出一只手。死灵法师慢慢地靠近我，绕到我的左臂旁，那里刻着我的热能射线符文。死灵法师把手放在我认为是它下巴的地方，说道：“你打败了我的骨巨人，不是一次而是两次。我以前以为你也许能干掉它一次，但能够紧接着再次干掉它，确实出乎我的意料。现在，我真的想知道你是谁？在我看来，你是一个自然精灵，但你在埃尔瓦拉做什么？嗯……”
+不过，我忘记了死灵法师的存在。一瞬间，我突然感觉到身体麻木了，很快就注意到自己的身体周围结冰了。我被冻得动弹不得，只能转动眼睛四下搜寻，终于发现死灵法师正对着我伸出一只手。死灵法师慢慢地靠近我，绕到我的左臂旁，那里刻着我的热能射线符文。死灵法师把手托在大概是下巴的位置，说道：“你打败了我的骨巨人，不是一次而是两次。我以前以为你也许能干掉它一次，但能够紧接着再次干掉它，确实出乎我的意料。现在，我真的想知道你是谁？在我看来，你是一个自然精灵，但你在埃尔瓦拉做什么？嗯……”
 
-死灵法师从我的前面，慢慢绕到我的右边，继续发出“嗯，嗯”的声音。终于，死灵法师停了下来，又一次说道：“看到你使用符文，真让人惊讶。你该不会是个被从森林里放逐出来的罪犯吧？等等，你刻的第二个符文是什么？”尽管我看不见死灵法师，我能感觉到它凝视着刻在我脖子后面的返回符文。身后传来一句话：“啊，有趣。这是永恒精灵的设计，但从刻痕来看，如果我判断没错，这个符文的铭刻似乎出自食人魔之手。真有趣。”
+死灵法师从我的前面，慢慢绕到我的右边，继续发出“嗯，嗯”的声音。终于，死灵法师停了下来，又一次说道：“看到你使用符文，真让人惊讶。你该不会是个被逐出森林的罪犯吧？等等，你刻的第二个符文是什么？”虽然我看不见他，却能感觉到一道专注的视线正盯着我后颈上的返回符文。身后传来一句话：“啊，有趣。这是永恒精灵的设计，但从刻痕来看，如果我判断没错，这个符文的铭刻似乎出自食人魔之手。真有趣。”
 
-死灵法师一圈又一圈地绕着我转，继续大声说了一阵子，我倒乐得如此。我能感觉到我的热能射线符文中的奥术能量正在恢复，一有机会，我就会激活它，让自己脱离这冰冷的监牢。或许感受到了我的意图，死灵法师很快瞥了我一眼，然后说：“你真是个怪人，不是吗？不过，你不太健谈，所以我没什么理由让你活着。研究你的尸体对我来说轻而易举，何必让你活着呢。”我能感觉到魔力开始在死灵法师的一只手中汇聚，他最后说道：“永别了，自然精灵。”]], "_t")
+死灵法师一圈又一圈地绕着我转，继续自言自语地说了一阵子，我倒乐得如此。我能感觉到我的热能射线符文中的奥术能量正在恢复，一有机会，我就会激活它，让自己脱离这冰冷的监牢。或许感受到了我的意图，死灵法师很快瞥了我一眼，然后说：“你真是个怪人，不是吗？不过，你实在算不上健谈，我也就没什么理由留你活口了。反正研究你的尸体一样轻而易举，何必留着你的命呢？”我能感觉到魔力开始在死灵法师的一只手中汇聚，他最后说道：“永别了，自然精灵。”]], "_t")
 t("Escapades of Fay Willows [Book 5, Chapter 7] - Powers of Undeath", "菲·维莉欧斯的冒险 [第5卷，第7章] - 不死的力量", "_t")
 t([[[i]Something that I have always wondered about is why people give names to inanimate objects. Aranion would lose hold of his weapon at some point during the fight with the Necromancer, though I'm not specifically sure at what time in the fight this would be. Even now as I write this, Aranion frets over his lost sword as if he had lost a loved one. While I can understand how one can get accustomed to a weapon, surely he can find another to use instead?[/i]
 
@@ -2074,21 +2074,21 @@ In the next moment I could not describe to you the amount of pain that ripped th
 
 I briefly remember when I was initially recovering that I opened my eyes while laying in one of the medical beds back in Elvala. In a chair near me I saw my husband sleeping, waiting for me. I tried to call out but instead I let out a scream. My husband would call for a healer as my body was wracked in pain from the many injuries I had endured for so long. I would sleep for a long time after that, for how long I do not know, but the next time I woke up I would be in my own room within my house. Looking around once again I could see that it was nighttime, and my husband again sat sleeping in a chair, still waiting for me. For how long he waited I do not know.
 
-Once more I called out saying his name "Awain". As he roused from his sleep and looked at me an endless amount of tears would begin streaming down his face. In a cracked voice I heard him say, "You're awake, you're still alive." He hurried over to me, putting his hands under me to embrace me tightly, and began sobbing uncontrollably. For the moment I allowed him to cry, feeling that I should hold back on inquiring as to how I had made it back to Elvala. I didn't know how long I had been unconscious but I had the feeling that he had waited the entire time for me, waiting for the moment I would come back to him. I embraced him back and sobbed too as we were reunited once more.]], [[[i]我一直想知道的是，为什么人们要给无生命的物体起名字。在与死灵法师的战斗中，艾伦尼恩失去了他的武器，尽管我不确定他是在战斗的哪个时候失去武器的。就在我写这篇文章的时候，艾伦尼恩还在为他丢失的剑烦恼，好像他失去了一个心爱的人。虽然我能理解一个人会用惯一件武器，但我想，他肯定能找到另一件来代替吧？[/i]
+Once more I called out saying his name "Awain". As he roused from his sleep and looked at me an endless amount of tears would begin streaming down his face. In a cracked voice I heard him say, "You're awake, you're still alive." He hurried over to me, putting his hands under me to embrace me tightly, and began sobbing uncontrollably. For the moment I allowed him to cry, feeling that I should hold back on inquiring as to how I had made it back to Elvala. I didn't know how long I had been unconscious but I had the feeling that he had waited the entire time for me, waiting for the moment I would come back to him. I embraced him back and sobbed too as we were reunited once more.]], [[[i]我一直想不明白，为什么人们总爱给没有生命的物件起名字。在与死灵法师交战时，艾伦尼恩不知在哪个节骨眼弄丢了武器。哪怕直到我写下这段文字时，艾伦尼恩仍在为那把遗失的剑忧心忡忡，仿佛痛失挚爱一般。虽然我能理解一个人会用惯一件武器，但我想，他肯定能找到另一件来代替吧？[/i]
 
-意识到必须立刻行动，我启动了热能射线符文，融化了周身的冰块，并向死灵法师发射了一股猛烈的火焰。死灵法师在火焰中踉跄后退，我抓住机会，用尽全力将武器向前刺去，却刺了个空，死灵法师突然消失了。在我还没来得及看到死灵法师传送到哪里之前，一股炽热的火焰从后面包围了我。转过身来，我看到了那个死灵法师，他被烧伤了，身上的火却已经熄灭。我的一切举动都被他预测到了，现在我的身体每一寸都在燃烧，我痛得扭动着身体。死灵法师咯咯地笑着，我注意到他伸出的手臂下侧刻着热能射线符文。
+意识到必须立刻行动，我启动了热能射线符文，融化了周身的冰块，并向死灵法师发射了一股猛烈的火焰。死灵法师在火焰中踉跄后退，我抓住机会，用尽全力将武器向前刺去，却刺了个空，死灵法师突然消失了。我还没来得及看清死灵法师传送到了何处，一股炽热的火焰从后面包围了我。转过身来，我看到了那个死灵法师，他被烧伤了，身上的火却已经熄灭。我的一切举动都被他彻底看穿，此刻全身每一寸肌肤都在灼烧，剧痛令我蜷缩挣扎。死灵法师咯咯地笑着，我注意到他伸出的手臂下侧刻着热能射线符文。
 
-我恼恨自己竟被他如此轻易地摆布，便咬紧牙关朝死灵法师冲去，却被几个不死生物挡住了去路。死灵法师又咯咯地笑了几声，释放出一道穿透骷髅和我的黑暗能量束，一阵剧痛贯穿了我的全身。当我在痛苦中畏缩，几乎没有时间做出反应时，死灵法师的仆从们开始从四面八方攻击我。我怒不可遏，开始攻击周围的一切，从不死族中杀出一条血路，一直杀到死灵法师跟前。我面对着那个邪恶的死灵法师，准备给他重重一击，但他只是简单地挥了挥手，我就感觉到一股巨大的力量猛击我的胸膛。
+我恼恨自己竟被他如此轻易地摆布，便咬紧牙关朝死灵法师冲去，却被几个不死生物挡住了去路。死灵法师又咯咯地笑了几声，释放出一道黑暗能量束，径直贯穿了骷髅与我，剧痛瞬间袭遍全身。我痛得浑身一缩，根本来不及反应，死灵法师的仆从们便从四面八方扑了上来。我怒不可遏，开始攻击周围的一切，从不死族中杀出一条血路，一直杀到死灵法师跟前。我面对着那个邪恶的死灵法师，准备给他重重一击，但他只是随手一挥，我就感觉到一股巨大的力量猛击我的胸膛。
 
-黑暗似乎刺穿了我的心灵，无论我如何努力，都无法抵抗。我被撞得向后飞去，重重撞在墙上。我倒在地上，视野开始模糊。尽管如此，我仍然能听到死灵法师咯咯的笑声，随后他又开始喋喋不休：“你真可怜。战斗不仅仅是用压倒性的力量打击敌人！你确实是一个强大的自然精灵，但力量本身是没有意义的。你的招式意图太明显，攻击很容易被化解，似乎根本不懂得在战斗中运用战术。哦，好吧。也许在我杀了你之后，我会复活你的尸体，教你如何正确地投入战斗。”
+黑暗似乎刺穿了我的心灵，无论我如何努力，都无法抵抗。我被撞得向后飞去，重重撞在墙上。我倒在地上，视野开始模糊。尽管如此，我仍然能听到死灵法师咯咯的笑声，随后他又开始喋喋不休：“你真可怜。战斗不仅仅是用压倒性的力量打击敌人！你确实是一个强大的自然精灵，但力量本身是没有意义的。你的招式意图太明显，攻击很容易被化解，似乎根本不懂得在战斗中运用战术。哦，好吧。也许杀了你之后，我会把你的尸体复活，好好教教你什么才是真正的战斗。”
 
-尽管我经常记不住人们对我说的话，但当这些话在我脑海中回响时，我记得很清楚。从某种意义上，我可以说这些话比那天给我造成的任何伤害都更刺痛我，但这并没法描述那一天有多少法术和诅咒轰击了我的身体。我每做一件事，死灵法师都会领先两步，每犯一个错误，我都会付出高昂的代价。随着战斗的进行，我能感觉到我的身体开始变冷，我知道，尽管我很能扛，也无法再坚持战斗多久。死灵法师或许也能像看出其他一切一样，轻易看出我的绝望。
+尽管我经常记不住人们对我说的话，但当这些话在我脑海中回响时，我记得很清楚。从某种意义上，我可以说这些话比那天给我造成的任何伤害都更刺痛我，但这并没法描述那一天有多少法术和诅咒轰击了我的身体。我每采取一步行动，死灵法师总能先我两步，每犯一个错误，我都会付出高昂的代价。随着战斗的进行，我能感觉到我的身体开始变冷，我知道，尽管我体格强韧，也再撑不了多久了。死灵法师或许也能像看出其他一切一样，轻易看出我的绝望。
 
-最后，我的身体再也支撑不住了，瘫倒在地上无法动弹。寒冷和黑暗的能量波在我的体内循环，我意识到，自己是多么接近死亡的边缘。我记得在那一刻，我想起了生命中的往事，想起魔法大爆炸之前，我和自然精灵同胞一起生活在森林里的日子，那时的生活确实更简单、更平静。我不想死，也不想遭受这个死灵法师可能为我安排的任何疯狂折磨。但此刻我已经无能为力，只能看着死灵法师慢慢走近，站在倒地的我身旁，居高临下地说道：“你的努力都是徒劳。也许随着时间的推移，你会成为一个著名的传奇英雄。但现在，你要死了。”
+最后，我的身体再也支撑不住了，瘫倒在地上无法动弹。阵阵阴冷黑暗的能量在我体内流窜，我意识到，自己是多么接近死亡的边缘。我记得在那一刻，我想起了生命中的往事，想起魔法大爆炸之前，我和自然精灵同胞一起生活在森林里的日子，那时的生活确实更简单、更平静。我不想死，也不想遭受这个死灵法师可能为我安排的任何疯狂折磨。但此刻我已经无能为力，只能看着死灵法师慢慢走近，站在倒地的我身旁，居高临下地说道：“你的努力都是徒劳。假以时日，你或许会成为名垂青史的传奇英雄。但现在，你要死了。”
 
-接下来的一刻，死灵法师释放出一种死亡魔法，折磨着我全身上下的每一处，那种痛苦无法向你描述。剧痛将我吞没，我的意识逐渐模糊，离死亡越来越近。如果艾伦尼恩没有及时回来，打断死灵法师对我的施法的话，我可能已经被杀死了。我不知道接下来发生了什么事情的细节，只知道艾伦尼恩不知用了什么办法，带着我逃出了死灵法师的魔爪。不知怎的，在那之后，我撑到了艾伦尼恩给我施放一个基本的治疗咒语，这足以让我活着回到埃尔瓦拉。
+接下来的一刻，死灵法师释放出一种死亡魔法，折磨着我全身上下的每一处，那种痛苦无法向你描述。剧痛将我吞没，我的意识逐渐模糊，离死亡越来越近。如果艾伦尼恩没有及时回来，打断死灵法师对我的施法的话，我可能已经被杀死了。我并不清楚之后究竟发生了什么，只知道艾伦尼恩不知用了什么办法，带着我逃出了死灵法师的魔爪。不知怎的，在那之后，我撑到了艾伦尼恩给我施放一道基础治疗法术，这足以让我活着回到埃尔瓦拉。
 
-我只模糊地记得，刚开始恢复时，我躺在埃尔瓦拉的一张病床上睁开了眼睛。在旁边的椅子上，我看见我的丈夫在睡觉，他在等着我。我试着说话，但却只能发出一声尖叫。我丈夫叫人来医治我，因为我受了太多的伤，身体各处都疼得要命。之后我又睡了很久，不知过了多长时间。再次醒来时，我发现自己已经回到家中的房间里。再次环顾四周，我发现那是晚上了，我丈夫又坐在椅子上睡着了，他还在等着我。我不知道他等了多久。
+我只模糊地记得，刚开始恢复时，我躺在埃尔瓦拉的一张病床上睁开了眼睛。在旁边的椅子上，我看见我的丈夫在睡觉，他在等着我。我试着说话，但却只能发出一声尖叫。我丈夫叫人来医治我，因为我受了太多的伤，身体各处都疼得要命。之后我又睡了很久，不知过了多长时间。再次醒来时，我已躺在自己家中的房间里。环顾四周，夜幕已经降临，我丈夫又坐在椅子上睡着了，他还在等着我。我不知道他等了多久。
 
 我再一次喊出他的名字：“艾尔温”。当他从睡梦中醒来，看着我时，泪水便从他脸上不断滑落。我听见他用嘶哑的声音说：“你醒了，你还活着。”他急忙走到我跟前，将双手伸到我身下，把我紧紧抱住，开始止不住地抽泣。我暂且任他哭着，觉得应该先不问自己是怎么回到埃尔瓦拉的。我不知道自己昏迷了多久，但我能感觉到他一直在等我，等我回到他身边的那一刻。我们终于再次团聚，我也回抱住他，抽泣起来。]], "_t")
 t("Escapades of Fay Willows [Book 5, Chapter 8] - From the Brink of Death", "菲·维莉欧斯的冒险 [第5卷，第8章] - 从死亡边缘归来", "_t")
@@ -2231,13 +2231,13 @@ t([[All Godslayer myths come back to one figure. Caldizar was the one who gather
 
 The Godhunt started because Amakthel commanded the Sher'tul to slay the other gods. Caldizar personally went out and audited potential candidates to wield the Godslayer weapons. He too chose to wield a Godslayer, becoming the leader of the nine who would take part in the Godhunt. However, as the Godslayers did their work, they began to think about how Amakthel was using them as tools to meet its own ends. Their creator, while it wielded great power, had the intellectual capacity of an infant compared to the Sher'tul.
 
-In the end, it was Caldizar who commanded the Sher'tul to slay Amakthel. It was thought that this command was not carried out by all Sher'tul and was, in fact, openly reviled by many of them, leading to conflicts within their ranks. There are no records of the Sher'tul after the Godhunt ended, let alone of Caldizar. No one is certain what became of their race. It is also noted that there is a strange absence of Sher'tul ruins on Eyal, almost as if they have been removed.]], [[所有弑神者的传说都有着一个源头——是凯尔帝勒召集了弑神者们并率领了夏·图尔人对抗埃亚尔的诸神。他在夏·图尔人社会中的地位尚不明确，但根据他所能够调控的资源和他对其他夏·图尔人的影响力，可以认为他是他们的领袖之一，或至少是夏·图尔人社会的一位伟人。
+In the end, it was Caldizar who commanded the Sher'tul to slay Amakthel. It was thought that this command was not carried out by all Sher'tul and was, in fact, openly reviled by many of them, leading to conflicts within their ranks. There are no records of the Sher'tul after the Godhunt ended, let alone of Caldizar. No one is certain what became of their race. It is also noted that there is a strange absence of Sher'tul ruins on Eyal, almost as if they have been removed.]], [[所有弑神者的传说最终都指向同一个人——正是凯尔帝勒召集了诸位弑神者，率领夏·图尔人对抗埃亚尔的诸神。他在夏·图尔社会中的确切地位尚不明朗，但从他能调动的资源以及在族中的影响力来看，他很可能是领袖之一，至少也是夏·图尔社会举足轻重的人物。
 
-弑神之战始于阿马克泰尔命令夏·图尔人去杀死其他诸神。凯尔帝勒亲自出马，考察能够使用弑神武器的候选人，而他自己也选择拿起了一把弑神之刃，成为了即将参加弑神之战的九人的领袖。但是，在弑神者们开展工作的同时，他们也开始认为阿马克泰尔是在利用他们去实现自己的企图。他们的创造者虽然有着无与伦比的力量，但在智力上只相当于夏·图尔人的婴儿水平。
+弑神之战源于阿马克泰尔命夏·图尔人去诛杀其他诸神。凯尔帝勒亲自出马，甄选能够驾驭弑神武器的候选人，他本人也执起了一件弑神兵刃，成为参与弑神之战的九人之首。然而，随着弑神行动不断推进，弑神者们逐渐意识到，阿马克泰尔不过是将他们当作达成一己私欲的工具。他们的造物主虽拥有无与伦比的伟力，心智与夏·图尔人相比却无异于婴孩。
 
-最后，是凯尔帝勒号令夏·图尔人杀死了阿马克泰尔。人们认为，并非所有夏·图尔人都执行了这一命令，事实上有许多人还公开反对，最终导致了他们内部的冲突。对夏·图尔人的记载在弑神之战结束之后就中断了，凯尔帝勒也是一样。没有人清楚这个种族最终去了哪里。还有一个奇怪的现象：埃亚尔竟找不到夏·图尔人的遗迹，就好像这些遗迹已经被清除了一样。]], "_t")
+最终，正是凯尔帝勒下令夏·图尔人诛杀阿马克泰尔。据信并非所有夏·图尔人都执行了这一命令，事实上许多人对此公开唾弃，进而引发了内部冲突。弑神之战结束后，关于夏·图尔人的记载便戛然而止，凯尔帝勒亦是如此，无人知晓这个种族最终的去向。另外还有一桩怪事：埃亚尔上几乎找不到夏·图尔人的遗迹，仿佛它们被人刻意抹去一般。]], "_t")
 t("Mightier than Gods: Branzir", "比诸神更加强大：布兰伊尔", "_t")
-t("Branzir, for reasons unknown to us, appears to have plenty of surviving documents regarding his life. The recurring story was that he was nobility of some sort, a huntsman renown for his ability to track and slay beasts, which he did purely for sport. The Sher'tul had no worry or need of any resource, so many of them dedicated most of their time to leisurely pursuits, Branzir being no exception. He was given a mighty blade and hunted the gods relentlessly. According to surviving records, he successfully slayed at least two gods by himself and is apparently still pursuing the god Ralkur to this day.", "出于某些未知的原因，布兰伊尔的一生好像留下了不少的记录。这些故事都说他是某种贵族，同时也是一个以擅长追踪和猎杀野兽而出名的猎人。而他纯粹把这视作一种运动。夏·图尔人不用担心任何资源的需求，因而他们许多人把大部分时间都用于个人爱好，布兰伊尔也正是如此。他被赐予一把强大的宝刀，无情地猎杀着诸神。根据现存的记录，他至少独自一人杀死了两名神，并且似乎至今仍在追逐神瑞尔克。", "_t")
+t("Branzir, for reasons unknown to us, appears to have plenty of surviving documents regarding his life. The recurring story was that he was nobility of some sort, a huntsman renown for his ability to track and slay beasts, which he did purely for sport. The Sher'tul had no worry or need of any resource, so many of them dedicated most of their time to leisurely pursuits, Branzir being no exception. He was given a mighty blade and hunted the gods relentlessly. According to surviving records, he successfully slayed at least two gods by himself and is apparently still pursuing the god Ralkur to this day.", "出于某些未知的原因，关于布兰伊尔生平的文献似乎流传下来不少。各类记载都称他出身某种贵族，同时也是位以擅长追踪与猎杀野兽而闻名的猎手，而他这么做纯粹是为了消遣取乐。夏·图尔人衣食无忧，从不匮乏任何资源，因此许多人将大部分时间投入个人雅好之中，布兰伊尔也不例外。他获赐一柄神威凛凛的宝刃，从此无情地猎杀诸神。据现存记载，他至少独自斩杀了两尊神明，而且似乎至今仍在追捕神明瑞尔克。", "_t")
 t("Mightier than Gods: Oslrey", "比诸神更加强大：奥斯雷", "_t")
 t([[Oslrey the Wanderer was considered to be mythical even among the Sher'tul themselves. He spent most of his days wandering across the surface of Eyal, quietly observing the younger races as they emerged from barbarism. While most Sher'tul chose to stay away from what they saw to be the 'lesser' species, Oslrey took his time to walk among them and even speak with them. He carried a plain iron staff with him wherever he walked, an antiquated weapon which he cherished deeply.
 
@@ -2289,21 +2289,21 @@ t([[The death penalty did exist in Sher'tul society, but it was only ever used a
 
 When the Godhunt came, Uthkal volunteered his services. He knew that the Gods had to be disposed of, but at the same time, he did not wish for them to suffer. For him, it was another execution. The halberd Thragusal was created for him, an executioner's weapon without any equal. It was designed in such a way that it would sever the very nerves of its victim, making cuts from its great blade painless.
 
-It was thought that Uthkal lingered over the corpses of the gods for a long time after the Godhunt ended, ensuring that they were truly dead and not suffering a prolonged, painful journey into oblivion.]], [[夏·图尔人的社会中依然存在死刑，但这只是一种无奈之举。执行死刑需要特殊的执刑官，乌斯卡尔就是其中的一员，是使用一种特殊长戟的专家。由于夏·图尔人特殊的解剖构造，执刑官需要十分了解夏·图尔人的生理结构，才能让受刑者尽可能迅速、少受痛苦地死去。乌斯卡尔经常被描述为冷酷、精于算计，却又有着一种特别的仁慈。他的长戟总能让被处决者迅速而无痛苦地死去。
+It was thought that Uthkal lingered over the corpses of the gods for a long time after the Godhunt ended, ensuring that they were truly dead and not suffering a prolonged, painful journey into oblivion.]], [[夏·图尔人的社会中仍存在死刑，但只在万不得已时才会动用。执行死刑须由专门的执刑官负责，乌斯卡尔便是其中一员，精通一种特制长戟。由于夏·图尔人的生理构造颇为独特，执刑官必须熟谙其身体机能，才能让受刑者死得尽可能干脆利落、免受煎熬。人们常说乌斯卡尔冷酷而精于算计，却又怀有一种奇特的仁慈；他的长戟每次落下，总能令受刑者瞬间无痛离世。
 
-当弑神之战开始时，乌斯卡尔自愿提供服务。他知道诸神必须被处置，但同时又不希望它们受苦。对他而言，这就是另一场处决。长戟斯拉格苏尔为他而设计，这是一件天下无双的刑具，用来切断目标的每一根神经，使得这利刃的切割毫无痛苦。
+弑神之战爆发时，乌斯卡尔主动请缨。他深知诸神非除不可，却又不愿见它们备受折磨——对他而言，这不过是又一场处决。人们为他打造了长戟斯拉格苏尔，一件举世无双的处刑利器；其设计能直接斩断目标的神经，令这柄巨刃挥落时毫无痛楚。
 
-据说在弑神之战结束之后，乌斯卡尔在诸神的尸体旁停留了很长时间，以确认它们都死透了，而非仍在经历漫长而痛苦的死亡过程。]], "_t")
+据信在弑神之战结束后，乌斯卡尔在诸神的尸骸旁驻足良久，只为确认它们已彻底死去，而不必在漫长痛苦的折磨中步入虚无。]], "_t")
 t("Mightier than Gods: Yhurash", "比诸神更加强大：伊胡拉什", "_t")
 t([[Since the Sher'tul had mastered many forms of technology and supernatural techniques, they faced issues with a growing number of their citizens indulging in extremely eccentric entertainment. Physical sport quickly regained popularity among them, the most notable of which was gladiatorial combat. Yhurash the Undefeated was someone who loved the arena.
 
 Yhurash was a nobleman, someone who had seen every pleasure and form of entertainment that the Sher'tul's mighty civilisation had produced. He was often described as being absent minded and largely uninterested in the world around him, as well as lethargic to the extreme. When the arena made its return into Sher'tul society, he quickly became enthralled by it. It got to the point where he eventually gave up his old life and became a gladiator himself. From there, he fought his way up until he became the arena's greatest champion.
 
-When he first heard of the plan to kill the gods, he volunteered eagerly to become one of the Godslayers. He was granted the blade Cirarey, which beared a distinct resemblance to the famous blade he wielded in the arena. After he aided in the slaying of the gods, he willingly gave up Cirarey and returned to the arena, where it is speculated that he was one day killed by another competitor. It was later shown that the competitor had cheated by coating their blade in poison, leading to Yhurash's posthumous title of Yhurash the Undefeated.]], [[由于夏·图尔人掌握了多种科技与超自然技艺，他们面临一个问题：越来越多的国民沉溺于极其古怪的娱乐。体育运动迅速再度流行起来，而其中最吸引人的便是角斗。“不败者”伊胡拉什就是一位角斗场爱好者。
+When he first heard of the plan to kill the gods, he volunteered eagerly to become one of the Godslayers. He was granted the blade Cirarey, which beared a distinct resemblance to the famous blade he wielded in the arena. After he aided in the slaying of the gods, he willingly gave up Cirarey and returned to the arena, where it is speculated that he was one day killed by another competitor. It was later shown that the competitor had cheated by coating their blade in poison, leading to Yhurash's posthumous title of Yhurash the Undefeated.]], [[由于夏·图尔人掌握了诸多科技与超自然技艺，他们很快面临一个难题：越来越多的国民沉溺于极其怪诞的消遣。体能竞技随之再度风靡起来，其中最负盛名的便是角斗。“不败者”伊胡拉什正是角斗场的狂热爱好者。
 
-伊胡拉什是一个贵族，享受过夏·图尔人强大的社会能够提供的每一种快乐。他通常被描述为心不在焉，对周遭的世界毫无兴趣，慵懒到了极点。当角斗场回到了夏·图尔人社会之中时，他迅速迷恋了角斗，最后甚至放弃了原本的生活而亲自成为了一名角斗士。从此，他一路奋战，最终成了角斗场最伟大的冠军。
+伊胡拉什出身贵族，早已阅尽夏·图尔强盛文明所能提供的一切享乐与消遣。人们常说他总是心不在焉，对周遭世界漠不关心，慵懒到了极点。当角斗重新兴起于夏·图尔社会时，他很快便为之痴迷，甚至最终舍弃了原本的生活，亲自踏入沙场成为一名角斗士。从此，他一路披荆斩棘，终成角斗场最伟大的冠军。
 
-他一听说要去猎杀诸神的计划就立刻报名要成为一名弑神者。他被赐予宝剑希拉雷，这把剑与他在角斗场里用的名剑极为相似。在他帮助杀死了诸神之后，他自愿舍弃了希拉雷并回到了角斗场。据推测，他后来某一天被另一名角斗士杀死。这名角斗士后来被曝光作弊，在武器上涂了毒药，而这使得伊胡拉什留下了“不败者”的身后名。]], "_t")
+一听说猎杀诸神的计划，他便踊跃请缨，加入弑神者之列。他获赐宝剑希拉雷，剑身形制与他在角斗场中惯用的名剑颇为神似。助战诛灭诸神之后，他甘愿交出希拉雷，重返角斗场。据推测，后来某日他在场中死于另一名对手之手；事后查明，那名对手竟在兵刃上淬毒作弊，伊胡拉什也因此获得了“不败者”的身后美名。]], "_t")
 
 ------------------------------------------------
 section "tome-cults/data/lore/misc.lua"
@@ -2332,11 +2332,11 @@ t([[In the Age of Dusk, it seemed that the world was ending to many of Eyal's in
 
 Out of charity and kindness, it agreed to teach them how to wield the power of entropy itself. However, it made it clear to them that this was not a power to be taken lightly and could very well bring about their doom. As desperate as they were, all of them agreed without a second thought, heedless of the consequences it could have.
 
-Hithre was one of The Teacher's pupils, a Shalore who became one of the first to wield entropic magic in the entirety of Eyal.]], [[黄昏纪对于埃亚尔的大部分住民来说都是世界末日一般。魔法大爆炸带来的破坏烧灼大地，带来一片枯萎。食物稀缺，疾病蔓延，人们生活在绝望之中。然而，对于一些人来说，一位不速之客成为了他们的拯救者。一位后来被他们称为“导师”的存在，穿越了远古的夏·图尔传送门，从群星间来到了埃亚尔。他在埃亚尔的深处找到了一群幸存者，那些幸存者向他祈求知识，希望利用这些知识对抗肆虐世界的恐怖之物。
+Hithre was one of The Teacher's pupils, a Shalore who became one of the first to wield entropic magic in the entirety of Eyal.]], [[在黄昏纪，对埃亚尔的大多数住民而言，世界仿佛走到了尽头。魔法大爆炸的浩劫令大地焦灼枯萎，食物匮乏，疾病肆虐，人人深陷绝望。然而对少数人来说，救赎却来自一位意想不到的访客。这位后来被他们简称为“导师”的存在，穿过远古的夏·图尔远行传送门，自群星之外降临埃亚尔。它在埃亚尔深处发现了一群幸存者，他们恳求它赐予知识——任何能当作武器、用来对抗肆虐世间的恐怖之物的知识。
 
-出于慈悲与善意，导师同意教导他们如何掌控熵的力量。然而，导师告诉他们，这股力量绝不可轻率对待，很有可能导致他们的毁灭。但走投无路的学生们毫不犹豫地同意了，丝毫不考虑这可能带来的后果。
+出于慈悲与善意，导师答应教他们掌控熵的力量，但也明确告诫他们：这股力量绝不可轻率对待，很可能会招致毁灭。可走投无路的众人毫不犹豫地答应了，根本顾不上可能引发的后果。
 
-永恒精灵希瑟尔也是导师的一个学生，她是埃亚尔历史上最早掌握熵魔法的人之一。]], "_t")
+永恒精灵希瑟尔便是导师的门徒之一，她也是全埃亚尔最早掌握熵魔法的人之一。]], "_t")
 t("Lessons of Inevitability - Entropic Backlash and Healing", "有关必然性的课程——熵能反冲和治疗", "_t")
 t([[My first lesson to you, my students, is to understand what it means to wield entropy. When using its power, it's impossible to escape its withering touch. Your bodies will suffer from the backlash of your spells and carry a residue of those energies at all times. As such, your ability to recover from wounds and injury will be significantly impaired. However, you can learn to resist this backlash and even manipulate the threads of fate to pass it on to your enemies.
 
@@ -2430,19 +2430,19 @@ My first instinct was to lead a charge into the crag and cleanse this terrible p
 
 我的第一反应是率众冲进岩谷，净化这个可怕的地方，但我知道那样做是个错误。此刻按兵不动会让我们所有人深感痛心，但白白送命毫无意义。现在，我们必须建立营地，观察这一威胁。]], "_t")
 t("page from a logbook (2)", "日志上的一页 (2)", "_t")
-t("In my dreams, I saw the inside of the pits. How the hatchlings devoured each other in a cannibalistic frenzy, how the weak and frail ones were dragged underneath the surface of that mass of tentacles... All I could do is gape in horror. But there was one fiendish shape which towered above them all, a nightmarish fusion between dragon and tentacle... I could not bear to look at it, yet I could not look away. It whispered to me, speaking words that a mortal's tongue could never hope to mimic.\n\nI am not the only one who has been dreaming about the pits. One of my men was hysterical today, whispering about the black gulfs of space and how it has chosen its vessel to conquer this world. He had to be forcefully sedated. \n\nWhatever is here is touching our minds. Any fool could guess that. I woke up to find that I had been writing notes in my sleep. I do not wish to guess what unspeakable blasphemies these symbols represent. It wants me to keep writing. It wants me to do its bidding. I can feel its whispers gnawing at the back of my head. We must act while we can still think for ourselves. I dread what will become of us if we succumb to the whispers... The whispers. They won't stop.\n\n[i](He appears to have attached those notes he mentioned to this letter. What you see is a series of incomprehensible scribbles and symbols which don't resemble any language you have seen before. Such an bizarre script could have only been produced by a madman or something that thinks in ways completely alien to your own.)[/i] ", [[在我的梦中，我看到了坑的内部。那些幼龙疯狂地互相吞噬，弱小的个体被拖入那团触手之下……我只能惊恐地张大嘴巴。但有一个魔鬼般的身影高耸于它们之上，那是龙与触手噩梦般的融合体……我不忍看它，却又无法移开视线。它朝我发出不可名状的低语，那是凡人永远无法模仿的语言。
+t("In my dreams, I saw the inside of the pits. How the hatchlings devoured each other in a cannibalistic frenzy, how the weak and frail ones were dragged underneath the surface of that mass of tentacles... All I could do is gape in horror. But there was one fiendish shape which towered above them all, a nightmarish fusion between dragon and tentacle... I could not bear to look at it, yet I could not look away. It whispered to me, speaking words that a mortal's tongue could never hope to mimic.\n\nI am not the only one who has been dreaming about the pits. One of my men was hysterical today, whispering about the black gulfs of space and how it has chosen its vessel to conquer this world. He had to be forcefully sedated. \n\nWhatever is here is touching our minds. Any fool could guess that. I woke up to find that I had been writing notes in my sleep. I do not wish to guess what unspeakable blasphemies these symbols represent. It wants me to keep writing. It wants me to do its bidding. I can feel its whispers gnawing at the back of my head. We must act while we can still think for ourselves. I dread what will become of us if we succumb to the whispers... The whispers. They won't stop.\n\n[i](He appears to have attached those notes he mentioned to this letter. What you see is a series of incomprehensible scribbles and symbols which don't resemble any language you have seen before. Such an bizarre script could have only been produced by a madman or something that thinks in ways completely alien to your own.)[/i] ", [[在梦中，我看到了深坑之内。那些幼龙疯狂地自相残杀、彼此吞噬，弱小的个体被拖入那团触手之下……我只能惊骇得目瞪口呆。而在这群怪物之上，矗立着一个魔鬼般的身影——龙与触手噩梦般的融合体……我不忍直视，却又挪不开目光。它向我发出低语，吐出凡人唇舌永远无法模仿的词句。
 
-我不是唯一一个梦见那些坑的人。我手下的一名士兵今天突然变得歇斯底里，低声念叨着太空中的黑暗深渊，以及它如何选中容器来征服这个世界。我们不得不强行让他镇静下来。
+并非只有我一个人梦见了那些深坑。今天，我手下的一名士兵突然歇斯底里地呢喃起来，说着虚空中的黑暗深渊，说着它如何选定容器来征服这个世界。我们不得不强行让他镇静下来。
 
-这里的某种东西正在影响我们的思想，连傻瓜都能猜到。我醒来时，发现自己竟在睡梦中写下了笔记。我不想猜测这种符号到底代表了什么难以言喻的亵渎。它想要让我继续写下去，想要我成为它的棋子。我能感到它的低语在脑后啃噬…趁我们还能独立思考，必须采取行动。我不敢想象，如果我们屈服于这些低语，会落得什么下场……那些低语，是永远不会停止的。
+这里的某种东西正在侵蚀我们的心智，傻瓜都能看出来。我醒来时，发现自己竟在睡梦中写下了笔记。我不敢去猜这些符号究竟代表了何等难以言喻的亵渎。它要我继续写下去，要我替它效力。我能感到它的低语在脑后不停啃噬……趁我们还能独立思考，必须立刻行动。我不敢想象一旦屈服于这些低语，我们会落得什么下场……那些低语，永无止息。
 
-[i]（他似乎把提到的那些笔记附在了这封信上。你看到的是一系列不可理解的涂鸦和符号，它们与你之前看到的任何语言都不相似。这样怪异的文字，如果不是来自某个疯子之手，就一定出自某种思维方式与你截然不同的存在。）[/i] ]], "_t")
+[i]（他似乎把信中提到的笔记一并附上了。映入眼帘的是一连串晦涩难解的涂鸦与符号，与你此前见过的任何文字都毫无相似之处。如此怪诞的笔迹，要么出自疯子之手，要么便出自某种思维方式与你截然异类的存在。）[/i] ]], "_t")
 t("page from a logbook (3)", "日志上的一页 (3)", "_t")
 t([[The whispers... Even as I'm running away, the whispers don't stop. It echoes over and over again. I can feel the walls of my mind crumbling down. It wants me to go back. I won't go back, not after what happened. All of them died, melted and devoured, broken and torn asunder... The writhing mass, the endless aberrant things... One drake towered above them all. It whispered to me, just like in my dreams... It had no eyes, but it looked right through me. All of my mortal emotions, thoughts and dreams were laid bare before its hideous visage... And it laughed. It laughed with a horrid, psychic shriek.
 
-It wants me to go back. It wants me to return so it can finish what it started. No, no, no. I must write this report. Tell the Ziguranth. I must send this away, I... I... I must go back it wants me to go back I-I-I [i](Nothing but a series of erratic and completely incoherent scribblings follow. Judging by where you found this letter, he did not make it back to Zigur.)[/i] ]], [[那些低语……即使我正在逃跑，这些低语也丝毫没有停止。它在我的脑海中不断回响。我能感受到我心灵的壁垒摇摇欲坠。它想要我回去。经历了那些事，我绝不会回去。他们都死了。融解，吞噬，破损，撕裂……扭动的肉块，无穷无尽的畸变之物……还有，高耸于那些恐怖存在之上的一条巨龙。它朝我发出耳语，就像之前出现在我梦中的情景一样……它没有眼睛，但它仿佛已经看穿了我。我作为凡人的一切情感、思绪与梦想，都在它那丑陋的面容前暴露无遗……它发出了笑声。它笑着，发出恐怖的灵能尖啸。
+It wants me to go back. It wants me to return so it can finish what it started. No, no, no. I must write this report. Tell the Ziguranth. I must send this away, I... I... I must go back it wants me to go back I-I-I [i](Nothing but a series of erratic and completely incoherent scribblings follow. Judging by where you found this letter, he did not make it back to Zigur.)[/i] ]], [[那些低语……就算我拼命逃跑，低语依然没有停歇，在脑海中一遍遍回响。我能感觉到心智的防线正在崩塌。它要我回去。经历了那些事，我绝不会回去。他们全死了，被融化吞噬，被折断撕碎……那团蠕动的血肉，无穷无尽的畸变怪物……还有凌驾于一切之上的那头巨龙。它向我低语，就像在梦里一样……它没有眼睛，却仿佛一眼看穿了我。我身为凡人的一切情感、思绪与梦境，全都在它丑恶的面容前无所遁形……接着它笑了，发出一阵骇人的灵能尖啸。
 
-它要我回去。它要我回去，好让它完成已经开始的事情。不，不，不。我必须写完这份报告。我必须把这份报告交给伊格兰斯。我…我…我…我必须回去。它希望我回去。我—我—我 [i]（接下来只有一连串杂乱无章、完全无法理解的涂写。从你找到这封信的位置来看，他并没能回到伊格。）[/i] ]], "_t")
+它要我回去。它要我回去，好完成它已经开始的一切。不，不，不。我必须写完这份报告，通知伊格兰斯。我必须把它送出去，我……我……我必须回去它要我回去我——我——我 [i]（后面只剩下一连串狂乱而完全无法辨认的涂鸦。从你发现这封信的位置来看，他终究没能回到伊格。）[/i] ]], "_t")
 t("entropic void", "熵之虚空", "_t")
 t([[It's cold. Terribly cold. The unreality around you seems to be draining you slowly, making your body lock up and your limbs go stiff. There is entropy at work here, but you can see small patches of light defiantly standing out against the darkness. The warm glow infuses you with vigour, driving away the terrible cold. There must be an antropic force at work here, the only thing which can defeat entropy. You can plainly see that it is fighting a losing battle.
 
@@ -3945,8 +3945,8 @@ section "tome-cults/data/zones/fortress-arena/grids.lua"
 t("Arena Control Orb", "竞技场控制水晶", "entity name")
 t("Do you want to flee the fight?", "你想要在战斗中逃跑吗？", "_t")
 t([[With but a thought you enact Yiilkgur's safety protocols and pull yourself out of the arena.
-You have fled your fight.]], [[在闪念间，你启动了伊克格的安全协议，把自己从竞技场上拉出来。
-你逃离了你的战斗。]], "_t")
+You have fled your fight.]], [[一念之间，你启动了伊克格的安全协议，将自己撤出了竞技场。
+你已逃离这场战斗。]], "_t")
 -- untranslated text
 --[==[
 t("S.M.A.C.K", "S.M.A.C.K", "_t")
@@ -3956,7 +3956,7 @@ t("S.M.A.C.K", "S.M.A.C.K", "_t")
 ------------------------------------------------
 section "tome-cults/data/zones/fortress-arena/zone.lua"
 
-t("Safe Multiverse Arena for Commotion and Killing", "杀戮与骚乱的安全的多元宇宙竞技场", "_t")
+t("Safe Multiverse Arena for Commotion and Killing", "安全的多元宇宙骚乱与杀戮竞技场", "_t")
 
 ------------------------------------------------
 section "tome-cults/data/zones/ft-cultist/npcs.lua"
@@ -4063,12 +4063,12 @@ t("%d Food Collected", "食物已收集：%d", "tformat")
 t("Hungry", "饥饿", "_t")
 t([[It's a cold night and you did not find anything to eat during the day. Your fur pelt doesn't do much to keep the cold out either. You're about to go out to hunt, but everyone else has warned you that you must not do that. The night is dangerous and there appears to be strange lights in the sky. An ill omen, to say the least. Food has been hard to come by lately, so everyone is just as famished as you are.
 
-The many tentacled ones who sometimes come down from the sky to look at you say that they are going to battle with themselves. You did not really understand why they would fight among themselves, even as it tried to explain it to you. You reconsider the idea of going outside when its warnings come across your mind, but the rumbling in your belly renews your resolve. Everyone in your tribe tonight must eat, no matter what.]], [[这是一个寒冷的夜晚，白天你没有找到任何可以果腹的东西，你的皮毛也不足以御寒。于是你决定外出狩猎，但其他人都警告你不要这样做。夜晚很危险，而且天空也闪烁着诡异的光芒，如此不祥的预兆。但近来食物已经越来越难得，每个人都和你一样饥饿。
+The many tentacled ones who sometimes come down from the sky to look at you say that they are going to battle with themselves. You did not really understand why they would fight among themselves, even as it tried to explain it to you. You reconsider the idea of going outside when its warnings come across your mind, but the rumbling in your belly renews your resolve. Everyone in your tribe tonight must eat, no matter what.]], [[这是一个寒冷的夜晚，白天你没找到任何可以果腹的东西，身上的兽皮也不足以御寒。你正打算外出狩猎，但其他人都警告你千万别这么做。夜色危机四伏，天空中还闪烁着诡异的光芒，怎么看都是不祥之兆。可近来食物实在难觅，所有人都和你一样饥肠辘辘。
 
-那些长着许多触手的存在有时会从天而降看你；它说它们将要彼此交战。即使它试着向你解释，你也不太明白它们为什么要自相残杀。它的警告浮现在你脑海中，让你重新考虑是否该出去，但肚子里的隆隆声又坚定了你的决心。不管怎样，今晚你们部落的每个人都必须吃上东西。]], "_t")
+那些生满触手的存在有时会从天而降注视着你，它们说自己即将彼此开战。即便它们试着向你解释，你也不太明白它们为什么要自相残杀。想起它们的警告，你犹豫着是否还要出门，但肚子里传来的咕噜声又坚定了你的决心。不管怎样，今晚部落里的每个人都必须吃上东西。]], "_t")
 t("Why is there a dead tentacled one here?", "为什么这里有一只死掉的触手怪？", "_t")
 t("Corpses are raining from the sky...", "大量的尸体在从天上掉下来…", "_t")
-t("The many tentacled ones are piling on the ground, forming mass graves.", "许多触手怪的尸体堆积在地上，形成了万人坑。", "_t")
+t("The many tentacled ones are piling on the ground, forming mass graves.", "无数触手怪的尸体堆积在地上，宛如一片乱葬岗。", "_t")
 t("What are these things?!", "这些是什么东西？！", "_t")
 t("Your primitive mind recoils in horror from the thing in front of you.", "面对眼前之物，你原始的心智在恐惧中退缩。", "_t")
 t("Why are they killing each other? For what reason does this horror have to happen?", "他们为什么要互相残杀？为什么会发生这种恐怖的事？", "_t")
@@ -4258,7 +4258,7 @@ t("Prime Mover", "原动机", "_t")
 t("Just Testing", "只是测试", "_t")
 t("Xenophobe", "仇外", "_t")
 t("Very Little Gravitas Indeed", "真的很不庄重", "_t")
-t("What Are The Civilian Applications?", "民用应用是什么？", "_t")
+t("What Are The Civilian Applications?", "有哪些民用用途？", "_t")
 t("Congenital Optimist", "先天乐观主义者", "_t")
 t("Size Isn't Everything", "大小不是一切", "_t")
 t("Sweet and Full of Grace", "甜美而优雅", "_t")
@@ -4288,13 +4288,13 @@ t("Use Psychology", "使用心理学", "_t")
 t("What Is The Answer and Why?", "答案是什么？为什么？", "_t")
 t("Wisdom Like Silence", "智慧如沉默", "_t")
 t("Zero Gravitas", "全无庄重", "_t")
-t("Serious Callers Only", "只有严肃的来电者", "_t")
+t("Serious Callers Only", "仅限诚意来电", "_t")
 t("Not Invented Here", "非我发明", "_t")
 t("Illusory Castle", "虚幻城堡", "_t")
 t("Illusory Castle - %s", "虚幻城堡 - %s", "tformat")
 t("illusory beam endpoint", "虚幻光束端点", "_t")
 t("#%s#Welcome to chapter \"%s\"!", "#%s#欢迎来到章节 \"%s\"！", "log")
-t("Strange, it seems the book only serves as an entry to an actual physical zone... somewhere.", "奇怪的是，这本书似乎只是作为一个真正的物理区域的入口……在某个地方。", "_t")
+t("Strange, it seems the book only serves as an entry to an actual physical zone... somewhere.", "奇怪，这本书似乎只是通往某处真实存在区域的入口……", "_t")
 
 ------------------------------------------------
 section "tome-cults/data/zones/ft-yaech/grids.lua"
@@ -4567,22 +4567,22 @@ t([[#GREY##{italic}#You feel the staff writhing in your hand with dark intents.#
 Anytime you use your Create Minions spell I will make sure one of them is a Bone Horror, if none are present.
 
 #ANTIQUE_WHITE#The Bone Horror is a powerful undead bone construct with multiple bone-based attacks and a bone shield. Upon death it splits into 3 skeleton minions.
-#GREY#You have captured %d souls out of the 100 needed.]], [[#GREY##{italic}#你感受到手中的法杖怀着黑暗的意图扭动。#{normal}##LAST# 一旦你收集了100个灵魂和一个职业技能点，我将能够增强你可怜的召唤能力，让你可以召唤骨灵恐魔！
-每当你使用召唤骷髅随从的法术时，如果当前没有骨灵恐魔，我会确保其中一个是骨灵恐魔。
+#GREY#You have captured %d souls out of the 100 needed.]], [[#GREY##{italic}#你感到手中的法杖满怀恶意地扭动起来。#{normal}##LAST# 只要你集齐100个灵魂和1点职业技能点，我就能强化你那可怜的召唤术，为你唤出强大的骨灵恐魔！
+每当你使用召唤骷髅随从的法术时，如果场上还没有骨灵恐魔，我都会确保其中一个是骨灵恐魔。
 
-#ANTIQUE_WHITE#骨灵恐魔是强大的不死白骨生物，拥有多种骨系攻击技能，并且具有骨盾。骨灵恐魔死亡的时候会分裂出三个骷髅随从。
-#GREY#你已经收集了%d个灵魂，共需要收集100个灵魂。]], "tformat")
+#ANTIQUE_WHITE#骨灵恐魔是强大的不死白骨生物，拥有多种骨系攻击技能，并且具有骨盾。它死亡时会分裂出3个骷髅随从。
+#GREY#你已收集%d个灵魂，共需100个。]], "tformat")
 t("That could be handy.", "这很有用。", "_t")
 t([[#GREY##{italic}#You feel the staff in your hand glowing with dark powers.#{normal}##LAST# At last! You sure took your sweet time #{italic}#"necromancer"#{normal}#!
 Anyway, I have now enough souls to be able to summon the bone horror.
 Do you wish to imbue me with a class talent point to finally become a real necromancer?
 
 #ANTIQUE_WHITE#The Bone Horror is a powerful undead bone construct with multiple bone-based attacks and a bone shield. Upon death it splits into 3 skeleton minions.
-]], [[#GREY##{italic}#你感觉到你手中的杖在闪耀着黑暗的力量！#{normal}##LAST# 终于！你真的花了不少时间，#{italic}#"死灵法师"#{normal}#!
-不管怎样，我现在有足够的灵魂来召唤骨灵恐魔了。
-你想花费一个职业技能点，成为一个真正的死灵法师吗？
+]], [[#GREY##{italic}#你感到手中的法杖正涌动着黑暗的力量。#{normal}##LAST# 总算好了！你可真是够慢的，#{italic}#“死灵法师”#{normal}#！
+不管怎样，我现在的灵魂已经足够召唤骨灵恐魔了。
+你愿意为我注入1点职业技能点，终于成为一名真正的死灵法师吗？
 
-#ANTIQUE_WHITE#骨灵恐魔是强大的不死白骨生物，拥有多种骨系攻击技能，并且具有骨盾。骨灵恐魔死亡的时候会分裂出三个骷髅随从。
+#ANTIQUE_WHITE#骨灵恐魔是强大的不死白骨生物，拥有多种骨系攻击技能，并且具有骨盾。它死亡时会分裂出3个骷髅随从。
 ]], "_t")
 t("I do. (#YELLOW#spend 1 class point#LAST#)", "好的。(#YELLOW#消耗1点职业技能点。#LAST#)", "_t")
 t("I can't. (#LIGHT_RED#you need one class point#LAST#)", "我不行。(#LIGHT_RED#你没有职业技能点#LAST#)", "_t")
@@ -4620,13 +4620,13 @@ But today the sanctuary is threatened by a giant worm that is tunneling directly
 
 As with all things here, nothing restrains you in what path you #{bold}#ultimately choose#{normal}#. The question is whether you step into the #{bold}#portal to teleport into the worm#{normal}# or leave now while it is safe to do so and let #{bold}#Kroshkkur be destroyed#{normal}#.
 ]], [[欢迎 #LIGHT_GREEN#@name@#WHITE#。
-你是几名志同道合者之一，钻研早已失落和被遗忘的知识，并在对这类活动充满敌意的外部世界之外寻求庇护。在被遗忘且已废弃的克诺什库尔堡垒中钻研时，众人追求的理由各不相同，课题也多种多样。有些人想发掘可追溯至混沌纪的知识，那时强大无比的生物行走于埃亚尔；另一些人则探索自己和其他种族的起源。
+你和几位志同道合的同伴一样，专心钻研早已失落遗忘的知识；由于外界对这类研究充满敌意，你们便在此寻求庇护。你们栖身于早已废弃、被人遗忘的克诺什库尔堡垒之中，各自怀着不同的目的，探索着五花八门的课题。有些人试图发掘可追溯至混沌纪的知识——那时无比强大的存在曾行走于埃亚尔大地；另一些人则探寻自己与其他种族的起源。
 
-无论研究什么主题、采用什么方法，这里都没有规则限制任何人的做法。这促使人们开展许多地表居民认为疯狂且绝对禁止的实验。如果克诺什库尔被发现，它一定会被摧毁。因此，避难所真正存在的规则只有保守秘密，以及保护在此积累的知识。
+无论研究什么课题、采用何种手段，这里都没有任何规矩束缚众人的做法。这促使人们展开了许多在地表居民看来疯狂无比、绝对不容于世的禁忌实验。一旦克诺什库尔暴露，必将遭到彻底摧毁。因此，这处避难所唯一真正的铁律，便是严守秘密，并守护在此积累下的知识。
 
-然而今天，避难所却面临着一条正径直挖向克诺什库尔的巨型蠕虫的威胁。如果不采取行动，它将撞上并摧毁古代堡垒的残骸。对付蠕虫的一种办法，是将某个人传送进它体内，一路前往蠕虫的脑簇并将其摧毁。或者，你也可以考虑在蠕虫抵达前离开，去外面的世界寻找自己的目标。
+然而今天，一条巨型蠕虫正径直掘向克诺什库尔，威胁着这处避难所。若不采取行动，它就会撞上并摧毁这座古代堡垒仅存的遗迹。应对蠕虫的一个办法，是派人传送到它体内，一路杀向蠕虫的脑簇并将其摧毁。或者，你也可以考虑在蠕虫抵达前离开，去外面的世界寻找自己的目标。
 
-和这里的一切一样，没有什么会限制#{bold}#你最终选择的道路#{normal}#。问题在于，你是要踏入#{bold}#传送进蠕虫体内的传送门#{normal}#，还是趁现在还安全时离开，任由#{bold}#克诺什库尔被摧毁#{normal}#。
+和这里的一切一样，没有什么会限制#{bold}#你最终选择的道路#{normal}#。问题在于，你是要踏入#{bold}#通往蠕虫体内的传送门#{normal}#，还是趁现在还安全时抽身离开，任由#{bold}#克诺什库尔被摧毁#{normal}#。
 ]], "_t")
 
 ------------------------------------------------
@@ -4675,21 +4675,21 @@ Class features:#YELLOW#
 
 Cultist of Entropy use "insanity" to power their special abilities.
 Insanity is a measure of their own dementia and makes them more and more chaotic.
-]], [[熵是混乱的能量，它总是在宇宙间不断制造更多的混乱。
-大部分人认为掌握和使用这种能量是不可能的，但他们错了。
-在很久以前，一个神秘的生物来到了埃亚尔，它帮助了一群难民，教会了他们掌握熵的能量的方法。
+]], [[熵是一种混沌之力，总在宇宙间不断制造更多无序。
+大多数人认为这种力量不可能被驾驭与使用，但他们错了。
+很久以前，一个神秘的存在来到埃亚尔，怜悯一群难民，教会他们操纵熵本身的力量。
 
-你阅读了一本描述了熵魔法最初教诲的古书，现在你可以创造职业是#LIGHT_GREEN#熵教徒#WHITE#的新角色。
+你阅读了一本记载熵魔法最初教义的古书，现在可以创建新的#LIGHT_GREEN#熵教徒#WHITE#角色了。
 
-熵教徒是法术职业，使用远程法术攻击。
+熵教徒是施法者，使用魔法进行远程攻击。
 职业特色：#YELLOW#
-- 在治疗时和释放伤害技能时会受到熵能反冲，但可以将熵能反冲转化成攻击。
-- 撕裂时空，创造裂隙。
-- 解构你敌人的存在，召唤出可怕的敌人来对付他们。
-- 操纵预言的线索。#WHITE#
+- 治疗和造成伤害时会承受熵能反冲，但可以学会将反冲转化为攻击
+- 撕裂时空，制造裂隙
+- 瓦解对手的存在本身，召来恐怖强敌攻向他们
+- 操纵预言之线#WHITE#
 
-熵教徒使用疯狂值来释放他们的特殊能力。
-疯狂值衡量着他们自身的痴狂程度，并使他们变得越来越混沌。
+熵教徒消耗疯狂值来施展特殊能力。
+疯狂值衡量着他们自身的疯癫程度，也会令他们愈发混沌。
 ]], "_t")
 
 ------------------------------------------------
@@ -4795,7 +4795,7 @@ t("#CRIMSON#[The parasite is hungry and promptly swallows and eat Aeryn].", "#CR
 t("#CRIMSON#[The parasite is hungry and attacks Slasul].", "#CRIMSON#[寄生兽很饿，攻击了萨拉苏尔]。", "_t")
 t("#CRIMSON#[The parasite is hungry and promptly swallows and eat %s].", "#CRIMSON#[寄生兽很饿，吃下了%s]。", "tformat")
 t("#CRIMSON#[The parasite is hungry and takes over the conversation.]#LAST# I smelled a weakling here and wanted a nice meal. [point your finger at the captured merchant]", "#CRIMSON#[寄生兽很饿，接管了你们的对话。]#LAST#我闻到这里有股弱者的味道，我想要一顿美餐。[用手指向被抓住的商人]", "_t")
-t("Ah I see, you are a ...thing... of special tastes. Very well, I'd rather have you as a friend so have your meal and someday we may have some more business to do together.", "啊，我明白了，你是一个…品味独特的…家伙。很好，我希望你是我的朋友，所以吃吧，总有一天我们会有更多的生意要做。", "_t")
+t("Ah I see, you are a ...thing... of special tastes. Very well, I'd rather have you as a friend so have your meal and someday we may have some more business to do together.", "啊，我明白了，你是个……品味独特的……家伙。很好，我宁愿与你为友，请慢用吧，日后说不定我们还有更多生意可做。", "_t")
 t("[eat the merchant]", "[吃掉商人]", "_t")
 t("#CRIMSON#[The parasite is hungry and promptly swallows and eat Fillarel]#LAST# No I have not...", "#CRIMSON#[寄生兽很饿，直接吃掉了菲拉瑞尔]#LAST# 不，我没有……", "_t")
 t("#CRIMSON#[The parasite is hungry and promptly swallows and eat the yeek wayist]#LAST# I 'saved' you to get a nice meal...", "#CRIMSON#[寄生兽很饿，直接吃掉了夺心魔维网信徒]#LAST# 我“救你”是为了美餐一顿……", "_t")

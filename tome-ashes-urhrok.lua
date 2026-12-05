@@ -295,31 +295,31 @@ We asked #{italic}##FIREBRICK#[Father]#{normal}##LAST# what #{italic}##FIREBRICK
 
 （石板上这里有一个更大的方格；你把手按上去，眼前突然出现一颗饱受连绵沙尘暴蹂躏的荒漠星球。一个矮小的绿皮生物望着毁掉的庄稼，你感受到他的无力；一个红皮人形生物一手持剑、一手托着火球，冲向一大群矮小的缟玛瑙色生物，你感受到他的暴怒。你一移开手，这些影像便消失了。）
 
-#{italic}##FIREBRICK#[父亲]#{normal}##LAST#把他的#{italic}##FIREBRICK#[工具]#{normal}##LAST#交给了我们；在我们#{italic}##FIREBRICK#[绊倒清洁工？]#{normal}##LAST#之后，他让我们#{italic}##FIREBRICK#[轻轻摇晃？]#{normal}##LAST#。然而，我们没有#{italic}##FIREBRICK#[嘎啦作响]#{normal}##LAST#，而是在#{italic}##FIREBRICK#[奏乐]#{normal}##LAST#，只#{italic}##FIREBRICK#[敲裂]#{normal}##LAST#那些#{italic}##FIREBRICK#[珠子]#{normal}##LAST#，也就是令我们#{italic}##FIREBRICK#[走调]#{normal}##LAST#的珠子；我们的#{italic}##FIREBRICK#[珠子]#{normal}##LAST#变得更加强壮，还学会了使用各种#{italic}##FIREBRICK#[工具]#{normal}##LAST#，其#{italic}##FIREBRICK#[颜色]#{normal}##LAST#不同于#{italic}##FIREBRICK#[父亲]#{normal}##LAST#给我们的工具的颜色。#{italic}##FIREBRICK#[父亲]#{normal}##LAST#喜欢#{italic}##FIREBRICK#[聆听我们的音乐]#{normal}##LAST#；每当我们需要时，他都会为我们#{italic}##FIREBRICK#[作曲]#{normal}##LAST#，对此我们感激不尽。不久，我们便能#{italic}##FIREBRICK#[谱写自己的音乐]#{normal}##LAST#，再也不必#{italic}##FIREBRICK#[嘎啦作响]#{normal}##LAST#，于是#{italic}##FIREBRICK#[父亲]#{normal}##LAST##{italic}##FIREBRICK#[退休]#{normal}##LAST#了。
+#{italic}##FIREBRICK#[父亲]#{normal}##LAST#把他的#{italic}##FIREBRICK#[工具]#{normal}##LAST#交给了我们；在我们#{italic}##FIREBRICK#[绊倒清洁工？]#{normal}##LAST#之后，他让我们#{italic}##FIREBRICK#[轻轻摇晃？]#{normal}##LAST#。然而，我们没有#{italic}##FIREBRICK#[嘎啦作响]#{normal}##LAST#，而是在#{italic}##FIREBRICK#[奏乐]#{normal}##LAST#，只#{italic}##FIREBRICK#[敲裂]#{normal}##LAST#那些#{italic}##FIREBRICK#[珠子]#{normal}##LAST#，也就是令我们#{italic}##FIREBRICK#[走调]#{normal}##LAST#的珠子；我们的#{italic}##FIREBRICK#[珠子]#{normal}##LAST#变得更加强壮，还学会了使用各种#{italic}##FIREBRICK#[工具]#{normal}##LAST#，其#{italic}##FIREBRICK#[颜色]#{normal}##LAST#不同于#{italic}##FIREBRICK#[父亲]#{normal}##LAST#所赐。#{italic}##FIREBRICK#[父亲]#{normal}##LAST#喜欢#{italic}##FIREBRICK#[聆听我们的音乐]#{normal}##LAST#；每当我们需要时，他都会为我们#{italic}##FIREBRICK#[作曲]#{normal}##LAST#，对此我们感激不尽。不久，我们便能#{italic}##FIREBRICK#[谱写自己的音乐]#{normal}##LAST#，再也不必#{italic}##FIREBRICK#[嘎啦作响]#{normal}##LAST#，于是#{italic}##FIREBRICK#[父亲]#{normal}##LAST##{italic}##FIREBRICK#[退休]#{normal}##LAST#了。
 
-（又一个更大的方格。你看见一位慈爱而美好的#{italic}##FIREBRICK#[父亲]#{normal}##LAST#降临在星球上，他所触之处，荒漠化作葱郁森林；你与绿色、缟玛瑙色和红宝石色的同胞一同崇拜着他。你们形态各异、大小不一，却第一次团结起来，感激他为你们做下的一切善举。许多年来，你第一次知道下一顿饭从何而来，也不必再害怕别人为了农田杀死你，更不必惧怕沙尘暴。他手中握着几名隐居土系法师的尸体，正是他们制造了风暴；你本应憎恨他们，心中却只剩对未来的喜悦。你和同胞们开始以有组织的方式相互竞争，偶尔也再度交战，但即便死去，你也知道那是为了星球的福祉；一个时代过去，你和同胞们比从前更聪明、更强壮，也快乐得多，生活在乐园之中。一瞬之后，你移开了手，崇拜与敬仰之情随之从心中退去。）
+（又一个更大的方格。你看见一位慈爱而美好的#{italic}##FIREBRICK#[父亲]#{normal}##LAST#降临在星球上，他所触之处，荒漠化作葱郁森林；你与绿色、缟玛瑙色和红宝石色的同胞一同崇拜着他。你们形态各异、大小不一，却第一次团结起来，感激他为你们所行的一切善举。许多年来，你第一次知道下一顿饭从何而来，也不必再害怕别人为了农田杀死你，更不必惧怕沙尘暴。他手中握着几名隐居土系法师的尸体，正是他们制造了风暴；你本应憎恨他们，心中却只剩对未来的喜悦。你和同胞们开始以有组织的方式相互竞争，偶尔也再度交战，但即便死去，你也知道那是为了星球的福祉；一个时代过去，你和同胞们比从前更聪明、更强壮，也快乐得多，生活在乐园之中。一瞬之后，你移开了手，崇拜与敬仰之情随之从心中退去。）
 
-终于，#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#来了。我们试着#{italic}##FIREBRICK#[敲裂他们的珠子]#{normal}##LAST#，却毫无作用；他们没有试图#{italic}##FIREBRICK#[敲裂]#{normal}##LAST#我们，反而许诺给我们更美妙的#{italic}##FIREBRICK#[乐谱]#{normal}##LAST#，胜过#{italic}##FIREBRICK#[父亲]#{normal}##LAST#所赐的一切，条件是让他们把他#{italic}##FIREBRICK#[摔碎]#{normal}##LAST#。我们拒绝了，但还是同他们结成了一个#{italic}##FIREBRICK#[坏豆荚]#{normal}##LAST#：我们会#{italic}##FIREBRICK#[消音？栽盆？]#{normal}##LAST#那位#{italic}##FIREBRICK#[父亲]#{normal}##LAST#，用他交给我们的#{italic}##FIREBRICK#[工具]#{normal}##LAST#使他变成一个#{italic}##FIREBRICK#[懒木匠]#{normal}##LAST#，以此向#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#证明我们同他们之间的#{italic}##FIREBRICK#[豆荚已经封闭]#{normal}##LAST#。#{italic}##FIREBRICK#[父亲]#{normal}##LAST#不会因此被#{italic}##FIREBRICK#[摇响或敲裂]#{normal}##LAST#；他甚至什么都不会知道。#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#很满意，便把他们的#{italic}##FIREBRICK#[吸蛋器]#{normal}##LAST##{italic}##FIREBRICK#[涂抹]#{normal}##LAST#到我们的星球上，使我们得以同#{italic}##FIREBRICK#[其他植物的豆荚]#{normal}##LAST#贸易；那些豆荚来自各种各样的#{italic}##FIREBRICK#[花园]#{normal}##LAST#。我们尝到了新食物，学会了新#{italic}##FIREBRICK#[工具]#{normal}##LAST#，还有一些#{italic}##FIREBRICK#[花哨]#{normal}##LAST#的新型#{italic}##FIREBRICK#[珠子]#{normal}##LAST#来到我们的#{italic}##FIREBRICK#[花园]#{normal}##LAST#。提起#{italic}##FIREBRICK#[父亲]#{normal}##LAST#，我们感到了一点#{italic}##FIREBRICK#[噪声]#{normal}##LAST#，但他并不#{italic}##FIREBRICK#[吵闹]#{normal}##LAST#，也不会#{italic}##FIREBRICK#[听见]#{normal}##LAST#任何#{italic}##FIREBRICK#[声响]#{normal}##LAST#。#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#充当了我们的#{italic}##FIREBRICK#[荚中豆]#{normal}##LAST#，我们以极大的#{italic}##FIREBRICK#[聆听]#{normal}##LAST#对待他们；即使他们后来#{italic}##FIREBRICK#[滑出豆荚]#{normal}##LAST#，我们再也无法#{italic}##FIREBRICK#[参加彼此的音乐会]#{normal}##LAST#，也是如此。
+后来，#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#来了。我们试着#{italic}##FIREBRICK#[敲裂他们的珠子]#{normal}##LAST#，却毫无作用；他们没有试图#{italic}##FIREBRICK#[敲裂]#{normal}##LAST#我们，反而许诺给我们更美妙的#{italic}##FIREBRICK#[乐谱]#{normal}##LAST#，胜过#{italic}##FIREBRICK#[父亲]#{normal}##LAST#所赐的一切，条件是让他们把他#{italic}##FIREBRICK#[摔碎]#{normal}##LAST#。我们拒绝了，但还是同他们结成了一个#{italic}##FIREBRICK#[坏豆荚]#{normal}##LAST#：我们会#{italic}##FIREBRICK#[消音？栽盆？]#{normal}##LAST#那位#{italic}##FIREBRICK#[父亲]#{normal}##LAST#，用他交给我们的#{italic}##FIREBRICK#[工具]#{normal}##LAST#使他变成一个#{italic}##FIREBRICK#[懒木匠]#{normal}##LAST#，以此向#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#证明我们同他们之间的#{italic}##FIREBRICK#[豆荚已经封闭]#{normal}##LAST#。#{italic}##FIREBRICK#[父亲]#{normal}##LAST#不会因此被#{italic}##FIREBRICK#[摇响或敲裂]#{normal}##LAST#；他甚至什么都不会知道。#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#很满意，便把他们的#{italic}##FIREBRICK#[吸蛋器]#{normal}##LAST##{italic}##FIREBRICK#[涂抹]#{normal}##LAST#到我们的星球上，使我们得以同#{italic}##FIREBRICK#[其他植物的豆荚]#{normal}##LAST#贸易；那些豆荚来自各种各样的#{italic}##FIREBRICK#[花园]#{normal}##LAST#。我们尝到了新食物，学会了新#{italic}##FIREBRICK#[工具]#{normal}##LAST#，还有一些#{italic}##FIREBRICK#[花哨]#{normal}##LAST#的新型#{italic}##FIREBRICK#[珠子]#{normal}##LAST#来到我们的#{italic}##FIREBRICK#[花园]#{normal}##LAST#。提起#{italic}##FIREBRICK#[父亲]#{normal}##LAST#，我们感到了一点#{italic}##FIREBRICK#[噪声]#{normal}##LAST#，但他并不#{italic}##FIREBRICK#[吵闹]#{normal}##LAST#，也不会#{italic}##FIREBRICK#[听见]#{normal}##LAST#任何#{italic}##FIREBRICK#[声响]#{normal}##LAST#。#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#充当了我们的#{italic}##FIREBRICK#[荚中豆]#{normal}##LAST#，我们以极大的#{italic}##FIREBRICK#[聆听]#{normal}##LAST#对待他们；即使他们后来#{italic}##FIREBRICK#[滑出豆荚]#{normal}##LAST#，我们再也无法#{italic}##FIREBRICK#[参加彼此的音乐会]#{normal}##LAST#，也是如此。
 
-（你触碰下一页上的面板。一个生物从一座巨大的堡垒中走出来，出现在你面前——它有着蛋形的身体，四肢则像四根#{italic}##FIREBRICK#[藤蔓杂草]#{normal}##LAST#。你打心底憎恨这东西，尽管你知道自己当时并不憎恨它。他们说想要#{italic}##FIREBRICK#[父亲]#{normal}##LAST#死，并愿以强大的魔法和技术作为回报；你厌恶得不愿考虑这个提议，可他们的堡垒和武器让你不禁怀疑，这提议是否真能拒绝。你考虑唤醒#{italic}##FIREBRICK#[父亲]#{normal}##LAST#向他求助，却又担心即便是他，也无法抵挡#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#；最终，你决定将他封在沉睡中，让他无法为害，却也毫发无伤，保持昏迷，直至将来有人介入。#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#勉强接受了这个解决办法，并履行了交易中他们应尽的义务。他们送给你们奇异而强大的神器，又在你们的世界建起传送门，让你们得以前往陌生的世界；那些世界远比你所能想象的更加不可思议、更加美丽，其中还有其他获赠这些礼物、希望进行贸易的种族。你品尝新食物，学习新魔法，聆听新音乐，发现了整个文明史上前所未见的美。若不是心中阵阵愧疚，生活简直不可能更美好。直到你移开手、影像开始从脑海消退，才认出这些“蛋形杂草”就是夏·图尔。）
+（你触碰下一页上的面板。一个生物从一座巨大的堡垒中走出来，出现在你面前——它有着蛋形的身体，四肢则像四根#{italic}##FIREBRICK#[藤蔓杂草]#{normal}##LAST#。你打心底憎恨这东西，尽管你知道自己当时并不憎恨它。他们说想要#{italic}##FIREBRICK#[父亲]#{normal}##LAST#死，并愿以强大的魔法和技术作为回报；你极度抗拒，根本不愿考虑这个提议，可他们的堡垒和武器让你不禁怀疑，这提议是否真能拒绝。你考虑唤醒#{italic}##FIREBRICK#[父亲]#{normal}##LAST#向他求助，却又担心即便是他，也无法抵挡#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#；最终，你决定将他封印在沉睡之中，让他既无害又无伤，沉睡不醒，直至日后有人介入。#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#勉强接受了这个方案，并信守了他们那份约定。他们送给你们奇异而强大的神器，又在你们的世界建起传送门，让你们得以前往陌生的世界；那些世界远比你所能想象的更加不可思议、更加美丽，其中还有其他获赠这些礼物、希望进行贸易的种族。你品尝新食物，学习新魔法，聆听新音乐，发现了整个文明史上前所未见的美。若不是心中阵阵愧疚，生活简直再美好不过了。直到你移开手、影像开始从脑海消退，才认出这些“蛋形杂草”就是夏·图尔。）
 
 随后响起了巨大的#{italic}##FIREBRICK#[噪声]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。声音变得#{italic}##FIREBRICK#[更响]#{normal}##LAST#。最后，那声音足以#{italic}##FIREBRICK#[震破耳膜]#{normal}##LAST#。
 
-（这里还有一块面板。你不敢触碰，可就在你伸手准备把石板收起来时，一根手指从上面轻轻擦过。饥饿、灼烧、窒息、悲惨、狂怒和纯粹的剧痛在你脑中肆虐；你知道这只持续了十分之一秒，感觉却像足足半分钟。走向下一个方格时，你的耳朵仍嗡嗡作响。）
+（这里还有一块面板。你不敢触碰，可就在你伸手准备把石板收起来时，一根手指从上面轻轻擦过。饥饿、灼烧、窒息、悲惨、狂怒和纯粹的剧痛在你脑中肆虐；你知道这只持续了十分之一秒，感觉却像足足半分钟。移向下一个方格时，你的耳朵仍嗡嗡作响。）
 
 那些#{italic}##FIREBRICK#[吸蛋器]#{normal}##LAST#是陷阱，是一曲#{italic}##FIREBRICK#[不和谐音]#{normal}##LAST#，由#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#埋下，意图#{italic}##FIREBRICK#[敲裂]#{normal}##LAST#我们所有人，却只给他们自己的#{italic}##FIREBRICK#[花园]#{normal}##LAST#造成一道#{italic}##FIREBRICK#[发丝裂纹]#{normal}##LAST#。他们的#{italic}##FIREBRICK#[错音]#{normal}##LAST#把我们的星球化作#{italic}##FIREBRICK#[嘈杂合奏]#{normal}##LAST#，我们几乎全都#{italic}##FIREBRICK#[掉出了豆荚]#{normal}##LAST#。#{italic}##FIREBRICK#[苹果被削了皮]#{normal}##LAST#，我们#{italic}##FIREBRICK#[外壳]#{normal}##LAST#的一块碎片漂浮在#{italic}##FIREBRICK#[海洋]#{normal}##LAST#中。我们的#{italic}##FIREBRICK#[杂务工]#{normal}##LAST#迅速行动起来，让#{italic}##FIREBRICK#[果皮]#{normal}##LAST#和我们的#{italic}##FIREBRICK#[花园]#{normal}##LAST#保持#{italic}##FIREBRICK#[节拍]#{normal}##LAST#；若不是那阵#{italic}##FIREBRICK#[噪声]#{normal}##LAST#唤醒了#{italic}##FIREBRICK#[父亲]#{normal}##LAST#，他们本会功亏一篑。
 
-我们很抱歉。我们真的非常抱歉。我们的#{italic}##FIREBRICK#[豆荚]#{normal}##LAST#已经#{italic}##FIREBRICK#[腐烂]#{normal}##LAST#，我们心知肚明；当初根本不该#{italic}##FIREBRICK#[种下它]#{normal}##LAST#。父亲宽恕了我们的#{italic}##FIREBRICK#[坏掉的一桶]#{normal}##LAST#，并#{italic}##FIREBRICK#[给我们的花园施肥]#{normal}##LAST#；花园仍在燃烧，也依旧#{italic}##FIREBRICK#[盐碱化]#{normal}##LAST#，但只要#{italic}##FIREBRICK#[搬出工具箱]#{normal}##LAST#，我们仍能在上面#{italic}##FIREBRICK#[播下种子]#{normal}##LAST#。我们无法#{italic}##FIREBRICK#[绽放]#{normal}##LAST#，却还能#{italic}##FIREBRICK#[维持一个音符，仅仅一个音符]#{normal}##LAST#。#{italic}##FIREBRICK#[父亲]#{normal}##LAST#仍在倾注全部意志，#{italic}##FIREBRICK#[把我们的花园钉在一起]#{normal}##LAST#；他哪怕停下一秒，它都会#{italic}##FIREBRICK#[碎裂枯萎]#{normal}##LAST#。愿无私的#{italic}##FIREBRICK#[父亲]#{normal}##LAST#蒙福。愿#{italic}##FIREBRICK#[父亲]#{normal}##LAST#蒙福。我们真的非常抱歉。
+我们深感愧疚。我们真的愧疚万分。我们的#{italic}##FIREBRICK#[豆荚]#{normal}##LAST#已经#{italic}##FIREBRICK#[腐烂]#{normal}##LAST#，我们心知肚明；当初根本不该#{italic}##FIREBRICK#[种下它]#{normal}##LAST#。父亲宽恕了我们的#{italic}##FIREBRICK#[坏掉的一桶]#{normal}##LAST#，并#{italic}##FIREBRICK#[给我们的花园施肥]#{normal}##LAST#；花园仍在燃烧，也依旧#{italic}##FIREBRICK#[盐碱化]#{normal}##LAST#，但只要#{italic}##FIREBRICK#[搬出工具箱]#{normal}##LAST#，我们仍能在上面#{italic}##FIREBRICK#[播下种子]#{normal}##LAST#。我们无法#{italic}##FIREBRICK#[绽放]#{normal}##LAST#，却还能#{italic}##FIREBRICK#[维持一个音符，仅仅一个音符]#{normal}##LAST#。#{italic}##FIREBRICK#[父亲]#{normal}##LAST#仍在倾注全部意志，#{italic}##FIREBRICK#[把我们的花园钉在一起]#{normal}##LAST#；他哪怕停下一秒，它都会#{italic}##FIREBRICK#[碎裂枯萎]#{normal}##LAST#。愿无私的#{italic}##FIREBRICK#[父亲]#{normal}##LAST#蒙福。愿#{italic}##FIREBRICK#[父亲]#{normal}##LAST#蒙福。我们真的愧疚万分。
 
-（你摇摇晃晃地把手掌按在下一块面板上。你站在一处焦黑、冒泡的悬崖上，上下两方都是点缀着星辰的漆黑虚空。双脚时刻经受灼烧；法师们能为你提供氧气，把环境中的魔力转化为身体所需的能量，却无法熄灭那片被炸飞的大陆上肆虐的可怕魔法火焰，也无法扑灭你昔日星球那座永恒的火葬堆。你认识的人几乎全死了，而占卜师告诉你，#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#的家园只受了轻微损伤；至于你们通过传送门联系过的其他世界，全都在一瞬间四分五裂。你们的家园之所以尚存，全靠#{italic}##FIREBRICK#[父亲]#{normal}##LAST#不间断的努力与专注；他正使出每一分魔力，阻止破碎的大地旋入虚空。你心中每一处都充满深切悔恨；若非仍盼望能有机会向#{italic}##FIREBRICK#[父亲]#{normal}##LAST#道歉，像他一样不知疲倦、无私无我地工作，你早已自尽。手离开面板时，悔恨也随之退去。）
+（你颤巍巍地把手掌按在下一块面板上。你站在一处焦黑、冒泡的悬崖上，上下两方都是点缀着星辰的漆黑虚空。双脚时刻经受灼烧；法师们能为你提供氧气，把环境中的魔力转化为身体所需的能量，却无法熄灭那片被炸飞的大陆上肆虐的可怕魔法火焰，也无法扑灭你昔日星球那座永恒的火葬堆。你认识的人几乎全死了，而占卜师告诉你，#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#的家园只受了轻微损伤；至于你们通过传送门联系过的其他世界，全都在一瞬间四分五裂。你们的家园之所以尚存，全靠#{italic}##FIREBRICK#[父亲]#{normal}##LAST#不间断的努力与专注；他正使出每一分魔力，阻止破碎的大地旋入虚空。你心中每一处都充满深切悔恨；若非仍盼望能有机会向#{italic}##FIREBRICK#[父亲]#{normal}##LAST#道歉，像他一样不知疲倦、无私无我地奉献，你早已自尽。手离开面板时，悔恨也随之退去。）
 
 我们问#{italic}##FIREBRICK#[父亲]#{normal}##LAST#，该#{italic}##FIREBRICK#[唱哪首歌]#{normal}##LAST#才能再次#{italic}##FIREBRICK#[令他起舞]#{normal}##LAST#。他告诉我们：#{italic}##FIREBRICK#[摇响]#{normal}##LAST#那些#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#，直到他们最后一颗#{italic}##FIREBRICK#[珠子掉出来]#{normal}##LAST#。我们熟悉自己的#{italic}##FIREBRICK#[乐团大厅]#{normal}##LAST#，也必将#{italic}##FIREBRICK#[闯进派对]#{normal}##LAST#。为了我们自己——换来一座新的#{italic}##FIREBRICK#[花园]#{normal}##LAST#，取代#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#或他们的#{italic}##FIREBRICK#[嫩芽]#{normal}##LAST#从我们手中偷走的那一座。为了#{italic}##FIREBRICK#[父亲]#{normal}##LAST#——让他再次#{italic}##FIREBRICK#[退休]#{normal}##LAST#，等我们又一次#{italic}##FIREBRICK#[栽种]#{normal}##LAST#下去。为了所有人——替#{italic}##FIREBRICK#[洒落的珠子]#{normal}##LAST#复仇，那些珠子洒落在#{italic}##FIREBRICK#[灌木火]#{normal}##LAST#之中；带来#{italic}##FIREBRICK#[寂静]#{normal}##LAST#，终结#{italic}##FIREBRICK#[蛋形杂草]#{normal}##LAST#以及他们#{italic}##FIREBRICK#[栽种]#{normal}##LAST#的每一株#{italic}##FIREBRICK#[杂草]#{normal}##LAST#。
 
-（这里还有一块面板。你短暂地触碰了它。你恨自己。你恨埃亚尔。你恨夏·图尔。你恨身边的一切。你想摧毁一切，让数万亿亡魂知道正义已经得到伸张。你不只想肃清夏·图尔，还想肃清任何曾与他们亲近的东西。精灵。半身人。兽人。人类。任何一族都可能携带他们的污秽。其他所有使用传送门的种族都被烧死了，唯独这些种族活了下来。只要埃亚尔上仍有哪怕一个夏·图尔存在的可能，这里就必须被枯萎之火彻底净化。必须在埃亚尔伸张正义。移开手后，你仍莫名其妙地愤怒了整整十分钟。）
+（这里还有一块面板。你短暂地触碰了它。你恨自己。你恨埃亚尔。你恨夏·图尔。你恨身边的一切。你想摧毁一切，让数万亿亡魂知道正义已经得到伸张。你不只想肃清夏·图尔，还想肃清一切曾接近过他们的存在。精灵。半身人。兽人。人类。任何一族都可能携带他们的污秽。其他所有使用传送门的种族都被烧死了，唯独这些种族活了下来。只要埃亚尔上仍有哪怕一个夏·图尔存在的可能，这里就必须被枯萎之火彻底净化。必须在埃亚尔伸张正义。移开手后，你仍莫名其妙地愤怒了整整十分钟。）
 
 #{italic}##FIREBRICK#[父亲]#{normal}##LAST#帮助我们的#{italic}##FIREBRICK#[木匠]#{normal}##LAST#打造出#{italic}##FIREBRICK#[动力工具]#{normal}##LAST#；这些是他赐福的#{italic}##FIREBRICK#[维修扳手]#{normal}##LAST#的不同形态，能改造我们，使我们#{italic}##FIREBRICK#[摇晃得更猛烈]#{normal}##LAST#。#{italic}##FIREBRICK#[豌豆]#{normal}##LAST#滴淌着酸液，#{italic}##FIREBRICK#[甜菜]#{normal}##LAST#获得了惊人的速度，#{italic}##FIREBRICK#[辣椒]#{normal}##LAST#则把双手同#{italic}##FIREBRICK#[吵闹的泥土]#{normal}##LAST#融为一体，再将泥土射向最初#{italic}##FIREBRICK#[制造喧闹]#{normal}##LAST#的那些家伙。#{italic}##FIREBRICK#[开花]#{normal}##LAST#过程有些#{italic}##FIREBRICK#[嘈杂]#{normal}##LAST#，但与#{italic}##FIREBRICK#[蛋形杂草的尖啸]#{normal}##LAST#相比根本不算什么。我们要么#{italic}##FIREBRICK#[成为杂务工]#{normal}##LAST#，要么#{italic}##FIREBRICK#[在阳光下枯萎]#{normal}##LAST#。按下下一块面板，#{italic}##FIREBRICK#[拿起工具箱]#{normal}##LAST#。成为一名#{italic}##FIREBRICK#[杂务工]#{normal}##LAST#。
 
-（你太清楚下一块面板的作用了：遭锁链缠身、动弹不得时，一只小劣魔把它按上你额头的记忆在脑海中闪回。尽管那股强迫意志正在消退，埃亚尔上没有任何力量能说服你触碰这块面板。）
+（你太清楚下一块面板的作用了：遭锁链缠身、动弹不得时，一只小劣魔把它按上你额头的记忆在脑海中闪回。尽管脑中仍残存着一股渐渐消退的冲动，埃亚尔上也没有任何力量能驱使你去触碰这块面板。）
 ]], "_t")
 t("history of Mal'Rok (1)", "玛·洛克的历史（1）", "_t")
 t([[First, we were created by our Father, Urh'Rok. Then, many years later, we were in the desert, struggling and fighting each other for the few meager scraps of usable farmland. We do not know anything between these times; our cities, our culture, everything was wiped out by the dust storms. The storms hated us, toyed with us, subsided just long enough for us to raise armies and fight, then raged again the moment peace came. They wanted us to fight. They wanted us to struggle, suffer, die, leaving a few survivors to repopulate, and repeat the process. Green, onyx, red, all brothers who should have been allies, we fought at first because we had to, then because we could, then because we knew it was the only thing that kept the storms entertained.
@@ -417,11 +417,11 @@ That said, given that <?=player:he_she()?> has increased dramatically in power s
 Above all else, remember: despite <?=player:his_her()?> brute strength, this is a pitiful, inferior Eyalite who lucked <?=player:his_her()?> way into obtaining some of our superior power.  <?=player:he_she():capitalize()?> does not know how to use it properly, and does not have the countless years of experience with it that we do.  We have numbers, familiarity, tactics, and the blessing of Urh'Rok himself.  Treat this like a drill; if we stay calm and focused, it is unlikely we will see any casualties.
 ]], [[有关<?=player.name?>的战术简报：
 
-这个狡猾的小<?=_t(player.descriptor.subrace, "birth descriptor name")?>目前是我们的眼中钉、肉中刺。我们已经加固了结界，以更好地防范促成<?=player:his_her()?>逃脱的那种意外陨石撞击。然而，由于<?=player:he_she()?>在<?=player:his_her()?>逃跑路上砸坏了水晶，我们无法直接跟踪到<?=player:his_her()?>当前的位置。无妨——我们烙在<?=player:him_her()?>身上的烙印与印记仍让我们能监测作用于<?=player:him_her()?>身上的魔法能量信号。我们的占卜师注意到，似乎有某种特定的模式在传送<?=player:him_her()?>，可能源自夏·图尔人。我们也发出了自己的信号来拦截它，并将其重定向到我们的平台。在那里，<?=player:he_she()?>将被稳妥关押，因<?=player:his_her()?>违抗而受罚，然后再次接触启蒙石板，使<?=player:he_she()?>重新受我们奴役。
+这个狡猾的小<?=_t(player.descriptor.subrace, "birth descriptor name")?>目前是我们的眼中钉、肉中刺。我们已经加固了结界，以更好地防范促成<?=player:his_her()?>逃脱的那种意外陨石撞击。然而，由于<?=player:he_she()?>在<?=player:his_her()?>逃跑路上砸坏了水晶，我们无法直接跟踪到<?=player:his_her()?>当前的位置。无妨——我们留在<?=player:him_her()?>身上的烙印与印记仍让我们能监测流经<?=player:him_her()?>的魔法能量信号。我们的占卜师注意到，似乎有某种特定的魔法术式正在传送<?=player:him_her()?>，可能源自夏·图尔人。我们也发出了自己的信号来拦截它，并将其重定向到我们的平台。在那里，<?=player:he_she()?>将被稳妥关押，因<?=player:his_her()?>违抗而受罚，然后再次接触启蒙石板，使<?=player:he_she()?>重新受我们奴役。
 
-话虽如此，<?=player:he_she()?>的实力自<?=player:his_her()?>逃脱以来已大幅增长，我们务必要牢记正确的战术。受过我们的改造魔法影响，<?=player:he_she()?>在近战格斗中令人生畏。如果我们无法在<?=player:his_her()?>到来前及时布下针对该魔法的防护，<?=player:he_she()?>若得不到妥善应对，可能会对我们的部队造成极大的损伤。我们在任何情况下都绝不能让<?=player:him_her()?>在我们后方横冲直撞；此外，如果我们仅仅是把<?=player:him_her()?>引诱到一条狭窄走廊，在<?=player:he_she()?>冲破我们的阻碍之前，我们将无法集中足够火力。正确的方法应当是，派出一支由玛诺陶（或其他获准部署的高阶近战战斗者）支援的小型侧翼部队，把<?=player:him_her()?>逼入空旷地带，那里部署着施法炮兵，由小劣魔组成的前线负责保护，夸塞魔则支援前线。我们可能会损失这些前线士兵，但在<?=player:him_her()?>一路挥砍着杀穿他们、打通<?=player:his_her()?>前进道路的这段时间里，我们的法术足以将<?=player:him_her()?>剥皮拆骨，打得浑身颤抖。
+话虽如此，<?=player:he_she()?>的实力自<?=player:his_her()?>逃脱以来已大幅增长，我们务必要牢记正确的战术。受过我们的改造魔法影响，<?=player:he_she()?>在近战格斗中令人生畏。如果我们无法在<?=player:his_her()?>到来前及时布下针对该魔法的防护，一旦应对失当，<?=player:he_she()?>便可能对我们的部队造成重创。我们在任何情况下都绝不能让<?=player:him_her()?>在我们后方横冲直撞；此外，如果我们仅仅是把<?=player:him_her()?>引诱到一条狭窄走廊，在<?=player:he_she()?>冲破我们的阻碍之前，我们将无法集中足够火力。正确的方法应当是，派出一支由玛诺陶（或其他获准部署的高阶近战战斗者）支援的小型侧翼部队，把<?=player:him_her()?>逼入空旷地带，那里部署着远程施法火力，由小劣魔组成防线护卫，夸塞魔在后方支援。我们可能会折损这些前线士兵，但在<?=player:him_her()?>杀穿防线、劈开<?=player:his_her()?>去路的这段时间里，我们的法术足以将<?=player:him_her()?>轰成一具皮开肉绽、颤抖不止的残躯。
 
-最重要的是：请记住，尽管<?=player:his_her()?>蛮力惊人，这不过是一个可怜而下等的埃亚尔人，只是凭<?=player:his_her()?>运气侥幸获得了我们部分更高等的力量。<?=player:he_she():capitalize()?>不懂得如何正确运用它，也没有我们在运用它方面积累的无数年经验。我们有人数优势，熟悉这股力量，懂得战术，还有乌鲁洛克大人的祝福。把这当作一次演习；只要我们保持冷静和专注，就不太可能出现任何伤亡。
+最重要的是：请记住，尽管<?=player:his_her()?>蛮力惊人，这不过是一个可怜而下等的埃亚尔人，只是凭<?=player:his_her()?>运气侥幸获得了我们部分更高等的力量。<?=player:he_she():capitalize()?>不懂得如何正确运用这股力量，也没有我们无数年的使用经验。我们有人数优势，熟悉这股力量，懂得战术，还有乌鲁洛克大人的祝福。把这当作一次演习；只要我们保持冷静和专注，就不太可能出现任何伤亡。
 ]], "_t")
 t("orbital base: battle plan (demonologist)", "轨道基地：战斗计划（恶魔使者）", "_t")
 t([[Engagement Briefing on <?=player.name?>:
@@ -464,13 +464,13 @@ Above all else, remember: despite <?=player:his_her()?> enhancements, this is a 
 
 ]], [[有关<?=player.name?>的战术简报：
 
-这个狡猾难缠的小精灵至今一直是我们的眼中钉。我们已经加固结界，以更好地防范那种侥幸促成<?=player:his_her()?>逃脱的陨石冲击；然而，<?=player:he_she()?>在<?=player:his_her()?>逃跑途中砸碎的水晶使我们无法直接追踪<?=player:his_her()?>位置。不要紧——我们烙在<?=player:him_her()?>身上的印记仍让我们能够监测影响<?=player:him_her()?>的魔法能量信号；占卜师还发现，有某种特定的模式正在传送<?=player:him_her()?>，可能源自夏·图尔。我们已经发出自己的信号来拦截它，并把它重定向到我们的平台；在那里，<?=player:he_she()?>会被安全拘禁，因<?=player:his_her()?>不服从而受到惩罚，随后再次接触启蒙石板，使<?=player:his_her()?>重新服从我们。
+这个狡猾难缠的小精灵至今一直是我们的眼中钉。我们已经加固结界，以更好地防范那种侥幸促成<?=player:his_her()?>逃脱的陨石冲击；然而，<?=player:he_she()?>在<?=player:his_her()?>逃跑途中砸碎的水晶使我们无法直接追踪<?=player:his_her()?>位置。不要紧——我们烙在<?=player:him_her()?>身上的印记仍让我们能够监测影响<?=player:him_her()?>的魔法能量信号；占卜师还发现，某种可能源自夏·图尔的特定魔法术式一直在传送<?=player:him_her()?>。我们已发出自己的信号加以拦截，并将其引导至我们的平台；届时<?=player:he_she()?>将被妥善收押，因<?=player:his_her()?>违抗之举受到惩戒，随后再度接受启蒙石板的洗礼，好让我们重获<?=player:his_her()?>臣服。
 
-话虽如此，鉴于<?=player:he_she()?>自<?=player:his_her()?>逃脱以来力量已大幅增长，我们务必牢记正确的战术。我们的标准改造与这个永恒精灵天生的反应性魔法产生了协同，让<?=player:him_her()?>获得了足以媲美德瑞宝的短距离传送能力，成了一个极难击中的目标。就连<?=player:his_her()?>内脏也受到了影响，会预判打向要害的攻击而自行挪开。与普通的永恒精灵相比，<?=player:he_she()?>无法直接隐身，却似乎采用了某种多瑟顿魔法，仍能藏身于视线之外；如果调集光系结界的申请获批，这种隐匿能力以及该形态赋予的暗影爆发都不足为患。最后，<?=player:his_her()?>干扰我们专注的能力会在一定程度上妨碍我们施展更高阶的战斗技巧，而我们赋予<?=player:him_her()?>的韧性改造会让<?=player:him_her()?>比平时更快地摆脱毒素、火焰之类的影响。
+话虽如此，鉴于<?=player:he_she()?>自<?=player:his_her()?>逃脱以来力量已大幅增长，我们务必牢记正确的战术。我们的常规改造与这个永恒精灵天生的应激魔法相辅相成，让<?=player:him_her()?>获得了足以媲美德瑞宝的短距离传送能力，成了一个极难击中的目标。就连<?=player:his_her()?>内脏也受到了影响，会预判打向要害的攻击而自行挪开。与普通的永恒精灵相比，<?=player:he_she()?>无法直接隐身，却似乎采用了某种多瑟顿魔法，仍能藏身于视线之外；如果调集光系结界的申请获批，这种隐匿能力以及该形态赋予的暗影爆发都不足为患。最后，<?=player:his_her()?>干扰我们专注的能力会在一定程度上妨碍我们施展更高阶的战斗技巧，而我们赋予<?=player:him_her()?>的韧性改造会让<?=player:him_her()?>比平时更快地摆脱毒素、火焰之类的影响。
 
-这一切意味着什么？只要击伤<?=player:him_her()?>，等<?=player:him_her()?>试图传送逃跑，再把<?=player:him_her()?>堵到角落里，痛揍<?=player:him_her()?>直到<?=player:he_she()?>再也动不了。就是这么简单。只需把这一步纳入我们应付<?=string.a_an(_t(player.descriptor.subclass, "birth descriptor name"):lower())?>的标准方法，并记住：如果<?=player:he_she()?>消失在暗影中，不要破坏阵型，我们很快就能收拾完这个烂摊子。
+这一切意味着什么？只要击伤<?=player:him_her()?>，等<?=player:him_her()?>试图传送逃跑，再把<?=player:him_her()?>堵到角落里，痛揍<?=player:him_her()?>直到<?=player:he_she()?>再也动不了。就是这么简单。只需把这一步纳入我们应付<?=string.a_an(_t(player.descriptor.subclass, "birth descriptor name"):lower())?>的标准方法，并记住：如果<?=player:he_she()?>隐入暗影，切忌打乱阵型，我们很快就能收拾完这个烂摊子。
 
-最重要的是，务必记住：尽管<?=player:his_her()?>身体经过了强化，也只是一个可怜、低劣的埃亚尔人，只凭<?=player:his_her()?>好运才获得了我们的一部分优越力量。<?=player:he_she():capitalize()?>不知道如何正确运用它，也没有我们无数年的使用经验。我们有人数优势，熟悉这些力量，懂得战术，还有乌鲁洛克本人的祝福。把这当作一次演练；只要保持冷静与专注，我们就不太可能出现伤亡。
+最重要的是，务必记住：尽管<?=player:his_her()?>身体经过了强化，也只是一个可怜、低劣的埃亚尔人，全凭<?=player:his_her()?>好运，才侥幸获得了我们一部分超凡力量。<?=player:he_she():capitalize()?>不知道如何正确运用它，也没有我们无数年的使用经验。我们有人数优势，熟悉这些力量，懂得战术，还有乌鲁洛克本人的祝福。把这当作一次演练；只要保持冷静与专注，我们就不太可能出现伤亡。
 
 ]], "_t")
 t("orbital base: battle info", "轨道基地：战斗情报", "_t")
@@ -559,11 +559,11 @@ t([[#{italic}#This plaque is mostly covered in shifting shadows.  You can only m
 
 #{italic}#As you reach the end, the text goes completely black, and a new message forms.#{normal}#
 
-#{bold}#WE SEE YOU.#{normal}#]], [[#{italic}#上面的文字被浮动的阴影所笼罩，你只能依稀看到模糊的文字碎片#{normal}#
+#{bold}#WE SEE YOU.#{normal}#]], [[#{italic}#这块铭牌大半被游移的阴影笼罩，你只能依稀辨认出寥寥文字。#{normal}#
 
-#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～~#LAST#希瑞格并不是我们回收#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～#LAST#利用他们的恐惧和怀#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～#LAST#。谨慎却又施虐成性的这些暗夜杀手#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～~ ～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～#LAST#在非直接战斗中表现卓越，尤其是发动突#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～#LAST#义。另外，他们产生的阴影#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～~#LAST#间谍活动，侦察活动，以及#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～~#LAST#使他们成为有价#927e64#～～～～～～～～～～～～～～～#LAST#的补充，充实我们的情报营地。为了偿#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～~#LAST#他们提供的数据被用#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～~#LAST#为我们最终的侵略铺平了道路。
+#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～~#LAST#希瑞格并不是我们回收#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～#LAST#利用他们的恐惧和怀#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～#LAST#。这些谨慎却又施虐成性的刺客#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～~ ～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～#LAST#在非直接战斗中表现卓越，擅长设下伏#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～#LAST#义。此外，他们制造的阴影#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～~#LAST#谍报、侦察，以及#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～~#LAST#使他们成为颇具价#927e64#～～～～～～～～～～～～～～～#LAST#的补充，充实了我们的情报营地。为了偿#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～~#LAST#他们提供的数据#927e64#～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～～~#LAST#为我们的入侵铺平了道路。
 
-#{italic}#当你看到最后，上面的文字一下子笼罩在完全的黑暗之中，一行新的消息浮现出来#{normal}#
+#{italic}#当你读到末尾时，文字骤然化作一片漆黑，一行新的讯息浮现出来。#{normal}#
 
 #{bold}#我们正看着你。#{normal}#]], "_t")
 t("demon statue: Ruin Banshee", "恶魔雕像：毁灭女妖", "_t")
@@ -577,12 +577,12 @@ t([[Once a naturalist and explorer, this scholar frequently made trips to Eyal i
 
 Cute.  I'll let it stay.  
 -S.
-]], [[这位学者曾是一名博物学者和探险家，在玛·洛克毁灭之前经常前往埃亚尔。她在旅行日志中记载了栖息于夏·图尔人阴影中种类繁多的神奇生物，我们的市民们都乐于阅读这些作品。她对这些可怜、未开化的生物有一种由衷的热爱。当传送门网络被摧毁的时候，她和另外两名同伴被困于埃亚尔。很长一段时间里，大家都担心她死了，或者更糟——成为一名叛徒并与埃亚尔的居民们一同反抗她的家乡。不管哪种情况，当我们进入这颗星球的轨道时，她应当已经死于衰老。当我们到达那里时，意想不到的事发生了：通过一种我们至今仍无法逆向解析的魔法，一些穿着奇怪长袍的埃亚尔人在我们的大陆上出现，这些人声称忠于莎西·凯希，并愿为我们的实验献身。从那以后，一批又一批类似的志愿俘虏十分规律地被传送过来。可惜的是，这些人并没有给实验带来想象中的帮助——他们几乎每一丝生命精华都已被汲取，陷于死亡边缘。这还没有算上常见的体内出血，又或者罕见的神经网络重接、导致他们将痛苦视为快乐的情况，这让我们开发更好的惩罚手段的努力无功而返。不过，总的来说他们既配合实验，数量又充足，并且很有帮助。我们不确定莎西·凯希是否还存活。如果她还活着，我们可以确信她忠于我们的事业。
+]], [[这位学者曾是博物学家兼探险家，在玛·洛克毁灭之前经常前往埃亚尔。她在旅行日志中记载了栖息于夏·图尔阴影下的种种奇特生物，我们的市民都乐于阅读这些作品，她也对这些可怜而未开化的生灵怀有由衷的热爱。传送门网络被摧毁时，她与另外两名同伴被困在了埃亚尔。很长一段时间里，大家都担心她已经遇难，或者更糟——沦为叛徒，与土著联手对抗故土。无论如何，等我们抵达这颗星球的轨道时，她按理早该老死了。然而，抵达之后却发生了意想不到的事：借助一种我们至今仍无法逆向解析的魔法，一小批身着奇异长袍的埃亚尔人出现在我们的大陆上，自称效忠于莎西·凯希，并愿为我们的实验献身。自那以后，一批又一批这样的志愿俘虏便极为规律地被送来。可惜的是，他们给研究带来的帮助并不像听起来那么大——几乎每个人刚一出现，生命精华就已被榨干，命悬一线；这还不算频发的内出血，以及极少数神经系统被改写、竟将痛苦当成快感的个例，让我们开发更佳刑罚手段的尝试屡屡受挫。不过，他们既配合实验，数量又充足，倒也帮了大忙。我们无法确定莎西·凯希本人是否还在世，但如果她还活着，可以肯定她依然忠于我们的事业。
 
-#{italic}#在主要文字的下面蚀刻着一条简短的信息。#{normal}#
+#{italic}#正文下方刻着一行简短的留言。#{normal}#
 
-真可爱。我准备留下这些文字。
-—S。
+真可爱。就留着它吧。
+—S.
 ]], "_t")
 t("demon statue: Walrog", "恶魔雕像：乌尔罗格", "_t")
 t([[#{italic}#The message at the base of this statue has been scratched out, and a new one has been carved in its place.#{normal}#
@@ -613,23 +613,23 @@ Countless others have agreed to this deal in the millenia before you were even b
 
 Eyal is doomed to perish in screaming agony.  Wouldn't you at least like a good-bye kiss first?
 
--S.]], [[#{italic}#这座雕像底座上原有的文字已经被刮掉，一段笔记被留在了那里。#{normal}#
+-S.]], [[#{italic}#这座雕像底座上原有的文字已经被刮掉，原处贴着一张字条。#{normal}#
 
 你好，埃亚尔人。这里原本的文字对你们来说并不重要：只不过是在絮叨一个博物学者的成就和他谜一般的失踪。我来讲一些你们应当知道的东西。
 
-卡洛·斐济是我的爱人。出于好奇和对知识的渴望，我们与一位朋友——乌尔罗格——来到了埃亚尔。这个爱好带给我们很多启发，我们撰写的关于埃亚尔原始物种的报告，在我们的世界被广泛传阅。别以为你们值得这样的注意；除了劣等，你们别无其他特质。强大而聪慧的夏·图尔人所在的这颗行星，怎么会造出你们这些刚刚勉强摆脱封建社会的野蛮人？你们的罪孽惹人喜爱，你们的失败令人发笑。正是因为这，再加上夏·图尔人的神秘失踪，才促使我们出去调查：一名受伤的缟玛瑙之子穿过并关闭了我们的传送门，告诉我们埃亚尔给玛·洛克带来了可怕的毁灭。我们知道你们没能力做到这种事，所以必须亲自查明答案；卡洛·斐济和我像往常一样变装为人类法师，乌尔罗格则在海上搜寻异常，并在几天后与我们会面。
+卡洛·斐济是我的爱人。出于好奇和对知识的渴望，我们与一位朋友——乌尔罗格——来到了埃亚尔。这个爱好带给我们很多启发，我们撰写的关于埃亚尔原始物种的报告，在我们的世界被广泛传阅。别以为你们值得这样的注意；除了劣等，你们别无其他特质。强大而聪慧的夏·图尔人所在的这颗行星，怎么会造出你们这些刚刚勉强摆脱封建社会的野蛮人？你们的罪孽惹人喜爱，你们的失败令人发笑。后来，一名受伤的缟玛瑙之子穿过并关闭了我们的传送门，告诉我们埃亚尔给玛·洛克带来了可怕的毁灭；正因深知你们的底细，再加上夏·图尔人离奇失踪，我们才决定出去查探。我们知道你们没能力做到这种事，所以必须亲自查明答案；卡洛·斐济和我像往常一样变装为人类法师，乌尔罗格则在海上搜寻异常，并在几天后与我们会面。
 
 当我们从地下居所出来时，我们惊讶地发现火焰风暴（尽管没那么猛烈）也在埃亚尔肆虐。更令我们吃惊的是一大群愤怒的农民；我们不幸选用的伪装激怒了他们——出于无知，你们选择把灾难归罪于施法者。我们试图逃走，但暴民从四面八方涌来，很快便扑到了我们身边。
 
-很快，我就被绑起来，他们得意洋洋，发出种种威胁，但人群嘈杂，我听不清。我本可以反击，然而我一直忍耐，告诫自己只有在确定性命受到威胁时才出手反击，不停地劝慰自己，那些曾经对我来说多么吸引人的埃亚尔住民们根本不知道他们在做什么。然而，一连串在我头上爆炸的火焰显示出我的爱人显然没有那么耐心。当爆炸平息、人群散开时，我终于明白他为何如此猛烈地反击。他伤得惨不忍睹，已濒临死亡；那些人显然是故意折磨他，而非只想让他失去行动能力。绝望之际，我低声念出了咒语，读取了他们的思想，了解他们为什么如此对待我的爱人。于是我知道了他们对我的爱人做了什么，以及他们将要对我做些什么，更可怕的是支配他们行动的那不假思索的憎恨……能形容它的词太多，却又都不够。可憎的、野蛮的、虐待狂的，都很准确，但是却无法描述那其中的邪恶。正是在那时，我看清了埃亚尔人的野蛮，明白了所有埃亚尔人应得的命运。也正是在那一刻，我再也无法忍耐。
+很快，我就被绑起来，他们得意洋洋，发出种种威胁，但人群嘈杂，我听不清。我本可以反击，然而我一直忍耐，告诫自己只有在确定性命受到威胁时才出手反击，不停地劝慰自己，那些曾令我如此着迷的埃亚尔住民根本不知道自己在做什么。不过，从头顶接连炸裂的烈焰来看，我的爱人显然没这么好的耐心。当爆炸平息、人群散开时，我终于明白他为何如此猛烈地反击。他伤得惨不忍睹，已濒临死亡；那些人显然是故意折磨他，而非只想让他失去行动能力。绝望之际，我低声念出了咒语，读取了他们的思想，了解他们为什么如此对待我的爱人。于是我知道了他们对我的爱人做了什么，以及他们将要对我做些什么，更可怕的是支配他们行动的那不假思索的憎恨……能形容它的词太多，却又都不够。骇人、野蛮、残虐，这些词都很贴切，却都不足以道尽其中的邪恶。正是在那时，我看清了埃亚尔人的野蛮，明白了所有埃亚尔人应得的命运。也正是在那一刻，我再也无法忍耐。
 
-玛·洛克的世界里有这样一种魔法，它可以让一个人把他的生命精华转移给另一个人，以前者的生命为代价，延长后者的寿命。对受人尊敬的名人志愿奉献生命很常见，但是反之——汲取别人的生命来帮助自己——被认为是最严重的罪行。这等同于宣称你的生命比其他人的更有价值。当人们能从中获得利益的时候，这样的权衡是不被允许的。乌尔罗格曾将这个禁咒传授给我，直到那时我才动用它，一举令暴民们全部枯萎，并将他们的生命强行注入卡洛·斐济体内。幸存者虚弱得无力反抗我，受尽折磨，沦为我短暂而狂暴的复仇的玩物。不幸的是，我汲取来的所有生命也不足以让我的爱人恢复健康，仅仅能让他在地狱门前徘徊，忍受着无尽的痛苦，丧失行动的能力，苟延残喘。
+玛·洛克的世界里有这样一种魔法，它可以让一个人把他的生命精华转移给另一个人，以前者的生命为代价，延长后者的寿命。对受人尊敬的名人志愿奉献生命很常见，但是反之——汲取别人的生命来帮助自己——被认为是最严重的罪行。这等同于宣称你的生命比其他人的更有价值。在自身有利害关系的情况下，任何人都不该被允许作出这种裁决。乌尔罗格曾将这个禁咒传授给我，直到那时我才动用它，一举令暴民们全部枯萎，并将他们的生命强行注入卡洛·斐济体内。幸存者虚弱得无力反抗我，受尽折磨，在我短暂而狂暴的复仇中沦为玩物。不幸的是，我汲取来的所有生命也不足以让我的爱人恢复健康，仅仅能让他在地狱门前徘徊，忍受着无尽的痛苦，丧失行动的能力，苟延残喘。
 
 我带着他仅存的精华逃跑到安全的地方，然后开始一个接一个地夺走埃亚尔人的精华，延长我的寿命，离让他恢复健康越来越近。我猜想乌尔罗格也在这么做，捕食水手，然后是娜迦。我们失去了联系，但是一些海上的恐怖传说让我相信他还活着。维持卡洛·斐济的生存消耗了许多能量，再过不久，独行的旅人已经不足以使他的状况稳定。我需要其他人为我工作，收集牺牲品，并在物尽其用之后奉献生命。也正是在那时，我得知了恶魔空间正在逼近，并且想出了一个给埃亚尔人的提议。
 
-总有一天，乌鲁洛克的军团将对埃亚尔展开侵略。你们都会遭受难以想象的痛苦。你们许多人都会死去。当然不是所有人都这么幸运，剩下那些会成为他们无尽狂怒的靶子，他们会一直折磨你直到时间的尽头。他们的理由不尽准确，但别搞错了：他们为你们安排的命运是你们罪有应得。即便我想阻止，我和宇宙中的任何事物也都没法阻止他们的侵略。恐怕只有乌鲁洛克本人的话语才能阻止这一切——而这看起来也不太现实。如果你们能帮助我，并且服从我的命令，让我感到满意，我可以保证你们两件事：第一，你们无法逃避的痛苦命运必将以死亡告终，至多两周左右便会结束；生命精华被抽干的后果，哪怕玛·洛克的军队也无法逆转。第二，在你们感到痛苦之前，你们会感到几乎同等的快乐。通过魔法，我可以让自己变成各种形态，制造各种各样的幻象，按你们的喜好操纵你们的感官。你们最疯狂最不现实的梦想将会成真。等待痛苦到来的时间将会变得令人愉悦，让你们过往可悲人生中的每一刻都黯然失色。如果你们不屑于这种享乐主义，不妨想想我最近招纳的那些具有灵能天赋的仆从，以及他们改变你们记忆的本领。当“恶魔们”把酸液滴进你的眼睛，再让眼睛长回来，添上更多神经末梢，让你更敏锐地感受疼痛时，如果你误以为自己是在为拯救埃亚尔而无私献身，孩子和爱人也没有遭受同样的命运，这一切岂不是会好忍受得多？
+总有一天，乌鲁洛克的军团将对埃亚尔展开侵略。你们都会遭受难以想象的痛苦。你们许多人都会死去。当然不是所有人都这么幸运，剩下那些会成为他们无尽狂怒的靶子，他们会一直折磨你直到时间的尽头。他们的理由不尽准确，但别搞错了：他们为你们安排的命运是你们罪有应得。即便我有意阻拦，无论是我还是宇宙中的任何存在，都无法挡住他们的入侵，唯有乌鲁洛克本人开口才行——而这显然不太可能。如果你们能帮助我，并且服从我的命令，让我感到满意，我可以保证你们两件事：第一，你们无法逃避的痛苦命运必将以死亡告终，至多两周左右便会结束；生命精华被抽干的后果，哪怕玛·洛克的军队也无法逆转。第二，在你们感到痛苦之前，你们会感到几乎同等的快乐。通过魔法，我可以让自己变成各种形态，制造各种各样的幻象，按你们的喜好操纵你们的感官。你们最疯狂最不现实的梦想将会成真。等待痛苦到来的时间将会变得令人愉悦，让你们过往可悲人生中的每一刻都黯然失色。如果你们不屑于这种享乐主义，不妨想想我最近招纳的那些具有灵能天赋的仆从，以及他们改变你们记忆的本领。当“恶魔们”把酸液滴进你的眼睛，再让眼睛长回来，添上更多神经末梢，让你更敏锐地感受疼痛时，如果你误以为自己是在为拯救埃亚尔而无私献身，孩子和爱人也没有遭受同样的命运，这一切岂不是会好忍受得多？
 
-早在你们出生之前的数千年间，已有数不清的人接受了这个提议，我积累了足够的精华将卡洛·斐济保存在一个稳定的“种子”之中。一旦将它种在合适的牺牲品之中放任生长，他将以更加强大的姿态重返埃亚尔。我们两人将会用尽所有手段来加速你们这个可悲世界罪有应得的末日。理论上，任何有灵性的血肉之躯都可以作为种子的容器。但是我想要一个会被怀念的人，杀死他可以让我爱人重生的第一步给这个世界带来巨大的不幸。如果你接受我的提议，就卸下武装只身前往卡洛·斐济地窖，与你的埃亚尔同胞一起为我效劳。如果你能为我的爱人带来一个合适的容器……嗯，你岂不是值得我特别地、一对一地照顾一番？
+早在你们出生之前的数千年间，已有数不清的人接受了这个提议，我积累了足够的精华将卡洛·斐济保存在一个稳定的“种子”之中。一旦将它种在合适的牺牲品之中放任生长，他将以更加强大的姿态重返埃亚尔。我们两人将会用尽所有手段来加速你们这个可悲世界罪有应得的末日。理论上，任何有灵性的血肉之躯都可以作为种子的容器。但是我想要一个会被怀念的人，杀死他可以让我爱人重生的第一步给这个世界带来巨大的不幸。如果你接受我的提议，就卸下武装只身前往卡洛·斐济地窖，与你的埃亚尔同胞一起为我效劳。如果你能为我的爱人带来一个合适的容器……嗯，那倒真值得我给你来点特别的一对一关照，不是吗？
 
 埃亚尔注定在痛苦的尖叫中灭亡。你们不想先来个告别之吻吗？
 
@@ -1736,18 +1736,18 @@ Features:
 * Two new events, appearing anywhere in Eyal!
 * 20 new artifacts, with unique and interesting effects.  Collect the Obsidian Treasures to amass more and more power!  Slip your hands into the Will of Ul'Gruth and watch your sweeping blows smash down walls!  Wear a giant hideous hell-mouth as a fashionable belt!
 * 7 new achievements!  Conquer the worst Urh'Rok's forces can throw at you, and hang their metaphorical skulls from your profile page!
-]], [[在马基·埃亚尔，很多人都曾听闻“恶魔”的大名，作为仿佛凭空出现的暴虐生物，他们无论走到哪里都会留下痛苦和毁灭。他们的恶魔空间高浮于天幕之上，一直在观察等待，却并非无所事事；他们的探员搜寻这片土地，他们的军团不断积蓄力量，他们的学者开发出全新的策略和法术。隔绝两端世界的屏障，在他们的窥探下开始破裂；无助的埃亚尔居民悄然消失，被掠走成为他们的奴隶和玩物。恶魔用魔法力量改造了受害者，使其更能承受随之而来的压力 —— 你，能使用自己刚刚觉醒的新力量，逃脱玛·洛克的恶魔军团吗？
+]], [[在马基·埃亚尔，很多人都曾听闻“恶魔”的大名，作为仿佛凭空出现的暴虐生物，他们无论走到哪里都会留下痛苦和毁灭。他们的恶魔空间高浮于天幕之上，一直在观察等待，却并非无所事事；他们的密探侦察着这片土地，他们的军团不断积蓄力量，他们的学者开发出全新的策略和法术。隔绝两个世界的屏障，在他们的窥探下开始破裂；无助的埃亚尔居民悄然消失，被掠走成为他们的奴隶和玩物。恶魔用魔法力量改造了受害者，使其更能承受随之而来的压力 —— 你，能使用自己刚刚觉醒的新力量，逃脱玛·洛克的恶魔军团吗？
 
 游戏特性：
-* 使用全新职业开局，毁灭使者！他们是恶魔毁灭力量的化身，挥舞着巨大的双手武器冲入战场，在成群的敌人中劈出一条条烈焰毁灭之路。他们的手中掌握着火焰的魔法和恶魔的力量，在寡不敌众的战斗中寻求欢愉。他们释放火海削弱敌群，随后吸收周围的火焰与痛苦来维持生存，同时将任何敌群迅速化为灰烬与血肉。
-* 解锁全新职业，恶魔使者，拥有全新的物品强化机制！这些近战施法者手拿盾牌，掌握魔法大爆炸本身的力量，可以从倒下的敌人身上培育出恶魔种子。将这些恶魔种子附魔到你的物品里，可以获得各种全新的技能和被动的能力，并召唤种子里的恶魔来加入战斗！你是否曾经看着被恶魔诅咒的巨型米诺陶，希望它能为你作战？现在，你确实可以召唤出来，你在远处释放法术的同时，他可以将敌人捣成浆糊。你也可以召唤一队火焰小鬼，把敌人砸个稀烂，同时看着敌人在你铁壁般的防御面前无可奈何！恶魔的生命值会持续保留，因此比死灵法师用完即弃的骷髅或自然召唤师的召唤兽更加珍贵，但仍然可以从死亡中复活。
-* 两个新地区，配有全新的美术、敌人和Boss！你以前曾经看过恶魔空间的平原，现在则可以看到恶魔自己的巢穴和总部！
-* 超过一万字的背景故事等你发现！恶魔曾经是开明的和平种族，来自遥远的行星玛·洛克。了解是什么驱使他们谋划让埃亚尔永受折磨！探索为每种恶魔及其著名人物修建的纪念碑，了解他们各自在恶魔族群中享有的尊崇地位！瞥见这些嗜虐侵略者及其洗脑奴隶的文化和日常生活！
+* 以全新职业“毁灭使者”开局！他们是恶魔毁灭力量的化身，挥舞着巨大的双手武器冲入战场，在成群的敌人中劈出一条条烈焰毁灭之路。他们的手中掌握着火焰的魔法和恶魔的力量，在寡不敌众的战斗中寻求欢愉。他们释放火海削弱敌群，随后吸收周围的火焰与痛苦来维持生存，同时将任何敌群迅速化为灰烬与血肉。
+* 解锁全新职业“恶魔使者”，体验全新的物品强化机制！这些近战施法者手拿盾牌，掌握魔法大爆炸本身的力量，可以从倒下的敌人身上培育出恶魔种子。将这些恶魔种子附魔到你的物品里，可以获得各种全新的技能和被动的能力，并召唤种子里的恶魔来加入战斗！你是否曾经看着被恶魔诅咒的巨型米诺陶，希望它能为你作战？现在，你真的可以召唤它为你而战——你在远处施放毁灭法术，它替你将敌人砸成肉泥。你也可以召唤一队火焰小鬼，把敌人砸个稀烂，同时看着敌人在你铁壁般的防御面前无可奈何！恶魔的生命值会持续保留，因此比死灵法师用完即弃的骷髅或自然召唤师的召唤兽更加珍贵，但仍然可以从死亡中复活。
+* 两个新地区，配有全新的美术、敌人和Boss！你曾见过恶魔空间的平原，如今更能亲眼见识恶魔真正的巢穴与大本营！
+* 超过一万字的背景故事等你发现！恶魔曾经是开明的和平种族，来自遥远的行星玛·洛克。了解是什么驱使他们谋划让埃亚尔永受折磨！探索为每种恶魔及其著名人物修建的纪念碑，了解他们各自在恶魔族群中享有的尊崇地位！一窥这些嗜虐侵略者及其被洗脑奴仆的文化与日常生活！
 * 解锁一个新种族，魔化精灵：格外适应恶魔改造的永恒精灵，他们的种族能力被腐化成了黑暗的形态。闪烁至安全处；变身为多瑟顿形态，在阴影中隐藏或给予敌人黑暗打击；凭借新的坚韧承受负面状态和暴击；在战斗中攻击敌人的精神，使他们难以为继！
 * 上述职业和种族，提供了多达75个新技能！
 * 解锁两个新的幻化选项！你知道你会想要恶魔之角的。
 * 两个新随机事件，可能在埃亚尔任何地方发生！
-* 20个新神器，具有独特而有趣的效果。收集黑曜石宝藏以积累越来越多的力量！双手戴上乌尔格鲁斯的意志，挥舞拳头砸破墙壁！穿着巨大的可怕地狱嘴作为时尚腰带！
+* 20个新神器，具有独特而有趣的效果。收集黑曜石宝藏以积累越来越多的力量！双手戴上乌尔格鲁斯的意志，挥舞拳头砸破墙壁！把一张狰狞巨大的地狱之口当作时尚腰带系在腰间！
 * 7个新成就！战胜乌鲁洛克麾下最凶恶的敌人，把它们象征性的头骨挂上你的个人页面！
 ]], "init.lua description")
 
@@ -1806,11 +1806,11 @@ As you recover, and your platform of searing earth splits from the main continen
 
 #{bold}#You must escape!#{normal}#.
 ]], [[你好，#LIGHT_GREEN#@name@#WHITE#。
-对于来到这片漂浮在世界之间虚空中的燃烧大陆之前的生活，你已经记不太清了。你曾经帮助过恶魔，满心欢喜地参与他们的实验，以打破某种阻止恶魔向埃亚尔展开正义复仇的无形屏障。
+在来到这片漂浮于诸界虚空中的燃烧大陆之前，你已记不清自己的过往。你一直协助着恶魔，满心欢喜地参与他们的实验，试图打破某种阻止他们向埃亚尔展开正义复仇的屏障。
 
-你被你的“主人”带到折磨场以帮助研究如何对埃亚尔的生灵造成更大的痛苦，突然一阵轰鸣从天上传来，你抬头，看见一颗燃烧着的陨石正在坠落。恶魔试图用法术改变其轨迹，但没有成功！它落在你附近，冲击波将你掀翻在地，你的“主人”当场毙命。
+正当“主人”带你前往折磨场、要你协助研究如何给埃亚尔生灵带去极致痛苦时，头顶突然传来一阵轰鸣；你抬头望去，只见一颗燃烧的陨石呼啸逼近，恶魔们的法术没能偏转它的轨迹！陨石落在你附近，冲击波将你掀翻在地，你的“主人”当场毙命。
 
-当你逐渐恢复意识、脚下这块灼热土地构成的平台正从主大陆分裂时，旧日的记忆涌入脑海。你终于清醒过来——恶魔们要毁灭你的故乡！
+当你渐渐恢复意识，脚下这片灼热焦土构成的平台正从主大陆剥离，尘封的记忆如潮水般涌入脑海。你终于清醒过来——恶魔们要毁灭你的故乡！
 
 #{bold}#你必须逃离这里！#{normal}#
 ]], "_t")
