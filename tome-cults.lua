@@ -665,7 +665,7 @@ section "tome-cults/data/general/objects/world-artifacts.lua"
 
 t("Spinal Cage", "脊笼", "entity name")
 t("gross mass of spinal matter", "一大团脊柱物质", "_t")
-t("A gross mass of spinal matter hastily assembled into armour.", "一大团令人作呕的、被匆忙拼装成护甲的脊柱物质。", "_t")
+t("A gross mass of spinal matter hastily assembled into armour.", "一大团令人作呕的脊柱组织，被人匆忙拼凑成了护甲。", "_t")
 t("Infused Cerebrum", "被灌注的大脑", "entity name")
 t("a disgusting pile of brain-matter", "一团令人厌恶的大脑组织", "_t")
 t("This #{italic}#headwear#{normal}# seems made entirely out of half-rotten brain matter. Do you really want to put that over your head?", "这个 #{italic}# “帽子” #{normal}# 似乎是由已经半腐烂的大脑组成的。你真的想把它戴在自己头上吗？", "_t")
@@ -673,7 +673,7 @@ t("assault the mind of a foe to utterly dominate it", "打击目标的精神，�
 t("%s resists the mental assault!", "%s抵抗了精神攻击！", "logSeen")
 t("Writhing Ring of the Hunter", "猎手的扭曲指环", "entity name")
 t("green slimy ring", "绿色粘乎乎的指环", "_t")
-t("A writhing mass of tentacles roughtly warped into the form of a ring. A dark malovelant power emanates from it.", "大量扭曲的触须弯曲成了指环的形状。一团黑暗的恶意力量从里面散发出来。", "_t")
+t("A writhing mass of tentacles roughtly warped into the form of a ring. A dark malovelant power emanates from it.", "一团蠕动的触须粗略地拧成了指环的形状，一股黑暗而充满恶意的力量正从中散发出来。", "_t")
 t("When first worn the ring attunes to you, letting you choose a prodigy it will forever grant while worn (can not be changed once chosen, re-wear it to select again if you refused to choose at first).", "当你第一次戴上戒指时，它会与你契合，让你选择一个觉醒技能，此后佩戴期间你将永久获得该技能（一旦选择就不能改变。如果你第一次没有选择，可以在重新装备的时候进行选择）。", "_t")
 t("#DARK_SEA_GREEN#While the ring senses battle it grips your finger so hard you can not take it off.", "#DARK_SEA_GREEN#指环感知到了战斗，牢牢抓住了你的手指，你无法脱下。", "logPlayer")
 t("#DARK_SEA_GREEN#As you put the %s on your finger, you feel more attuned to the horror within you.", "#DARK_SEA_GREEN#当你将%s戴在手上，你觉得你和体内的恐魔更加协调了。", "logPlayer")
@@ -695,7 +695,7 @@ t("I nee ..err.. you need more souls. Yes you...", "我需…啊，不，你需�
 t("Pain and misery, spread them!", "散播痛苦和不幸吧！", "_t")
 t("I love the smell of a fresh corpse.", "我最喜欢新鲜尸体的味道了。", "_t")
 t("Splatter me with the blood of our foes!", "把敌人的血溅到我身上！", "_t")
-t("That one wasn't such an impressive kill...", "这次杀戮一点都不让人印象深刻…", "_t")
+t("That one wasn't such an impressive kill...", "这一杀可真不够精彩……", "_t")
 t("Getting a bit sloppy on the kills no?", "在杀人这件事上是不是有点马虎了？", "_t")
 t("Forbidden Tome: \"Of Knowledge And Horrors\"", "禁忌之书：《知识与恐怖》", "entity name")
 t("A gross tome of lost knowledge. Even touching it makes you feel sick.", "一本记载失落知识、令人作呕的书。光是触摸它就足以让你感到不适。", "_t")
@@ -715,12 +715,12 @@ Read now for a fate worse than death inside awaits.
 疯狂之书，
 癫狂之书。
 
-读这本书的人会理解超越痛苦的痛苦。
-现在翻开，等待着你的是比死亡更可怕的命运。
+凡读此书者，必将尝尽超越痛苦的痛苦。
+此刻翻开，比死亡更可怕的命运正在书中等待。
 ]], "_t")
 t("Forbidden Tome: \"The Day It Came\"", "禁忌之书：《到来之日》", "entity name")
 t("The cover of this tome is old and withered. As you hold it, you get the impression of many things. Despair, misery, desperation and hopelessness all assail you at once. Something about the book also promises great power, but at what cost?", "这本书的封皮老而枯干。当你拿着它的时候，许多感受涌上心头。绝望、苦难、走投无路与无望一齐向你袭来。这本书似乎还许诺着强大的力量，但是，代价是什么呢？", "_t")
-t("In the Age of Pyre, it seemed that the world was ending to many of Eyal's inhabitants. The destruction caused by the Spellblaze left the land withered and scorched. Food was scarce, paranoia was rampant and everyone was desperate. For a select few, their salvation came from an unlikely visitor. An entity they simply came to knew as The Teacher visited Eyal from somewhere beyond the stars, emerging from an ancient Sher'tul farportal. It discovered a group of survivors in the depths of Eyal which begged it for knowledge, anything they could use as a weapon against the horrors ravaging their world.", "烈火纪时，埃亚尔的许多居民都觉得世界末日已经降临。魔法大爆炸造成的毁灭令大地枯萎焦灼。食物匮乏，偏执横行，人人陷入绝望。少数人的救赎来自一位意想不到的访客。一个他们只知道称其为“导师”的存在从群星之外来到埃亚尔，自一座古老的夏·图尔远程传送门中现身。它在埃亚尔深处发现了一群幸存者；他们向它乞求知识，任何能作为武器、用来对抗肆虐他们世界的恐怖之物的知识。", "_t")
+t("In the Age of Pyre, it seemed that the world was ending to many of Eyal's inhabitants. The destruction caused by the Spellblaze left the land withered and scorched. Food was scarce, paranoia was rampant and everyone was desperate. For a select few, their salvation came from an unlikely visitor. An entity they simply came to knew as The Teacher visited Eyal from somewhere beyond the stars, emerging from an ancient Sher'tul farportal. It discovered a group of survivors in the depths of Eyal which begged it for knowledge, anything they could use as a weapon against the horrors ravaging their world.", "烈火纪时，埃亚尔的许多居民都以为世界末日已经降临。魔法大爆炸造成的毁灭令大地枯萎焦灼。食物匮乏，猜忌横行，人人陷入绝望。对极少数人而言，他们的救赎来自一位意想不到的访客。一个他们仅称之为“导师”的存在从群星之外来到埃亚尔，自一座古老的夏·图尔远行传送门中现身。它在埃亚尔深处发现了一群幸存者；他们向它乞求知识——任何能化作武器、对抗肆虐这片世界的恐怖之物的知识。", "_t")
 t("Hithre died. Somehow this is not what should have happened.", "希瑟尔死了。啊，好像故事本来不应该是这样的。", "_t")
 t("Hithre", "希瑟尔", "_t")
 t("Main protagonist", "主角", "_t")
@@ -757,7 +757,7 @@ t("The arm can sometimes reach out to a foe in radius 5 and grab it to you with 
 t("#DARK_SEA_GREEN#The %s reaches for %s with a tentacle!", "#DARK_SEA_GREEN#%s伸出触手抓向%s！", "logSeen")
 t("Monolith Armour", "巨石铠甲", "entity name")
 t("black stone armour", "黑色的石头铠甲", "_t")
-t("This 'armour' seems to mostly consist of chunks of a rune etched stone somehow fused with a highly flexible black mesh. The titanic pieces of stone would undoubtedly deflect any blow thrown at you, but you would need obscene strength just to move while wearing this. The glyphs and runes carved into the chunks sometimes light up of their own accord, letting out small bursts of magic.", "这块护甲似乎是由一块块刻有符文的石块组成，它们与某种高度灵活的黑色网状物融为一体。毋庸置疑，巨大的石块能挡下任何袭向你的打击，但你需要巨大的力量才能穿着它移动。刻在石块上的符文有时候会自动点亮，放出小型的魔法爆炸。", "_t")
+t("This 'armour' seems to mostly consist of chunks of a rune etched stone somehow fused with a highly flexible black mesh. The titanic pieces of stone would undoubtedly deflect any blow thrown at you, but you would need obscene strength just to move while wearing this. The glyphs and runes carved into the chunks sometimes light up of their own accord, letting out small bursts of magic.", "这件“护甲”似乎主要由刻满符文的石块构成，以某种未知的方式与极其柔韧的黑色网格融为一体。毫无疑问，厚重的巨石能挡下任何袭向你的打击，但光是穿着它移动就需要惊人的力量。石块上镌刻的符文有时会自行亮起，迸发出小股魔法冲击。", "_t")
 t([[15% chance when hit to shatter reality around you creating rifts to help you (free cast of a Reality Fracture talent, level 4). This effect has a 30 turns cooldown.
 #PURPLE#If your constitution drops below requirement while using it, it is so heavy you will automatically unequip it. Beware.#LAST#]], [[被击中时有15%的几率撕裂周围的现实，在身边创造时空裂隙来帮助你（免费释放一次等级4的实境撕裂）。这个效果的冷却时间为30回合。
 #PURPLE#如果使用期间你的体质值降到装备需求以下，它会因为太重而被自动卸下。要小心。#LAST#]], "_t")
@@ -774,14 +774,14 @@ The sword symbolizes the krogs committment to their task of fighting against the
 剑象征着克罗格履行对抗奥术力量这一使命的决心。每一次挥砍，克罗格都会竭力坚持下去，直到敌人终于倒下。]], "_t")
 t("restore 7 stamina and equilibrium", "恢复 7 点体力值并降低 7 点失衡值。", "_t")
 t("#LIGHT_BLUE#As you wear the sword you feel it attuning to your Krog body, increasing in power!", "#LIGHT_BLUE#你感受到你的剑和克罗格的身躯共鸣，解放了强大的力量！", "logPlayer")
-t("It is said perseverance comes hand in hand with dedication.", "人们说毅力之剑与忠诚之锤配合。", "_t")
+t("It is said perseverance comes hand in hand with dedication.", "相传毅力之剑与忠诚之锤总是相辅相成。", "_t")
 t("#AQUAMARINE#As the twin weapons of the Krogs are reunited you can feel bursting with power!", "#AQUAMARINE#克罗格的两把武器集齐了，你感觉到力量暴涨！", "logSeen")
 t("#AQUAMARINE#The twin weapons of the Krogs de-power as you separate them.", "#AQUAMARINE#克罗格的武器分开了，力量消退了。", "logPlayer")
 t("Dedication", "忠诚", "entity name")
 t("always blunt mace", "永远钝的锤", "_t")
 t([[It is said that the preferred weapons of the krog is a mace in one hand and a sword in the other. One hand to spread the message of the Zigurath, the other to see that message through to the end.
-The mace symbolizes the krogs willingness to endure until the final blow is struck against the arcane. Commonly the mace would be used to batter a mage senseless, thus preventing them from being able to cast their spells. ]], [[人们说克罗格首选的武器是一手拿锤、一手拿剑。用一只手传播伊格兰斯的讯息，用另一只手将这一讯息贯彻到底。
-锤象征着克罗格愿意坚持到向奥术挥出最后一击为止。锤子常被用来把法师打得不省人事，使其无法施法。]], "_t")
+The mace symbolizes the krogs willingness to endure until the final blow is struck against the arcane. Commonly the mace would be used to batter a mage senseless, thus preventing them from being able to cast their spells. ]], [[相传克罗格最偏爱的武器组合是一手持锤、一手持剑：一手传播伊格兰斯的讯息，另一手将其贯彻到底。
+锤象征着克罗格坚忍不拔的意志，誓要坚持到对奥术挥出最后一击为止。他们常用战锤将法师打得不省人事，使其无法施法。]], "_t")
 t("#LIGHT_BLUE#As you wear the mace you feel it attuning to your Krog body, increasing in power!", "#LIGHT_BLUE#你感受到你的锤和克罗格的身躯共鸣，解放了强大的力量！", "logPlayer")
 t("charm", "护符", "entity type")
 t("totem", "图腾", "entity subtype")
@@ -790,10 +790,10 @@ t("ever burning stake", "永燃之桩", "_t")
 t([[During the Age of Dusk a rash of anti-magic activities took place in the Nargol Kingdom immediately after the Spellblaze. Citizens would turn on those with magical powers, burning them alive on stakes of wood. When the authorities found the perpetrators they executed them and planted their heads on stakes throughout their capital city.
 Despite this however, the citizenry continued to burn alive the enemies of nature. Unbeknownst to the authorities, the heads of the dead perpetrators continued to spread their message long after their deaths.
 
-This stake of wood appears to one of those used to prop up one of the executed heads. It has seemingly absorbed the will of the head it propped up, and holding it you can hear the Ziguranth's message echo through your mind.]], [[在黄昏纪的魔法大爆炸后，纳格尔王国迅速爆发了反对法师的活动。民众群起攻击那些拥有魔力的人，将他们绑在木头上活活烧死。当局找到并处决了这些肇事者，把他们的人头插在遍布首都的柱子上。
-然而尽管如此，民众仍继续把大自然的敌人活活烧死。当局所不知道的是，那些被处死的肇事者的头颅在他们死后仍然继续传播着他们的讯息。
+This stake of wood appears to one of those used to prop up one of the executed heads. It has seemingly absorbed the will of the head it propped up, and holding it you can hear the Ziguranth's message echo through your mind.]], [[黄昏纪的魔法大爆炸刚过，纳格尔王国便爆发了一连串反魔法浪潮。民众群起围攻拥有魔力之人，将他们绑在木桩上活活烧死。当局查获并处决了这些肇事者，将他们的人头插在木桩上，遍布整个首都。
+然而，民众依旧不断将大自然的敌人活活烧死。当局浑然不知，那些被处决者的头颅在死后依然传播着他们的讯息。
 
-这根木桩似乎就是当年插着被处决者头颅的木桩之一。它似乎吸收了那颗头颅的意志，拿着它，你可以听到伊格兰斯的讯息在你的脑海中回响。]], "_t")
+这根木桩看来正是当年用来挑起被处决者头颅的木桩之一。它似乎吸收了那颗头颅的意志，握住它，你便能听见伊格兰斯的讯息在脑海中回响。]], "_t")
 t("convince all non arcane users in radius 10 to turn on their spellcasting friends for 6 turns (chance increases with your Mindpower)", "使半径10格范围内的所有不使用奥术的敌人转而攻击其施法同伴，持续6回合（几率随精神强度提升）", "tformat")
 t("Worm Nest", "虫穴", "entity name")
 t("disgusting robe", "恶心的长袍", "_t")
@@ -3564,7 +3564,7 @@ t("corrupted", "腐化", "effect subtype")
 t("Slimy Tendril", "黏稠触须", "_t")
 t("Caught in a slimy tendril, reducing all damage by %d%%.", "被触须抓住，造成的所有伤害降低 %d%%。", "tformat")
 t("#Target# is caught by a slimy tendril.", "#Target#被黏稠触须捕获。", "_t")
-t("#Target# is free from the tendril.", "#Target#逃脱黏稠触须。", "_t")
+t("#Target# is free from the tendril.", "#Target#挣脱了黏稠触须。", "_t")
 t("Tentacle Constriction", "触手缠绕", "_t")
 t("Caught by a tentacle from %s that deals %d%% tentacle damage and pulls you 1 space towards them each turn.", "被 %s 的触手缠绕，每回合造成 %d%% 触手伤害并将你拉近一格。", "tformat")
 t("#Target# is constricted by a tentacle.", "#Target#被触手缠绕。", "_t")
@@ -3598,7 +3598,7 @@ t("#Target# links closer to his ally!", "#Target#与盟友联结！", "_t")
 t("#Target# no longer seems to be in sync with his ally.", "#Target#不再和盟友同步。", "_t")
 t("Terrible Sight", "恐怖景象", "_t")
 t("Terrified of the horror duo attacking them reducing defense and spell save by %d.", "因两只恐魔的现身而惊恐，闪避和法术豁免降低 %d。", "tformat")
-t("#Target# is terrified of the horrors attacking him!", "#Target#因攻击他的恐魔惊恐！", "_t")
+t("#Target# is terrified of the horrors attacking him!", "#Target#因袭来的恐魔而惊恐不已！", "_t")
 t("#Target# is no longer afraid of the horrors attacking him.", "#Target#不再因恐魔而惊恐。", "_t")
 t("chaos", "混沌", "effect subtype")
 t("damage", "伤害", "effect subtype")
@@ -3643,7 +3643,7 @@ t("Target briefly saw what True Horror means, deeply scaring it. %d%% chances to
 t("#Target# saw true horror.", "#Target#看到了真正的恐怖。", "_t")
 t("#Target# is less afraid.", "#Target#不再那么恐惧了。", "_t")
 t("Empowered by the fear of its foes, darkness and blight damage penetration increased by %d%%.", "被敌人的恐惧强化，获得 %d%% 暗影和枯萎抗性穿透。", "tformat")
-t("#Target# is empowered by the fear of #hisher# foes.", "#Target#被#hisher#敌人的恐惧强化。", "_t")
+t("#Target# is empowered by the fear of #hisher# foes.", "#Target#因#hisher#敌人的恐惧而得到强化。", "_t")
 t("stone", "石", "effect subtype")
 t("Writhing Hairs", "蜿蜒之发", "_t")
 t("Half turned to stone, reducing movement speed by %d%% and 35%% chances to shatter on damage, increasing damge taken by %d%%.", "半石化中，移动速度降低 %d%%，受到伤害时有 35%% 几率碎裂，使该次伤害降低至原伤害的 %d%%。", "tformat")
@@ -3652,7 +3652,7 @@ t("#Target# looks less like a statue.", "#Target#不再被石化。", "_t")
 t("temporal", "时空", "effect subtype")
 t("Split", "分裂", "_t")
 t("Faded from time, reducing damage taken by %d%% and all damage dealt by %d%%.", "从时间线上消失，减少 %d%% 受到的伤害和 %d%% 造成的伤害。", "tformat")
-t("#Target# is removed from the timeline!", "#Target#被从时间线上移除！", "_t")
+t("#Target# is removed from the timeline!", "#Target#被移出了时间线！", "_t")
 t("+Split", "+分裂", "_t")
 t("#Target# returns to normal time.", "#Target#返回正常时间。", "_t")
 t("-Split", "-分裂", "_t")
@@ -3663,7 +3663,7 @@ t("Voidburn", "虚空灼烧", "_t")
 t("The target has been seared by the void, taking %0.2f darkness and %0.2f temporal damage each turn.", "目标被虚空灼烧，每回合受到 %0.2f 暗影和 %0.2f 时空伤害。", "tformat")
 t("#Target# is ignited by voidfire!", "#Target#被虚空之火点燃", "_t")
 t("+Voidburn", "+虚空灼烧", "_t")
-t("#Target# is no longer ignited.", "#Target#不再被点燃。", "_t")
+t("#Target# is no longer ignited.", "#Target#不再燃烧。", "_t")
 t("-Voidburn", "-虚空灼烧", "_t")
 t("Dark Whispers", "黑暗低语", "_t")
 t("The target is being driven mad by the void, taking %0.2f darkness damage per turn and reducing all powers by %d.", "目标被虚空压迫至疯狂，每回合受到 %0.2f 点暗影伤害并且降低 %d 点全部强度。", "tformat")
@@ -3674,7 +3674,7 @@ t("-Dark Whispers", "-黑暗低语", "_t")
 t("Hideous Visions", "惊骇幻象", "_t")
 t("The target is being distracted by a hallucination, reducing all damage dealt to non-hallucinations targets by %d%%.", "目标被一个幻觉分散了注意力，对该幻觉以外的目标造成的伤害降低 %d%%。", "tformat")
 t("Cacophony", "心灵尖啸", "_t")
-t("The target is overwhelmed by voices from the void, giving them a 20%% higher chance to spawn hallucinations from Dark Whispers and causing them to take an additional %d%% temporal damage from Dark Whispers and Hideous Visions.", "目标被虚空之声淹没，从黑暗低语中产生幻觉的几率增加 20%%，并从黑暗低语和惊骇幻象中受到额外 %d%% 时空伤害。", "tformat")
+t("The target is overwhelmed by voices from the void, giving them a 20%% higher chance to spawn hallucinations from Dark Whispers and causing them to take an additional %d%% temporal damage from Dark Whispers and Hideous Visions.", "目标被虚空之声淹没，黑暗低语对其产生幻觉的几率提高 20%%，且黑暗低语和惊骇幻象会对其造成额外 %d%% 的时空伤害。", "tformat")
 t("#Target#'s mind is shattered by the void!", "#Target#的精神被虚空粉碎！", "_t")
 t("+Cacophony", "+心灵尖啸", "_t")
 t("#Target# seems more focused.", "#Target#恢复了理智。", "_t")
@@ -3750,7 +3750,7 @@ t("#Target# slows down.", "#Target#速度减慢了。", "_t")
 t("-Accelerate", "-窃速", "_t")
 t("Suspend", "暂停", "_t")
 t("The target is removed from the normal time stream, unable to act but unable to take any damage. Each turn, beneficial effects decrease in duration.", "目标从常规时间流中移除，无法行动，免疫伤害。每回合有益效果正常衰减。", "_t")
-t("#Target# is removed from time!", "#Target#被从时间中移除！", "_t")
+t("#Target# is removed from time!", "#Target#被移出了时间流！", "_t")
 t("+Suspend", "+暂停", "_t")
 t("#Target# is returned to normal time.", "#Target#返回了正常时间。", "_t")
 t("-Suspend", "-暂停", "_t")
@@ -3767,8 +3767,8 @@ t("Fortune", "幸运", "_t")
 t("The target has %d increased saves and defense, and %d%% increased critical chance.", "目标的豁免和闪避提高 %d，暴击率提高 %d%%。", "_t")
 t("The target has %d increased saves and defense, %d%% increased critical chance, and %d%% chance to avoid all damage.", "目标豁免和闪避增加 %d，暴击率增加 %d%%，有 %d%% 几率闪避所有伤害。", "_t")
 t("Unravelling", "解构", "_t")
-t("The target is being erased from reality. Each time a magical effect is applied, they will take %0.2f darkness damage and %0.2f temporal damage. If 5 effects are applied, a powerful void horror will appear.", "目标正被从现实中抹去。每当一个负面魔法效果施加到目标身上，它就会受到 %0.2f 暗影和 %0.2f 时空伤害。当施加了 5 个负面魔法效果后，强大的虚空恐魔将出现。", "tformat")
-t("#Target# is being erased from reality!", "#Target#被从现实中移除！", "_t")
+t("The target is being erased from reality. Each time a magical effect is applied, they will take %0.2f darkness damage and %0.2f temporal damage. If 5 effects are applied, a powerful void horror will appear.", "目标正从现实中被抹去。每当有负面魔法效果施加到目标身上时，目标就会受到 %0.2f 暗影和 %0.2f 时空伤害。累计施加 5 个负面魔法效果后，将会出现一只强大的虚空恐魔。", "tformat")
+t("#Target# is being erased from reality!", "#Target#正从现实中被抹去！", "_t")
 t("#Target# has survived the unraveling.", "#Target#从解构效果中存活。", "_t")
 t("Fatebreaker", "打破宿命", "_t")
 t("The target has tied itself to the fate of another. If it dies, it's chosen target will die in it's place and it will be healed by %d for each stack of Fortune and Jinx.", "目标将自身的命运与另一个生物相连。当它即将死亡时，所选目标会代它承受致命伤害，它则按幸运或厄运层数恢复生命，每层 %d 点。", "tformat")
@@ -3814,11 +3814,11 @@ t([[True power is revealed!
 
 All debuffs removed and all talent cooldowns reset on application.
 
-Each turn a radius 2 explosion will occur in a random space dealing %0.2f darkness and temporal damage and destroying any diggable walls.]], [[真正的力量正被揭示！
+Each turn a radius 2 explosion will occur in a random space dealing %0.2f darkness and temporal damage and destroying any diggable walls.]], [[真正的力量就此显现！
 
 施加该效果时，移除所有负面效果并重置所有技能冷却时间。
 
-每回合，一个半径 2 格的爆炸会在一个随机空间爆发，造成 %0.2f 暗影和时空伤害，并摧毁所有可挖掘的墙。]], "tformat")
+每回合会在随机位置引发一次半径 2 格的爆炸，造成 %0.2f 暗影与时空伤害，并摧毁所有可挖掘的墙壁。]], "tformat")
 t("entropy", "熵", "effect subtype")
 t("Total Collapse", "完全崩溃", "_t")
 t("Your body can not function properly here, it is slowly wasting away. Each turn you take %0.2f void damage and any new debuff on you lasts %d%% longer. Each turn those penalties increase until the effect is removed.", "你的身体无法正常运转，被逐渐损耗。每回合你受到 %0.2f 虚空伤害，任何新施加的负面效果持续时间延长 %d%%。每回合这些惩罚都会增长，直到效果结束。", "tformat")
@@ -3845,7 +3845,7 @@ t("wound", "创伤", "effect subtype")
 t("cut", "流血", "effect subtype")
 t("fail", "失败", "effect subtype")
 t("Glass Splinters", "玻璃碎片", "_t")
-t("Nasty glass splinters that make you bleed, doing %0.2f arcane damage per turn. Deals %0.2f arcane damage on move. Talents have %d%% chances to fail.", "讨厌的玻璃碎片让你流血，每回合造成 %0.2f 奥术伤害。行走时造成 %0.2f 奥术伤害。技能失败率增加 %d%%。", "tformat")
+t("Nasty glass splinters that make you bleed, doing %0.2f arcane damage per turn. Deals %0.2f arcane damage on move. Talents have %d%% chances to fail.", "尖锐险恶的玻璃碎片令你流血不止，每回合造成 %0.2f 奥术伤害，移动时造成 %0.2f 奥术伤害。技能失败率增加 %d%%。", "tformat")
 t("#Target# starts to bleed due to glass splinters.", "#Target#因为玻璃碎片开始流血。", "_t")
 t("#Target# stops bleeding.", "#Target#停止流血。", "_t")
 t("will", "意志", "effect subtype")
@@ -4138,7 +4138,7 @@ section "tome-cults/data/zones/ft-horrors/objects.lua"
 
 t("A page of the tome.", "书页。", "_t")
 t("Forbidden Tome: \"Home, Horrific Home\"", "禁忌之书：《家，可怕的家》", "entity name")
-t("A tome of lost knowledge. Touching it you feel both sick and yet strangely at peace.", "一本有关逝去的古老知识的书。触摸它让你同时感到不适和不知名的安心感。", "_t")
+t("A tome of lost knowledge. Touching it you feel both sick and yet strangely at peace.", "一本记载失落知识的书。触摸它时，你既感到不适，又莫名觉得内心平静。", "_t")
 t("Clarity found in safety.\nClarity found in comfort.\nThoughts and idle dreams drifting through space.\nNo one to harm.\nNo one to distract.\nJust thoughts.\nWork to great works.\nMeditate.\nPain is a lens.\nFocus through it.\nLet flesh be your canvas.\nLet flesh fuel dreams.\nThoughts are treasures.\nTreasure thoughts.\nThoughts treasured when they are alone. \n\n#RED#Reading this tome will slowly pull you in over 5 turns.", [[在安全中找到清明。
 在舒适中找到清明。
 思绪与白日梦在虚空中飘荡。

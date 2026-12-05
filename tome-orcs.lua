@@ -1484,8 +1484,8 @@ t("overheating steel greaves", "过热的钢制护胫", "_t")
 t([[These boots seem to have been made by a... creative individual who seems to have decided that launching yourself through the air via rocketry qualifies as "anti-gravity".
 They look like they will work, though.
 Probably.
-If you're very careful.]], [[这套鞋子似乎是被一位具有……创造力的大师制造出来的，他似乎认为用火箭将你发射到空中就是“反重力”了。
-不过看上去这套鞋子能用。
+If you're very careful.]], [[这双靴子似乎出自某位颇具……创造力的家伙之手，他大概觉得用火箭把人送上天就能算作“反重力”了。
+不过这双靴子看上去倒是能用。
 大概吧。
 只要你非常非常小心。]], "_t")
 t("These boots have a %d%% chance to fail to operate properly (reduced by Cunning).", "这套鞋子有%d%%几率无法正常运作（随灵巧降低）。", "tformat")
@@ -1605,7 +1605,7 @@ t("golden gun", "金色的枪", "_t")
 t("every third hit always crits.", "每累计命中三次，下一次攻击的物理暴击率变为 100%。", "_t")
 t("Cautery Sword", "灼烧之剑", "entity name")
 t("searing sword", "炽热的剑", "_t")
-t("This sword is equipped with a heated core to add a bit of extra pain to the wounds.", "这把剑的炽热核心可以让敌人的伤口感到更加疼痛。", "_t")
+t("This sword is equipped with a heated core to add a bit of extra pain to the wounds.", "这把剑装有炽热核心，能为敌人的伤口增添几分额外的剧痛。", "_t")
 t("inflict fire damage based on steampower", "造成基于蒸汽强度的火焰伤害", "_t")
 t("Stimulus", "兴奋剂", "entity name")
 t("injector", "注射器", "entity subtype")
@@ -1663,13 +1663,13 @@ t("generate a personal shield that absorbs up to %d damage and damages attackers
 t("%s summons a barrier of steam from %s %s!", "%s使用%s%s召唤出蒸汽屏障！", "logSeen")
 t("Viletooth", "恶毒锯齿", "entity name")
 t("rusted steamsaw", "生锈的蒸汽链锯", "_t")
-t("This aged looking saw is very rusty, and you think you see a thin layer of... something... on its blades.", "这个上了年头的链锯严重生锈，而且你发现锯刃上有一层薄薄的*东西*。", "_t")
+t("This aged looking saw is very rusty, and you think you see a thin layer of... something... on its blades.", "这把上了年头的链锯锈迹斑斑，你隐约看见锯刃上覆着一层薄薄的……某种东西。", "_t")
 t("may infect the target with a random disease", "可能使目标感染一种随机疾病", "_t")
 t("Mirrorazor", "镜面剃刀", "entity name")
 t("rippling portal", "泛起波纹的传送门", "_t")
 t([[The experiment of a mad chronomancer, this strange device is a portal into a backwards universe!
 That is, everything there spins the opposite direction.
-I guess it probably grinds things pretty well.]], [[这是一个疯狂的时空法师的实验，这个奇怪的装置是进入反向宇宙的入口！
+I guess it probably grinds things pretty well.]], [[这件奇异装置是一位疯狂时空法师的实验产物，它是一道通往反向宇宙的传送门！
 也就是说，那里的一切都朝相反的方向旋转。
 我猜它绞碎东西的效果应该相当不错。]], "_t")
 t("scroll", "卷轴", "_t")
@@ -1698,10 +1698,10 @@ t("\"Have you ever thought your steamsaws were just too slow? Well, have I got t
 t("Increases the speed bonus from Saw Wheels by 25%.", "链锯轮滑提供的速度加成提高 25%。", "_t")
 t("Whipsnap", "鞭笞", "entity name")
 t("spring loaded steamsaw", "弹簧式蒸汽链锯", "_t")
-t("\"Sick of your pesky enemies hitting you with weapons? Well, with the new spring loaded Whipsnap, you can quickly put a stop to that!\"", "你是否已经厌倦了恼人的敌人用武器攻击你？那么，使用装载了弹簧的鞭笞，你可以迅速制止这一切！", "_t")
+t("\"Sick of your pesky enemies hitting you with weapons? Well, with the new spring loaded Whipsnap, you can quickly put a stop to that!\"", "“受够了那些烦人的敌人拿武器打你？有了全新弹簧驱动的‘鞭笞’，你很快就能彻底制止这一切！”", "_t")
 t("Pinwheel", "风车", "entity name")
 t("spike tipped steamsaw", "尖端装刺的蒸汽链锯", "_t")
-t("\"Create new, exciting connections in other people's lives, such as between their feet and the floor!\"", "在他人的生命中建立全新，有趣的连接，比如他们的脚和地板！", "_t")
+t("\"Create new, exciting connections in other people's lives, such as between their feet and the floor!\"", "“在他人的生活中缔结全新而激动人心的联系——比如，把他们的双脚和地板牢牢连在一起！”", "_t")
 t("15% chance to pin the target", "15% 几率定身目标", "_t")
 t("Frostbite", "霜咬", "entity name")
 t("icy steamsaw", "冰冷的蒸汽链锯", "_t")
@@ -1744,8 +1744,8 @@ t("If bleed damage per turn is greater than 5% of max life, attacks cleave.", "�
 t("Dethzaw", "死忘链据", "entity name")
 t("fiery steamsaw", "火焰蒸汽链锯", "_t")
 t([[Grushgore the Destroyer was absolutely enthralled when he discovered steamsaws. He immediately kidnapped several tinkerers and forced them to create this for him.
-His naming skills have not improved.]], [[毁灭者格鲁什戈尔发现蒸汽链锯时十分激动，他立刻抓了几个工程师，强迫他们为他做了这个。
-他的取名技巧从没有得到提高。]], "_t")
+His naming skills have not improved.]], [[毁灭者格鲁什戈尔一见到蒸汽链锯便着了魔，立刻绑来几名工匠，强迫他们为自己打造了这件武器。
+他的起名水平依旧毫无长进。]], "_t")
 t("deal a melee attack against all other enemies in a circle around you", "对周围一圈的其他敌人进行近战攻击。", "_t")
 t("Galen's Flowing Robe", "盖伦的飘逸法袍", "entity name")
 t("ample robe", "宽大的法袍", "_t")
@@ -1782,7 +1782,7 @@ t("No self respecting craftsman would be caught without them!", "有自尊的工
 t("X-Ray Goggles", "X射线护目镜", "entity name")
 t("pitch black goggles", "漆黑的护目镜", "_t")
 t("How do these even work?", "这玩意到底是怎么运作的？", "_t")
-t("see everything. EVERYTHING. For 5 turns, anyway", "看到所有东西。*所有东西*。当然，只有5回合。", "_t")
+t("see everything. EVERYTHING. For 5 turns, anyway", "看清一切。所有的一切。好吧，只持续 5 回合。", "_t")
 t("Laser Powered Giant Smasher", "激光驱动巨人粉碎器", "entity name")
 t("radiant hammer", "光辉的锤子", "_t")
 t("The Laser Powered Giant Smasher, nicknamed the Gloryhammer. You can feel it vibrating with untold power in your hands.", "激光驱动巨人粉碎器，绰号“光荣之锤”。你能感觉到它在你的手中以无穷的力量震动。", "_t")
@@ -6086,7 +6086,7 @@ t("The target is warm from the campfire. Increasing steam regeneration by 6/turn
 t("Sun Radiance", "日光", "_t")
 t("The target is under the effect of the sun. Increasing lite and sight radius by 2, blindness immunity by 30%, stealth seeing by 20 and light resistance by 30%.", "目标处于阳光照耀下，照明与视野半径增加 2 格，目盲免疫提高 30%，侦测潜行提高 20 点，光系抗性提高 30%。", "_t")
 t("Moon Radiance", "月光", "_t")
-t("The target is under the effect of the moons. Decreasing lite and sight radius by 1, increasing stun immunity by 30%, granting 10 stealth and darkness resistance by 30%.", "目标处于月光的效果下。照明与视野半径减少 1 格，震慑免疫提高 30%，潜行提高 10 点，暗影抗性提高 30%。", "_t")
+t("The target is under the effect of the moons. Decreasing lite and sight radius by 1, increasing stun immunity by 30%, granting 10 stealth and darkness resistance by 30%.", "目标处于月光照耀下，照明与视野半径减少 1 格，震慑免疫提高 30%，潜行提高 10 点，暗影抗性提高 30%。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/timed_effects/magical.lua"
@@ -6096,7 +6096,7 @@ t("blight", "枯萎", "effect subtype")
 t("Viral Injection", "病毒注射", "_t")
 t("The target is infected by a disease, reducing its highest %d stats by %d and doing %0.2f blight damage per turn.", "目标被疾病感染，使其最高的 %d 项属性降低 %d，并且每回合受到 %0.2f 枯萎伤害。", "tformat")
 t("#Target# is injected with a pathogen!", "#Target#被注入了病原体！", "_t")
-t("#Target# is free from the pathogen.", "#Target#脱离病原体。", "_t")
+t("#Target# is free from the pathogen.", "#Target#脱离了病原体影响。", "_t")
 t("arcane", "奥术", "effect subtype")
 t("shield", "护盾", "effect subtype")
 t("Steam Shield", "蒸汽护盾", "_t")
@@ -6237,7 +6237,7 @@ t("X-Ray Vision", "X光视觉", "_t")
 t("Can see EVERYTHING.", "能看见一切事物。", "_t")
 t("Aiming!", "瞄准！", "_t")
 t("Aiming a powerful beam. MOVE OUT!", "正瞄准发射强力光束。快跑！", "_t")
-t("#PURPLE#NEKTOSH AIMS A POWERFUL BEAM! #{bold}#MOVE!!#{normal}#", "#PURPLE#纳克托什使用强大的光线瞄准目标！#{bold}#快跑！！#{normal}#", "saySimple")
+t("#PURPLE#NEKTOSH AIMS A POWERFUL BEAM! #{bold}#MOVE!!#{normal}#", "#PURPLE#纳克托什正准备发射强力光束！#{bold}#快躲开！！#{normal}#", "saySimple")
 t("%s blinks away and summons some help!", "%s传送离开，召来了援手！", "logSeen")
 t("lightning", "闪电", "effect subtype")
 t("Capacitor Discharge", "电力放出", "_t")
@@ -6277,7 +6277,7 @@ t("Stormstrike", "暴风打击", "_t")
 t("The target has been staggered, reducing all damage dealt by %d%%.", "目标站立不稳，造成的所有伤害降低 %d%%。", "tformat")
 t("acid", "酸性", "effect subtype")
 t("Catalyst", "催化剂", "_t")
-t("The target has been injected with chemicals, reducing all saves by %d.", "目标被化学药剂注射，降低所有豁免 %d。", "tformat")
+t("The target has been injected with chemicals, reducing all saves by %d.", "目标被注射了化学药剂，所有豁免降低 %d。", "tformat")
 t("healing", "治疗", "effect subtype")
 t("Automated Repair System", "自动修复系统", "_t")
 t("Engaged in automated repairs, preventing any action but increasing life regen by %d, all resistances by %d%% and preventing death until falling below -%d life.", "进入自动修复模式，无法行动，但生命恢复速率增加 %d，全部抗性提升 %d%%，且生命值降至 -%d 以下前不会死亡。", "tformat")
@@ -6485,7 +6485,7 @@ t("Continuously drain blood, dealing %0.2f physical damage per turn and healing 
 t("#Target# is caught in the bloodstar.", "#Target#被血液灵晶抓住了。", "_t")
 t("#Target# is free from the bloodstar.", "#Target#从血液灵晶中解脱。", "_t")
 t("Heartrended", "心脏切割", "_t")
-t("Vicious cut that bleeds, doing %0.2f physical damage per turn.", "恶毒的伤口在流血，每回合造成 %0.2f 物理伤害。", "tformat")
+t("Vicious cut that bleeds, doing %0.2f physical damage per turn.", "狰狞的伤口不断流血，每回合造成 %0.2f 物理伤害。", "tformat")
 t("#Target# starts to bleed.", "#Target#开始流血。", "_t")
 t("+Bleeds", "+流血", "_t")
 t("#Target# stops bleeding.", "#Target#停止流血。", "_t")
@@ -6508,7 +6508,7 @@ t("Resisting pain, reducing all incoming damage by %0.2f. When the effect ends, 
 t("maimed", "断筋", "effect subtype")
 t("To The Arms", "切臂", "_t")
 t("Damage reduced by %d%%.", "目标造成的伤害降低 %d%%。", "tformat")
-t("#Target# is suffering and fails to concentrate on dealing damage.", "#Target#忍受痛苦，不能集中精力造成伤害。", "_t")
+t("#Target# is suffering and fails to concentrate on dealing damage.", "#Target#痛苦不堪，无法集中精力攻击。", "_t")
 t("#Target# is suffering less.", "#Target#的痛苦减轻了。", "_t")
 t("acid", "酸性", "effect subtype")
 t("Acid Burn", "酸液灼烧", "_t")
@@ -6532,7 +6532,7 @@ t("Newly applied status effects durations are reduced by %d%%.", "新施加的�
 t("#ORCHID#%s has recovered!#LAST#", "#ORCHID#%s恢复了！#LAST#", "logSeen")
 t("shield", "护盾", "effect subtype")
 t("Overclock", "炮台超载", "_t")
-t("The target is surrounded by a charged shield, absorbing %d/%d damage before it crumbles. While this holds, they will project a bolt of lightning against a random enemy within range 7 each turn for %0.2f lightning damage.", "目标被充能护盾覆盖，在破碎前可以吸收 %d/%d 伤害。当护盾存在时，他们每回合会朝 6 格范围内的随机敌人发射闪电弹，造成 %0.2f 闪电伤害。", "tformat")
+t("The target is surrounded by a charged shield, absorbing %d/%d damage before it crumbles. While this holds, they will project a bolt of lightning against a random enemy within range 7 each turn for %0.2f lightning damage.", "目标被充能护盾环绕，在破碎前可吸收 %d/%d 伤害。护盾持续期间，每回合会向 6 格范围内的随机敌人发射一道闪电弹，造成 %0.2f 闪电伤害。", "tformat")
 t("#target# surges with power!", "#target#力量强化！", "_t")
 t("+Overclock", "+炮台超载", "_t")
 t("#target# looks less powerful.", "#target#力量消退了。", "_t")
@@ -6560,7 +6560,7 @@ t("#Target# is scorched.", "#Target#被火焰灼烧。", "_t")
 t("#Target# is no longer scorched.", "#Target#不再被灼烧。", "_t")
 t("grapple", "抓取", "effect subtype")
 t("Pincer Strike", "钢爪钳制", "_t")
-t("The target is grappled by %s, pinning them, reducing attack, spell and mind speed by %d%% and subjecting them to an automatic tailsaw strike each turn for %d%% damage.", "目标被 %s 抓取，被定身，降低攻击、法术和精神速度 %d%%，并每回合受到一次自动的尾部蒸汽链锯打击，造成 %d%% 伤害。", "tformat")
+t("The target is grappled by %s, pinning them, reducing attack, spell and mind speed by %d%% and subjecting them to an automatic tailsaw strike each turn for %d%% damage.", "目标被 %s 钳制并定身，攻击、法术和精神速度降低 %d%%，且每回合自动受到一次尾部蒸汽链锯打击，造成 %d%% 伤害。", "tformat")
 t("%s clamps its pincers down on #Target#!", "%s使用钢爪钳制#Target#！", "tformat")
 t("+Pincer Strike", "+钢爪钳制", "_t")
 t("#Target# is free from %s's pincers.", "#Target#脱离%s的钢爪。", "tformat")
@@ -6576,7 +6576,7 @@ t("+Grenade Barrage", "+榴弹轰炸", "_t")
 t("Miasma Adaptation", "适应瘴气", "_t")
 t("Immune to miasma engine effects.", "免疫瘴气引擎效果。", "_t")
 t("Miasma Engine", "瘴气引擎", "_t")
-t("The target is surrounded by a toxic cloud or radius %d. Enemies within will suffer %d%% talent failure, %d%% reduced healing, and take %0.2f additional acid damage from melee and ranged attacks.", "目标被半径为 %d 的瘴气毒云包围。被困在其中的敌人会有 %d%% 的技能失败几率，降低%d%% 治疗效果，并且在受到近战和远程攻击的时候受到 %0.2f 额外酸性伤害。", "tformat")
+t("The target is surrounded by a toxic cloud or radius %d. Enemies within will suffer %d%% talent failure, %d%% reduced healing, and take %0.2f additional acid damage from melee and ranged attacks.", "目标被半径 %d 的瘴气毒云笼罩。身处其中的敌人有 %d%% 技能失败几率，治疗效果降低 %d%%，且受到近战或远程攻击时额外承受 %0.2f 酸性伤害。", "tformat")
 t("Smogscreen", "蔽目毒云", "_t")
 t("%d%% chance to fully absorb any damaging actions.", "%d%% 几率完全吸收任何伤害。", "tformat")
 t("Miasma", "瘴气", "_t")
@@ -6985,8 +6985,8 @@ t("A journal.", "一份记录。", "_t")
 t("Ring of Lost Love", "逝爱指环", "entity name")
 t("pure crimson ring", "纯净的深红色戒指", "_t")
 t([[This crimson ring has a palpable bittersweet feel to it.
-Inside it is engraved the phrase #{italic}#"To Aeryn, my love, my life. Yours forever. John"#{normal}#]], [[这个深红色指环明显充满了甜蜜与苦涩。
-它内侧刻有如下短语#{italic}#“献给我的挚爱，我的生命，艾琳。永远爱你的，约翰。”#{normal}#]], "_t")
+Inside it is engraved the phrase #{italic}#"To Aeryn, my love, my life. Yours forever. John"#{normal}#]], [[这枚深红指环透着一股真切的甘苦交织之感。
+指环内侧刻着一行字：#{italic}#“致艾琳，我的挚爱，我的生命。永远属于你的约翰。”#{normal}#]], "_t")
 t("You feel something is #{bold}#very wrong#{normal}# with this ring.", "你感觉这个戒指#{bold}#非常不对劲#{normal}#。", "_t")
 t("Crimson Templar John", "血色圣殿骑士约翰", "_t")
 
@@ -7460,8 +7460,8 @@ t("A journal.", "一份记录。", "_t")
 t("Gardanion, the Light of God", "加尔达尼恩，神之光辉", "entity name")
 t("pure white amulet", "纯白项链", "_t")
 t([["#{italic}#When Amakthel arrived, he created the Sun and brought life to this world.
-You carry a piece of His Sun with you now. Do not forget who gave it to you, lest you become like those wretched fools who would forsake Him.#{normal}#"]], [["#{italic}#阿马克泰尔降临，他创造了太阳，为世界带来生命。
-现在，你带着他的一片太阳。不要忘了是谁将它给予你，免得你落得和那些抛弃他的可怜虫一样。#{normal}#"]], "_t")
+You carry a piece of His Sun with you now. Do not forget who gave it to you, lest you become like those wretched fools who would forsake Him.#{normal}#"]], [["#{italic}#阿马克泰尔降临之时，创造了太阳，为世间带来生命。
+如今，你正携带着一片他的太阳。莫忘是谁将它赐予了你，免得沦为那些背弃他的可悲愚徒。#{normal}#"]], "_t")
 t("When worn, gives you an additional prodigy point.", "装备时，获得一点觉醒点。", "_t")
 t("#GOLD#The light of the Amulet envelops you, then subsides. You feel stronger. (+1 Prodigy Points)", "#GOLD#项链的光芒笼罩了你，随后渐渐消退。你感觉更加强大了。（+1觉醒点）", "logPlayer")
 t("#GOLD#The light of the Amulet envelops you, then subsides. You feel stronger. (+1 Prodigy Points)", "#GOLD#项链的光芒笼罩了你，随后渐渐消退。你感觉更加强大了。（+1觉醒点）", "saySimple")
