@@ -43,7 +43,7 @@ t("#LIGHT_BLUE# * +3 Strength, +0 Dexterity, +3 Constitution", "#LIGHT_BLUE# * +
 t("#LIGHT_BLUE# * +3 Magic, +0 Willpower, +0 Cunning", "#LIGHT_BLUE# * +3 魔力，+0 意志，+0 灵巧", "_t")
 t("#GOLD#Life per level:#LIGHT_BLUE# +3", "#GOLD#每等级生命加值：#LIGHT_BLUE# +3", "_t")
 t("Cultist of Entropy", "熵教徒", "birth descriptor name")
-t("Everything ends eventually. Harness this inevitability.", "万物终将消亡。这一点可以被利用。", "_t")
+t("Everything ends eventually. Harness this inevitability.", "万物终将消亡。驾驭这份必然吧。", "_t")
 t("Cultists of Entropy are doomed beings which have unlocked the secrets of using entropy as a weapon. Their spells cause their bodies to wither away from entropic backlash, but they have learned how to resist this backlash and even pass it onto their foes.", "熵教徒是被诅咒的存在，他们能使用熵作为武器。他们的法术产生熵能反冲伤害自身，但他们学会如何抵抗反冲甚至将其转移至敌人身上。", "_t")
 t("Their most important stats are: Magic and Cunning", "他们最重要的属性是：魔力和灵巧。", "_t")
 t("#LIGHT_BLUE# * +0 Strength, +0 Dexterity, +0 Constitution", "#LIGHT_BLUE# * +0 力量，+0 敏捷，+0 体质", "_t")
@@ -176,7 +176,7 @@ t("#{italic}##GREY#The presence shirks back sadly, but you feel like it has resp
 t("[die]", "[你死了]", "_t")
 t("#{italic}##GREY#You do not want to die. Without a second thought, you accept its offer. Happily, the presence begins to do... something. You start to wake up and you feel life returning to your limbs. However, you have a splitting headache and your neck won't stop hurting. Just what did the presence do to bring you back from the brink?#{normal}#", "#{italic}##GREY#你可不想死。你不假思索地接受了它的提议。那个东西高兴地开始做些什么…你醒了过来，感受到生命重新充满了你的四肢。然而，你仍然感觉头痛欲裂，你的脖子也很痛。那个东西到底做了什么，把你从死亡的边缘带了回来？#{normal}#", "_t")
 t("...", "……", "_t")
-t("#CRIMSON#Strange... You're pretty sure you died, but you're still here. It does feel like something important is missing, however. Your neck also feels incredibly sore and you have a splitting headache. Somehow, you get the subtle impression that you shouldn't look in a mirror anytime soon.", "#CRIMSON#好奇怪…你很确定你已经死了，但你还活着。然而，你还是觉得你少了什么重要的东西。你的脖子很痛，你还是觉得很头疼。不知为何，你隐约感觉你不应该照镜子。", "log")
+t("#CRIMSON#Strange... You're pretty sure you died, but you're still here. It does feel like something important is missing, however. Your neck also feels incredibly sore and you have a splitting headache. Somehow, you get the subtle impression that you shouldn't look in a mirror anytime soon.", "#CRIMSON#奇怪……你很确定自己已经死了，却依然留在这里。不过，总觉得似乎少了什么重要的东西。你的脖子酸痛无比，脑袋也痛得快要裂开。不知为何，你隐约有种直觉——最近最好别去照镜子。", "log")
 
 ------------------------------------------------
 section "tome-cults/data/chats/godfeaster-malyu-escaped.lua"
@@ -591,7 +591,7 @@ t("#PURPLE#The nethergate feels a presence nearby and wakes up!", "#PURPLE#彼�
 t("#PURPLE#The nethergate absorbs the attack and stirs, reactivating...", "#PURPLE#彼世之门吸收了攻击，躁动起来，重新激活了……", "logSeen")
 t("netherworm mass", "彼世蠕虫团", "entity name")
 t("A disgusting mass of distorted worms, slithering towards you.", "一团令人厌恶的扭曲蠕虫，正在向你爬行过来。", "_t")
-t("%s duplicates the healing forces to %s!", "%s复制治疗力量到%s！", "logSeen")
+t("%s duplicates the healing forces to %s!", "%s将治疗之力复制给了%s！", "logSeen")
 t("giant netherworm", "巨大彼世蠕虫", "entity name")
 t("fearful symmetry", "恐怖的对称几何体", "entity name")
 t("A strange vortex of malevolent triangles.", "一团三角图形组成的充满恶意的漩涡。", "_t")
@@ -754,7 +754,7 @@ t("Cut Drem Arm", "被切下来的德瑞姆手臂", "entity name")
 t("bloody arm", "血淋淋的手臂", "_t")
 t("The arm appears desiccated, but you swear that you see something wriggling underneath its ashen skin.", "这条手臂看上去已经风干了，但你可以发誓，你看到有什么东西在它灰白的皮肤下蠕动。", "_t")
 t("The arm can sometimes reach out to a foe in radius 5 and grab it to you with a tentacle pull. This action is not your own choice, it has a mind of its own.", "这条手臂有时可以伸向半径5范围内的一个敌人，用触手把他拉到你的身边。这个行为并不出自于你的选择，而是出于它自己的意志。", "_t")
-t("#DARK_SEA_GREEN#The %s reaches for %s with a tentacle!", "#DARK_SEA_GREEN#%s使用触手抓握%s！", "logSeen")
+t("#DARK_SEA_GREEN#The %s reaches for %s with a tentacle!", "#DARK_SEA_GREEN#%s伸出触手抓向%s！", "logSeen")
 t("Monolith Armour", "巨石铠甲", "entity name")
 t("black stone armour", "黑色的石头铠甲", "_t")
 t("This 'armour' seems to mostly consist of chunks of a rune etched stone somehow fused with a highly flexible black mesh. The titanic pieces of stone would undoubtedly deflect any blow thrown at you, but you would need obscene strength just to move while wearing this. The glyphs and runes carved into the chunks sometimes light up of their own accord, letting out small bursts of magic.", "这块护甲似乎是由一块块刻有符文的石块组成，它们与某种高度灵活的黑色网状物融为一体。毋庸置疑，巨大的石块能挡下任何袭向你的打击，但你需要巨大的力量才能穿着它移动。刻在石块上的符文有时候会自动点亮，放出小型的魔法爆炸。", "_t")
@@ -2583,8 +2583,8 @@ section "tome-cults/data/quests/start-cults.lua"
 
 t("The Worm That Devours", "吞噬蠕虫", "_t")
 t([[A huge mindless and corrupted worm is heading toward Kroshkkur!
-It has to be stopped or the Sanctuary will fall, digested in the bowels of giant worm, its forbidden knowledge lost forever.]], [[一只巨大的无心智的腐化蠕虫正向克诺什库尔前进！
-它必须被阻拦，否则避难所将终结在它胃中，禁忌知识将永远消失。]], "_t")
+It has to be stopped or the Sanctuary will fall, digested in the bowels of giant worm, its forbidden knowledge lost forever.]], [[一条庞大而毫无心智的腐化蠕虫正向克诺什库尔逼近！
+必须阻止它，否则避难所将沦陷在巨虫腹中、被消化殆尽，其中的禁忌知识也将永远失传。]], "_t")
 t("#LIGHT_GREEN#* You have destroyed the Worm's neural spine, preventing the doom of the Sanctuary.#WHITE#", "#LIGHT_GREEN#* 你成功地摧毁了蠕虫的神经脊髓，避难所免遭末日。#WHITE#", "_t")
 t("#LIGHT_RED#* You have failed to destroy the Worm in time, the Sanctuary has been destroyed.#WHITE#", "#LIGHT_RED#* 你没能及时摧毁蠕虫，避难所被摧毁了。#WHITE#", "_t")
 t("#SLATE#* You have to destroy the Worm's neural spine.#WHITE#", "#SLATE#* 你必须摧毁蠕虫的神经脊髓。#WHITE#", "_t")
@@ -3906,7 +3906,7 @@ t("A small faceless humanoid with vaguely Dwarven features.  Its waraxe and shie
 t("The Amalgamation", "融合怪", "entity name")
 t("Creating a living being from scratch is not an easy process. There are plenty of things which can go wrong, including multiple eyes, surplus limbs, too few brains and multiple bodies being fused into a single, raging mass of flesh and bone. Despite how bulky the creature is, it moves with supple ease, quickly closing the gap between you and it.", "从零开始创造一个生物并不是一件容易的事情。有很多地方可能出错，比如多了点眼睛，多了点四肢，少了点脑子，或者多具躯体融合成一团狂暴的血肉骨骸。尽管这个生物体型庞大，它仍然行动轻快，迅速向你逼近。", "_t")
 t("and absorbed into the foul thing", "并将其吸进了自己那肮脏的躯体", "_t")
-t("#CRIMSON#As %s takes an other blow you see part of it split into a drem!", "#CRIMSON#当%s受到打击时，你会看到它的一部分分裂成一个德瑞姆！", "logSeen")
+t("#CRIMSON#As %s takes an other blow you see part of it split into a drem!", "#CRIMSON#%s再次受到打击时，你看到它的一部分分裂成了一个德瑞姆！", "logSeen")
 
 ------------------------------------------------
 section "tome-cults/data/zones/dremshor-tunnel/objects.lua"

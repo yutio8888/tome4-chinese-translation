@@ -100,7 +100,7 @@ t("Their most important stats are: Cunning, Willpower and Dexterity", "他们最
 t("#LIGHT_BLUE# * +0 Strength, +3 Dexterity, +0 Constitution", "#LIGHT_BLUE# * +0 力量，+3 敏捷，+0 体质", "_t")
 t("#LIGHT_BLUE# * +0 Magic, +3 Willpower, +3 Cunning", "#LIGHT_BLUE# * +0 魔力，+3 意志，+3 灵巧", "_t")
 t("Annihilator", "歼灭者", "birth descriptor name")
-t("The Annihilator is a master of destruction, wielding the most devastating steamtech inventions to lay waste to their foes.", "歼灭者是破坏的大师，他们掌握着最具破坏力的蒸汽科技成果，可以给他们的敌人带来无尽的毁灭。", "_t")
+t("The Annihilator is a master of destruction, wielding the most devastating steamtech inventions to lay waste to their foes.", "歼灭者是毁灭大师，善用最具破坏力的蒸汽科技发明，将敌人彻底摧毁。", "_t")
 t("While normally wielding a steamgun loaded with experimental ammunition and an electrically charged shield, they can equip heavy weapons such as flamethrowers.", "他们通常手持装填了实验性弹药的蒸汽枪和一面电力充能的盾牌，但他们也可以装备像火焰喷射器那样的重装武器。", "_t")
 t("More adept at technology than most other tinkers, they supplement their weapons with automated turrets, mechanical minions and other such devices.", "他们比大多数其他工匠更精通技术，会用自动炮台、机械随从及其他类似装置来充实自己的武器库。", "_t")
 t("#LIGHT_BLUE# * +0 Strength, +4 Dexterity, +0 Constitution", "#LIGHT_BLUE# * +0 力量，+4 敏捷，+0 体质", "_t")
@@ -116,7 +116,7 @@ t("Tatoos", "纹身", "birth facial category")
 t("Horns", "角", "birth facial category")
 t("Special", "特殊", "birth facial category")
 t("Orc", "兽人", "birth descriptor name")
-t("Orcs have a long and sad history. They are seen, and are, as an aggressive race that more than one time managed to imperil all of Maj'Eyal.", "兽人拥有久远而悲伤的历史。他们被视为（也确实如此）一个侵略性种族，曾不止一次危及整个马基·埃亚尔世界。", "_t")
+t("Orcs have a long and sad history. They are seen, and are, as an aggressive race that more than one time managed to imperil all of Maj'Eyal.", "兽人有着漫长而悲怆的历史。他们一向被视为极具侵略性的种族——事实上也的确如此——曾不止一次危及整个马基·埃亚尔。", "_t")
 t("But one year ago the Scourge from the West came and wiped four of the five Prides. And a hundred years ago King Toknor wiped all traces of orcs from Maj'Eyal.", "但是一年前，西方天灾到来，消灭了五个兽人部落中的四个。一百年前，图库纳国王消灭了马基·埃亚尔本土的所有兽人。", "_t")
 t("The orc race is dangerously on the brink of destruction. One wrong move is all that is needed.", "兽人一族已濒临灭绝边缘，只要走错一步，便会彻底覆灭。", "_t")
 t("But they are strong and will face whatever is needed to ensure a future of their own!", "但他们意志强大，敢于直面任何磨难，来创造属于他们的未来！", "_t")
@@ -165,7 +165,7 @@ t("Facial features", "脸部特征", "birth facial category")
 t("Horns", "角", "birth facial category")
 t("Special", "特殊", "birth facial category")
 t("Undead", "不死族", "_t")
-t("Grave strength, dread will, this flesh cannot stay still. Kings die, masters fall, we will outlast them all.", "死亡的力量，恐惧的意志，这些肉体不会沉寂。国王去世，主人陨落，我们才是永生。", "_t")
+t("Grave strength, dread will, this flesh cannot stay still. Kings die, masters fall, we will outlast them all.", "墓冢之力，慑人意志，此身血肉永不安息。君王身死，主宰陨落，唯有我们长存不朽。", "_t")
 t("Undead are humanoids (Humans, Elves, Dwarves, ...) that have been brought back to life by the corruption of dark magics.", "不死族是被黑暗魔法复活的人形生物（人类，精灵，矮人…）。", "_t")
 t("Undead can take many forms, from ghouls to vampires and liches.", "不死族有多种形态，从食尸鬼、吸血鬼到巫妖。", "_t")
 t("Skin Color 1", "皮肤颜色1", "_t")
@@ -1491,7 +1491,7 @@ If you're very careful.]], [[这套鞋子似乎是被一位具有……创造力
 t("These boots have a %d%% chance to fail to operate properly (reduced by Cunning).", "这套鞋子有%d%%几率无法正常运作（随灵巧降低）。", "tformat")
 t("jump to a nearby location within range %d, blasting everything within radius 2 (%d burning fire damage, 2 tile knockback) of the jump point and within radius 3 (%d burning fire damage, 3 tile knockback) of the landing point (damage based on Cunning)", "跳向半径%d格范围内的地点，轰炸起跳点附近半径2格范围内的一切目标 (%d 火焰燃烧伤害，击退2格)以及落地点附近半径3格范围内的一切目标 (%d 火焰燃烧伤害，击退3格)（伤害随灵巧值提升）", "tformat")
 t("#LIGHT_RED#You see no place to land near there.", "#LIGHT_RED#附近没有可以着陆的地点。", "logPlayer")
-t("#Source# ignites %s %s, creating a #LIGHT_RED#blast of fire#LAST# that %s!", "#Source#点燃了%s%s，创造出一股#LIGHT_RED#火焰爆炸#LAST#%s！", "logCombat")
+t("#Source# ignites %s %s, creating a #LIGHT_RED#blast of fire#LAST# that %s!", "#Source#点燃了%s%s，引发一场#LIGHT_RED#火焰爆炸#LAST#，%s！", "logCombat")
 t("engulfs %s spectacularly", "，壮观的火焰吞没了%s", "tformat")
 t("launches %s in the air", "，将%s送上天空", "tformat")
 t("#Source# lands in a #LIGHT_RED#firey explosion#LAST#!", "#Source#在#LIGHT_RED#火焰爆炸#LAST#中落地！", "logCombat")
@@ -1590,7 +1590,7 @@ t("Cloak of Daggers", "匕首披风", "entity name")
 t("bladed cloak", "布满刀刃的披风", "_t")
 t("This cloak seems to incorporate a series of blades attached to various spring mechanisms.  Apparently the designer believed that the best defense was an active one.", "这件披风似乎装着一系列连在各种弹簧机关上的刀刃。显然制作者认为“最好的防御就是进攻”。", "_t")
 t("Has a 50%% chance each turn to slash an adjacent enemy for %d physical damage (based on Cunning), making them bleed.", "每回合有50%%几率打击邻近的敌人，造成%d物理伤害（基于灵巧），并造成目标流血。", "tformat")
-t("#Source#'s %s #GOLD#lashes out#LAST#, cutting #Target#!", "#Source#的%s#GOLD#向外割去#LAST#，切开了#Target#！", "logCombat")
+t("#Source#'s %s #GOLD#lashes out#LAST#, cutting #Target#!", "#Source#的%s#GOLD#猛然挥出#LAST#，割伤了#Target#！", "logCombat")
 t("Jetpack", "飞行背包", "entity name")
 t("a jetpack", "飞行背包", "_t")
 t("Finally.", "终于。", "_t")
@@ -3627,7 +3627,7 @@ t("The Dead God Awaits", "已死之神在等待", "_t")
 t("Deep within Eyal you found a huge cavern containing some of the remains of the great dead god Amakthel...", "在埃亚尔的深处，你找到了一个巨大的山洞，那里面有已死的巨神阿马克泰尔的部分遗骸……", "_t")
 t("Along with what appears to be a living Sher'tul that seems to be trying to resurrect him.", "此外还有一个看似活着的夏·图尔人，似乎正试图复活这尊古神。", "_t")
 t("It must be stopped at all cost, the Prides only just got their freedom back, you can not allow anything to take it away again!", "必须不惜一切代价阻止他的可怕行径，部落才刚重获自由，你绝不能让任何东西再次夺走它！", "_t")
-t("The Sher'tul Priest has been taken care of, Amakthel will keep on sleeping forever now. The Prides and the world are safe.", "夏·图尔祭司已经被妥善处置，阿马克泰尔将永久继续沉睡。部落和世界的和平得到了确保。", "_t")
+t("The Sher'tul Priest has been taken care of, Amakthel will keep on sleeping forever now. The Prides and the world are safe.", "夏·图尔祭司已被除掉，阿马克泰尔将永远沉睡下去。部落和世界都安全了。", "_t")
 t("#LIGHT_GREEN#You have won the game!.#WHITE#", "#LIGHT_GREEN#你通关了！#WHITE#", "_t")
 t("#CRIMSON#You feel as if your Rod of Recall is working again in this area.", "#CRIMSON#你感觉到你的回归之杖似乎又能在这个区域使用了。", "log")
 t("Orc Warrior", "兽人战士", "_t")
@@ -3649,11 +3649,11 @@ t("", "", "_t")
 section "tome-orcs/data/quests/annihilator.lua"
 
 t("Research. Tinker. Annihilate.", "研究。制造。歼灭。", "_t")
-t("Inside some of your foes you have found some intact pieces that give you new ideas.", "在你的一些敌人身上，你发现了一些完整的碎片，这给你带来了新的想法。", "_t")
-t("Keep on killing mechanical contraptions or steam-related foes...", "请继续杀死机械装置，或和蒸汽有关的敌人……", "_t")
+t("Inside some of your foes you have found some intact pieces that give you new ideas.", "你在一些敌人身上发现了完好的部件，从中获得了新的灵感。", "_t")
+t("Keep on killing mechanical contraptions or steam-related foes...", "继续消灭机械装置或与蒸汽有关的敌人……", "_t")
 t("#LIGHT_GREEN#* You destroyed a mecharachnid equiped with a flamethrower. Both those things could prove very useful.#WHITE#", "#LIGHT_GREEN#* 你摧毁了一个装备火焰喷射器的机械蜘蛛。这两样东西将来都会很有用。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have studied the 'remains' of an greater or ultimate hethugoroth, providing new ideas for ways to annihilate with heat.#WHITE#", "#LIGHT_GREEN#* 你研究了一只强化或究极赫斯格罗斯的“遗骸”，想到了用高热歼灭敌人的新方法。#WHITE#", "_t")
-t("#LIGHT_GREEN#* The impressive Automated Defense System remains will prove very useful to create automated and self-deploying constructs.#WHITE#", "#LIGHT_GREEN#* 这种令人印象深刻的自动防御系统的残骸，对制造可以自动部署的自动化机械十分有用。#WHITE#", "_t")
+t("#LIGHT_GREEN#* The impressive Automated Defense System remains will prove very useful to create automated and self-deploying constructs.#WHITE#", "#LIGHT_GREEN#* 这套令人惊叹的自动防御系统残骸，对制造能够自行部署的自动机械大有用处。#WHITE#", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/quests/destroy-sunwall.lua"
@@ -3661,9 +3661,9 @@ section "tome-orcs/data/quests/destroy-sunwall.lua"
 t("The Deconstruction of Falling Stars", "群星的陨落", "_t")
 t([[The people of the sunwall have lingered on this land for too long and now they are spreading their control to all the mainland. This must not be allowed!
 With the help of their newfound allies in the west they keep a permanent guard over the farportal. The portal must be permanently destroyed to prevent reinforcements.
-The leader of the Sunwall, High Sun Paladin Aeryn must be punished for her crimes against the Prides.]], [[太阳堡垒的人已经盘踞在这片土地上太久，如今更把控制扩展到整个大陆。绝不能允许这种事发生！
-在他们来自西方的新盟友的帮助下，他们永久守护着远行传送门。摧毁远行传送门，防止援军前来！
-太阳堡垒的领袖，高阶太阳骑士艾琳，将会为她对部落犯下的恶行付出代价。]], "_t")
+The leader of the Sunwall, High Sun Paladin Aeryn must be punished for her crimes against the Prides.]], [[太阳堡垒的人盘踞在这片土地上已经太久，如今更企图将势力扩张到整个大陆。绝不能允许这种事发生！
+借助西方新盟友的力量，他们常年重兵把守着远行传送门。必须彻底摧毁远行传送门，绝不让援军前来！
+太阳堡垒的领袖——高阶太阳骑士艾琳，必须为她对各部落犯下的罪行付出代价。]], "_t")
 t("#LIGHT_GREEN#* You have killed Aeryn, making sure no more troops will come from the west.#WHITE#", "#LIGHT_GREEN#* 你杀死了艾琳，西方的援军再也不会前来了。#WHITE#", "_t")
 
 ------------------------------------------------
@@ -3762,7 +3762,7 @@ t([[Only you and few others are left to close the breach by collapsing the tunne
 t("#LIGHT_GREEN#* You have collapsed the tunnel, saving the Pride. For now.#WHITE#", "#LIGHT_GREEN#* 你成功炸毁了隧道，暂时拯救了部落。#WHITE#", "_t")
 t("#LIGHT_GREY#* You must place the bomb at the end of the tunnel to destroy it.#WHITE#", "#LIGHT_GREY#* 你必须在隧道尽头安装炸弹来炸毁它。#WHITE#", "_t")
 t("Cave Detonator", "洞穴炸弹", "_t")
-t("This bomb was tailored to crumble the tunnel used by the Steam Giants to invade Kruk Pride.", "这枚炸弹是为粉碎蒸汽巨人用来入侵克鲁克部落的隧道而特制的。", "_t")
+t("This bomb was tailored to crumble the tunnel used by the Steam Giants to invade Kruk Pride.", "这枚特制炸弹专门用来炸塌蒸汽巨人入侵克鲁克部落的隧道。", "_t")
 t([[You place the detonator, you have 220 turns to get out or be destroyed by the explosion.
 Use your #{bold}##GOLD#Rod of Recall#LAST##{normal}#!]], [[你安置好了炸弹，只有 220 回合的时间撤离，否则将被爆炸吞没。
 快使用 #{bold}##GOLD#回归之杖#LAST##{normal}#！]], "_t")
@@ -3860,8 +3860,8 @@ t([[Go to the sunwall outpost. Show them the wrath of Garkul, show no mercy for 
 t("#LIGHT_GREEN#* You have destroyed the sunwall outpost, and secured a way to the mainland.#WHITE#", "#LIGHT_GREEN#* 你已经摧毁了太阳堡垒前哨站，确保了通向大陆的安全通路。#WHITE#", "_t")
 t("To the mainland!", "前往大陆！", "_t")
 t([[The way to the mainland is now clear.
-Travel there using the bridge on the worldmap.]], [[前往大陆的障碍已经被清除了。
-使用大地图上的桥来前往大陆。]], "_t")
+Travel there using the bridge on the worldmap.]], [[前往大陆的障碍已经清除。
+通过大地图上的桥梁即可前往大陆。]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/quests/voyage.lua"
@@ -3876,7 +3876,7 @@ section "tome-orcs/data/quests/weissi.lua"
 
 t("Mystery of the Yetis", "雪人之谜", "_t")
 t("You have found a bit of preserved yeti muscle, probably somebody somewhere will be interested.", "你找到了一些保存好的雪人肌肉，或许某处有人会对它感兴趣吧…", "_t")
-t("For each yeti muscle you return to the psy-machines in the ruins of a lost city you will gain a great reward.", "你每找到一份雪人肌肉并交给在失落之城废墟的灵能机器，你就会获得一份奖励。", "_t")
+t("For each yeti muscle you return to the psy-machines in the ruins of a lost city you will gain a great reward.", "每将一份雪人肌肉交给失落之城废墟中的灵能机器，你就会获得一份丰厚的奖励。", "_t")
 t("#LIGHT_GREEN#* You have helped the strange psionic machines and got rewards out of them. You still feel like somehow you did wrong...", "#LIGHT_GREEN#* 你帮助了那些奇怪的灵能机器，并从它们那里获得了奖励。可是，你总觉得自己好像做错了什么……", "_t")
 -- untranslated text
 --[==[

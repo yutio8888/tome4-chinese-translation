@@ -53,11 +53,11 @@ One rages and torments in deep oceans blue,
 one fights for the third with the cultists she taught.
 Silence these beings, maintain your deception,
 and then you may witness a new elf's conception...]], [[玛·洛克的恶魔绝不会对你施以祝福！
-三者能向他们诉说精灵犯下的恐怖罪行。
+有三个生灵能向他们诉说精灵犯下的恐怖罪行。
 其一在湛蓝深海中狂怒肆虐，
-其一率领她亲手教出的邪徒为第三者而战。
-让这些存在归于沉寂，继续维持你的伪装，
-你便能见证一位新精灵的诞生……]], "_t")
+其一率领她亲手教导的邪教徒，为那第三位而战。
+令他们永远沉默，维系你的伪装，
+你便能见证一种新精灵的诞生……]], "_t")
 t("Doomelves are not a real race, they are Shaloren that have been taken by demons and transformed into harbingers of doom.", "魔化精灵并不是一个真正的种族，他们本是永恒精灵，被恶魔抓去后变成了末日的使者。", "_t")
 t("They enjoy unleashing torments and suffering on their victims.", "他们以折磨受害者、使其痛苦为乐。", "_t")
 t("They possess the #GOLD#Haste of the Doomed#WHITE# talent which allows them to phase away once in a while.", "他们拥有#GOLD#末日加速#WHITE#技能，可以不时脱离相位并传送。", "_t")
@@ -654,10 +654,10 @@ You are back in the Fearscape. Back and with a welcome committee.
 
 You must find a way to escape, again.
 
-]], [[不知怎的，你并没有像往常一样回城，而是来到了一片熟悉得令人沮丧的地方。
-你又回到了恶魔空间，还附带一群热情的迎接者。
+]], [[不知怎的，你并没有像往常一样回城，而是来到了一个熟悉得令人沮丧的地方。
+你又回到了恶魔空间，还有一群“热情”的迎接者在等着你。
 
-你必须要逃离，再一次。
+你必须再次设法逃离。
 
 ]], "_t")
 t("#LIGHT_GREEN#* You have found your way out of the primary ambush.#WHITE#", "#LIGHT_GREEN#* 你已从第一场伏击中脱身。#WHITE#", "_t")
@@ -679,11 +679,11 @@ t([[You do not remember much of your life before you were on this burning contin
 You are being taken by your handler to the torture-pits to help them figure out how to cause the most pain to those on Eyal, when you hear a roaring above you; you look up and see a burning meteor, flying closer, and the demons' spells failing to divert its course!  It lands near you, knocking you off your feet with its shockwave and killing your handler instantly.
 
 As you recover, and your platform of searing earth splits from the main continent, your old memories flood your mind and you come to your senses - the demons are out to destroy your home!  You must escape... but not without destroying the crystal they've used to keep track of you.
-]], [[你已经不太记得来到这片漂浮在世界之间虚空中的燃烧大陆之前的生活了。你一直在帮助恶魔，愉快地参与他们的实验，试图打破某种阻止他们向埃亚尔展开正义复仇的屏障。
+]], [[这片燃烧的大陆漂浮在世界之间的虚空中，而来到这里之前的生活，你已经不太记得了。你一直在帮助恶魔，欣然参与他们的实验，试图打破某种阻挡他们向埃亚尔展开正义复仇的屏障。
 
-你被你的“主人”带到折磨场以帮助研究如何对埃亚尔的生灵造成更大的痛苦，突然一阵轰鸣从天上传来，你抬头，看见一颗燃烧着的陨石正在坠落。恶魔试图用法术改变其轨迹，但没有成功！它落在你附近，冲击波将你掀翻在地，你的“主人”当场毙命。
+正当你被“主人”带去折磨场，帮忙研究如何对埃亚尔的生灵造成最大痛苦时，头顶突然传来一阵轰鸣。你抬头望去，只见一颗燃烧的陨石呼啸坠落，恶魔的法术未能改变它的轨迹！它砸落在你附近，冲击波将你掀翻在地，你的“主人”当场毙命。
 
-当你逐渐恢复意识、脚下这块灼热土地构成的平台正从主大陆分裂时，旧日的记忆涌入脑海。你终于清醒过来——恶魔们要毁灭你的故乡！你必须逃离……但在此之前，别忘了摧毁他们用来追踪你的水晶。
+当你渐渐恢复意识、脚下这片灼热的平台正从主大陆裂开时，旧日的记忆涌入脑海。你终于清醒过来——恶魔们要毁灭你的故乡！你必须逃离……但在此之前，别忘了摧毁他们用来追踪你的水晶。
 ]], "_t")
 t("#LIGHT_GREEN#* You have destroyed the controlling crystal. The demons can no track you down anymore.#WHITE#", "#LIGHT_GREEN#* 你摧毁了控制水晶，恶魔们不能再追踪你了。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have destroyed the Planar Controller. Flee now!#WHITE#", "#LIGHT_GREEN#* 你摧毁了空间控制者。趁现在逃跑吧！#WHITE#", "_t")
