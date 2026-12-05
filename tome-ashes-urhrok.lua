@@ -144,7 +144,7 @@ section "tome-ashes-urhrok/data/general/npcs/aquatic-demon.lua"
 t("Walrog", "乌尔罗格", "entity name")
 t("demon", "恶魔", "entity type")
 t("major", "大恶魔", "entity subtype")
-t("Walrog, the lord of Water, is #AQUAMARINE#fearsome#LAST# to behold. The water boils and writhes around him as if trying to escape, frothing steam making his form indistinct.  He does not seem surprised to see you.", "乌尔罗格，水之主，望之#AQUAMARINE#令人生畏#LAST#。他周围的水仿佛要逃离一般沸腾翻滚，翻涌的蒸汽使他的身形模糊不清。他面对你的表情似乎并不惊讶。", "_t")
+t("Walrog, the lord of Water, is #AQUAMARINE#fearsome#LAST# to behold. The water boils and writhes around him as if trying to escape, frothing steam making his form indistinct.  He does not seem surprised to see you.", "水之主乌尔罗格望之#AQUAMARINE#令人生畏#LAST#。他周围的水仿佛要逃离一般沸腾激荡，翻涌的蒸汽使他的身形模糊不清。见到你，他似乎并不惊讶。", "_t")
 
 ------------------------------------------------
 section "tome-ashes-urhrok/data/general/npcs/major-demon.lua"
@@ -1698,14 +1698,14 @@ section "tome-ashes-urhrok/data/zones/searing-halls/npcs.lua"
 t("demon", "恶魔", "entity type")
 t("minor", "小恶魔", "entity subtype")
 t("demonic clerk", "恶魔职员", "entity name")
-t("A small demon, he looks alarmed at your seeming freedom.", "一个小恶魔，他对你的自由感到非常惊惶。", "_t")
+t("A small demon, he looks alarmed at your seeming freedom.", "一只小恶魔，看到你似乎重获自由，他显得十分惊惶。", "_t")
 t("mutilator", "恶魔切割者", "entity name")
 t("A demon with 3 arms, ready to mutilate you. For experiment. Not for fun. Nope.", "一个长着三条手臂的恶魔，准备肢解你。为了实验，不是为了取乐。才不是。", "_t")
 t("investigator", "恶魔调查者", "entity name")
 t("This demon is dedicated to #{italic}#extracting#{normal}# information from #{italic}#willing#{normal}# subjects.", "这个恶魔致力于从#{italic}#自愿#{normal}#的受试者身上#{italic}#提取#{normal}#信息。", "_t")
 t("Planar Controller", "空间控制者", "entity name")
 t("major", "大恶魔", "entity subtype")
-t("A huge demon towers above you, it is obviously in control of all the portals in the nearby Fearscape area.", "一个巨大的恶魔高耸在你面前，显然控制着附近恶魔空间区域内的所有传送门。", "_t")
+t("A huge demon towers above you, it is obviously in control of all the portals in the nearby Fearscape area.", "一头巨大的恶魔居高临下地矗立在你面前，显然掌控着附近这片恶魔空间中的所有传送门。", "_t")
 t("and teleported to Mal'Rok for more experiments", "并将其传送到玛·洛克，作为进一步的实验对象", "_t")
 
 ------------------------------------------------
@@ -1771,10 +1771,10 @@ t("Stop bubbling and start dying, you overgrown tea-kettle!  Your treasures are 
 t([[The frothing form frowns.
 #AQUAMARINE#"Will come to the surface eventually...  you may be stronger then..."#WHITE#
 The bubbles flare up, as a wave of heat emanates from the demon.
-#AQUAMARINE#"No reason to wait..."#WHITE#]], [[气泡围绕的身形仿佛皱了皱眉头。
-#AQUAMARINE#"迟早还是要到地表去……那时你也许会变得更强……"#WHITE#
-气泡爆发开来，一团热流从恶魔的身边射出。
-#AQUAMARINE#"没有理由再等了……"#WHITE#]], "_t")
+#AQUAMARINE#"No reason to wait..."#WHITE#]], [[沸腾的身形仿佛皱起了眉头。
+#AQUAMARINE#"迟早还是要浮上水面……那时你或许会变得更强……"#WHITE#
+气泡骤然翻涌，一股热浪从恶魔周身席卷而出。
+#AQUAMARINE#"没必要再等了……"#WHITE#]], "_t")
 t("#LIGHT_GREEN#[fight]#WHITE#", "#LIGHT_GREEN#[战斗]#WHITE#", "_t")
 t([[You did not think it possible for an amorphous mass of bubbles to scowl.
 #AQUAMARINE#"%s to the Naloren...  traitor to Ukllmswwik...  I am no fool... "#WHITE#

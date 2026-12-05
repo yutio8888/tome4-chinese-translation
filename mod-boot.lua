@@ -32,11 +32,11 @@ t([[Oops! Either you activated safe mode manually or the game detected it did no
 Safe Mode disabled all graphical options and sets a low FPS. It is not advisable to play this way (as it will be very painful and ugly).
 
 Please go to the Video Options and try enabling/disabling options and then restarting until you do not get this message.
-A usual problem is shaders and thus should be your first target to disable.]], [[糟糕！如果你不是手动开启了安全模式，那就说明游戏检测到上一次启动时发生了错误，目前游戏已进入#LIGHT_GREEN#安全模式#WHITE#。
-在安全模式下，所有图形选项都被关闭，FPS被设置为很低。不建议在这种情况下进行游戏（游戏画面会变得很难看）。
+A usual problem is shaders and thus should be your first target to disable.]], [[糟糕！如果你并非手动开启了安全模式，那就说明游戏检测到上次启动时发生了错误，目前游戏已进入#LIGHT_GREEN#安全模式#WHITE#。
+在安全模式下，所有图形选项均已关闭，帧率也被限制得很低。不建议在这种状态下进行游戏（体验会很糟糕，画面也很难看）。
 
-请你进入游戏视频选项，尝试启用或禁用各项选项并重启游戏，直到不再弹出此消息。
-常见的问题一般是由着色器引发的，你可以先尝试关闭着色器。]], "_t")
+请进入视频选项，尝试开关各项设置并重启游戏，直到不再弹出此提示。
+常见原因通常与着色器有关，你可以优先尝试将其关闭。]], "_t")
 t("Message", "消息", "_t")
 t("Duplicate Addon", "重复的插件", "_t")
 t([[Oops! It seems like you have the same addon/dlc installed twice.
@@ -47,12 +47,12 @@ Addon name: #YELLOW#%s#LAST#
 Check out the following folder on your computer:
 %s
 %s
-]], [[糟糕！好像你安装了多份同一个插件/DLC。
-这种情况不受支持，会引发很多BUG。请你移除掉多余的文件。
+]], [[糟糕！你似乎重复安装了同一个插件/DLC。
+游戏不支持此情况，且会引发严重错误，请移除多余的副本。
 
 插件名称：#YELLOW#%s#LAST#
 
-请你检查你电脑里的以下文件夹：
+请检查电脑中的以下文件夹：
 %s
 %s
 ]], "_t")
@@ -193,7 +193,7 @@ t("Green-skinned and ugly, this massive humanoid glares at you, clenching wart-c
 t("stone troll", "岩石巨魔", "entity name")
 t("A giant troll with scabrous black skin. With a shudder, you notice the belt of dwarf skulls around his massive waist.", "一只皮肤粗糙黝黑的巨魔。你注意到他粗壮的腰间系着一条矮人头骨串成的腰带，不禁打了个寒战。", "_t")
 t("cave troll", "洞穴巨魔", "entity name")
-t("This huge troll wields a massive spear and has a disturbingly intelligent look in its piggy eyes.", "这只巨魔手握一根笨重的长矛，它那双小猪般的眼睛里透露出一种令人不安的聪明神情。", "_t")
+t("This huge troll wields a massive spear and has a disturbingly intelligent look in its piggy eyes.", "这只庞大的巨魔手握一根巨型长矛，它那双小猪般的眼睛里透出一丝令人不安的精明神色。", "_t")
 t("mountain troll", "山岭巨魔", "entity name")
 t("A large and athletic troll with an extremely tough and warty hide.", "一只高大且强壮的巨魔，皮肤异常坚韧且长满疣。", "_t")
 t("mountain troll thunderer", "闪电山岭巨魔", "entity name")
@@ -230,9 +230,9 @@ t("Forest", "森林", "_t")
 section "mod-boot/dialogs/Addons.lua"
 
 t("Configure Addons", "设置插件", "_t")
-t("You can get new addons at #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", "在以下位置可以获得新的插件：#LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
+t("You can get new addons at #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", "你可以在以下页面获取新插件：#LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
 t(" and #LIGHT_BLUE##{underline}#Te4.org DLCs#{normal}#", " 和 #LIGHT_BLUE##{underline}#Te4.org DLC页面#{normal}#", "_t")
-t("You can get new addons on #LIGHT_BLUE##{underline}#Steam Workshop#{normal}#", "在以下位置可以获得新的插件：#LIGHT_BLUE##{underline}#Steam 创意工坊#{normal}#", "_t")
+t("You can get new addons on #LIGHT_BLUE##{underline}#Steam Workshop#{normal}#", "你可以在以下页面获取新插件：#LIGHT_BLUE##{underline}#Steam 创意工坊#{normal}#", "_t")
 t(", #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", ", #LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
 t("Show incompatible", "显示不兼容版本", "_t")
 t("Auto-update on start", "启动时自动更新", "_t")
@@ -394,14 +394,14 @@ t([[#{bold}##GOLD#Embers of Rage - Expansion#LAST##{normal}#
 #LIGHT_UMBER#A ton#WHITE# of artifacts, lore, zones, events... 
 
 ]], [[#{bold}##GOLD#余烬怒火 - 游戏扩展包#LAST##{normal}#
-#{italic}##ANTIQUE_WHITE#自从被兽人称为“西方天灾”的那个人孤身粉碎了格鲁希纳克、沃尔、加伯特和拉克·肖四大部落之后，已经过去了一年。联合王国通过远行传送门与远方失联已久的盟友太阳堡垒重新建立了联系，并帮助他们征服了瓦·埃亚尔大陆的大部分地区。四大部落仅存的族人如今已被联军关押在监狱里……但是，还有一个部落存活了下来。#{normal}##LAST#
+#{italic}##ANTIQUE_WHITE#自从被兽人称为“西方天灾”的那个人孤身粉碎了格鲁希纳克、沃尔、加伯特和拉克·肖四大部落之后，已经过去了一年。联合王国通过远行传送门与远方失联已久的盟友太阳堡垒重新建立了联系，并帮助他们征服了瓦·埃亚尔大陆的大部分地区。四大部落仅存的族人如今已被联军关押在牢笼中……但还有一个部落存续了下来。#{normal}##LAST#
 
-#{bold}#扩展包特性#{normal}#:
+#{bold}#扩展包特性#{normal}#：
 #LIGHT_UMBER#全新战役：#WHITE# 故事发生在主游戏事件的一年之后，兽人部落的最终命运由你决定。去探索远东大陆鲜为人知的一面吧！
-#LIGHT_UMBER#全新职业：#WHITE# 链锯屠夫、枪手、灵能射手、歼灭者和科技法师。掌握蒸汽的力量，驱动致命的装置，粉碎那些胆敢反抗部落的人吧！
-#LIGHT_UMBER#全新种族：#WHITE# 兽人、雪人、白蹄。了解兽人和他们那些出人意料的“盟友”，努力将你的部落从那个你们称为“西方天灾”的人所带来的灾难中拯救出来。
-#LIGHT_UMBER#配件系统：#WHITE# 合成强大的配件，用于强化你的物品。包括给你的靴子安装火箭、给你的手套安装抓取系统等等。
-#LIGHT_UMBER#药剂系统：#WHITE# 在配件系统中，合成强大的医疗药剂，用于注入你的皮肤，替代原有的纹身和符文系统。
+#LIGHT_UMBER#全新职业：#WHITE# 链锯屠夫、枪手、灵能射手、歼灭者和科技法师。驾驭蒸汽之力，驱动致命机械装置，将一切胆敢反抗部落的敌人尽数碾碎！
+#LIGHT_UMBER#全新种族：#WHITE# 兽人、雪人、白蹄。结识兽人及其出人意料的“盟友”，在被你们称为“西方天灾”之人酿成的劫难中，竭力拯救你的部落。
+#LIGHT_UMBER#配件系统：#WHITE# 制作强力配件来强化你的装备，例如在靴子上加装火箭、为手套装配抓取装置等等。
+#LIGHT_UMBER#药剂系统：#WHITE# 依托配件系统制作强效医疗药剂并注入皮肤，以此取代原有的纹身与符文系统。
 #LIGHT_UMBER#大量#WHITE# 全新神器、手札、地图和事件！
 
 ]], "_t")
@@ -466,7 +466,7 @@ t("Game Module", "游戏模组", "_t")
 t("Version", "版本", "_t")
 t("Enter your character's name", "输入角色名称", "_t")
 t("Overwrite character?", "覆盖角色？", "_t")
-t("There is already a character with this name, do you want to overwrite it?", "已经存在同名角色，你要覆盖它吗？", "_t")
+t("There is already a character with this name, do you want to overwrite it?", "已存在同名角色，确定要覆盖吗？", "_t")
 t("No", "否", "_t")
 t("Yes", "是", "_t")
 t("This game is not compatible with your version of T-Engine, you can still try it but it might break.", "这个游戏与你的T-Engine版本不兼容，你可以尝试运行，但是游戏可能崩溃。", "_t")
@@ -494,7 +494,7 @@ t("Cancel", "取消", "_t")
 t("Password again: ", "重复密码：", "_t")
 t("Email: ", "邮箱：", "_t")
 t("Accept to receive #{bold}#very infrequent#{normal}# (a few per year) mails about important game events from us.", "允许我们#{bold}#偶尔#{normal}#向你发送有关游戏重要新闻的邮件（每年最多只会有几封）。", "_t")
-t("You at least 16 years old, or have parental authorization to play the game.", "游玩此游戏时你已年满16岁，或已得到了家长的许可。", "_t")
+t("You at least 16 years old, or have parental authorization to play the game.", "你已年满16岁，或已获得家长许可游玩本游戏。", "_t")
 t("Create", "创建", "_t")
 t("Privacy Policy (opens in browser)", "隐私政策（用浏览器打开）", "_t")
 t("Password", "密码", "_t")
@@ -505,7 +505,7 @@ t("Your password is too short", "你的密码过短", "_t")
 t("Email", "邮箱", "_t")
 t("Your email seems invalid", "邮箱地址无效", "_t")
 t("Age Check", "年龄确认", "_t")
-t("You need to be 16 years old or more or to have parental authorization to play this game.", "你需要年满16岁，或者得到了家长的许可，才可以游玩本游戏。", "_t")
+t("You need to be 16 years old or more or to have parental authorization to play this game.", "你需要年满16岁，或获得家长许可，才可以游玩本游戏。", "_t")
 
 ------------------------------------------------
 section "mod-boot/dialogs/ProfileSteamRegister.lua"
@@ -515,13 +515,13 @@ t([[Welcome to #GOLD#Tales of Maj'Eyal#LAST#.
 To enjoy all the features the game has to offer it is #{bold}#highly#{normal}# recommended that you register your steam account.
 Luckily this is very easy to do: you only require a profile name and optionally an email (we send very few email, maybe two a year at most).
 ]], [[欢迎来到#GOLD#马基·埃亚尔的传说#LAST#。
-为了享受游戏的全部功能，我们#{bold}#强烈#{normal}#推荐你注册你的Steam账户。
-幸运的是，这非常容易：你只需要提供用户名，邮箱可选填（我们基本上不会给你发送邮件，每年最多发送一两份）。
+为了体验游戏的全部功能，我们#{bold}#强烈#{normal}#建议你注册Steam账户。
+好在操作非常简单：你只需提供用户名，邮箱为选填项（我们极少发送邮件，每年最多一两封）。
 ]], "_t")
 t("Username: ", "用户名：", "_t")
 t("Email: ", "邮箱：", "_t")
 t("Accept to receive #{bold}#very infrequent#{normal}# (a few per year) mails about important game events from us.", "允许我们#{bold}#偶尔#{normal}#向你发送有关游戏重要新闻的邮件（每年最多只会有几封）。", "_t")
-t("You at least 16 years old, or have parental authorization to play the game.", "游玩此游戏时你已年满16岁，或已得到了家长的许可。", "_t")
+t("You at least 16 years old, or have parental authorization to play the game.", "你已年满16岁，或已获得家长许可游玩本游戏。", "_t")
 t("Register", "注册", "_t")
 t("Cancel", "取消", "_t")
 t("Privacy Policy (opens in browser)", "隐私政策（用浏览器打开）", "_t")
@@ -530,7 +530,7 @@ t("Your username is too short", "你的用户名过短", "_t")
 t("Email", "邮箱", "_t")
 t("Your email does not look right.", "你的邮件地址有问题。", "_t")
 t("Age Check", "年龄确认", "_t")
-t("You need to be 16 years old or more or to have parental authorization to play this game.", "你需要年满16岁，或者得到了家长的许可，才可以游玩本游戏。", "_t")
+t("You need to be 16 years old or more or to have parental authorization to play this game.", "你需要年满16岁，或获得家长许可，才可以游玩本游戏。", "_t")
 t("Registering...", "正在注册…", "_t")
 t("Registering on https://te4.org/, please wait...", "正在 https://te4.org/ 上注册，请稍候…", "_t")
 t("Steam client not found.", "找不到Steam客户端。", "_t")
@@ -556,7 +556,7 @@ t([[There was an error while downloading:
 ]], "_t")
 t("Downloading: ", "正在下载：", "_t")
 t("Update", "更新", "_t")
-t("All updates installed, the game will now restart", "所有更新已安装完毕，游戏现在将会重新启动", "_t")
+t("All updates installed, the game will now restart", "所有更新已安装完毕，游戏即将重新启动", "_t")
 
 ------------------------------------------------
 section "mod-boot/dialogs/ViewHighScores.lua"

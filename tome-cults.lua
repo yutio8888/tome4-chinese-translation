@@ -170,11 +170,11 @@ t("Golem becomes a Glass Golem", "傀儡变成玻璃傀儡", "_t")
 section "tome-cults/data/chats/fanged-collar.lua"
 
 t("#{italic}##GREY#You feel the creeping blackness of oblivion overtaking you. Somehow, the darkness does not completely enclose around you. Something else is here with you. You feel as though it wishes to help you. Wordlessly, it reassures you that everything will be fine and that it can help you escape your fate. You only have to say yes.#{normal}#", "#{italic}##GREY#你感到湮灭的漆黑正悄然吞没自己。不知为何，黑暗并未将你彻底笼罩。这里还有别的存在与你同在，你隐约觉得它想要帮你。它无声地安抚你，告诉你一切都会好起来，它可以助你逃脱死亡的命运——你只需答应就好。#{normal}#", "_t")
-t("Silently you agree. You want to live!", "你默默的同意了，你想活下去！", "_t")
+t("Silently you agree. You want to live!", "你默默地同意了，你想活下去！", "_t")
 t("Silently you refuse, the presence creeps you out too much.", "你默默地拒绝了，这个存在太可怕了。", "_t")
 t("#{italic}##GREY#The presence shirks back sadly, but you feel like it has respected your decision. It allows you to find the peace that only death can give.#{normal}#", "#{italic}##GREY#那个存在伤心地离开了，但是你觉得它尊重了你的选择。它让你得到了只有死亡才能给予的安宁。#{normal}#", "_t")
 t("[die]", "[你死了]", "_t")
-t("#{italic}##GREY#You do not want to die. Without a second thought, you accept its offer. Happily, the presence begins to do... something. You start to wake up and you feel life returning to your limbs. However, you have a splitting headache and your neck won't stop hurting. Just what did the presence do to bring you back from the brink?#{normal}#", "#{italic}##GREY#你可不想死。你不假思索地接受了它的提议。那个东西高兴地开始做些什么…你醒了过来，感受到生命重新充满了你的四肢。然而，你仍然感觉头痛欲裂，你的脖子也很痛。那个东西到底做了什么，把你从死亡的边缘带了回来？#{normal}#", "_t")
+t("#{italic}##GREY#You do not want to die. Without a second thought, you accept its offer. Happily, the presence begins to do... something. You start to wake up and you feel life returning to your limbs. However, you have a splitting headache and your neck won't stop hurting. Just what did the presence do to bring you back from the brink?#{normal}#", "#{italic}##GREY#你可不想死。你不假思索地接受了它的提议。那个存在欣喜地开始……做些什么。你渐渐苏醒过来，感到生机重新流回四肢。然而，你头痛欲裂，脖颈也剧痛不止。那个存在究竟做了什么，才把你从死亡边缘拉了回来？#{normal}#", "_t")
 t("...", "……", "_t")
 t("#CRIMSON#Strange... You're pretty sure you died, but you're still here. It does feel like something important is missing, however. Your neck also feels incredibly sore and you have a splitting headache. Somehow, you get the subtle impression that you shouldn't look in a mirror anytime soon.", "#CRIMSON#奇怪……你很确定自己已经死了，却依然留在这里。不过，总觉得似乎少了什么重要的东西。你的脖子酸痛无比，脑袋也痛得快要裂开。不知为何，你隐约有种直觉——最近最好别去照镜子。", "log")
 
@@ -183,7 +183,7 @@ section "tome-cults/data/chats/godfeaster-malyu-escaped.lua"
 
 t([[#DARK_SEA_GREEN##{italic}#Fresh air!#{normal}##LAST#
 Nice job! You handled yourself a lot better than I thought you would. Now, usually I get a reward... What? Why are you looking at me like that? I'm obviously the one who saved you here. It's customary for adventurers to get rewarded when they do a good deed.]], [[#DARK_SEA_GREEN##{italic}#新鲜的空气！#{normal}##LAST#
-干得好！你做得比我想象中好多了。接下来，按惯例我该得到奖励了…唔？你为什么这么看着我？很显然，我救了你。冒险者做好事的时候通常会得到奖励。]], "_t")
+干得好！你比我想象的能干多了。好了，按惯例我该拿报酬了……干嘛？你这么看着我干什么？这里明明是我救了你。冒险者做了好事总该得点报酬，这可是规矩。]], "_t")
 t("[Offer to teach her '%s'.]", "[同意教她 '%s'。]", "tformat")
 t("[Offer her stat increases.]", "[你决定增加她的属性。]", "_t")
 t("[Offer her nothing.]", "[你什么也不给她。]", "_t")
@@ -202,13 +202,13 @@ t("[try to kick your way out]", "[试着踹破它逃出去]", "_t")
 t("[try to cut your way out]", "[试着割破它逃出去]", "_t")
 t("[try to shout your way out]", "[试着喊救命]", "_t")
 t([[#DARK_SEA_GREEN##{italic}#As were starting to lose hope you hear some kind of cutting.#{normal}##LAST#
-There's someone else in here?]], [[#DARK_SEA_GREEN##{italic}#在你快要放弃希望的时候，你听到了切开东西的声音。#{normal}##LAST#
-有人在里面吗？]], "_t")
+There's someone else in here?]], [[#DARK_SEA_GREEN##{italic}#就在你快要绝望时，耳边传来一阵切割声。#{normal}##LAST#
+这里面还有别人？]], "_t")
 t("Who..what.. YES!", "是谁…什么…对！我在里面！", "_t")
 t([[#DARK_SEA_GREEN##{italic}#As the sack gets cut and you regain your mobility you see your savior is some kind of adventurer, she was probably eaten by the Godfeaster too.#{normal}##LAST#
 This thing ate you too? Hey, at least you've got company. Name's Malyu, I've been stuck in here for a few days now and had to tough it out alone. I was about to go for this thing's brain when you showed up. What say we team up and get out of here together?
-]], [[#DARK_SEA_GREEN##{italic}#袋子被割开后，你恢复了行动能力。你发现救你的人是一个冒险家，她好像也被噬神者吞下了。#{normal}##LAST#
-这个东西也吃了你？嘿，至少你有一个伴了。我的名字是马虑，我已经被困在这里好几天，不得不独自面对这一切。我本来准备破坏这个东西的大脑，结果遇到了你。我们一起离开这个地方怎么样？
+]], [[#DARK_SEA_GREEN##{italic}#袋子被割开后，你恢复了行动能力。你发现救你的是位冒险者，看来她也被噬神者吞进了肚里。#{normal}##LAST#
+这家伙也把你给吞了？嘿，至少你现在有个伴了。我叫马虑，被困在这里好几天了，一直只能孤身硬撑。我正打算去直捣这家伙的大脑，结果碰上了你。咱们联手逃出这里怎么样？
 ]], "_t")
 t("I am glad for the help, you saved me. Let's kill this thing and get out!", "感谢你的帮助，你救了我。我们一起杀了这个怪物，逃出去吧！", "_t")
 t("Malyu", "马虑", "_t")
@@ -225,22 +225,22 @@ t("..what?", "…啥啥啥？", "_t")
 t([[#YELLOW_GREEN##{bold}#The device beeps again and speaks.#{normal}##LAST#
 User's biological signature matches expected species, but does not match any identity records in database. Sending information for further analysis.
 
-User added to database. I am now your personal assistant and will help you survive until further assistance can arrive. Enabling protective electromagnetic barrier and real time health monitoring.]], [[#YELLOW_GREEN##{bold}#这个机器哔哔了几下，又说了起来。#{normal}##LAST#
-用户的生理学特征符合预期物种，但在数据库中没有记录。正在发送信息以供进一步分析。
+User added to database. I am now your personal assistant and will help you survive until further assistance can arrive. Enabling protective electromagnetic barrier and real time health monitoring.]], [[#YELLOW_GREEN##{bold}#装置再次发出哔哔声，随后说道。#{normal}##LAST#
+用户生物特征符合预期物种，但与数据库中的任何身份记录均不匹配。正在发送信息以供进一步分析。
 
-用户已添加到数据库。我现在是你的私人助理，在后续救援到来之前，我会帮助你活下去。已启动保护性电磁屏障和实时健康监测程序。]], "_t")
+用户已添加至数据库。我现在是你的私人助理，将在后续救援抵达前协助你生存下去。已启动防护性电磁屏障与实时健康监测。]], "_t")
 t("Expected species?", "预期物种？", "_t")
 t([[#YELLOW_GREEN##{bold}#The device beeps again and speaks.#{normal}##LAST#
-User's biological signature indicates dangerous degeneration of genome due to unknown factors. Sending information for further analysis.]], [[#YELLOW_GREEN##{bold}#这个机器哔哔了几下，又说了起来。#{normal}##LAST#
-由于不明原因，用户的生理特征表现出危险的基因劣化。正在发送信息以供进一步分析。]], "_t")
+User's biological signature indicates dangerous degeneration of genome due to unknown factors. Sending information for further analysis.]], [[#YELLOW_GREEN##{bold}#装置再次发出几声哔哔响，开口说道。#{normal}##LAST#
+用户生物特征显示，其基因组因不明原因出现了危险的退化。正在发送信息以供进一步分析。]], "_t")
 t("Genome?", "基因组？", "_t")
 t([[#YELLOW_GREEN##{bold}#The device beeps again and speaks.#{normal}##LAST#
-No signs of life detected. User appears to be still moving despite absence of living tissue. Sending information for further analysis.]], [[#YELLOW_GREEN##{bold}#这个机器哔哔了几下，又说了起来。#{normal}##LAST#
-没有检测到生命信号。用户看上去仍在活动，但没有活着的生物组织。正在发送信息以供进一步分析。]], "_t")
+No signs of life detected. User appears to be still moving despite absence of living tissue. Sending information for further analysis.]], [[#YELLOW_GREEN##{bold}#装置再次发出哔哔声，随后说道。#{normal}##LAST#
+未检测到生命体征。尽管缺乏活体组织，用户似乎仍在活动。正在发送信息以供进一步分析。]], "_t")
 t("Never seen an undead have you?", "你没见过不死生物吗？", "_t")
 t([[#YELLOW_GREEN##{bold}#The device beeps again and speaks.#{normal}##LAST#
-User's biological signature does not match any currently known species in database. Sending information for further analysis.]], [[#YELLOW_GREEN##{bold}#这个机器哔哔了几下，又说了起来。#{normal}##LAST#
-用户的生理学特征不符合数据库中的任何已知物种。正在发送信息以供进一步分析。]], "_t")
+User's biological signature does not match any currently known species in database. Sending information for further analysis.]], [[#YELLOW_GREEN##{bold}#装置再次发出几声哔哔响，开口说道。#{normal}##LAST#
+用户生物特征与数据库中的任何已知物种均不匹配。正在发送信息以供进一步分析。]], "_t")
 t("Database?", "数据库？", "_t")
 t("#YELLOW_GREEN##{bold}#The machine beeps twice, then goes completely silent. Any further attempts to get it to speak prove futile.#{normal}##LAST#", "#YELLOW_GREEN##{bold}#机器哔哔响了两声，随后彻底沉寂下来。之后无论怎么尝试，都再也无法让它开口了。#{normal}##LAST#", "_t")
 t("That was weird...", "真奇怪…", "_t")
@@ -406,7 +406,7 @@ section "tome-cults/data/general/grids/fortress-multiverse.lua"
 
 t("entropic breach", "熵之裂口", "entity name")
 t("Entropic Wormhole Control Orb", "熵虫洞控制球", "entity name")
-t("#CRIMSON#The entropic forces are already at work. FIGHT!", "#CRIMSON#熵已经在起作用了。战斗！", "say")
+t("#CRIMSON#The entropic forces are already at work. FIGHT!", "#CRIMSON#熵之力已开始涌动。迎战！", "say")
 t("#CRIMSON#The entropic control orb seems unresponsive...", "#CRIMSON#熵控制球似乎毫无反应……", "say")
 t("#PURPLE#Make sure you are connected and joined the main Tales of Maj'Eyal chat channel.", "#PURPLE#请确认你已连接至在线服务，并加入了《马基·埃亚尔的传说》主聊天频道。", "log")
 
@@ -540,11 +540,11 @@ t("A reddish attack cell that will crawl to you to distract you while the rest o
 t("protoplasmic controller", "原生质操控者", "entity name")
 t("Acid. Fire. Pain.", "酸液。火焰。痛苦。", "_t")
 t("dendritic hemospinner", "树突胞织血者", "entity name")
-t("This strange cell can somehow connect to Eyal itself.", "这个奇怪的细胞似乎可以通过某种方法连接到埃亚尔本身。", "_t")
+t("This strange cell can somehow connect to Eyal itself.", "这个奇怪的细胞似乎能以某种方式与埃亚尔本身相连。", "_t")
 t("acidic digestor", "酸胞消化者", "entity name")
 t("You look like nutriments.", "你看起来像是养分。", "_t")
 t("protosentient globula", "原知觉球体", "entity name")
-t("A huge globula of protoplasma. You can feel a kind of protosentience emanating from it, and you can tell it is hungry.", "一大团原生质球体。你能感觉到某种原始感知从它身上散发出来，并且能看出它很饥饿。", "_t")
+t("A huge globula of protoplasma. You can feel a kind of protosentience emanating from it, and you can tell it is hungry.", "一个巨大的原生质球体。你能感觉到它正散发出某种原始意识，也能看出它非常饥饿。", "_t")
 
 ------------------------------------------------
 section "tome-cults/data/general/npcs/corrupted_blobs.lua"
@@ -559,11 +559,11 @@ t("A reddish attack cell that will crawl to you to distract you while the rest o
 t("corrupted protoplasmic controller", "腐化的原生质操控者", "entity name")
 t("Acid. Fire. Pain.", "酸液。火焰。痛苦。", "_t")
 t("corrupted dendritic hemospinner", "腐化的树突胞织血者", "entity name")
-t("This strange cell can somehow connect to Eyal itself.", "这个奇怪的细胞似乎可以通过某种方法连接到埃亚尔本身。", "_t")
+t("This strange cell can somehow connect to Eyal itself.", "这个奇怪的细胞似乎能以某种方式与埃亚尔本身相连。", "_t")
 t("corrupted acidic digestor", "腐化的酸胞消化者", "entity name")
 t("You look like nutriments.", "你看起来像是养分。", "_t")
 t("corrupted protosentient globula", "腐化的原知觉球体", "entity name")
-t("A huge globula of protoplasma. You can feel a kind of protosentience emanating from it, and you can tell it is hungry.", "一大团原生质球体。你能感觉到某种原始感知从它身上散发出来，并且能看出它很饥饿。", "_t")
+t("A huge globula of protoplasma. You can feel a kind of protosentience emanating from it, and you can tell it is hungry.", "一个巨大的原生质球体。你能感觉到它正散发出某种原始意识，也能看出它非常饥饿。", "_t")
 
 ------------------------------------------------
 section "tome-cults/data/general/npcs/horror-special.lua"
@@ -584,17 +584,17 @@ t("A strange crystal/tear in the fabric of reality. You dare not think how it ca
 t("bursting entropic shard", "爆裂的熵之碎片", "entity name")
 t("A strange tall crystal pusling with nether energies. It's broken. Tentacles come out of it to get you! #{bold}#RUN!#{normal}#", "一块涌动着彼世能量的奇异高大水晶。它的破裂处伸出触手抓向你。#{bold}#快跑！#{normal}#", "_t")
 t("nethergate", "彼世之门", "entity name")
-t("A strange portal of nether energies, it somehow feels alive itself.", "散发着彼世能量的奇妙传送门，好像它本身是活着的。", "_t")
+t("A strange portal of nether energies, it somehow feels alive itself.", "一座涌动着彼世能量的奇异传送门，不知为何，它本身仿佛是活的。", "_t")
 t("It looks inactive and dormant for now. Maybe try to not wake it up.", "它看起来处于不活跃的休眠状态。最好不要唤醒它。", "_t")
 t("It looks active and you can feel dark energies coming out of it.", "它活动了起来，黑暗的能量从中喷涌而出。", "_t")
 t("#PURPLE#The nethergate feels a presence nearby and wakes up!", "#PURPLE#彼世之门察觉到附近的气息，苏醒了！", "logSeen")
 t("#PURPLE#The nethergate absorbs the attack and stirs, reactivating...", "#PURPLE#彼世之门吸收了攻击，躁动起来，重新激活了……", "logSeen")
 t("netherworm mass", "彼世蠕虫团", "entity name")
-t("A disgusting mass of distorted worms, slithering towards you.", "一团令人厌恶的扭曲蠕虫，正在向你爬行过来。", "_t")
+t("A disgusting mass of distorted worms, slithering towards you.", "一团令人作呕的扭曲蠕虫，正向你蠕动而来。", "_t")
 t("%s duplicates the healing forces to %s!", "%s将治疗之力复制给了%s！", "logSeen")
 t("giant netherworm", "巨大彼世蠕虫", "entity name")
 t("fearful symmetry", "恐怖的对称几何体", "entity name")
-t("A strange vortex of malevolent triangles.", "一团三角图形组成的充满恶意的漩涡。", "_t")
+t("A strange vortex of malevolent triangles.", "一道由充满恶意的三角形组成的奇异漩涡。", "_t")
 
 ------------------------------------------------
 section "tome-cults/data/general/npcs/humanoid_random_boss.lua"
@@ -2666,7 +2666,7 @@ section "tome-cults/data/talents/demented/controlled-horrors.lua"
 t("Decayed Devourers", "腐败的吞噬者", "talent name")
 t("Not enough space to invoke your horror!", "没有召唤恐魔的空间！", "logPlayer")
 t("decaying devourer", "腐败的吞噬者", "_t")
-t("A headless, round creature with stubby legs and arms.  Its body seems to be all teeth.", "一只无头怪物，它有着圆润的体型和又粗又短的四肢。它的牙齿似乎占据了整个身体。", "_t")
+t("A headless, round creature with stubby legs and arms.  Its body seems to be all teeth.", "一只无头的圆球状怪物，生着又粗又短的四肢，浑身上下似乎全是牙齿。", "_t")
 t("Summon", "召唤", "_t")
 t([[You use your bond with horrors to summon three decaying devourers for %d turns.
 The decaying horrors cannot move and will attack all hostile creatures around them. They possess the talents Bloodbath, Gnashing Teeth and Frenzied Bite.
@@ -2677,7 +2677,7 @@ Your increased damage, damage penetration, critical strike chance, and critical 
 它们将继承你的伤害加成、伤害抗性穿透、暴击几率和暴击伤害系数。]], "tformat")
 t("Decayed Bloated Horror", "腐败的浮肿恐魔", "talent name")
 t("bloated horror", "浮肿恐魔", "_t")
-t("A bulbous humanoid form floats here. Its bald, child-like head is disproportionately large compared to its body, and its skin is pock-marked with nasty red sores.", "一个臃肿的人形生物漂浮在这里。它那孩童般的光头与身体相比大得不成比例，皮肤上布满痘坑，长着狰狞的红色脓疮。", "_t")
+t("A bulbous humanoid form floats here. Its bald, child-like head is disproportionately large compared to its body, and its skin is pock-marked with nasty red sores.", "一个臃肿的人形生物漂浮在这里。它那颗孩童般的光头大得与身躯极不成比例，皮肤上坑洼遍布，长满骇人的红色恶疮。", "_t")
 t([[You use your bond with horrors to summon a decaying bloated horror for %d turns.
 The decaying horror cannot move and will attack all hostile creatures in range of it. It possesses the talents Mind Disruption and Mind Sear.
 All its primary stats will be set to %d (based on your Magic stat), life rating increased by %d, and all talent levels set to %d.  Many other stats will scale with level.
@@ -3962,11 +3962,11 @@ t("Safe Multiverse Arena for Commotion and Killing", "安全的多元宇宙骚�
 section "tome-cults/data/zones/ft-cultist/npcs.lua"
 
 t("Unspeakable Thing", "不可名状之物", "entity name")
-t("Through idiotic pride, one of the students has called this thing to your world. Thick, impenetrable darkness billows from its form, devouring all light around it. As the darkness touches you, you feel only one thing... Hunger. Bottomless, infinite hunger, as vast and unending as the void of space itself.", "一位学徒因为愚蠢的骄傲而错误地把这样东西召唤到了你的世界。深不可测的黑暗从它的形体中喷涌而出，吞噬着周围的一切光芒。当黑暗触及你的时候，你只感受到一件事…饥饿，无尽的饥饿，如同宇宙的虚空一样广阔而无穷无尽。", "_t")
+t("Through idiotic pride, one of the students has called this thing to your world. Thick, impenetrable darkness billows from its form, devouring all light around it. As the darkness touches you, you feel only one thing... Hunger. Bottomless, infinite hunger, as vast and unending as the void of space itself.", "一名学徒因愚蠢的傲慢，将这东西召唤到了你的世界。浓稠而深不可测的黑暗从它形体中喷涌而出，吞噬着周围的一切光芒。当黑暗触及你时，你只剩下一种感受……饥饿。无底而无尽的饥饿，宛如宇宙虚空般浩瀚无垠。", "_t")
 t("unknown", "未知", "entity type")
 t("unknown", "未知", "entity subtype")
 t("The Teacher", "导师", "entity name")
-t("A being from another world, or so it claims. Despite its wholly alien appearance, it is not particularly threatening nor does it appear to be malevolent. It will not say how it learned to manipulate the powers of entropy, merely stating that it has been to many different places and experienced many different things.", "这是一位来自另一个世界的生物，起码它是这么说的。尽管它的外形十分怪异，但它看上去并不怎么危险，似乎也没有恶意。它从不说出自己是怎么获得操纵熵的力量的，只是告诉你它曾经去过无数不同的地方，经历过无数不同的事情。", "_t")
+t("A being from another world, or so it claims. Despite its wholly alien appearance, it is not particularly threatening nor does it appear to be malevolent. It will not say how it learned to manipulate the powers of entropy, merely stating that it has been to many different places and experienced many different things.", "这是一个来自另一个世界的生物，起码它是这么说的。尽管它的外形十分怪异，但看上去并不怎么危险，似乎也没有恶意。它不肯透露自己是如何学会操纵熵之力量的，只是说它去过许多不同的地方，经历过许多不同的事情。", "_t")
 t("training", "训练", "entity type")
 t("dummy", "傀儡", "entity subtype")
 t("Training Dummy", "训练假人", "entity name")
@@ -4022,7 +4022,7 @@ t("dead creature", "死亡的生物", "entity name")
 t("book", "书", "entity type")
 t("book of binding", "束缚之书", "entity name")
 t("#YELLOW#You hear a terrible shriek.", "#YELLOW#你听到了一声可怕的尖叫。", "say")
-t("#CRIMSON#You hear a terrible shriek, followed by the rustling of pen and papers.", "#CRIMSON#你听到一声可怕的尖叫，接着是钢笔和纸的沙沙声。", "say")
+t("#CRIMSON#You hear a terrible shriek, followed by the rustling of pen and papers.", "#CRIMSON#你听到一声可怕的尖叫，接着是纸笔摩擦的沙沙声。", "say")
 
 ------------------------------------------------
 section "tome-cults/data/zones/ft-haze-cave/npcs.lua"
@@ -4130,7 +4130,7 @@ t("#CRIMSON#You hear a terrible shriek, followed by the rustling of pen and pape
 section "tome-cults/data/zones/ft-horrors/npcs.lua"
 
 t("The One That Writes", "写故事的东西", "entity name")
-t("Even as this creature focuses its attention on you, many of its tentacles are preoccupied with writing letters onto sheets of strange, wispy parchment. With every word it finishes, the environment around you changes its shape, objects become more defined and patches of ground appear to be more detailed. You don't want to know the ending it has planned for your story.", "即使这个生物把注意力集中在你身上，它的许多触手仍忙于在一张张奇怪而纤细的羊皮纸上书写文字。每写完一个字，你周围的环境就会改变形状，物体变得更加清晰，地面也出现更多细节。你不会想知道它为你的故事安排了什么结局。", "_t")
+t("Even as this creature focuses its attention on you, many of its tentacles are preoccupied with writing letters onto sheets of strange, wispy parchment. With every word it finishes, the environment around you changes its shape, objects become more defined and patches of ground appear to be more detailed. You don't want to know the ending it has planned for your story.", "即便这个生物将注意力集中在你身上，它的许多触手仍忙着在一张张奇异而缥缈的羊皮纸上书写文字。每写完一个词，你周围的环境便随之变形，物体变得更加清晰，地面也浮现出更多细节。你绝不会想知道它为你的故事安排了怎样的结局。", "_t")
 t("and written off the story", "并将其从故事里抹去", "_t")
 
 ------------------------------------------------
@@ -4185,7 +4185,7 @@ t("shortcut to chapter", "近路：到章节", "entity name")
 t("book", "书", "entity type")
 t("book of binding", "束缚之书", "entity name")
 t("#YELLOW#As you close the book you feel the castle shaking.", "#YELLOW#当你合上这本书时，你感到城堡在摇晃。", "say")
-t("#CRIMSON#As you close the book the castle shakes again and this time feels more ... 'solid'.", "#CRIMSON#当你合上这本书时，城堡再次颤抖，这一次感觉更加……“坚实”。", "say")
+t("#CRIMSON#As you close the book the castle shakes again and this time feels more ... 'solid'.", "#CRIMSON#当你合上这本书时，城堡再次震颤起来，这一次感觉更加……“坚实”。", "say")
 t("floor", "地板", "entity subtype")
 t("locked chest", "上锁的箱子", "entity name")
 t("Locked Chest", "上锁的箱子", "_t")
@@ -4206,9 +4206,9 @@ t("A belligerent minotaur with a frightening amount of mind powers, and armed wi
 t("The Glass Golem", "玻璃傀儡", "entity name")
 t("A huge golem-like construct made entirely out of glass. It seems to be the custodian of the whole castle and likely the key to those nice looking chests around the throne.", "这是一个完全由玻璃制成的巨大傀儡造物。它似乎是整座城堡的看守者，也很可能是打开王座周围那些漂亮宝箱的关键。", "_t")
 t("and turned into glass", "并将其变成了玻璃", "_t")
-t("#AQUAMARINE#As the Glass Golem's life dwindles too low it teleports to its throne to heal!", "#AQUAMARINE#当玻璃傀儡的生命下降到一定程度，它传送到了自己的宝座来治疗！", "say")
-t("#AQUAMARINE#As the Glass Golem's life dwindles too low it rushes toward its throne to heal!", "#AQUAMARINE#当玻璃傀儡的生命下降到一定程度，它冲向了自己的宝座来治疗！", "say")
-t("#AQUAMARINE#As the Glass Golem's life dwindles too low it rushes toward its throne but hits a glass wall instead!", "#AQUAMARINE#当玻璃傀儡的生命下降到一定程度，它冲向了自己的宝座，结果撞到了玻璃墙！", "say")
+t("#AQUAMARINE#As the Glass Golem's life dwindles too low it teleports to its throne to heal!", "#AQUAMARINE#玻璃傀儡的生命值已降至过低，它传送回自己的宝座以恢复生命！", "say")
+t("#AQUAMARINE#As the Glass Golem's life dwindles too low it rushes toward its throne to heal!", "#AQUAMARINE#玻璃傀儡的生命值已降至过低，它冲向自己的宝座以恢复生命！", "say")
+t("#AQUAMARINE#As the Glass Golem's life dwindles too low it rushes toward its throne but hits a glass wall instead!", "#AQUAMARINE#玻璃傀儡的生命值已降至过低，它冲向自己的宝座，却一头撞上了玻璃墙！", "say")
 
 ------------------------------------------------
 section "tome-cults/data/zones/ft-illusory-castle/objects.lua"
@@ -4305,7 +4305,7 @@ t("exit to reality", "返回现实", "entity name")
 t("book", "书", "entity type")
 t("book of binding", "束缚之书", "entity name")
 t("#YELLOW#You hear a terrible shriek.", "#YELLOW#你听到了一声可怕的尖叫。", "say")
-t("#CRIMSON#You hear a terrible shriek, followed by the rustling of pen and papers.", "#CRIMSON#你听到一声可怕的尖叫，接着是钢笔和纸的沙沙声。", "say")
+t("#CRIMSON#You hear a terrible shriek, followed by the rustling of pen and papers.", "#CRIMSON#你听到一声可怕的尖叫，接着是纸笔摩擦的沙沙声。", "say")
 
 ------------------------------------------------
 section "tome-cults/data/zones/ft-yaech/npcs.lua"
@@ -4356,7 +4356,7 @@ section "tome-cults/data/zones/godfeaster/zone.lua"
 
 t("The Godfeaster", "噬神者", "_t")
 t("The Godfeaster (Alcove)", "噬神者（凹室）", "_t")
-t("#OLIVE_DRAB#You can feel tremors in the worm.. A gastric wave is coming! Dodge to an alcove!", "#OLIVE_DRAB#你能感觉到虫子在颤抖……一波胃液来了！躲进凹室！", "say")
+t("#OLIVE_DRAB#You can feel tremors in the worm.. A gastric wave is coming! Dodge to an alcove!", "#OLIVE_DRAB#你能感觉到蠕虫体内传来震颤……一波胃液涌来了！快躲进凹室！", "say")
 t("#OLIVE_DRAB#The gastric wave is upon you!", "#OLIVE_DRAB#胃液冲向了你！", "say")
 t("digestive sack", "消化袋", "_t")
 
@@ -4449,7 +4449,7 @@ t("One of the tentacle tree has awakened!", "其中一棵触手树活起来了�
 t("dragon", "龙", "entity type")
 t("scourge", "天谴", "entity subtype")
 t("Kroltar the Scourge", "天灾巨龙库洛塔", "entity name")
-t("Kroltar, the mightiest fire wyrm to have ever walked Eyal. It was said that a group of dwarves had slain him, but something has taken up residence in the once proud creature's body, reanimating it into a twisted new lifeform.", "库洛塔，埃亚尔历史上最强大的火龙。据说一群矮人杀死了他，但某种东西占据了这个曾经骄傲的巨龙的躯体，使其复苏成了一种扭曲的新生命形态。", "_t")
+t("Kroltar, the mightiest fire wyrm to have ever walked Eyal. It was said that a group of dwarves had slain him, but something has taken up residence in the once proud creature's body, reanimating it into a twisted new lifeform.", "库洛塔，埃亚尔历史上最强大的火龙。据说一群矮人曾杀死了他，但某种存在占据了这头昔日骄傲巨龙的躯体，使其复生为一种扭曲的新生命形态。", "_t")
 t("and fed to the corrupt writhing tentacles", "并将其喂给了腐化的扭动触手", "_t")
 
 ------------------------------------------------
@@ -4510,11 +4510,11 @@ section "tome-cults/data/zones/town-kroshkkur/npcs.lua"
 
 t("horror", "恐魔", "entity type")
 t("eldritch", "骇异", "entity subtype")
-t("Destroy @himher@!", "摧毁@himher@！", "_t")
+t("Destroy @himher@!", "消灭@himher@！", "_t")
 t("drem cultist", "德瑞姆邪教徒", "entity name")
 t("A drem cultist.", "一位德瑞姆邪教徒。", "_t")
 t("drem seeker of knowledge", "德瑞姆知识探求者", "entity name")
-t("A drem in long red robes, minding its own business.", "一位身穿红袍的德瑞姆，正在自顾自地做自己的事。", "_t")
+t("A drem in long red robes, minding its own business.", "一位身穿红袍的德瑞姆，正只顾着做自己的事。", "_t")
 t("disfigured creature", "畸形生物", "entity name")
 t("A vaguely humanoid shape, wandering around to some unknown goals.", "一个隐约呈人形的生物，怀着某些不为人知的目的四处游荡。", "_t")
 t("That Which Teaches History", "教历史的东西", "entity name")
@@ -4889,7 +4889,7 @@ t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as thi
 t("Select a properties set", "选择属性", "_t")
 t("Select properties set #{bold}#\"%s\"#{normal}# ?", "选择属性#{bold}#\"%s\"#{normal}#？", "tformat")
 t("Error!", "错误！", "_t")
-t("The gizmocombobulator of the font seems to have failed, you have not been billed.", "牺牲之泉的组合装置失败了，你没有因此被扣款。", "_t")
+t("The gizmocombobulator of the font seems to have failed, you have not been billed.", "牺牲之泉的组合装置似乎失灵了，你并未被扣费。", "_t")
 
 ------------------------------------------------
 section "tome-cults/overload/mod/dialogs/ForbiddenTome.lua"
@@ -4970,9 +4970,9 @@ t([[Thank you for purchasing #CRIMSON#Forbidden Cults#WHITE#, the third expansio
 To begin your adventures as a half horror simply create a character with the class #LIGHT_GREEN#Writhing One#WHITE# (in the Demented category).
 
 Have fun lashing your tentacle at your foes!
-]], [[感谢你购买#CRIMSON#禁忌邪教#WHITE#，马基·埃亚尔的传说第三个扩展包。
+]], [[感谢你购买#CRIMSON#禁忌邪教#WHITE#，《马基·埃亚尔的传说》的第三个扩展包。
 
-要想以半恐魔的身份开始冒险，只需创建一个#LIGHT_GREEN#苦痛者#WHITE#（位于疯狂系）职业的角色。
+要想以半恐魔的身份开始冒险，只需创建一个职业为#LIGHT_GREEN#苦痛者#WHITE#（疯狂系）的角色。
 
 尽情用触手抽打你的敌人吧！
 ]], "_t")
@@ -4999,7 +4999,7 @@ section "tome-cults/superload/mod/dialogs/ProphecyRevelation.lua"
 
 t("Revelation", "天启", "_t")
 t([[You may empower the chosen prophecy with Revelation, causing it to grant you a powerful beneficial effect.
-]], [[你可以使用天启强化选中的预言，令其使你获得一个强大的加成。
+]], [[你可以使用天启强化选中的预言，使其为你提供强大的增益效果。
 ]], "_t")
 t("Talent", "技能", "_t")
 t("#{bold}#Choose a talent#{normal}#", "#{bold}#选择一个技能#{normal}#", "_t")

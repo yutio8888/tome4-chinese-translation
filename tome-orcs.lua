@@ -317,8 +317,8 @@ section "tome-orcs/data/chats/destructicus-lead.lua"
 t([[#LIGHT_GREEN#*Several loyal Orcs are eagerly waiting outside the palace to meet you; one steps forward, handing you a set of keys.  The word 'DESTRUCTICUS' is etched into one.*#WHITE#
 Chief @playername@!  The Giants are fleeing, and we intercepted a scout carrying this!  We believe they can be used with...  well, you should see for yourself!  Please, come with us to the mountains just south of Kruk Pride!
 #LIGHT_GREEN#*This sounds important.  You should probably head there right away!*#WHITE#]], [[#LIGHT_GREEN#*数名忠诚的兽人在宫殿外急切地等待着你；其中一名兽人走上前，交给你一串钥匙，其中一把上刻着“毁灭号”。*#WHITE#
-@playername@首领！巨人们在逃跑，我们截住了一名侦察兵，他身上带着这个！我们认为它是用于……算了，您应该亲自来看看！请跟我们来克鲁克部落南边的山脉！
-#LIGHT_GREEN#*这听起来非常重要，你应该马上过去*#WHITE#]], "_t")
+@playername@首领！巨人们正在逃跑，我们截住了一名侦察兵，从他身上搜出了这个！我们觉得这能用来……算了，您还是亲自来看看吧！请跟我们去克鲁克部落南边的山脉！
+#LIGHT_GREEN#*这听起来非常重要，你应该马上过去！*#WHITE#]], "_t")
 t("Lead the way.", "带路吧。", "_t")
 
 ------------------------------------------------
@@ -329,20 +329,20 @@ t("Fire Imp", "火焰小鬼", "_t")
 t("Steam Giant Airship", "蒸汽巨人飞船", "_t")
 t("#LIGHT_GREEN#*#{bold}#DESTRUCTICUS, IMPOLITE PENETRATOR OF THE SKY#{normal}# stands before you, and as much as it pains you to admit it, Kaltor's advertisement wasn't flattering enough.  This may be the most unreasonably lethal device you've ever seen.  The sunlight, gleaming off its voratun body, seems dull compared to the intensely glowing mass of unstable runes on its tip; its surface has the ornate grooves of a metal that has been psionically reforged through hours of migraine-inducing concentration.  The bayonet mounted on the launching tube just seems like gloating.  This particular model appears to be equipped with an enclosed, fireproof booth around its control panel, and a built-in tea dispenser in said booth, which your fellow orcs have already taken the liberty of filling with looted Dwarven ale.  It is truly a thing of beauty.*#WHITE#", "#LIGHT_GREEN#*#{bold}#毁灭号，无礼的天空穿透者#{normal}# 矗立在你面前。尽管不愿承认，你也不得不说，卡托尔的广告还是把它的威力说小了。这或许是你见过杀伤力最离谱的装置。阳光映照在它的沃瑞钽躯壳上，与尖端那团炽烈发光的不稳定符文相比顿时黯然失色；它的金属表面布满华丽的纹槽——那是历经数小时令人头痛欲裂的专注，以心灵力量重塑金属留下的痕迹。发射管上加装的刺刀简直像是在炫耀。这个型号似乎还为控制面板配备了密封防火的操作舱，舱内还装有一台茶水机，而你的兽人同胞们早已擅自往里面灌满了抢来的矮人麦酒。这真是一件美得惊人的造物。*#WHITE#", "_t")
 t("[continue]", "[继续]", "_t")
-t("#LIGHT_GREEN#*You enter the booth, sit down, and insert the key.  #{bold}#DESTRUCTICUS, IMPOLITE PENETRATOR OF THE SKY#{normal}# whirrs to life, its base slightly rotating underneath you.  A strange beaded panel slides in front of you, pins pushing out and pulling back by magnetic force to display the outline of an airship (and a tiny speck), and the words #{italic}#\"AERIAL TARGETS FOUND: 2.\"#{normal}#*#WHITE#", "#LIGHT_GREEN#*你进入了操作室，坐好，插入钥匙。#{bold}#毁灭号，无礼的天空穿透者#{normal}# 嗡嗡作响地启动了，基座在你身下微微转动。一块奇怪的针阵面板滑到你面前，针脚在磁力作用下伸出又缩回，显示出飞船的轮廓（以及一个小黑点）与以下短语：#{italic}#“发现空中目标-数目：2”。#{normal}#*#WHITE#", "_t")
+t("#LIGHT_GREEN#*You enter the booth, sit down, and insert the key.  #{bold}#DESTRUCTICUS, IMPOLITE PENETRATOR OF THE SKY#{normal}# whirrs to life, its base slightly rotating underneath you.  A strange beaded panel slides in front of you, pins pushing out and pulling back by magnetic force to display the outline of an airship (and a tiny speck), and the words #{italic}#\"AERIAL TARGETS FOUND: 2.\"#{normal}#*#WHITE#", "#LIGHT_GREEN#*你走进操作舱，坐下并插入钥匙。#{bold}#毁灭号，无礼的天空穿透者#{normal}# 发出嗡鸣声启动了，基座在你身下微微转动。一块奇怪的针阵面板滑到你面前，针脚在磁力作用下伸出缩回，浮现出一艘飞船的轮廓（以及一个小黑点）和一行字：#{italic}#“发现空中目标：2。”#{normal}#*#WHITE#", "_t")
 t([[#LIGHT_GREEN#*#{italic}#"OBTAINING SCRYING LOCK...  OBTAINED."#{normal}#
  
 The beaded panel is suddenly awash with colors, showing the colossal interior of the airship.  Steam Giant families huddle and weep, sorting through the few belongings they could take with them when fleeing; a guard sits on a pile of luggage and storage crates, head in her hands.  The view pans around the cabin, and you see a few crew members hurrying between the captain's quarters and the engine room, pausing to take worried glances out the window - at you.
  
 This airship appears to be evacuating what's left of the Atmos Tribe.  With the press of a single button, you could eradicate the Steam Giant species forever.
  
-You press a button labelled #{italic}#"SELECT NEXT TARGET"#{normal}#, and the panel shifts to show a very lost and very confused Fire Imp, flying in the air near nothing of importance.  Firing on it would have little effect whatsoever, aside from showing off DESTRUCTICUS's power in the most harmless way possible.*#WHITE#]], [[#LIGHT_GREEN#*#{italic}#"获取侦测锁定中……已获取。"#{normal}#
+You press a button labelled #{italic}#"SELECT NEXT TARGET"#{normal}#, and the panel shifts to show a very lost and very confused Fire Imp, flying in the air near nothing of importance.  Firing on it would have little effect whatsoever, aside from showing off DESTRUCTICUS's power in the most harmless way possible.*#WHITE#]], [[#LIGHT_GREEN#*#{italic}#"正在建立侦测锁定……已锁定。"#{normal}#
 
-针阵面板突然充满色彩，显示出飞船内部的广阔空间。蒸汽巨人一家家挤在一起哭泣，整理着逃离时仅能带走的少量财物；一名守卫双手抱头，坐在一堆行李和储物箱上。视角在船舱内移动，你看见一些成员在船长室和引擎室之间匆忙往返，偶尔停下来，忧虑地瞥向窗外——看向你。
+针阵面板突然浮现出绚丽的色彩，映出飞船内部广阔的船舱。蒸汽巨人一家家挤在一起哭泣，整理着逃离时仅能带走的少量财物；一名守卫双手抱头，坐在一堆行李和储物箱上。视角在船舱内移动，你看见几名船员在船长室和引擎室之间匆忙往返，偶尔停下来，忧虑地瞥向窗外——看向你。
 
-飞船似乎正在疏散气之部族的残余成员。只要按下一个按钮，你将能永久摧毁蒸汽巨人这个种族。
+这艘飞船似乎正在疏散气之部族的残余成员。只要按下一个按钮，你就能将蒸汽巨人一族永远抹除。
 
-你按下标着 #{italic}#"选择下个目标"#{normal}# 的按钮，面板显示出一个迷茫而困惑的火焰小鬼，正在空中飞行，附近没有任何重要目标。向它开火，除了以最无害的方式炫耀毁灭号的力量，几乎不会造成任何影响。*#WHITE#]], "_t")
+你按下标着 #{italic}#"选择下个目标"#{normal}# 的按钮，面板切换显示出一只彻底迷路、满脸困惑的火焰小鬼，正在空中飞行，附近没有任何重要目标。向它开火，除了以最无害的方式炫耀毁灭号的威力，几乎不会造成任何影响。*#WHITE#]], "_t")
 t("[shoot down the airship]", "[击落飞船]", "_t")
 t("[shoot down the imp]", "[击落小鬼]", "_t")
 t("#LIGHT_GREEN#*Are you SURE you want to ERADICATE THE STEAM GIANTS?*#WHITE#", "#LIGHT_GREEN#*你确认要消灭蒸汽巨人么？*#WHITE#", "_t")
@@ -374,15 +374,15 @@ It impacts, and your vision is filled with an enormous, multicolored explosion. 
  
 Taking a swig from a freshly-dispensed mug of ale, you switch the now-empty #{bold}#DESTRUCTICUS, IMPOLITE PENETRATOR OF THE SKY#{normal}#'s targeting controls over to the airship, and you see the giants cheering and hugging, crying in joy and relief.  A few wonder aloud if you meant to do that, but most recognize it as the display of mercy that it is.
  
-As the secondary charges go off, the ongoing pyrotechnic display acts as a celebratory signal to the Steam Giants, the Orcs, and anyone else who may be watching: The war is over.  Var'Eyal, and the Orcs who now own it, will know peace for the first time in millennia.*#WHITE#]], [[#LIGHT_GREEN#*不……你不会像图库纳国王、太阳骑士和许多其他人那样堕入深渊。这些难民构不成威胁，很长时间内都不可能成为威胁……但也许最好让他们充分意识到你的力量，明白你本可以轻易毁灭他们，并向他们展示这一切，让他们铭记：他们能活下来，全靠你的仁慈。
+As the secondary charges go off, the ongoing pyrotechnic display acts as a celebratory signal to the Steam Giants, the Orcs, and anyone else who may be watching: The war is over.  Var'Eyal, and the Orcs who now own it, will know peace for the first time in millennia.*#WHITE#]], [[#LIGHT_GREEN#*不……你不会像图库纳国王、太阳骑士和许多其他人那样堕入深渊。这些难民构不成威胁，很长时间内也不可能成为威胁……但最好还是让他们充分见识你的力量，明白你本可以轻而易举地毁灭他们，并借一场展示让他们铭记：他们能活下来，全靠你的仁慈。
 
-你瞄准了火焰小鬼，令武器开火。伴随着巨大的轰鸣声和一道火光，#{bold}#毁灭号，无礼的天空穿透者#{normal}#朝那只越来越惊慌的小鬼冲过去。它惊恐无比，试图躲避，而#{bold}#毁灭号，无礼的天空穿透者#{normal}#随之修正了行进路线，直到小鬼彻底放弃，沮丧地耸了耸肩。在导弹的轰鸣声中，你听不见占卜面板的声音，不过从那只小鬼的嘴型看，你相当确定它在说“这简直荒谬透顶”。
+你瞄准火焰小鬼，发射了武器。伴随着巨大的轰鸣和一道火光，#{bold}#毁灭号，无礼的天空穿透者#{normal}#朝那只越来越惊慌的小鬼直扑过去。它惊恐万分，向一旁闪避，而#{bold}#毁灭号，无礼的天空穿透者#{normal}#随即修正航线紧追不舍，直到小鬼彻底放弃，沮丧地耸了耸肩。在导弹的轰鸣声中，你听不见占卜面板里的动静，但从那只小鬼的嘴型看，你相当确定它在说“这简直荒谬透顶”。
 
-导弹命中，一场巨大的五彩爆炸充满了你的视野。碎片坠落在荒芜的山顶，没有造成危害，整个大陆都能听见巨大的爆鸣声。
+导弹命中目标，一场巨大的五彩爆炸充满了你的视野。弹片与残骸无害地坠落在荒芜的山顶，震耳欲聋的爆鸣回荡在整个大陆上空。
 
-喝了一大口刚打好的麦芽酒后，你把已经打空的#{bold}#毁灭号，无礼的天空穿透者#{normal}#的瞄准画面切换到飞船上，看见巨人们欢呼拥抱，喜极而泣。少数人大声猜测你是不是故意的，但大多数人都明白这是仁慈的表示。
+喝了一大口刚打好的麦芽酒后，你将已发射完毕的#{bold}#毁灭号，无礼的天空穿透者#{normal}#瞄准画面切换回飞船，看见巨人们正欢呼拥抱、喜极而泣。有几个巨人大声猜测你是不是故意的，但大多数人都明白，这是你在手下留情。
 
-当次级装药引爆时，这场持续的烟火盛宴成为向蒸汽巨人、兽人以及所有可能在看的人发出的庆祝信号：战争结束了。瓦·埃亚尔，以及如今拥有它的兽人们，将迎来数千年来的第一次和平。*#WHITE#]], "_t")
+随着次级装药接连引爆，这场持续的焰火盛宴成了向蒸汽巨人、兽人以及所有旁观者发出的庆祝信号：战争结束了。瓦·埃亚尔，以及如今主宰它的兽人们，将迎来数千年来的第一次和平。*#WHITE#]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/john-surrender.lua"
@@ -420,10 +420,10 @@ section "tome-orcs/data/chats/john-worldmap.lua"
 
 t([[#LIGHT_GREEN#*As you approach you recognize Outpost Leader John. But there is a kind of terrible darkness, you can feel his hatred crystallize the air.*#WHITE#
 @playername@. You malevolent creature! #{bold}#YOU KILLED HER! YOU MURDEROUS DOG!#{normal}#
-You #{italic}#dare#{normal}# carry her ring around like a trophy! I can feel it on you. Give it back! DIE!]], [[#LIGHT_GREEN#*当你靠近时，你认出了那是前哨站首领约翰。但他身边环绕着可怕的黑暗，你能感受到他的仇恨令空气结晶。*#WHITE#
-@playername@ 你这个残忍的畜生！#{bold}#你杀了她！你这条残忍的狗！#{normal}#
-你 #{italic}#竟敢#{normal}# 把她的戒指当作战利品带在身上！我能感觉到它在你身上。还给我！受死吧！]], "_t")
-t("Oh you liked that paladin lady? I loved killing her!", "你喜欢那个女圣骑士？我爱死杀她的感觉了", "_t")
+You #{italic}#dare#{normal}# carry her ring around like a trophy! I can feel it on you. Give it back! DIE!]], [[#LIGHT_GREEN#*走近后，你认出那是前哨站首领约翰。但他周身笼罩着可怕的黑暗，你能感受到他的仇恨仿佛令空气都凝结了。*#WHITE#
+@playername@，你这个恶毒的畜生！#{bold}#你杀了她！你这头嗜血的恶犬！#{normal}#
+你 #{italic}#竟敢#{normal}# 把她的戒指当作战利品带在身上！我能感觉到它就在你身上。还给我！受死吧！]], "_t")
+t("Oh you liked that paladin lady? I loved killing her!", "哦，你喜欢那个女圣骑士？杀她的时候我可痛快极了！", "_t")
 t("She left me no choice; I had to protect #{bold}#my#{normal}# people.", "她令我别无选择；我必须保护 #{bold}#我的#{normal}# 族民。", "_t")
 t("Whatever.", "无所谓。", "_t")
 t("Whatever.", "无所谓。", "chat_john-worldmap")
@@ -433,8 +433,8 @@ t("What?", "什么？", "_t")
 section "tome-orcs/data/chats/kaltor-entry.lua"
 
 t([[#LIGHT_GREEN#*As you open the door to the shop, you are greeted by a pair of Steam Giant guards, staring at you and holding their steamguns tightly, at the ready but not aimed at you.*#WHITE#
-No sudden moves, @playername@. Kaltor's orders are to consider you a customer for now. Try anything foolish, and you'll be a live demonstration for his newest guns instead.  Understand?]], [[#LIGHT_GREEN#*当你打开商店大门时，两名蒸汽巨人守卫迎了上来。他们盯着你，手中紧握蒸汽枪，随时准备开火，但并没有瞄准你。*#WHITE#
-别乱动，@playername@。卡托尔命令我们暂时将你视为顾客。做蠢事的话，你就会成为他新枪的活体演示。明白了么？]], "_t")
+No sudden moves, @playername@. Kaltor's orders are to consider you a customer for now. Try anything foolish, and you'll be a live demonstration for his newest guns instead.  Understand?]], [[#LIGHT_GREEN#*你推开商店大门，两名蒸汽巨人守卫迎了上来。他们紧盯着你，手里紧握蒸汽枪，随时准备开火，但尚未瞄准你。*#WHITE#
+别乱动，@playername@。卡托尔吩咐过，眼下把你当顾客看。但要是敢耍什么花招，你就会成为他最新枪械的活体试射靶子。明白了吗？]], "_t")
 t("I have gold, you have equipment. This doesn't need to be any more complicated than that.", "我有钱，你们有装备。事情就这么简单。", "_t")
 t("Those are some pretty fancy guns. Think it'll be hard to get your blood out of the gears?", "这些枪挺花哨的。你觉得把你们的血从齿轮里清出来会很费劲吗？", "_t")
 t([[#LIGHT_GREEN#*She smiles, relieved but also slightly disappointed.*#WHITE#
@@ -449,14 +449,14 @@ t("[fight]", "[战斗]", "_t")
 ------------------------------------------------
 section "tome-orcs/data/chats/kaltor-shop.lua"
 
-t("Finally a practical giant! Show me your wares.", "终于来了一位有理性的巨人！给我看看你的货。", "_t")
-t("Die giant scum! For Kruk! For Garkul! For the Pride!", "死吧，巨人渣渣！为了克鲁克！为了加库尔！为了部落", "_t")
+t("Finally a practical giant! Show me your wares.", "总算遇到一位识时务的巨人了！给我看看你的货。", "_t")
+t("Die giant scum! For Kruk! For Garkul! For the Pride!", "受死吧，巨人渣滓！为了克鲁克！为了加库尔！为了部落！", "_t")
 t("No need for shopping now.", "现在不需要购物。", "_t")
 t([[#LIGHT_GREEN#*A well-dressed giant stands in front of you, covered in expensive jewelry; judging from the poorly-fastened clasp on his necklace, you can assume he acquired it all fairly recently.  He grins as he leans down over the counter to get a good view of you.*#WHITE#
 Ah, welcome, @playername@! #LIGHT_GREEN#*he yells in a voice loud enough to catch the attention of all in the shop, as he lifts his head to look around.*#WHITE# Yes, you heard me right, @playername@! The very same one who's been running rampant through the Vaporous Emporium is coming to ME for armaments! I don't think I could've asked for a stronger endorsement! #LIGHT_GREEN#*He looks back down to you, leaning over the counter to point out a glass display case loaded with exotic weaponry and armor.*#WHITE#
-Well, I'm not one to turn down anyone with gold, and seeing as you've already made me rich, I'll even give you a discount, down to my pre-attack prices. #LIGHT_GREEN#*He leans in uncomfortably close, staring you in the eyes.* #WHITE#Or, if you came to do here what you did in the Emporium... #LIGHT_GREEN#*He directs his glare toward the multiple well-armed guards staring at you and standing still on the sides of the room.*#WHITE# I'm sure my #{italic}#emergency safety measures#{normal}# would just #{italic}#love#{normal}# an opportunity to try out their shiny new toys.]], [[#LIGHT_GREEN#*一名衣着讲究的巨人站在你面前，戴满昂贵的珠宝；从他没扣紧的项链扣来看，你猜测这些珠宝都是他最近才弄到的。他微笑着从柜台往下看，注视着你。*#WHITE#
-哦，欢迎，@playername@! #LIGHT_GREEN#*他的声音大得让店里所有人都听见，同时他抬起头张望四周。*#WHITE# 是的，听见了么，@playername@！就是那个在蒸汽商场猖獗无比的家伙，他到我这来买装备了！我认为不会有比这更好的宣传了！#LIGHT_GREEN#*他转过头看你，指向一个装满异种武器和护甲的玻璃展台。*#WHITE#
-好吧，我不会拒绝任何带着钱过来的人。既然你已经让我赚了不少钱，我甚至可以给你打个折，降到进攻前的价格。#LIGHT_GREEN#*他靠得过近，让你感觉不太舒服。他直视着你的眼睛。*#WHITE#或者，如果你来这里是想重演你在蒸汽商场干的事情……#LIGHT_GREEN#*他把凌厉的目光转向房间两侧那些装备精良、正盯着你且纹丝不动的警卫。*#WHITE#我相信我的#{italic}#紧急安全措施#{normal}#一定#{italic}#非常乐意#{normal}#找机会试试他们闪亮的新玩具。]], "_t")
+Well, I'm not one to turn down anyone with gold, and seeing as you've already made me rich, I'll even give you a discount, down to my pre-attack prices. #LIGHT_GREEN#*He leans in uncomfortably close, staring you in the eyes.* #WHITE#Or, if you came to do here what you did in the Emporium... #LIGHT_GREEN#*He directs his glare toward the multiple well-armed guards staring at you and standing still on the sides of the room.*#WHITE# I'm sure my #{italic}#emergency safety measures#{normal}# would just #{italic}#love#{normal}# an opportunity to try out their shiny new toys.]], [[#LIGHT_GREEN#*一名衣着讲究的巨人站在你面前，浑身戴满昂贵的珠宝；从他没扣紧的项链扣来看，你猜测这些东西多半是最近才弄到手的。他咧嘴一笑，俯身伏在柜台上打量着你。*#WHITE#
+哦，欢迎，@playername@！#LIGHT_GREEN#*他大声嚷道，声音响得足以吸引店里所有人的注意，同时抬起头环顾四周。*#WHITE# 没错，你们没听错，就是@playername@！就是那个在蒸汽商场大闹一番的家伙，竟然到我这儿来买装备了！我可找不出比这更有说服力的招牌了！#LIGHT_GREEN#*他重新低下头看你，俯过柜台指向一个摆满珍稀武器与护甲的玻璃展柜。*#WHITE#
+好吧，我从不拒绝任何带着金币上门的客人。既然你已经让我发了一笔横财，我甚至可以给你打个折，恢复到袭击前的价格。#LIGHT_GREEN#*他凑得太近，令人颇感不适，直勾勾地盯着你的眼睛。*#WHITE#或者，如果你来这里是想重演你在蒸汽商场干的好事……#LIGHT_GREEN#*他将凌厉的目光转向房间两侧——数名全副武装、纹丝不动的警卫正死死盯着你。*#WHITE#我相信我的#{italic}#紧急安全措施#{normal}#一定#{italic}#非常乐意#{normal}#借此机会试试他们闪亮的新玩具。]], "_t")
 t([[Welcome back, @playername@!  You see this, customers?  This fearsome, savage master of battle was so impressed by my products that he came back for more!
 #LIGHT_GREEN#*He points to a new poster on the wall next to him, showing your face and the caption #{bold}#"KALTOR: THE CHOICE OF DESTROYERS!"#{normal}#*#WHITE#
 
@@ -468,7 +468,7 @@ t([[#LIGHT_GREEN#*Kaltor is busy packing some of his goods away in crates; he ha
 	Make it quick, @playername@. Not to be rude, but there's a private airship out there with my name on it, and I'd rather have a bird's-eye view of what you're about to do than a front-row seat.]], [[#LIGHT_GREEN#*卡托尔忙着打包货物；他将箱子递给一个工人，由工人从后门搬出去，然后转过头和你说话。*#WHITE#
 	快点吧，@playername@。无意冒犯，但外面有一艘为我准备的私人飞船，我宁愿在上面鸟瞰你要做的事情，也不想坐在前排近距离观赏。]], "_t")
 t([[#LIGHT_GREEN#*He frowns in mock disappointment, as he presses a button on his stylish coat; it hisses, and you hear motors whirring*#WHITE#
-Oh, what a pity.  Guards?  Ten thousand gold to whoever gets the killing blow.  Store credit, of course.]], [[#LIGHT_GREEN#*他假装失望地皱起眉头，按下外套上的按钮。它发出嘶嘶声，你听见引擎的轰鸣。*#WHITE#
+Oh, what a pity.  Guards?  Ten thousand gold to whoever gets the killing blow.  Store credit, of course.]], [[#LIGHT_GREEN#*他假装失望地皱起眉头，按下外套上的按钮；外套随即发出嘶嘶声，接着传出马达嗡嗡运转的声音。*#WHITE#
 真遗憾。警卫？谁杀了他，就有一万金的赏钱。当然，只能在本店消费。]], "_t")
 t("DEATH!", "去死吧！", "_t")
 
@@ -491,8 +491,8 @@ t("No thanks.", "不用了，谢谢。", "_t")
 section "tome-orcs/data/chats/metash.lua"
 
 t([[#LIGHT_GREEN#*Before you stands an impressive undead minotaur.*#WHITE#
-I would like to talk to you.]], [[#LIGHT_GREEN#*在你面前站着一位引人注目的亡灵米诺陶。*#WHITE#
-我有一些话想对你说。]], "_t")
+I would like to talk to you.]], [[#LIGHT_GREEN#*一位气势非凡的亡灵米诺陶站在你面前。*#WHITE#
+我想和你谈谈。]], "_t")
 t("Yes?", "嗯？", "_t")
 t("Your clan is free Metash, the tyrant is no more.", "梅塔什，你的氏族被解放了，暴君已经不复存在。", "_t")
 t("Not now.", "以后再说。", "_t")
@@ -500,7 +500,7 @@ t("Soft-foot of the Kruk, I come to give you a warning, an apology, and a plea f
 t("[listen]", "[听他说话]", "_t")
 t("The rest of us have fled, hiding in caverns across the peninsula...  I cannot in good conscience ask you to face certain death before his magic for our sakes, but striking first may be the only way to save your people.  He appears to be stalling the invasion, buying you some time, but if you cannot catch him off-guard before he finally commits to it...  I've seen his power cut through a mountain like it was a leaf, soft-foot.  There can be no victory against that kind of magic.  Run, hide, and hope he falls victim to an accident or loses the remaining fragments of his sanity that keep him capable of casting spells.", "我们其余族人都已逃离，藏身在半岛各处的洞穴里……凭良心说，我无法为了我们，要求你去他的魔法面前白白送死；但先发制人或许是拯救你族人的唯一办法。他似乎在拖延入侵，为你争取了一些时间，可若你不能在他真正大举进攻前打他个措手不及……软脚者，我亲眼见过他的力量像刺穿树叶一样洞穿山脉。面对那种魔法，根本毫无胜算。快逃吧，藏起来，只盼他遭遇不测，或者彻底丧失仅存的理智，再也无法施法。", "_t")
 t("I will check it out", "我要去看看", "_t")
-t("We of the Krimbul Clan have faced our near-certain deaths all too many times, even after our hearts stopped beating; this is the first time we have been shown the kindness of utter salvation by an outsider.  Those who were not enthralled by Nektosh and are not delusionally faithful to his \"cause\" will reclaim the Mana Caves in time; until then, we will join your Pride in your revolution.  You have liberated us, and we will not rest until you are freed of your oppressors as well.", "我们克里布尔部族曾无数次直面几乎注定的死亡，哪怕是在我们的心脏停止跳动之后；然而，这是第一次有外人善意地彻底拯救了我们。那些未被纳克托什蛊惑、也未执迷于他的“事业”的人，终将收复魔法洞穴。在此之前，我们将加入你的部落，参与你的革命。你解放了我们，在你们脱离压迫者之前，我们都不会停下脚步。", "_t")
+t("We of the Krimbul Clan have faced our near-certain deaths all too many times, even after our hearts stopped beating; this is the first time we have been shown the kindness of utter salvation by an outsider.  Those who were not enthralled by Nektosh and are not delusionally faithful to his \"cause\" will reclaim the Mana Caves in time; until then, we will join your Pride in your revolution.  You have liberated us, and we will not rest until you are freed of your oppressors as well.", "我们克里布尔部族曾无数次直面近乎必死的绝境，哪怕在心脏停止跳动之后亦是如此；但这是第一次有外人施以善意，将我们彻底拯救。那些未被纳克托什蛊惑、也未执迷于他那“事业”的族人，终将收复魔法洞穴。在此之前，我们将加入你的部落，投身你的革命。你解放了我们，在你们也摆脱压迫者之前，我们绝不停歇。", "_t")
 t("Thanks.", "多谢。", "_t")
 t("Thanks.", "多谢。", "chat_metash")
 t("Hail, @playername@!", "嘿，@playername@！", "_t")
@@ -510,7 +510,7 @@ t([[I came here to warn the Kruk Pride of the threat Nektosh poses and ask for t
 Unfortunately, they cannot afford to spare the warriors to retake the Mana Caves from that tyrant, and I need to stay here to help them defend their land.  The task of freeing our clan is in your hands, when you feel ready for it.]], [[我来这里是为了提醒克鲁克部落警惕独角者纳克托什的威胁，并请求他们的帮助。但他们有更迫切的威胁需要处理……我们应该帮他们抵抗蒸汽巨人。他们是唯一尊重我们、顾及我们尊严的人，如果他们被气之部族或者联合王国摧毁，下一个就是我们。他们的成功就是我们的生存希望。
 
 不幸的是，他们现在没有空闲的战士来帮我们从暴君手中夺回魔法洞穴。我需要留在这保护他们。解放我们氏族的任务就交给你了，等你准备好了再去吧。]], "_t")
-t("Nektosh claims he is the invincible, omnipotent descendant of a unicorn, but I don't believe that bull for a second.  While the great magical power that suddenly awakened within him is as fearsome as it is insanity-inducing,  he has yet to use it to make a shield or teleport himself, and even with his all-powerful beam, his aim isn't always perfect...  I think he has a weakness he's trying to hide.  Fight with courage, fellow Whitehoof, and the Krimbul Clan may be free once more!", "独角者纳克托什声称他是无可战胜无所不能的独角兽后裔。但他说的每一句话我都不信。尽管他体内突然觉醒的魔法力量既强大得可怕又令人疯狂，但他还从未用它制造过护盾或传送自己；即便使用他那全能的射线，他的准头也不总是那么准……我想他有个想要隐藏的弱点。勇敢战斗吧，我的白蹄伙伴，克里布尔部族也许就能重获自由！", "_t")
+t("Nektosh claims he is the invincible, omnipotent descendant of a unicorn, but I don't believe that bull for a second.  While the great magical power that suddenly awakened within him is as fearsome as it is insanity-inducing,  he has yet to use it to make a shield or teleport himself, and even with his all-powerful beam, his aim isn't always perfect...  I think he has a weakness he's trying to hide.  Fight with courage, fellow Whitehoof, and the Krimbul Clan may be free once more!", "独角者纳克托什声称自己是所向披靡、无所不能的独角兽后裔，可他那套鬼话我一句也不信。尽管他体内突然觉醒的魔法力量既可怕又令人发狂，但他从未用它制造过护盾或传送自己；即便是他那威力无穷的射线，也并非次次都能打准……我觉得他一定藏着什么弱点。勇敢战斗吧，白蹄同胞，克里布尔部族或许就能重获自由！", "_t")
 t("I will!", "我会的！", "_t")
 t("I will!", "我会的！", "chat_metash")
 t([[He...  he found a wand?  And he realized it was running dry, but only after taking over the tribe?  I pity him, but I cannot forgive him for being willing to sacrifice so many Whitehooves and Orcs to escape the consequences of his brief lapse into madness...  still, as a personal request I ask that you not tell others of his last thoughts.  The Nektosh we once knew saved our tribe from the corrupted magic deep under Eyal; he deserves to, at worst, be remembered as one who tragically succumbed to its influence.
@@ -585,7 +585,7 @@ t("Learn", "学习", "_t")
 t([[Antimagic talents are very special. To learn one means you will never be able to use arcane powered items or talents again.
 Do you still wish to take this path?]], [[反魔法技能是非常特殊的。你学习后将不能使用奥术装备和法术技能。
 确定要学习么？]], "_t")
-t("Very well. We can teach you a talent (unlocking the talent category is separate). Which do you want?", "很好，我们可以教你一个技能（解锁该技能树是另一回事）。你想要哪个？", "_t")
+t("Very well. We can teach you a talent (unlocking the talent category is separate). Which do you want?", "很好。我们可以教你一个技能（解锁该技能树需另计）。你想选哪个？", "_t")
 t("[Improve %s by +%d]", "[提升 %s +%d]", "tformat")
 t("Very well. We can increase one of your core stats by 4, which one?", "很好，我们能让你的一项属性提高4点。你想选哪项？", "_t")
 
@@ -856,8 +856,8 @@ section "tome-orcs/data/general/npcs/ritch-extended.lua"
 t("insect", "昆虫", "entity type")
 t("ritch", "里奇", "entity subtype")
 t([[Ritches are giant insects native to the arid wastes of the southern parts of the Far East.
-Vicious predators, they inject corrupting diseases into their foes, and their sharp claws cut through most armours.]], [[里奇是原产于远东南部干旱地区的一种巨型昆虫。
-它们是凶残的猎食者，会将腐败的疾病注入敌人体内，锋利的爪子能刺穿大部分盔甲。]], "_t")
+Vicious predators, they inject corrupting diseases into their foes, and their sharp claws cut through most armours.]], [[里奇是原生于远东南部干旱荒原的巨型昆虫。
+它们是凶残的捕食者，能将令人腐化的疫病注入敌人体内，锋利的爪子足以刺穿大多数盔甲。]], "_t")
 t("ritch larva", "里奇幼虫", "entity name")
 t("ritch hunter", "里奇猎手", "entity name")
 t("ritch hive mother", "里奇巢母", "entity name")
@@ -888,9 +888,9 @@ t("steam", "蒸汽", "entity subtype")
 t("necropsych's ghost", "通灵师的鬼魂", "entity name")
 t("undead", "亡灵", "entity type")
 t("ghost", "幽灵", "entity subtype")
-t("The spirit of a recently deceased necropsych. It moans painfully but seems impervious to most worldly things.", "这是一个近期死亡的通灵师的灵魂。它痛苦地哀鸣着，但似乎不受大多数凡俗之物影响。", "_t")
+t("The spirit of a recently deceased necropsych. It moans painfully but seems impervious to most worldly things.", "这是一名新近死去的通灵师之魂。它痛苦地哀鸣着，但似乎不受大多数凡俗之物影响。", "_t")
 t("steam giant necropsych", "蒸汽巨人通灵师", "entity name")
-t("Covered in arcane runes of death, this steam giant means business.", "这个被死亡符文所覆盖的蒸汽巨人是个大麻烦。", "_t")
+t("Covered in arcane runes of death, this steam giant means business.", "这名浑身布满死亡奥术符文的蒸汽巨人可不好惹。", "_t")
 t("#LIGHT_DARK#As %s falls you see its spirit rising for revenge.", "#LIGHT_DARK#%s倒下时，你看到其灵魂升起，前来复仇。", "logSeen")
 t("steam giant blood carver", "蒸汽巨人血雕者", "entity name")
 t("Blood seems to ooze from the towering giant, yet seemingly to no ill effect.", "尽管血液不停地从这个高大的巨人身上渗出，他看上去却没有任何不适。", "_t")
@@ -905,7 +905,7 @@ t("This steam giant is carrying a powerful looking gun.", "这个蒸汽巨人拿
 t("steam giant gunslinger", "蒸汽巨人快枪手", "entity name")
 t("This steam giant carries a steamgun in each hand.", "这个蒸汽巨人双手各拿着一把蒸汽枪。", "_t")
 t("steam giant flameshot", "蒸汽巨人火焰射手", "entity name")
-t("This steam giant carries a steamgun in each hand. The barrels appear to be flaming.", "这个蒸汽巨人双手各拿着一把枪管在燃烧的蒸汽枪。", "_t")
+t("This steam giant carries a steamgun in each hand. The barrels appear to be flaming.", "这个蒸汽巨人双手各持一把蒸汽枪，枪管似乎正燃着火焰。", "_t")
 t("retaliator of Atmos", "气之部族复仇者", "entity name")
 t("This steam giant carries a steamgun in each hand. She is here to eliminate any and all aggression towards the Atmos tribe.", "这个蒸汽巨人双手各持一把蒸汽枪。她来此是为了粉碎一切针对气之部族的进犯。", "_t")
 
@@ -915,9 +915,9 @@ section "tome-orcs/data/general/npcs/steam-giant-warrior.lua"
 t("giant", "巨人", "entity type")
 t("steam", "蒸汽", "entity subtype")
 t("steam giant guard", "蒸汽巨人守卫", "entity name")
-t("This titanic figure walks towards you, a massive sword and shield in each hand.", "这个拿着巨型剑盾的庞大人形正在向你走来。", "_t")
+t("This titanic figure walks towards you, a massive sword and shield in each hand.", "这具庞大如山的身影手持巨型剑盾，正向你走来。", "_t")
 t("steam giant berserker", "蒸汽巨人狂战士", "entity name")
-t("This steam giant carries a massive greatsword with both hands, and you see a cloud of thick steam enveloping the blade.", "这个蒸汽巨人双手拿着一柄无比庞大的大剑，你看到剑刃被厚厚的蒸汽云团包裹着。", "_t")
+t("This steam giant carries a massive greatsword with both hands, and you see a cloud of thick steam enveloping the blade.", "这个蒸汽巨人双手握着一柄无比庞大的大剑，只见一团浓密的蒸汽包裹着剑刃。", "_t")
 t("steam giant yeti rider", "蒸汽巨人雪人骑士", "entity name")
 t("Riding atop a massive armored yeti, this steam giant wields a huge greatsword.", "这个拿着大剑的蒸汽巨人骑在一只重甲雪人身上。", "_t")
 
@@ -931,7 +931,7 @@ t("This eight legged mechanical construct looks suspiciously like a spider. A hu
 t("mecharachnid flame thrower", "机械蛛喷火者", "entity name")
 t("This eight legged mechanical construct looks suspiciously like a spider. The huge flame thrower mounted on its back however is definitively un-spider-like.", "这个八足机械构造体看起来很像蜘蛛，但背上安装的巨型火焰喷射器显然一点也不像蜘蛛该有的东西。", "_t")
 t("mecharachnid destroyer", "机械蛛毁灭者", "entity name")
-t("This eight legged mechanical construct looks suspiciously like a spider. An armed to the teeth, well, mandibles, spider.", "这是个看上去很像蜘蛛的八腿机械构造体。一个武装到牙齿，呃，颚部的蜘蛛。", "_t")
+t("This eight legged mechanical construct looks suspiciously like a spider. An armed to the teeth, well, mandibles, spider.", "这是个看上去很像蜘蛛的八腿机械构造体——一只武装到牙齿，呃，武装到颚部的蜘蛛。", "_t")
 t("mecharachnid repairbot", "机械蛛维修机器人", "entity name")
 t("This eight legged mechanical construct looks suspiciously like a spider. It seems to be more concerned by its fellow arachnids than by you.", "这是个看上去很像蜘蛛的八腿机械构造体。比起你，它似乎更关心它的同胞们。", "_t")
 
@@ -966,7 +966,7 @@ t("The shield of this soldier glows with a bright light. You see a golden sun en
 t("sun paladin", "太阳骑士", "entity name")
 t("The shield and sword of this soldier glow with a bright light. You see a golden sun engraved in the shield's center.", "这个士兵的盾牌与剑都闪耀着强光。你看到盾牌的中央雕刻着一个金色的太阳。", "_t")
 t("sunwall vindicator", "太阳堡垒维护者", "entity name")
-t("This mean looking soldier of the Sunwall holds steady his big two handed weapon, looking dangerously at you.", "这个看上去十分凶恶的太阳堡垒士兵稳稳地握着一柄双手剑，他正在用危险的目光看着你。", "_t")
+t("This mean looking soldier of the Sunwall holds steady his big two handed weapon, looking dangerously at you.", "这个神情凶恶的太阳堡垒士兵稳稳握着他的大型双手武器，正目光凶险地盯着你。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/npcs/titan.lua"
@@ -974,9 +974,9 @@ section "tome-orcs/data/general/npcs/titan.lua"
 t("giant", "巨人", "entity type")
 t("titan", "泰坦", "entity subtype")
 t("titan battlesmasher", "泰坦碎颅者", "entity name")
-t("This creature looks like one of the steam giants, but nastier, bigger and somehow corrupted by unknown forces. Oh and it is wielding a huge maul too!", "这个生物看上去像是一个蒸汽巨人，但是更巨大，更恶心，并且被某种未知力量腐化了。天啊，他还拿着一个巨锤！", "_t")
+t("This creature looks like one of the steam giants, but nastier, bigger and somehow corrupted by unknown forces. Oh and it is wielding a huge maul too!", "这个生物看上去像蒸汽巨人，但更庞大、更凶恶，不知为何被某种未知力量腐化了。哦对了，它手里还挥舞着一柄巨锤！", "_t")
 t("titanic horror", "泰坦恐魔", "entity name")
-t("While a titan usually look like a corrupted steam giant, this one looks more like a giant-sized horrific mass of living flesh.", "尽管一般的泰坦看上去像是一个堕落的蒸汽巨人，这一个看上去更像是一个巨人大小的恐怖血肉团块。", "_t")
+t("While a titan usually look like a corrupted steam giant, this one looks more like a giant-sized horrific mass of living flesh.", "尽管一般的泰坦看起来像腐化的蒸汽巨人，但眼前这一个更像是一大团巨人般庞大的可怖活体血肉。", "_t")
 t("titan searing seer", "泰坦炙热先知", "entity name")
 t("Wreathed in arcane flames you can feel the intense psionic forces ripping at your mind emanating from this titan.", "被奥术烈焰缠绕的泰坦散发出强烈的灵能力量，正撕扯着你的心灵。", "_t")
 t("titan vile spewer", "泰坦呕吐魔", "entity name")
@@ -1014,7 +1014,7 @@ t("A skeletal drake hatchling; not too powerful by itself, but if it's anything 
 t("undead drake", "亡灵飞龙", "entity name")
 t("A skeletal drake, armed with a deadly breath weapon and nasty claws.", "一只骷髅飞龙，有着致命的吐息和可怕的利爪。", "_t")
 t("undead wyrm", "亡灵巨龙", "entity name")
-t("The skeleton of a long-lived wyrm, armed with a deadly breath weapon and nasty claws.", "一只活了很久的巨龙的骷髅，有着致命的吐息和可怕的利爪。", "_t")
+t("The skeleton of a long-lived wyrm, armed with a deadly breath weapon and nasty claws.", "一具古老巨龙的骸骨，有着致命的吐息和可怕的利爪。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/npcs/whitehooves.lua"
@@ -1028,7 +1028,7 @@ t("This big undead minotaur is carrying a nasty looking hammer, imbued with ligh
 t("whitehoof invoker", "白蹄唤魔者", "entity name")
 t("Vortexes of sickly arcane energies circle this great undead frame.", "病态的奥术能量漩涡环绕着这具庞大的亡灵躯体。", "_t")
 t("whitehoof hailstorm", "白蹄霜雹使", "entity name")
-t("The air seems to freeze and wither around this terrible undead.", "看上去这个可怕的死灵身周的空气都冻结凋零了。", "_t")
+t("The air seems to freeze and wither around this terrible undead.", "这个可怕亡灵周身的空气仿佛都随之冻结、枯萎。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/npcs/yeti.lua"
@@ -1040,9 +1040,9 @@ t("This humanoid form is coated with a thick white fur.", "这个类人生物身
 t("yeti", "雪人", "entity name")
 t("This large humanoid form is coated with a thick white fur.", "这个大型的类人生物身上长着厚实的白毛。", "_t")
 t("yeti warrior", "雪人勇士", "entity name")
-t("This huge humanoid form is coated with a thick white fur, with large, vicious claws. It looks angry.", "这个巨大的类人生物身上长着厚实的白毛，和危险的巨爪。他看上去十分愤怒。", "_t")
+t("This huge humanoid form is coated with a thick white fur, with large, vicious claws. It looks angry.", "这个巨大的类人生物浑身覆着厚实的白毛，生着凶险的巨爪。它看上去十分愤怒。", "_t")
 t("yeti demolisher", "雪人摧毁者", "entity name")
-t("This huge humanoid form is coated with a thick white fur, with large, vicious claws. Will you welcome the embrace of its large muscular arms?", "这个巨大的类人生物身上长着厚实的白毛，和危险的巨爪。你会喜欢被他肌肉满满的双臂拥抱一下吗？", "_t")
+t("This huge humanoid form is coated with a thick white fur, with large, vicious claws. Will you welcome the embrace of its large muscular arms?", "这个巨大的类人生物浑身覆着厚实的白毛，生着凶险的巨爪。你愿意迎接它那双肌肉虬结的手臂的拥抱吗？", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/objects/boss-artifacts.lua"
@@ -1673,12 +1673,12 @@ I guess it probably grinds things pretty well.]], [[这件奇异装置是一位�
 也就是说，那里的一切都朝相反的方向旋转。
 我猜它绞碎东西的效果应该相当不错。]], "_t")
 t("scroll", "卷轴", "_t")
-t("This parchment contains some lore.", "这张卷轴里包含了一些手札。", "_t")
+t("This parchment contains some lore.", "这张卷轴上记载着一些手札。", "_t")
 t("time-warped paper scrap", "被时间扭曲的纸片", "_t")
 t("It came a long way away!", "它远道而来！", "_t")
 t("Screw that!", "去他的！", "_t")
 t("Oh, for the love of...  You're way too busy to deal with this nonsense.  You rev up Mirrorazor again, re-syncing it with the Mirror Universe, and toss the note back in.  A different note flies out the other side, miraculously not torn to shreds by the massive difference in planetary rotations.", "哦，拜托……你忙得根本没空理会这些胡言乱语。你再次启动镜面剃刀，让它与镜像宇宙重新同步，然后把纸条扔了回去。另一张纸条从另一侧飞出，竟奇迹般地没有被两颗行星巨大的自转速度差撕成碎片。", "_t")
-t("#LIGHT_BLUE#Mirrorazor shudders as a note falls out from a different timeline!", "#LIGHT_BLUE#镜面剃刀颤动着，从里面抛出了一张来自另一条时间线的纸片！", "saySimple")
+t("#LIGHT_BLUE#Mirrorazor shudders as a note falls out from a different timeline!", "#LIGHT_BLUE#镜面剃刀一阵颤动，从中掉出一张来自另一条时间线的纸条！", "saySimple")
 t("5 turns after use, mirror yourself across the map (centered around the location you were standing when activated).", "使用后5回合，将自己镜像传送到对侧（以激活时所站的位置为中心）。", "_t")
 t("Razorlock", "连锁刀片", "entity name")
 t("interlocked steamsaws", "连锁在一起的蒸汽链锯", "_t")
@@ -6874,7 +6874,7 @@ t("schematic: Rogue's Gallery", "配方：盗贼画廊", "entity name")
 section "tome-orcs/data/zones/cave-hatred/zone.lua"
 
 t("Cave of Hatred", "仇恨洞穴", "_t")
-t("#CRIMSON#You feel a great power nearby!", "#CRIMSON#你觉得附近有强大的力量！", "saySimple")
+t("#CRIMSON#You feel a great power nearby!", "#CRIMSON#你感受到附近有一股强大的力量！", "saySimple")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/dominion-port/grids.lua"
@@ -6903,10 +6903,10 @@ t("chest (plundered)", "被洗劫的箱子", "_t")
 section "tome-orcs/data/zones/dominion-port/npcs.lua"
 
 t("Admiral Korbek", "海军上将库贝克", "entity name")
-t("This old troll stands tall and proud in somewhat ornate clothing; it's clear he is an important figure. He holds in his right hand a wicked looking blade, and in his left hand what seems to be an antique handgun.", "这只年长的巨魔昂首挺胸，身穿华丽的服装；不用说，他一定是一个重要人物。他右手持一把邪恶长剑，左手拿着一把古色古香的手枪。", "_t")
+t("This old troll stands tall and proud in somewhat ornate clothing; it's clear he is an important figure. He holds in his right hand a wicked looking blade, and in his left hand what seems to be an antique handgun.", "这只年长的巨魔身穿颇为华丽的服饰，昂首挺胸，显然是个重要人物。他右手握着一柄外形凶戾的利刃，左手则拿着一把看似古老的手枪。", "_t")
 t("reptile", "爬行动物", "entity type")
 t("mutant snake", "变异蛇", "entity name")
-t("This snake seems to... thrive... in the polluted water of the sewers.", "这种蛇看起来在这片污染的下水道里…生活得很兴旺嘛。", "_t")
+t("This snake seems to... thrive... in the polluted water of the sewers.", "这条蛇似乎在下水道污浊的积水里……活得挺滋润。", "_t")
 t("Captured Yeti Behemoth", "被捕获的雪人巨兽", "entity name")
 t("This yeti towers over even the trolls. Blind rage maddens its eyes.", "这只巨大的雪人远远高出附近的巨魔，极度的狂怒让它变得疯狂。", "_t")
 
@@ -6960,10 +6960,10 @@ t("human", "人类", "entity subtype")
 t("High Sun Paladin Aeryn", "高阶太阳骑士艾琳", "entity name")
 t("A beautiful woman, clad in shining plate armour. Power radiates from her.", "一位身披闪亮板甲的美丽女子，周身散发着强大的力量。", "_t")
 t("#LIGHT_RED#%s concentrates and casts a powerful shield!", "#LIGHT_RED#%s集中力量，召唤出强力的护盾！", "_t")
-t("#GOLD#Before she falls, Aeryn manages to cast a powerful shield!", "#GOLD#在她倒下前，艾琳召唤出强力的护盾！", "saySimple")
+t("#GOLD#Before she falls, Aeryn manages to cast a powerful shield!", "#GOLD#艾琳在倒下前设法施放了一道强力护盾！", "saySimple")
 t("halfling pyremaster", "半身人火魔导师", "entity name")
 t("halfling", "半身人", "entity subtype")
-t("This tiny ball of fiery hatred came to the Sunwall as reinforcement from the Allied Kingdoms. He shall regret it!", "这个满怀炽烈仇恨的小家伙是联合王国派来增援太阳堡垒的援军。他会为此后悔的！", "_t")
+t("This tiny ball of fiery hatred came to the Sunwall as reinforcement from the Allied Kingdoms. He shall regret it!", "这个满怀炽烈仇恨的小家伙是联合王国派来增援太阳堡垒的。他会为此后悔的！", "_t")
 t("shalore liberator", "永恒精灵解放者", "entity name")
 t("shalore", "永恒精灵", "entity subtype")
 t("A powerful shalore brawler that came to the Sunwall as reinforcement from the Allied Kingdoms. He shall regret it!", "一名强大的永恒精灵格斗家，由联合王国派来增援太阳堡垒。他会为此后悔的！", "_t")
@@ -7028,7 +7028,7 @@ section "tome-orcs/data/zones/gem/npcs.lua"
 t("Haze Commander Parmor", "阴霾指挥官帕默", "entity name")
 t("The Commander of the G.E.M. this noble looking giant looks down upon you in contempt. She wields two huge rotating saws still covered in various horror entrails.", "G.E.M.的指挥官。这位气度高贵的巨人正满怀轻蔑地俯视着你。她双持两把巨大的旋转圆锯，上面还沾满各种恐魔的内脏。", "_t")
 t("Half-Mechanized Yeti", "半机械化雪人", "entity name")
-t("Whoever tortured and tormented this yeti did an amazing job of pain and destruction. As you gaze upon its fur you notice several vital spots reinforced with stralite plating. One of its arms has been replaced with a steamsaw.", "不管是谁折磨了这只雪人，此人在制造痛苦与破坏方面可谓干得出色。当你凝视它的皮毛时，你注意到它身上有几处要害部位用蓝锆石装甲板加固过。它的一只手臂也被换成了蒸汽链锯。", "_t")
+t("Whoever tortured and tormented this yeti did an amazing job of pain and destruction. As you gaze upon its fur you notice several vital spots reinforced with stralite plating. One of its arms has been replaced with a steamsaw.", "不管是谁折磨了这只雪人，都堪称制造痛苦与破坏的行家。细看它的皮毛，你会发现几处要害部位用蓝锆石装甲板加固过，而它的一条手臂更是被换成了蒸汽链锯。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/gem/objects.lua"
@@ -7092,8 +7092,8 @@ t("humanoid", "人形生物", "entity type")
 t("halfling", "半身人", "entity subtype")
 t("Mindwall", "意念之墙", "entity name")
 t("You should be parked with the others!", "你应该和其他人一样被我关起来！", "_t")
-t("You have no place in this new world!", "你们在新世界里没有位置！", "_t")
-t("Your mind looks delicious...", "你的精神很美味…", "_t")
+t("You have no place in this new world!", "这个新世界里没有你们的容身之地！", "_t")
+t("Your mind looks delicious...", "你的心智看起来真美味……", "_t")
 t("I hunger for more brains...", "我想要更多大脑…", "_t")
 t("#YELLOW#Mindwall focuses his thoughts on your mind.  You feel extremely confused.", "#YELLOW#意念之墙用意志干扰你的精神。你陷入了极度混乱之中。", "logPlayer")
 t("immovable", "静态类", "entity type")
@@ -7274,8 +7274,8 @@ t("construct", "构装体", "entity type")
 t("mechanical", "机械", "entity subtype")
 t("steam defence turret", "蒸汽防御炮台", "entity name")
 t([[This appears to be mechanized pedestal.
-Two steamguns mounted on its top constantly swivel back and forth, seeking enemies of the Atmos.]], [[这似乎是机械化的底座。
-两把蒸汽枪安装在它的顶部，不断来回旋转，寻找气之部族的敌人。]], "_t")
+Two steamguns mounted on its top constantly swivel back and forth, seeking enemies of the Atmos.]], [[这似乎是一座机械基座。
+顶部架着两把蒸汽枪，正不断来回转动，搜寻气之部族的敌人。]], "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/palace-fumes/objects.lua"
@@ -7308,7 +7308,7 @@ t("paradox %s", "悖论的%s", "_t")
 t("humanoid", "人形生物", "entity type")
 t("human", "人类", "entity subtype")
 t("Maltoth the Mad", "疯狂者玛尔托斯", "entity name")
-t("This wretched human seems stuck in temporal flux.", "这个可怜的人似乎在时间的洪流中被困住了。", "_t")
+t("This wretched human seems stuck in temporal flux.", "这个可怜的人类似乎困在了时间乱流之中。", "_t")
 t("and dispersed across the timelines", "并将其分散到各个世界线", "_t")
 
 ------------------------------------------------
@@ -7347,7 +7347,7 @@ t("A very strong near-sentient tree, which has become infected with crystalline 
 t("giant", "巨人", "entity type")
 t("treant", "树人", "entity subtype")
 t("Crystallized Primal Root", "晶化原始之根", "entity name")
-t("This once great primal tree has been infused and corrupted by crystals growing wildly all over it. Such a terrible end.", "这棵曾经伟大的原始树木，已被在其全身疯狂生长的水晶浸染并腐化。真是可怕的结局。", "_t")
+t("This once great primal tree has been infused and corrupted by crystals growing wildly all over it. Such a terrible end.", "这棵曾经伟大的原始古树，浑身疯长着水晶，已遭其浸染并腐化。真是可怕的结局。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/primal-forest/objects.lua"
@@ -7438,7 +7438,7 @@ But there it is, half alive, half dead but you can feel his thoughts in your hea
 神话说，这位神被夏·图尔人杀死，而夏·图尔人本身也不过是个神话。
 但他就在这里，半生半死，而你能在脑海中感受到他的思维，没有错：#{bold}#已死之神就在这里！#{normal}#]], "_t")
 t("Amakthel's Mouth", "阿马克泰尔的嘴", "entity name")
-t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s叫着：“你逃不掉的！”", "saySimple")
+t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s大喊道：“你逃不掉的！”", "saySimple")
 t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s大喊道：“你逃不掉的！”", "log")
 t("Amakthel's Eye", "阿马克泰尔的眼睛", "entity name")
 t("spiked tentacle", "尖刺触手", "entity name")
@@ -7450,7 +7450,7 @@ t("A single malevolent eye is set atop this tentacle. And it watches you.", "触
 t("Sher'Tul High Priest", "夏·图尔高阶祭司", "entity name")
 t("shertul", "夏·图尔", "entity subtype")
 t("So they do exist! Sher'Tul! The stuff of myth and legends. The stuff of terror. The stuff of nightmares. The stuff of unlimited power. The race that turned on the gods of old and actually won. This one seems intent on resurrecting Amakthel, the most powerful of all the gods. You do not know why but this cannot happen or all Orcs, and the world, will be doomed.", "原来他们真的存在！夏·图尔！神话与传说中的存在，恐怖与噩梦的化身，拥有无尽力量——这个种族曾反叛远古诸神，而且真的赢了。这个夏·图尔似乎执意要复活众神中最强大的阿马克泰尔。你说不清为什么，但这件事绝不能发生，否则所有兽人乃至整个世界都将万劫不复。", "_t")
-t("#CRIMSON#%s awakens and empowers %s!", "#CRIMSON#%s醒来了，强化了%s！", "saySimple")
+t("#CRIMSON#%s awakens and empowers %s!", "#CRIMSON#%s苏醒过来，强化了%s！", "saySimple")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/slumbering-caves/objects.lua"
@@ -7519,7 +7519,7 @@ section "tome-orcs/data/zones/sunwall-observatory/npcs.lua"
 
 t("elf", "精灵", "entity subtype")
 t("Star Gazer", "观星者", "entity name")
-t("This astromancer radiates the power of all celestial bodies. You can discern a distinct elven shape under the hood and robes.", "这个星术师散发着所有天体的力量。你可以在兜帽和长袍下辨认出清晰的精灵身形。", "_t")
+t("This astromancer radiates the power of all celestial bodies. You can discern a distinct elven shape under the hood and robes.", "这名星术师散发着诸般天体的力量。在兜帽与长袍之下，你能清晰辨认出精灵的身形。", "_t")
 t("Astral-Infused Yeti", "星辰雪人", "entity name")
 t("You wonder how this yeti can have wandered so far from its native habitat in the Clork Peninsula. You also wonder what happened to it that produced the celestial energies-wielding creature you angrily marching towards you.", "你不禁好奇，这只雪人怎么会离开克拉克半岛的原生栖息地，游荡到如此遥远的地方。你还想知道，它究竟经历了什么，才变成眼前这个驾驭天体能量、正愤怒地向你走来的生物。", "_t")
 
@@ -7698,9 +7698,9 @@ t("Guards!", "卫兵！", "_t")
 t("Help!", "救命！", "_t")
 t("steam giant commoner", "蒸汽巨人平民", "entity name")
 t("Pockets of gold jingle around the waist of this giant.", "巨人的腰间传来了金币的叮当响。", "_t")
-t("You won't get my gold!", "别想要拿到我的钱！", "_t")
+t("You won't get my gold!", "休想抢走我的金币！", "_t")
 t("steam giant scribe", "蒸汽巨人书记员", "entity name")
-t("This well-dressed giant is is covered in ink smudges and looks somewhat alarmed.", "这个精心打扮的巨人身上满是墨水的污渍，看起来有些惊慌。", "_t")
+t("This well-dressed giant is is covered in ink smudges and looks somewhat alarmed.", "这个衣着考究的巨人身上沾满墨渍，看起来有些惊慌。", "_t")
 t("Stay back, I'm warning you!", "退后，我警告你！", "_t")
 t("High Guard Talosis", "高阶守卫泰勒西斯", "entity name")
 t("This heavily armored steam giant carries a gun in each hand. The gun in his right hand is ornate and well worn.", "这个身穿重甲的蒸汽巨人双手各持一把枪，右手的枪装饰华丽，显然已使用多年。", "_t")
@@ -8164,7 +8164,7 @@ t("I've changed my mind.", "我改变主意了。", "_t")
 t("Which kind of item would you like ?", "你想要哪种类型的装备？", "_t")
 t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种既定的结局没有任何作用。", "_t")
 t([[Do you want to name your item?
-%s]], [[你想要命名你的物品吗？
+%s]], [[你想给这件物品命名吗？
 %s]], "tformat")
 t("Yes, please.", "是的。", "_t")
 t("Name your item", "为你的装备命名", "_t")
@@ -8226,10 +8226,10 @@ t("#FFD700#St. power#FFFFFF#: ", "#FFD700#蒸汽强度#FFFFFF#：", "_t")
 t("Kruk Invasion", "克鲁克入侵", "_t")
 t("You can not recall until you have placed the bomb at the tunnel's end!", "你只有在隧道尽头放置炸弹之后，才能启用回归之杖！", "_t")
 t("scroll", "卷轴", "_t")
-t("This parchment contains some lore.", "这张卷轴里包含了一些手札。", "_t")
+t("This parchment contains some lore.", "这张卷轴上记载着一些手札。", "_t")
 t("time-warped paper scrap", "被时间扭曲的纸片", "_t")
 t("It came a long way away!", "它远道而来！", "_t")
-t("#LIGHT_BLUE#Spacetime shudders for an instant as a note falls out from a different timeline!", "#LIGHT_BLUE#时空发生了一瞬间的震动，一张纸条从另一个时间线掉了出来！", "saySimple")
+t("#LIGHT_BLUE#Spacetime shudders for an instant as a note falls out from a different timeline!", "#LIGHT_BLUE#时空骤然震颤了一瞬，一张纸条从另一条时间线掉落出来！", "saySimple")
 t("You gain %0.2f gold from the melting of %s.", "你回收了%s，获得了%0.2f金币。", "log", {2,1})
 t("When you close the inventory window, all items in the APE will be melted.", "当你关闭物品栏的时候，提取仪里面的所有物品都会被分解。", "_t")
 t("melt down", "融解", "_t")

@@ -381,8 +381,8 @@ section "engine/engine/Game.lua"
 
 t("Screenshot taken!", "屏幕截图已保存", "_t")
 t([[Screenshot should appear in your Steam client's #LIGHT_GREEN#Screenshots Library#LAST#.
-Also available on disk: %s]], [[屏幕截图将会保存在你Steam客户端的#LIGHT_GREEN#截图库#LAST#中。
-也保存在硬盘上：%s]], "tformat")
+Also available on disk: %s]], [[屏幕截图将保存在你 Steam 客户端的#LIGHT_GREEN#截图库#LAST#中。
+同时也会保存在本地硬盘：%s]], "tformat")
 t("File: %s", "文件：%s", "tformat")
 
 ------------------------------------------------
@@ -421,7 +421,7 @@ section "engine/engine/Module.lua"
 
 t("Beta Addons Disabled", "Beta版插件已禁用", "_t")
 t([[This beta version is meant to be tested without addons, as such the following ones are currently disabled:
-#GREY#]], [[本Beta版本设计上用于纯原版测试环境，因此，以下插件被自动禁用：
+#GREY#]], [[本 Beta 版本旨在无插件环境下进行测试，因此以下插件目前已禁用：
 #GREY#]], "_t")
 t("#{italic}##PINK#Addons developers can still test their addons by enabling developer mode.#{normal}#", "#{italic}##PINK#插件开发者可以通过开启开发者模式继续测试他们的插件。#{normal}#", "_t")
 t([[Total playtime of all registered players:%s
@@ -432,7 +432,7 @@ t("#LIGHT_BLUE#%s#WHITE# is one of the top five played classes", "#LIGHT_BLUE#%s
 t("#CRIMSON#%s#WHITE# is one of the top ten killers", "#CRIMSON#%s#WHITE#是十大杀手之一", "tformat")
 t("#LIGHT_BLUE#%s#WHITE# is one of the top ten race/class combo", "#LIGHT_BLUE#%s#WHITE#是十大种族/职业组合之一", "tformat")
 t("There are currently %d people playing online", "当前有%d人在线游玩", "tformat")
-t("The character's vault has registered a total of #RED#%d#WHITE# character's deaths", "官网角色库中记录了#RED#%d#WHITE#个角色的死亡", "tformat")
+t("The character's vault has registered a total of #RED#%d#WHITE# character's deaths", "官网角色库已累计记录#RED#%d#WHITE#次角色死亡", "tformat")
 t("The character's vault has registered a total of #LIGHT_BLUE#%d#WHITE# winners for the current version", "官网角色库中已记录#LIGHT_BLUE#%d#WHITE#名在当前版本通关的角色", "tformat")
 t("The latest donator is #LIGHT_GREEN#%s#WHITE#. Many thanks to all donators, you are keeping this game alive!", "最近的捐赠者是#LIGHT_GREEN#%s#WHITE#。感谢所有捐赠者，是你们延续了这个游戏的生命！", "tformat")
 t("#LIGHT_RED#Online profile disabled(switching to offline profile) due to %s.", "#LIGHT_RED#由于%s，在线账户已禁用（切换至离线账户）。", "log")
@@ -540,20 +540,20 @@ Your Item Vault has #TEAL#%d slots#WHITE#.
 
 Again, thank you, and enjoy Eyal!
 
-#{italic}#Your malevolent local god of darkness, #GOLD#DarkGod#{normal}#]], [[#{bold}#感谢#{normal}# 你的捐赠，你的支持对本游戏的持续运营意义重大。
+#{italic}#Your malevolent local god of darkness, #GOLD#DarkGod#{normal}#]], [[#{bold}#感谢#{normal}#你的捐赠，你的支持对本游戏的持续运营意义重大。
 
-你的捐款总额为#LIGHT_GREEN#%0.2f 欧元#WHITE# 相当于 #ROYAL_BLUE#%d 个沃瑞钽币#WHITE#，可以在 te4.org 上消费。
-你的共享仓库有 #TEAL#%d 个槽位#WHITE#。
+你的捐款总额为 #LIGHT_GREEN#%0.2f 欧元#WHITE#，相当于 #ROYAL_BLUE#%d 个沃瑞钽币#WHITE#，可在 te4.org 上使用。
+你的共享仓库拥有 #TEAL#%d 个槽位#WHITE#。
 
 再次感谢你，祝你在埃亚尔玩得开心！
 
-#{italic}#你的邪恶的黑暗之神，#GOLD#DarkGod#{normal}#]], "tformat")
+#{italic}#你身边邪恶的黑暗之神，#GOLD#DarkGod#{normal}#]], "tformat")
 t("Thank you!", "谢谢你！", "_t")
 t("#{italic}#Joined channel#{normal}#", "#{italic}#已加入频道#{normal}#", "_t")
 t("#{italic}#Left channel#{normal}#", "#{italic}#已退出频道#{normal}#", "_t")
 t("#{italic}##FIREBRICK#has joined the channel#{normal}#", "#{italic}##FIREBRICK#已加入频道#{normal}#", "_t")
 t("#{italic}##FIREBRICK#has left the channel#{normal}#", "#{italic}##FIREBRICK#已退出频道#{normal}#", "_t")
-t("#CRIMSON#You are not subscribed to any channel, you can change that in the game options.#LAST#", "#CRIMSON#你没有关注任何频道，你可以在游戏设置中调节这一选项。#LAST#", "log")
+t("#CRIMSON#You are not subscribed to any channel, you can change that in the game options.#LAST#", "#CRIMSON#你尚未订阅任何频道，可在游戏设置中更改此选项。#LAST#", "log")
 t("Requesting...", "正在请求…", "_t")
 t("Requesting user info...", "正在请求用户信息…", "_t")
 t("Error", "错误", "_t")
@@ -612,8 +612,8 @@ section "engine/engine/dialogs/ChatIgnores.lua"
 
 t("Chat ignore list", "聊天屏蔽列表", "_t")
 t("Stop ignoring", "停止屏蔽", "_t")
-t("Really stop ignoring: %s", "真的要停止屏蔽 %s 吗", "tformat")
-t("Click a user to stop ignoring her/his messages.", "点击一个用户以停止屏蔽他/她的消息。", "_t")
+t("Really stop ignoring: %s", "确定要取消屏蔽 %s 吗", "tformat")
+t("Click a user to stop ignoring her/his messages.", "点击用户即可取消屏蔽其消息。", "_t")
 
 ------------------------------------------------
 section "engine/engine/dialogs/DisplayResolution.lua"
@@ -626,7 +626,7 @@ t("Engine Restart Required", "需要重启游戏引擎", "_t")
 t("Continue? %s", "继续吗？%s", "tformat")
 t(" (progress will be saved)", " （游戏进度会被保存）", "_t")
 t("Reset Window Position?", "重设窗口位置？", "_t")
-t("Simply restart or restart+reset window position?", "你要仅重启，还是重启并重设窗口位置？", "_t")
+t("Simply restart or restart+reset window position?", "仅重启游戏，还是重启并重置窗口位置？", "_t")
 t("Restart", "重启", "_t")
 t("Restart with reset", "重启并重设", "_t")
 t("Yes", "是", "_t")
@@ -711,7 +711,7 @@ t("Key bindings", "按键绑定", "_t")
 t("      Press a key (escape to cancel, backspace to remove) for: %s", "      请按键（Esc 键取消，退格键删除）以绑定 %s 的键位", "tformat")
 t("Bind key", "绑定键位", "_t")
 t("Bind alternate key", "绑定替代键位", "_t")
-t("Make gesture (using right mouse button) or type it (or escape) for: %s", "请用鼠标右键画出鼠标手势，或直接输入手势（按ESC取消），为 %s 绑定鼠标手势", "tformat")
+t("Make gesture (using right mouse button) or type it (or escape) for: %s", "请用鼠标右键画出手势，或直接输入（按 ESC 取消），为 %s 绑定手势", "tformat")
 t("Gesture", "鼠标手势", "_t")
 
 ------------------------------------------------
@@ -781,9 +781,9 @@ section "engine/engine/dialogs/ShowErrorStack.lua"
 
 t("Lua Error", "Lua脚本错误", "_t")
 t("If you already reported that error, you do not have to do it again (unless you feel the situation is different).", "如果你已经报告过此错误，无需再次提交（除非你认为情况有所不同）。", "_t")
-t("You #LIGHT_GREEN#already reported#WHITE# that error, you do not have to do it again (unless you feel the situation is different).", "你#LIGHT_GREEN#已经汇报过#WHITE#这个错误，你不需要再次进行汇报（除非你认为这一情况和之前有所不同）。", "_t")
+t("You #LIGHT_GREEN#already reported#WHITE# that error, you do not have to do it again (unless you feel the situation is different).", "你#LIGHT_GREEN#已经报告过#WHITE#此错误，无需再次提交（除非你认为情况有所不同）。", "_t")
 t("You have already got this error but #LIGHT_RED#never reported#WHITE# it, please do.", "你以前遇到过这个错误，但#LIGHT_RED#还没有汇报过#WHITE#，请汇报一下。", "_t")
-t("You have #LIGHT_RED#never seen#WHITE# that error, please report it.", "你之前#LIGHT_RED#从未遇到过#WHITE#这个错误，请汇报这个错误。", "_t")
+t("You have #LIGHT_RED#never seen#WHITE# that error, please report it.", "你之前#LIGHT_RED#从未遇到过#WHITE#这个错误，请提交报告。", "_t")
 t([[#{bold}#Oh my! It seems there was an error!
 The game might still work but this is suspect, please type in your current situation and click on "Send" to send an error report to the game creator.
 If you are not currently connected to the internet, please report this bug when you can on the forums at http://forums.te4.org/
@@ -870,8 +870,8 @@ t("#GOLD##{bold}#Cloud Saves#WHITE##{normal}#", "#GOLD##{bold}#云存档#WHITE##
 t("enabled", "已启用", "_t")
 t("disabled", "已禁用", "_t")
 t([[Purge all Steam Cloud saves.
-This will remove all saves from the cloud cloud (but not your local copy). Only use if you somehow encounter storage problems on it (which should not happen, the game automatically manages it for you).#WHITE#]], [[删除所有Steam云存档。
-这会删除Steam云中的所有存档，但不会删除你的本地存档。只有在你遇到存储问题的时候才使用这一功能。（一般情况下这不会发生，游戏会自动管理云存档）#WHITE#]], "_t")
+This will remove all saves from the cloud cloud (but not your local copy). Only use if you somehow encounter storage problems on it (which should not happen, the game automatically manages it for you).#WHITE#]], [[清除所有 Steam 云存档。
+这会清空 Steam 云端的所有存档（不会影响你的本地存档）。仅在云端出现存储异常时使用此功能（通常不会出现这种情况，游戏会自动管理云存档）。#WHITE#]], "_t")
 t("#GOLD##{bold}#Purge Cloud Saves#WHITE##{normal}#", "#GOLD##{bold}#清除云存档#WHITE##{normal}#", "_t")
 t("Steam Cloud Purge", "清除Steam云存档", "_t")
 t("Confirm purge?", "确认删除？", "_t")
@@ -1119,7 +1119,7 @@ t("Steam users need to link their profiles to their steam account. This is very 
 t("Let's do it! (Opens in your browser)", "开始吧！（在浏览器中打开）", "_t")
 t("Not now", "还是不了", "_t")
 t("The Online Store (and expansions) are only purchasable by players that bought the game. Plaese go have a look at the donation page for more explanations.", "在线商店（和扩展包）只对购买过游戏本体的玩家开放。详情请查看捐赠页面。", "_t")
-t("Let's go! (Opens in your browser)", "去吧！（在浏览器中打开）", "_t")
+t("Let's go! (Opens in your browser)", "立即前往！（在浏览器中打开）", "_t")
 t("%0.2f %s", "%0.2f%s", "tformat")
 t("%d coins", "%d币", "tformat")
 t("#{bold}#TOTAL#{normal}#", "#{bold}#总计#{normal}#", "_t")
@@ -1149,7 +1149,7 @@ t("Connecting to server", "正在连接到服务器", "_t")
 t("Please wait...", "请等待…", "_t")
 t("You have enough coins to instantly purchase those options. Confirm?", "你拥有足够的硬币来完成购买。确定购买吗？", "_t")
 t("Cancel", "取消", "_t")
-t("You need %s more coins to purchase those options. Do you want to go to the donation page now?", "你还需要 %s 硬币来完成购买。是否前往捐赠页面？", "tformat")
+t("You need %s more coins to purchase those options. Do you want to go to the donation page now?", "你还需要 %s 枚硬币才能完成购买。是否立即前往捐赠页面？", "tformat")
 t([[#{bold}##GOLD#Community Online Event#WHITE##{normal}#: Once you have purchased a community event you will be able to trigger it at any later date, on whichever character you choose.
 Community events once triggered will activate for #{bold}#every player currently logged on#{normal}# including yourself. Every player receiving it will know you sent it and thus that you are to thank for it.
 To activate it you will need to have your online events option set to "all" (which is the default value).]], [[#{bold}##GOLD#社区在线事件#WHITE##{normal}#：成功购买一次社区事件后，你可以在任何时间、任何角色上触发。
@@ -1200,7 +1200,7 @@ t("%s has no room for: %s.", "%s没有空间放置：%s。", "logSeen")
 t("There is nothing to pick up here.", "没什么可以拾取的东西。", "logSeen")
 t("There is nothing to drop.", "没东西可以丢弃。", "logSeen")
 t("%s drops on the floor: %s.", "%s把%s丢在了地上。", "logSeen")
-t("wrong equipment slot", "无法在该装备栏装备", "_t")
+t("wrong equipment slot", "装备栏位不符", "_t")
 t("not enough stat", "属性值不足", "_t")
 t("missing %s (level %s )", "缺少%s(等级%s )", "tformat")
 t("missing %s", "缺少%s", "tformat")
@@ -1309,9 +1309,9 @@ t("%s for %d turns.", "%s%d回合。", "log")
 section "engine/engine/interface/PlayerRun.lua"
 
 t("Running...", "跑步中……", "_t")
-t("You are running, press Enter to stop.", "你正在跑步中，请按回车键停止。", "_t")
+t("You are running, press Enter to stop.", "你正在奔跑，请按回车键停止。", "_t")
 t("You don't see how to get there...", "你不知道怎么到达那里…", "logPlayer")
-t("You are running, press any key to stop.", "你正在跑步中，请按任意键停止。", "_t")
+t("You are running, press any key to stop.", "你正在奔跑，请按任意键停止。", "_t")
 t("didn't move", "没有移动", "_t")
 t("trap spotted", "发现陷阱", "_t")
 t("terrain change on the left", "左侧地形变化", "_t")
@@ -1446,11 +1446,11 @@ t([[Oops! Either you activated safe mode manually or the game detected it did no
 Safe Mode disabled all graphical options and sets a low FPS. It is not advisable to play this way (as it will be very painful and ugly).
 
 Please go to the Video Options and try enabling/disabling options and then restarting until you do not get this message.
-A usual problem is shaders and thus should be your first target to disable.]], [[糟糕！如果你不是手动开启了安全模式，那就说明游戏检测到上一次启动时发生了错误，目前游戏已进入#LIGHT_GREEN#安全模式#WHITE#。
-在安全模式下，所有图形选项都被关闭，FPS被设置为很低。不建议在这种情况下进行游戏（游戏画面会变得很难看）。
+A usual problem is shaders and thus should be your first target to disable.]], [[糟糕！如果你并非手动开启了安全模式，那就说明游戏检测到上次启动时发生了错误，目前游戏已进入#LIGHT_GREEN#安全模式#WHITE#。
+在安全模式下，所有图形选项均已关闭，帧率也被限制得很低。不建议在这种状态下进行游戏（体验会很糟糕，画面也很难看）。
 
-请你进入游戏视频选项，尝试启用或禁用各项选项并重启游戏，直到不再弹出此消息。
-常见的问题一般是由着色器引发的，你可以先尝试关闭着色器。]], "_t")
+请进入视频选项，尝试开关各项设置并重启游戏，直到不再弹出此提示。
+常见原因通常与着色器有关，你可以优先尝试将其关闭。]], "_t")
 t("Message", "消息", "_t")
 t("Duplicate Addon", "重复的插件", "_t")
 t([[Oops! It seems like you have the same addon/dlc installed twice.
@@ -1461,12 +1461,12 @@ Addon name: #YELLOW#%s#LAST#
 Check out the following folder on your computer:
 %s
 %s
-]], [[糟糕！好像你安装了多份同一个插件/DLC。
-这种情况不受支持，会引发很多BUG。请你移除掉多余的文件。
+]], [[糟糕！你似乎重复安装了同一个插件/DLC。
+游戏不支持此情况，且会引发严重错误，请移除多余的副本。
 
 插件名称：#YELLOW#%s#LAST#
 
-请你检查你电脑里的以下文件夹：
+请检查电脑中的以下文件夹：
 %s
 %s
 ]], "_t")
@@ -1607,7 +1607,7 @@ t("Green-skinned and ugly, this massive humanoid glares at you, clenching wart-c
 t("stone troll", "岩石巨魔", "entity name")
 t("A giant troll with scabrous black skin. With a shudder, you notice the belt of dwarf skulls around his massive waist.", "一只皮肤粗糙黝黑的巨魔。你注意到他粗壮的腰间系着一条矮人头骨串成的腰带，不禁打了个寒战。", "_t")
 t("cave troll", "洞穴巨魔", "entity name")
-t("This huge troll wields a massive spear and has a disturbingly intelligent look in its piggy eyes.", "这只巨魔手握一根笨重的长矛，它那双小猪般的眼睛里透露出一种令人不安的聪明神情。", "_t")
+t("This huge troll wields a massive spear and has a disturbingly intelligent look in its piggy eyes.", "这只庞大的巨魔手握一根巨型长矛，它那双小猪般的眼睛里透出一丝令人不安的精明神色。", "_t")
 t("mountain troll", "山岭巨魔", "entity name")
 t("A large and athletic troll with an extremely tough and warty hide.", "一只高大且强壮的巨魔，皮肤异常坚韧且长满疣。", "_t")
 t("mountain troll thunderer", "闪电山岭巨魔", "entity name")
@@ -1644,9 +1644,9 @@ t("Forest", "森林", "_t")
 section "engine/modules/boot/dialogs/Addons.lua"
 
 t("Configure Addons", "设置插件", "_t")
-t("You can get new addons at #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", "在以下位置可以获得新的插件：#LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
+t("You can get new addons at #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", "你可以在以下页面获取新插件：#LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
 t(" and #LIGHT_BLUE##{underline}#Te4.org DLCs#{normal}#", " 和 #LIGHT_BLUE##{underline}#Te4.org DLC页面#{normal}#", "_t")
-t("You can get new addons on #LIGHT_BLUE##{underline}#Steam Workshop#{normal}#", "在以下位置可以获得新的插件：#LIGHT_BLUE##{underline}#Steam 创意工坊#{normal}#", "_t")
+t("You can get new addons on #LIGHT_BLUE##{underline}#Steam Workshop#{normal}#", "你可以在以下页面获取新插件：#LIGHT_BLUE##{underline}#Steam 创意工坊#{normal}#", "_t")
 t(", #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", ", #LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
 t("Show incompatible", "显示不兼容版本", "_t")
 t("Auto-update on start", "启动时自动更新", "_t")
@@ -1808,14 +1808,14 @@ t([[#{bold}##GOLD#Embers of Rage - Expansion#LAST##{normal}#
 #LIGHT_UMBER#A ton#WHITE# of artifacts, lore, zones, events... 
 
 ]], [[#{bold}##GOLD#余烬怒火 - 游戏扩展包#LAST##{normal}#
-#{italic}##ANTIQUE_WHITE#自从被兽人称为“西方天灾”的那个人孤身粉碎了格鲁希纳克、沃尔、加伯特和拉克·肖四大部落之后，已经过去了一年。联合王国通过远行传送门与远方失联已久的盟友太阳堡垒重新建立了联系，并帮助他们征服了瓦·埃亚尔大陆的大部分地区。四大部落仅存的族人如今已被联军关押在监狱里……但是，还有一个部落存活了下来。#{normal}##LAST#
+#{italic}##ANTIQUE_WHITE#自从被兽人称为“西方天灾”的那个人孤身粉碎了格鲁希纳克、沃尔、加伯特和拉克·肖四大部落之后，已经过去了一年。联合王国通过远行传送门与远方失联已久的盟友太阳堡垒重新建立了联系，并帮助他们征服了瓦·埃亚尔大陆的大部分地区。四大部落仅存的族人如今已被联军关押在牢笼中……但还有一个部落存续了下来。#{normal}##LAST#
 
-#{bold}#扩展包特性#{normal}#:
+#{bold}#扩展包特性#{normal}#：
 #LIGHT_UMBER#全新战役：#WHITE# 故事发生在主游戏事件的一年之后，兽人部落的最终命运由你决定。去探索远东大陆鲜为人知的一面吧！
-#LIGHT_UMBER#全新职业：#WHITE# 链锯屠夫、枪手、灵能射手、歼灭者和科技法师。掌握蒸汽的力量，驱动致命的装置，粉碎那些胆敢反抗部落的人吧！
-#LIGHT_UMBER#全新种族：#WHITE# 兽人、雪人、白蹄。了解兽人和他们那些出人意料的“盟友”，努力将你的部落从那个你们称为“西方天灾”的人所带来的灾难中拯救出来。
-#LIGHT_UMBER#配件系统：#WHITE# 合成强大的配件，用于强化你的物品。包括给你的靴子安装火箭、给你的手套安装抓取系统等等。
-#LIGHT_UMBER#药剂系统：#WHITE# 在配件系统中，合成强大的医疗药剂，用于注入你的皮肤，替代原有的纹身和符文系统。
+#LIGHT_UMBER#全新职业：#WHITE# 链锯屠夫、枪手、灵能射手、歼灭者和科技法师。驾驭蒸汽之力，驱动致命机械装置，将一切胆敢反抗部落的敌人尽数碾碎！
+#LIGHT_UMBER#全新种族：#WHITE# 兽人、雪人、白蹄。结识兽人及其出人意料的“盟友”，在被你们称为“西方天灾”之人酿成的劫难中，竭力拯救你的部落。
+#LIGHT_UMBER#配件系统：#WHITE# 制作强力配件来强化你的装备，例如在靴子上加装火箭、为手套装配抓取装置等等。
+#LIGHT_UMBER#药剂系统：#WHITE# 依托配件系统制作强效医疗药剂并注入皮肤，以此取代原有的纹身与符文系统。
 #LIGHT_UMBER#大量#WHITE# 全新神器、手札、地图和事件！
 
 ]], "_t")
@@ -1880,7 +1880,7 @@ t("Game Module", "游戏模组", "_t")
 t("Version", "版本", "_t")
 t("Enter your character's name", "输入角色名称", "_t")
 t("Overwrite character?", "覆盖角色？", "_t")
-t("There is already a character with this name, do you want to overwrite it?", "已经存在同名角色，你要覆盖它吗？", "_t")
+t("There is already a character with this name, do you want to overwrite it?", "已存在同名角色，确定要覆盖吗？", "_t")
 t("No", "否", "_t")
 t("Yes", "是", "_t")
 t("This game is not compatible with your version of T-Engine, you can still try it but it might break.", "这个游戏与你的T-Engine版本不兼容，你可以尝试运行，但是游戏可能崩溃。", "_t")
@@ -1908,7 +1908,7 @@ t("Cancel", "取消", "_t")
 t("Password again: ", "重复密码：", "_t")
 t("Email: ", "邮箱：", "_t")
 t("Accept to receive #{bold}#very infrequent#{normal}# (a few per year) mails about important game events from us.", "允许我们#{bold}#偶尔#{normal}#向你发送有关游戏重要新闻的邮件（每年最多只会有几封）。", "_t")
-t("You at least 16 years old, or have parental authorization to play the game.", "游玩此游戏时你已年满16岁，或已得到了家长的许可。", "_t")
+t("You at least 16 years old, or have parental authorization to play the game.", "你已年满16岁，或已获得家长许可游玩本游戏。", "_t")
 t("Create", "创建", "_t")
 t("Privacy Policy (opens in browser)", "隐私政策（用浏览器打开）", "_t")
 t("Password", "密码", "_t")
@@ -1919,7 +1919,7 @@ t("Your password is too short", "你的密码过短", "_t")
 t("Email", "邮箱", "_t")
 t("Your email seems invalid", "邮箱地址无效", "_t")
 t("Age Check", "年龄确认", "_t")
-t("You need to be 16 years old or more or to have parental authorization to play this game.", "你需要年满16岁，或者得到了家长的许可，才可以游玩本游戏。", "_t")
+t("You need to be 16 years old or more or to have parental authorization to play this game.", "你需要年满16岁，或获得家长许可，才可以游玩本游戏。", "_t")
 
 ------------------------------------------------
 section "engine/modules/boot/dialogs/ProfileSteamRegister.lua"
@@ -1929,13 +1929,13 @@ t([[Welcome to #GOLD#Tales of Maj'Eyal#LAST#.
 To enjoy all the features the game has to offer it is #{bold}#highly#{normal}# recommended that you register your steam account.
 Luckily this is very easy to do: you only require a profile name and optionally an email (we send very few email, maybe two a year at most).
 ]], [[欢迎来到#GOLD#马基·埃亚尔的传说#LAST#。
-为了享受游戏的全部功能，我们#{bold}#强烈#{normal}#推荐你注册你的Steam账户。
-幸运的是，这非常容易：你只需要提供用户名，邮箱可选填（我们基本上不会给你发送邮件，每年最多发送一两份）。
+为了体验游戏的全部功能，我们#{bold}#强烈#{normal}#建议你注册Steam账户。
+好在操作非常简单：你只需提供用户名，邮箱为选填项（我们极少发送邮件，每年最多一两封）。
 ]], "_t")
 t("Username: ", "用户名：", "_t")
 t("Email: ", "邮箱：", "_t")
 t("Accept to receive #{bold}#very infrequent#{normal}# (a few per year) mails about important game events from us.", "允许我们#{bold}#偶尔#{normal}#向你发送有关游戏重要新闻的邮件（每年最多只会有几封）。", "_t")
-t("You at least 16 years old, or have parental authorization to play the game.", "游玩此游戏时你已年满16岁，或已得到了家长的许可。", "_t")
+t("You at least 16 years old, or have parental authorization to play the game.", "你已年满16岁，或已获得家长许可游玩本游戏。", "_t")
 t("Register", "注册", "_t")
 t("Cancel", "取消", "_t")
 t("Privacy Policy (opens in browser)", "隐私政策（用浏览器打开）", "_t")
@@ -1944,7 +1944,7 @@ t("Your username is too short", "你的用户名过短", "_t")
 t("Email", "邮箱", "_t")
 t("Your email does not look right.", "你的邮件地址有问题。", "_t")
 t("Age Check", "年龄确认", "_t")
-t("You need to be 16 years old or more or to have parental authorization to play this game.", "你需要年满16岁，或者得到了家长的许可，才可以游玩本游戏。", "_t")
+t("You need to be 16 years old or more or to have parental authorization to play this game.", "你需要年满16岁，或获得家长许可，才可以游玩本游戏。", "_t")
 t("Registering...", "正在注册…", "_t")
 t("Registering on https://te4.org/, please wait...", "正在 https://te4.org/ 上注册，请稍候…", "_t")
 t("Steam client not found.", "找不到Steam客户端。", "_t")
@@ -1970,7 +1970,7 @@ t([[There was an error while downloading:
 ]], "_t")
 t("Downloading: ", "正在下载：", "_t")
 t("Update", "更新", "_t")
-t("All updates installed, the game will now restart", "所有更新已安装完毕，游戏现在将会重新启动", "_t")
+t("All updates installed, the game will now restart", "所有更新已安装完毕，游戏即将重新启动", "_t")
 
 ------------------------------------------------
 section "engine/modules/boot/dialogs/ViewHighScores.lua"
