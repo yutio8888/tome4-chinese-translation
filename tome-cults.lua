@@ -30,13 +30,13 @@ t("Destroyed the Hypostasis of Entropy.", "消灭了熵之源质。", "_t")
 section "tome-cults/data/birth/demented.lua"
 
 t("Demented", "疯狂系", "birth descriptor name")
-t("The thirst for knowledge is seen by most arcane users as as good thing.", "对知识的渴望被大多数奥术使用者视为一件好事。", "_t")
+t("The thirst for knowledge is seen by most arcane users as as good thing.", "大多数奥术使用者都将对知识的渴望视为一件好事。", "_t")
 t("But some take it too far, some delve into lost knowledge. They may gain huge power from it, but at what cost?", "但有些人走得太远，有些人深入钻研失落的知识。他们或许从中获得了强大的力量，但代价又是什么呢？", "_t")
 t("Writhing One", "苦痛者", "birth descriptor name")
 t("Writhing Ones know that what we call #{italic}#horrors#{normal}# hold the key to some ancient knowledge and power from the Age of Haze and they are ready to do anything to access it.", "苦痛者深知，我们所谓的#{italic}#恐魔#{normal}#掌握着混沌纪远古知识与力量的关键，为了获取这一切，他们愿意不择手段。", "_t")
 t("In their lust for power they somehow lost a part of themselves, turning more and more into the horrors they study.", "在极度渴求力量的同时，他们似乎失去了部分自我，和他们所研究的恐魔越来越相似。", "_t")
 t("Most of them forgo an entire arm to turn it into a deadly tentacle.", "他们中大部分人选择将一整只手臂化作致命触手。", "_t")
-t("Some are even known to never leave their sanctuary without their own worm that walks friend.", "某些人甚至拒绝在没有蠕虫合体的陪同下离开避难所。", "_t")
+t("Some are even known to never leave their sanctuary without their own worm that walks friend.", "甚至有人若没有自己的蠕虫合体伙伴陪同，便绝不离开避难所。", "_t")
 t("Their most important stats are: Strength and Magic", "他们最重要的属性是：力量和魔力。", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#属性修正：", "_t")
 t("#LIGHT_BLUE# * +3 Strength, +0 Dexterity, +3 Constitution", "#LIGHT_BLUE# * +3 力量，+0 敏捷，+3 体质", "_t")
@@ -44,7 +44,7 @@ t("#LIGHT_BLUE# * +3 Magic, +0 Willpower, +0 Cunning", "#LIGHT_BLUE# * +3 魔力
 t("#GOLD#Life per level:#LIGHT_BLUE# +3", "#GOLD#每等级生命加值：#LIGHT_BLUE# +3", "_t")
 t("Cultist of Entropy", "熵教徒", "birth descriptor name")
 t("Everything ends eventually. Harness this inevitability.", "万物终将消亡。驾驭这份必然吧。", "_t")
-t("Cultists of Entropy are doomed beings which have unlocked the secrets of using entropy as a weapon. Their spells cause their bodies to wither away from entropic backlash, but they have learned how to resist this backlash and even pass it onto their foes.", "熵教徒是被诅咒的存在，他们能使用熵作为武器。他们的法术产生熵能反冲伤害自身，但他们学会如何抵抗反冲甚至将其转移至敌人身上。", "_t")
+t("Cultists of Entropy are doomed beings which have unlocked the secrets of using entropy as a weapon. Their spells cause their bodies to wither away from entropic backlash, but they have learned how to resist this backlash and even pass it onto their foes.", "熵教徒是注定走向毁灭之人，他们解开了以熵为武器的奥秘。法术引发的熵能反冲会使他们的躯体逐渐枯萎，但他们已学会如何抵御这种反冲，甚至将其转嫁到敌人身上。", "_t")
 t("Their most important stats are: Magic and Cunning", "他们最重要的属性是：魔力和灵巧。", "_t")
 t("#LIGHT_BLUE# * +0 Strength, +0 Dexterity, +0 Constitution", "#LIGHT_BLUE# * +0 力量，+0 敏捷，+0 体质", "_t")
 t("#LIGHT_BLUE# * +6 Magic, +0 Willpower, +3 Cunning", "#LIGHT_BLUE# * +6 魔力，+0 意志，+3 灵巧", "_t")
@@ -287,7 +287,7 @@ t("Encounter", "遭遇", "_t")
 t([[The ground suddenly shakes under your feet and a giant worm appears to gobble you up!
 You could try to escape using the Rod of Recall or accept your fate.]], [[你脚下的大地突然震动，一只巨大的蠕虫出现，要将你一口吞下！
 你可以尝试使用回归之杖来逃离，或者接受你的命运。]], "_t")
-t("You manage in extremis to activate the rod in emergency. As you keep on falling towards the maw of the worm the rod finishes charging up and you re-appear nearby, safe from the monstrosity.", "你在千钧一发之际启动了回归之杖。当你不断坠向虫子的巨口时，回归之杖充能完毕，你在附近重新出现，脱离了那怪物的威胁。", "log")
+t("You manage in extremis to activate the rod in emergency. As you keep on falling towards the maw of the worm the rod finishes charging up and you re-appear nearby, safe from the monstrosity.", "你在千钧一发之际紧急启动了回归之杖。就在你不断坠向巨虫大口时，回归之杖充能完毕，你随即现身于附近，脱离了那头怪物的威胁。", "log")
 t("Accept your fate", "接受你的命运", "_t")
 t("Use the rod", "使用回归之杖", "_t")
 
@@ -335,7 +335,7 @@ section "tome-cults/data/general/events/scourged-pits.lua"
 
 t("Way into the scourged pits", "通向天灾之穴的路", "_t")
 t("The air is pestilent", "空气里充斥着瘟疫的味道", "_t")
-t("You smell a blighted perfume in the air for an instant...", "你瞬间闻到了枯萎的味道……", "_t")
+t("You smell a blighted perfume in the air for an instant...", "刹那间，你闻到空气中飘过一股枯萎的异香……", "_t")
 
 ------------------------------------------------
 section "tome-cults/data/general/events/space-dwarf-ship.lua"
@@ -347,9 +347,9 @@ t("Strange metallic capsule", "诡异的金属舱", "_t")
 t("You have already scavenged what you could understand and use.", "你已经搜刮走了所有你能理解并使用的东西。", "_t")
 t([[The thing in front of you appears to be a strange dome made from green glass. Judging by the crater around it, this dome must have crashed into the earth with tremendous force. Stranger still is the figure seated inside it. It appears to be wearing a suit made of an unknown material and a glass dome over its head. Looking inside the dome, you can plainly see that the figure is a dwarf! There is no mistaking that oversized nose. Judging by the smell, he has been dead for quite some time.
 
-You are fairly sure that the dwarves aren't capable of making something like this and they definitely don't dress like that. So, where did this odd dwarf come from? Taking a closer look, you find a strange device attached to the dwarf's arm. You remove it with no small amount of effort. It is completely unlike anything you have seen before and you're not really sure what to make of it. Perhaps if you hold onto it, you might be able to discern its functionality later.]], [[出现在你眼前的是一个由绿色玻璃制成的奇怪圆顶。根据周围的坑判断，这个圆顶一定是以巨大的力量撞进地面的。更奇怪的是坐在里面的身影：它似乎穿着一套不明材质的服装，头上罩着一个玻璃罩。透过圆顶往里看，你清楚地看出这个身影是一个矮人！那个硕大的鼻子绝不会认错。从气味判断，他已经死了很久了。
+You are fairly sure that the dwarves aren't capable of making something like this and they definitely don't dress like that. So, where did this odd dwarf come from? Taking a closer look, you find a strange device attached to the dwarf's arm. You remove it with no small amount of effort. It is completely unlike anything you have seen before and you're not really sure what to make of it. Perhaps if you hold onto it, you might be able to discern its functionality later.]], [[出现在你眼前的是一个绿色玻璃制成的奇怪圆顶。从周围的撞击坑来看，它一定曾以巨大的冲击力重重砸进地面。更奇怪的是坐在里面的身影：它似乎穿着一套不明材质的服装，头上扣着一个玻璃圆罩。透过玻璃往里看，你清楚地看出那是个矮人！那个硕大的鼻子绝不会认错。从气味判断，他已经死了很久。
 
-你很肯定矮人造不出这样的东西，而且他们绝对不会这样穿衣服。那么，这个奇怪的矮人是从哪里来的？仔细观察，你发现矮人的手臂上附着一个奇怪的装置。你费了不小的力气才把它取下来。它和你见过的任何东西都不一样，你也不太确定它是什么。如果你留着它，也许以后能弄清它的用途。]], "_t")
+你很肯定矮人造不出这种东西，也绝不会这样穿戴。那么，这个古怪的矮人究竟从何而来？凑近细看，你发现矮人的手臂上固定着一个奇怪的装置。你费了不小的力气才把它取下来。它和你见过的任何东西都截然不同，你也说不准它到底是什么。或许先带在身上，日后能弄清它的用途。]], "_t")
 t("previous level", "通往上一层的通道", "_t")
 t("ladder back to %s", "返回%s的梯子", "tformat")
 t("Eerie Cave", "诡异洞穴", "_t")
@@ -358,12 +358,12 @@ t("eerie cave", "诡异的洞穴", "_t")
 ------------------------------------------------
 section "tome-cults/data/general/events/tentacle-tree.lua"
 
-t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种已经预设好的结局没有任何作用。", "_t")
+t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种既定的结局没有任何作用。", "_t")
 t("#DARK_SEA_GREEN#As you approach to touch it, the tentacle shrivels and disappears.", "#DARK_SEA_GREEN#当你接近它时，触手收缩并消失了。", "logSeen")
 t("#DARK_SEA_GREEN#As you touch it the tentacle tree awakens and attacks you!", "#DARK_SEA_GREEN#当你触碰它时，触手树醒来并攻击了你！", "logSeen")
 t("#DARK_SEA_GREEN#As you touch it the tentacle constricts you and swallows you whole!", "#DARK_SEA_GREEN#当你触碰它时，触手抓住你，把你整个吞下！", "logPlayer")
 t("way back to %s", "返回%s的路", "tformat")
-t("#DARK_SEA_GREEN# You escaped the tentacle!", "#DARK_SEA_GREEN#你逃脱了触手！", "log")
+t("#DARK_SEA_GREEN# You escaped the tentacle!", "#DARK_SEA_GREEN#你从触手中逃脱了！", "log")
 t("inside a giant tentacle", "巨大触手内部", "_t")
 t("#rng# the Blightborn", "枯萎之子#rng#", "_t")
 t("#DARK_SEA_GREEN#You can feel tremors in the tentacle.. A gastric wave is coming!", "#DARK_SEA_GREEN#你能感觉到触手的颤动……一波胃液来了！", "say")
@@ -380,7 +380,7 @@ t("Font of Knowledge", "知识之泉", "_t")
 t("Do you want to touch it?", "你想要触碰它吗？", "_t")
 t("No", "否", "_t")
 t("Yes", "是", "_t")
-t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种已经预设好的结局没有任何作用。", "_t")
+t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种既定的结局没有任何作用。", "_t")
 t("#PURPLE#The %s glows as you touch it. Your knowledge grows (+1 prodigy point).", "#PURPLE#当你触摸%s的时候，它闪烁了一下。你的知识增长了（+1 觉醒点）。", "log")
 t("#VIOLET#The %s glows as you touch it. Your knowledge grows (+1 category point).", "#VIOLET#当你触摸%s的时候，它闪烁了一下。你的知识增长了（+1 技能树解锁点）。", "log")
 t("#YELLOW#The %s glows as you touch it. Your knowledge grows (+1 class talent point).", "#YELLOW#当你触摸%s的时候，它闪烁了一下。你的知识增长了（+1 职业技能点）。", "log")
@@ -587,7 +587,7 @@ t("nethergate", "彼世之门", "entity name")
 t("A strange portal of nether energies, it somehow feels alive itself.", "散发着彼世能量的奇妙传送门，好像它本身是活着的。", "_t")
 t("It looks inactive and dormant for now. Maybe try to not wake it up.", "它看起来处于不活跃的休眠状态。最好不要唤醒它。", "_t")
 t("It looks active and you can feel dark energies coming out of it.", "它活动了起来，黑暗的能量从中喷涌而出。", "_t")
-t("#PURPLE#The nethergate feels a presence nearby and wakes up!", "#PURPLE#彼世之门感受到周围的存在，苏醒了！", "logSeen")
+t("#PURPLE#The nethergate feels a presence nearby and wakes up!", "#PURPLE#彼世之门察觉到附近的气息，苏醒了！", "logSeen")
 t("#PURPLE#The nethergate absorbs the attack and stirs, reactivating...", "#PURPLE#彼世之门吸收了攻击，躁动起来，重新激活了……", "logSeen")
 t("netherworm mass", "彼世蠕虫团", "entity name")
 t("A disgusting mass of distorted worms, slithering towards you.", "一团令人厌恶的扭曲蠕虫，正在向你爬行过来。", "_t")
@@ -675,8 +675,8 @@ t("Writhing Ring of the Hunter", "猎手的扭曲指环", "entity name")
 t("green slimy ring", "绿色粘乎乎的指环", "_t")
 t("A writhing mass of tentacles roughtly warped into the form of a ring. A dark malovelant power emanates from it.", "一团蠕动的触须粗略地拧成了指环的形状，一股黑暗而充满恶意的力量正从中散发出来。", "_t")
 t("When first worn the ring attunes to you, letting you choose a prodigy it will forever grant while worn (can not be changed once chosen, re-wear it to select again if you refused to choose at first).", "当你第一次戴上戒指时，它会与你契合，让你选择一个觉醒技能，此后佩戴期间你将永久获得该技能（一旦选择就不能改变。如果你第一次没有选择，可以在重新装备的时候进行选择）。", "_t")
-t("#DARK_SEA_GREEN#While the ring senses battle it grips your finger so hard you can not take it off.", "#DARK_SEA_GREEN#指环感知到了战斗，牢牢抓住了你的手指，你无法脱下。", "logPlayer")
-t("#DARK_SEA_GREEN#As you put the %s on your finger, you feel more attuned to the horror within you.", "#DARK_SEA_GREEN#当你将%s戴在手上，你觉得你和体内的恐魔更加协调了。", "logPlayer")
+t("#DARK_SEA_GREEN#While the ring senses battle it grips your finger so hard you can not take it off.", "#DARK_SEA_GREEN#指环感知到了战斗，死死箍住你的手指，让你无法摘下。", "logPlayer")
+t("#DARK_SEA_GREEN#As you put the %s on your finger, you feel more attuned to the horror within you.", "#DARK_SEA_GREEN#将%s戴在手指上时，你感到自己与体内的恐魔更加契合了。", "logPlayer")
 t("Staff of Bones", "白骨法杖", "entity name")
 t("bone staff", "骨杖", "_t")
 t("A staff made out of the bones of fallen foes. Disgustingly powerful.", "由被击败的敌人的白骨制成的法杖。强大得令人作呕。", "_t")
@@ -798,7 +798,7 @@ t("convince all non arcane users in radius 10 to turn on their spellcasting frie
 t("Worm Nest", "虫穴", "entity name")
 t("disgusting robe", "恶心的长袍", "_t")
 t("This unusually thick robe constantly wriggles and squirms. Small worms sometimes pop out of it, dropping to the floor. The worms will cushion attacks against your person, but you somehow do not like the idea of having so many parasitic creatures so close to your vulnerable flesh.", "这件异常厚重的长袍不断蠕动。有时会有小蠕虫从里面冒出来，掉到地板上。这些蠕虫会缓冲敌人对你的攻击，但不知为何，你就是不喜欢让这么多寄生生物紧贴着你脆弱的肉体。", "_t")
-t("#GREEN#The worms embed themselves easily in your mutated skin.", "#GREEN#蠕虫很容易嵌入你的变异皮肤中。", "logPlayer")
+t("#GREEN#The worms embed themselves easily in your mutated skin.", "#GREEN#蠕虫轻易钻入了你变异的皮肤中。", "logPlayer")
 t("Light of Revelation", "揭示之光", "entity name")
 t("disturbing lantern", "令人不安的灯笼", "_t")
 t("The \"lantern\" appears to be a glowing shard of a glass-like substance. Despite how bright it is, its light deeply disturbs you. It illuminates everything in its wake, including things which you would rather not see. Part of you wants to throw it away, but another part wants to know the unearthly truths it will reveal to you.", "这个“灯笼”似乎是一块发光的玻璃状物体的碎片。尽管它十分明亮，但它的光却让你深感不安。它照亮了身边的一切，包括你不愿意看到的东西。你内心既想要把它扔掉，却又渴望着它向你揭示的超自然的真相。", "_t")
@@ -822,7 +822,7 @@ t("A wonder of footwear! You can set a shoe to stay in place while the other one
 t([[Each turn you spend not moving gain a buff for 2 defense and armour. Stacks up to 12 times.
 You move 3 spaces at once.]], [[每个你没有移动的回合都能得到2点闪避和护甲值增益。最多叠加12次。
 一次走3格。]], "_t")
-t("As you combine the two pair of shoes you make something marvelous: %s", "当你将这两双鞋子结合时，你制造出了神奇的道具：%s", "logPlayer")
+t("As you combine the two pair of shoes you make something marvelous: %s", "你将这两双鞋合在一起，做出了一件奇妙的物品：%s", "logPlayer")
 t("Rod of Entropy", "熵之魔杖", "entity name")
 t("light sucking rod", "吸收光的魔杖", "_t")
 t("This rod seems to make light die around it. You feel tired just looking at it.", "这根魔杖似乎能够熄灭周围的光。光是看着它你就觉得很累了。", "_t")
@@ -2552,8 +2552,8 @@ section "tome-cults/data/quests/grung.lua"
 
 t("A View From The Gallery", "旁观者一瞥", "_t")
 t([[You are Grung, a halfling from the Age of Haze. You must gather food or die but outside there is a terrible war being fought.
-A war between incomprehensible beings for incomprehensible reasons. All you can hope to do is gather food while avoiding to get crushed.]], [[你是格朗格，一名来自混沌纪的半身人。你必须收集食物，否则你会死。但是外面正在激烈地交战。
-那是一场由无法理解的存在、为了无法理解的理由而进行的战争。你唯一能做的，就是在收集食物的同时，避免被碾碎。]], "_t")
+A war between incomprehensible beings for incomprehensible reasons. All you can hope to do is gather food while avoiding to get crushed.]], [[你是格朗格，一名来自混沌纪的半身人。你必须收集食物，否则就会死，但外面正爆发着一场可怕的战争。
+那是无法理解的存在之间、因无法理解的理由打响的战争。你唯一能指望的，就是在收集食物的同时，避免被碾碎。]], "_t")
 t("#LIGHT_GREEN#* You have gathered enough food for a few day for your tribe, go back home now.#WHITE#", "#LIGHT_GREEN#* 你已经收集到够部落吃上几天的食物，现在回家吧。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have came home with the food.#WHITE#", "#LIGHT_GREEN#* 你成功地带回了食物。#WHITE#", "_t")
 
@@ -2561,7 +2561,7 @@ t("#LIGHT_GREEN#* You have came home with the food.#WHITE#", "#LIGHT_GREEN#* 你
 section "tome-cults/data/quests/illusory-castle.lua"
 
 t("The Impossible Castle", "不可能的城堡", "_t")
-t("You have discovered the entrance to a strange castle inside a huge book. The place seems to eat at your sanity but you feel drawn to it somehow...", "你在巨大的书本中发现了通向奇怪城堡的入口。入口似乎在吞噬你的理智，但你感觉自己被它吸引……", "_t")
+t("You have discovered the entrance to a strange castle inside a huge book. The place seems to eat at your sanity but you feel drawn to it somehow...", "你在巨大的书本中发现了通向奇怪城堡的入口。这地方似乎在蚕食你的理智，但不知为何，你却感到自己被它吸引……", "_t")
 t("#LIGHT_GREEN#* You have closed a book of binding, it seems the whole castle had stabilized a little, there may be more books to close.#WHITE#", "#LIGHT_GREEN#* 你合上了一本束缚之书，整座城堡似乎稳定了一些，可能还有更多书需要合上。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have closed two books of binding, the castle is now stable and you should probably be able to access the last chapter.#WHITE#", "#LIGHT_GREEN#* 你合上了两本束缚之书，城堡现在稳定了，你应该能够进入最后一章。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have killed the Glass Golem and claimed the castle treasures for yourself!#WHITE#", "#LIGHT_GREEN#* 你杀死了玻璃傀儡，获得了城堡的宝藏！#WHITE#", "_t")
@@ -2573,7 +2573,7 @@ t("Cleaning the trash", "清理垃圾", "_t")
 t([[Protector Myssil has requested that you go at once to the ruins on the eastern shores of the sea of Sash to rescue a party of Krogs taken by necromancers filth.
 Save our people and show the evildoers the wrongness of their way. Permanently.]], [[守护者米歇尔请求你立即前往萨什海东岸的废墟，去拯救被邪恶死灵法师抓住的一群克罗格。
 去拯救我们的人民，让那些作恶者为自己的错误付出代价——永久的代价。]], "_t")
-t("#LIGHT_RED#* You have killed the necromancers but not in time to save any of the captive Krogs.", "#LIGHT_RED#* 你杀死了死灵法师，但没能及时拯救任何被抓走的克罗格。", "_t")
+t("#LIGHT_RED#* You have killed the necromancers but not in time to save any of the captive Krogs.", "#LIGHT_RED#* 你杀死了死灵法师，但没能及时救下任何一名被俘的克罗格。", "_t")
 t("#LIGHT_GREEN#* You have killed the necromancers and saved some of the Krogs.", "#LIGHT_GREEN#* 你杀死了死灵法师，同时拯救了一部分克罗格。", "_t")
 t("#LIGHT_GREEN#* You have killed the necromancers and saved all of the Krogs, well done Ziguranth!", "#LIGHT_GREEN#* 你杀死了死灵法师，拯救了所有的克罗格，干得好，伊格兰斯！", "_t")
 t("trapdoor into the necromancer's ruins", "通向死灵法师废墟的暗门", "_t")
@@ -2586,7 +2586,7 @@ t([[A huge mindless and corrupted worm is heading toward Kroshkkur!
 It has to be stopped or the Sanctuary will fall, digested in the bowels of giant worm, its forbidden knowledge lost forever.]], [[一条庞大而毫无心智的腐化蠕虫正向克诺什库尔逼近！
 必须阻止它，否则避难所将沦陷在巨虫腹中、被消化殆尽，其中的禁忌知识也将永远失传。]], "_t")
 t("#LIGHT_GREEN#* You have destroyed the Worm's neural spine, preventing the doom of the Sanctuary.#WHITE#", "#LIGHT_GREEN#* 你成功地摧毁了蠕虫的神经脊髓，避难所免遭末日。#WHITE#", "_t")
-t("#LIGHT_RED#* You have failed to destroy the Worm in time, the Sanctuary has been destroyed.#WHITE#", "#LIGHT_RED#* 你没能及时摧毁蠕虫，避难所被摧毁了。#WHITE#", "_t")
+t("#LIGHT_RED#* You have failed to destroy the Worm in time, the Sanctuary has been destroyed.#WHITE#", "#LIGHT_RED#* 你没能及时消灭蠕虫，避难所已被毁灭。#WHITE#", "_t")
 t("#SLATE#* You have to destroy the Worm's neural spine.#WHITE#", "#SLATE#* 你必须摧毁蠕虫的神经脊髓。#WHITE#", "_t")
 
 ------------------------------------------------
@@ -4222,10 +4222,10 @@ t("psionic crown", "灵能之冠", "_t")
 t("A large crown, part metallic part glass that radiates with psionic powers.", "一顶大冠冕，一半金属一半玻璃，放射出灵能力量。", "_t")
 t("It can be used without being worn.", "不必装备也可以使用。", "_t")
 t("sense the presence of unique objects", "感知神器的存在", "_t")
-t("#GREY#You sense no unique items on the floor.", "#GREY#你感受到地板上没有神器。", "log")
-t("#GOLD#You sense %d unique item(s) on the floor.", "#GOLD#你感受到地板上有%d个神器。", "log")
-t("#GREY#You sense no unique items on creatures.", "#GREY#你感受到生物的身上没有神器。", "log")
-t("#GOLD#You sense %d unique item(s) on creatures.", "#GOLD#你感受到生物的身上有%d个神器。", "log")
+t("#GREY#You sense no unique items on the floor.", "#GREY#你没有感知到地上有神器。", "log")
+t("#GOLD#You sense %d unique item(s) on the floor.", "#GOLD#你感知到地上有%d件神器。", "log")
+t("#GREY#You sense no unique items on creatures.", "#GREY#你没有感知到生物身上有神器。", "log")
+t("#GOLD#You sense %d unique item(s) on creatures.", "#GOLD#你感知到生物身上有%d件神器。", "log")
 -- untranslated text
 --[==[
 t(".", ".", "_t")
@@ -4462,7 +4462,7 @@ t("A paper scrap.", "一张碎纸片。", "_t")
 section "tome-cults/data/zones/scourged-pits/zone.lua"
 
 t("Scourged Pits", "天灾之穴", "_t")
-t("#YELLOW_GREEN#One of the trees shakes for a moment and awakens!", "#YELLOW_GREEN#其中一棵树摇了一下，醒了！", "logSeen")
+t("#YELLOW_GREEN#One of the trees shakes for a moment and awakens!", "#YELLOW_GREEN#其中一棵树晃动了片刻，苏醒了！", "logSeen")
 
 ------------------------------------------------
 section "tome-cults/data/zones/test/npcs.lua"
@@ -4788,7 +4788,7 @@ t("Use the book-like display for Forbidden Tomes. This option requires both fram
 t("#GOLD##{bold}#Forbidden Cults: Use Book visual for forbidden tomes#WHITE##{normal}#", "#GOLD##{bold}#禁忌邪教：禁忌之书使用书本效果#WHITE##{normal}#", "_t")
 t("enabled", "已启用", "_t")
 t("disabled", "已禁用", "_t")
-t("#CRIMSON#This was a very satisfying meal, 'you' feel strengthened. (+1 generic talent point)", "#CRIMSON#这份餐营养丰富，“你”觉得自己变强了（+1通用技能点）", "log")
+t("#CRIMSON#This was a very satisfying meal, 'you' feel strengthened. (+1 generic talent point)", "#CRIMSON#这真是令人满足的一餐，“你”感到自己变强了。（+1通用技能点）", "log")
 t("#CRIMSON#[The parasite loves death and pain and gives no choice but to shoot down the airship]", "#CRIMSON#[寄生兽喜欢杀戮和痛苦，直接帮你按下了击落飞船的按钮。]", "_t")
 t("#CRIMSON#[The parasite is hungry and promptly swallows and eat Melinda].", "#CRIMSON#[寄生兽很饿，吃下了梅琳达]。", "_t")
 t("#CRIMSON#[The parasite is hungry and promptly swallows and eat Aeryn].", "#CRIMSON#[寄生兽很饿，吃下了艾琳]。", "_t")
@@ -4801,7 +4801,7 @@ t("#CRIMSON#[The parasite is hungry and promptly swallows and eat Fillarel]#LAST
 t("#CRIMSON#[The parasite is hungry and promptly swallows and eat the yeek wayist]#LAST# I 'saved' you to get a nice meal...", "#CRIMSON#[寄生兽很饿，直接吃掉了夺心魔维网信徒]#LAST# 我“救你”是为了美餐一顿……", "_t")
 t("#RED#You can't enter a Forbidden Tome from here!#LAST#", "#RED#你不能在这里进入禁忌之书！#LAST#", "log")
 t("The protagonist of the story is dead.", "故事的主角死了。", "_t")
-t("#PURPLE#%s starts to crumble to dust, it will be gone once you exit it!", "#PURPLE#%s开始粉碎成尘土，如果你离开这本书，它就会消失！", "log")
+t("#PURPLE#%s starts to crumble to dust, it will be gone once you exit it!", "#PURPLE#%s开始化作尘土，一旦你离开这本书，它就会消失！", "log")
 t("%s of the Blightspawn", "枯萎之子 %s", "tformat")
 -- untranslated text
 --[==[
@@ -4885,7 +4885,7 @@ t([[Infused by #YELLOW#psionic forces#LAST#
 t([[Powered by #CRIMSON#unknown forces#LAST#
 ]], [[力量来源：#CRIMSON#未知力量#LAST#
 ]], "_t")
-t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种已经预设好的结局没有任何作用。", "_t")
+t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种既定的结局没有任何作用。", "_t")
 t("Select a properties set", "选择属性", "_t")
 t("Select properties set #{bold}#\"%s\"#{normal}# ?", "选择属性#{bold}#\"%s\"#{normal}#？", "tformat")
 t("Error!", "错误！", "_t")

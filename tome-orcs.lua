@@ -80,7 +80,7 @@ t("%s healing salve", "%s治疗药剂", "tformat")
 t("simple", "简单的", "_t")
 t("%s frost salve", "%s寒霜药剂", "tformat")
 t("Sawbutcher", "链锯屠夫", "birth descriptor name")
-t("A formidable behemoth of war using steamsaws to improve his deadliness.", "可怕的战争巨兽，使用蒸汽链锯增加致命杀伤力。", "_t")
+t("A formidable behemoth of war using steamsaws to improve his deadliness.", "可怕的战争巨兽，凭借蒸汽链锯令自身更具致命威力。", "_t")
 t("Their most important stats are: Strength and Cunning", "他们最重要的属性是：力量和灵巧。", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#属性修正：", "_t")
 t("#LIGHT_BLUE# * +5 Strength, +0 Dexterity, +1 Constitution", "#LIGHT_BLUE# * +5 力量，+0 敏捷，+1 体质", "_t")
@@ -93,7 +93,7 @@ t("#LIGHT_BLUE# * +0 Strength, +4 Dexterity, +1 Constitution", "#LIGHT_BLUE# * +
 t("#LIGHT_BLUE# * +0 Magic, +0 Willpower, +4 Cunning", "#LIGHT_BLUE# * +0 魔力，+0 意志，+4 灵巧", "_t")
 t("#GOLD#Life per level:#LIGHT_BLUE# -1", "#GOLD#每等级生命加值：#LIGHT_BLUE# -1", "_t")
 t("Psyshot", "灵能射手", "birth descriptor name")
-t("Bend the mind, bend the tech. All around inspire dread.", "扭曲精神，扭曲科技，令周围的人心生恐惧。", "_t")
+t("Bend the mind, bend the tech. All around inspire dread.", "扭曲心智，扭曲科技，令周遭皆生恐惧。", "_t")
 t("Powerful psionics are able to enter a gestalt with steam generators and technology to enhance their own mental prowess.", "强大的灵能使用者能够与蒸汽发生器和科技形成格式塔联结，以增强自身的精神力量。", "_t")
 t("The Psyshot combines this ability to gestalt to enhance his mindstar all the while shooting her steamgun to devastate the enemy lines.", "灵能射手运用这种格式塔联结能力强化灵晶，同时以蒸汽枪射击，摧毁敌方阵线。", "_t")
 t("Their most important stats are: Cunning, Willpower and Dexterity", "他们最重要的属性是：灵巧、意志和敏捷。", "_t")
@@ -101,7 +101,7 @@ t("#LIGHT_BLUE# * +0 Strength, +3 Dexterity, +0 Constitution", "#LIGHT_BLUE# * +
 t("#LIGHT_BLUE# * +0 Magic, +3 Willpower, +3 Cunning", "#LIGHT_BLUE# * +0 魔力，+3 意志，+3 灵巧", "_t")
 t("Annihilator", "歼灭者", "birth descriptor name")
 t("The Annihilator is a master of destruction, wielding the most devastating steamtech inventions to lay waste to their foes.", "歼灭者是毁灭大师，善用最具破坏力的蒸汽科技发明，将敌人彻底摧毁。", "_t")
-t("While normally wielding a steamgun loaded with experimental ammunition and an electrically charged shield, they can equip heavy weapons such as flamethrowers.", "他们通常手持装填了实验性弹药的蒸汽枪和一面电力充能的盾牌，但他们也可以装备像火焰喷射器那样的重装武器。", "_t")
+t("While normally wielding a steamgun loaded with experimental ammunition and an electrically charged shield, they can equip heavy weapons such as flamethrowers.", "他们通常手持装填实验性弹药的蒸汽枪与一面电力充能盾牌，也能装备火焰喷射器之类的重型武器。", "_t")
 t("More adept at technology than most other tinkers, they supplement their weapons with automated turrets, mechanical minions and other such devices.", "他们比大多数其他工匠更精通技术，会用自动炮台、机械随从及其他类似装置来充实自己的武器库。", "_t")
 t("#LIGHT_BLUE# * +0 Strength, +4 Dexterity, +0 Constitution", "#LIGHT_BLUE# * +0 力量，+4 敏捷，+0 体质", "_t")
 t("#LIGHT_BLUE# * +0 Magic, +0 Willpower, +5 Cunning", "#LIGHT_BLUE# * +0 魔力，+0 意志，+5 灵巧", "_t")
@@ -200,7 +200,7 @@ t("Demonic Horns 8", "恶魔角8", "_t")
 t("Bikini / Mankini", "比基尼/男性比基尼", "_t")
 t("Whitehoof", "白蹄", "birth descriptor name")
 t("A clan of minotaurs turned to necromancy when faced with imminent destruction.", "一支米诺陶氏族在灭亡迫近时转而研究死灵法术。", "_t")
-t("Whitehooves are resilient and magic imbued undead, hardened by their trials and made stronger by their undeath.", "白蹄族是强韧而充满魔法力量的亡灵，在磨砺中变得坚韧，因不死而更加强大。", "_t")
+t("Whitehooves are resilient and magic imbued undead, hardened by their trials and made stronger by their undeath.", "白蹄族是蕴含魔力的强韧亡灵，历经磨砺而愈发坚不可摧，因不死之身而更加强大。", "_t")
 t("They now seek to help their orc allies, in hope they will help them back.", "他们现在试图帮助兽人盟友，希望兽人将来也能回报他们。", "_t")
 t("They have access to #GOLD#special talents#WHITE# and a wide range of undead abilities:", "他们拥有#GOLD#特殊天赋#WHITE#和一系列不死族能力：", "_t")
 t("- silence resistance", "- 沉默抗性", "_t")
@@ -223,7 +223,7 @@ t("Facial features", "脸部特征", "birth facial category")
 t("Horns", "角", "birth facial category")
 t("Special", "特殊", "birth facial category")
 t("Yeti", "雪人", "birth descriptor name")
-t("Infuse the mind, sacrifice the body but the Pride remains.", "强化心智，牺牲肉体，但部落犹存。", "_t")
+t("Infuse the mind, sacrifice the body but the Pride remains.", "注入心智，舍弃肉身，唯部落长存。", "_t")
 t("Yetis are a towering mass of muscle.", "雪人族具有强大的肉体。", "_t")
 t("Skin Color 1", "皮肤颜色1", "_t")
 t("Skin Color 2", "皮肤颜色2", "_t")
@@ -255,7 +255,7 @@ t("Bikini / Mankini", "比基尼/男性比基尼", "_t")
 t("Kruk Yeti", "克鲁克雪人", "birth descriptor name")
 t("Yetis are a towering mass of muscle. While normal yetis are non-sentient beasts this kind is special.", "雪人身躯高大，肌肉发达。普通雪人只是缺乏智慧的野兽，但这一种有所不同。", "_t")
 t("A few orcs of the Kruk pride have mastered techno-psionics, allowing them to literally hijack a yeti's mind and transfer their own mind inside.", "少数克鲁克部落的兽人掌握了科技灵能，能够直接劫持雪人的心智，并将自身意识移入其中。", "_t")
-t("Doing so drains their old knowledge and they need to start afresh, gaining considerable strength in the process; for the good of the Prides.", "这样做会耗尽他们旧有的知识，必须重新开始，但在此过程中能获得强大的力量；这一切都是为了部落的利益。", "_t")
+t("Doing so drains their old knowledge and they need to start afresh, gaining considerable strength in the process; for the good of the Prides.", "此举会抽空他们旧有的知识，令其不得不重新开始，但也能借此获得强大的力量——这一切都是为了部落。", "_t")
 t("They possess the #GOLD#Algid Rage#WHITE# talent which allows them to encase their foes in blocks of ice.", "他们拥有#GOLD#寒冰之怒#WHITE#技能，让他们能将敌人封在冰块中。", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#属性修正：", "_t")
 t("#LIGHT_BLUE# * +5 Strength, -3 Dexterity, +4 Constitution", "#LIGHT_BLUE# * +5 力量，-3 敏捷，+4 体质", "_t")
@@ -269,16 +269,16 @@ section "tome-orcs/data/birth/worlds.lua"
 t("Orcs: Embers of Rage", "兽人战役：余烬怒火", "_t")
 t("The Prides lie in ruins!", "各兽人部落已沦为废墟！", "_t")
 t("The Sorcerers have been defeated!", "巫师们已被击败！", "_t")
-t("Orcs in all Var'Eyal are in dismay, hunted by the Sunwall and their newfound allies from the west.", "瓦·埃亚尔各地的兽人们惊慌失措，被太阳堡垒和他们新结盟的西方盟友追猎。", "_t")
+t("Orcs in all Var'Eyal are in dismay, hunted by the Sunwall and their newfound allies from the west.", "瓦·埃亚尔各地的兽人惊慌失措，正遭到太阳堡垒及其来自西方的新盟友的追猎。", "_t")
 t("The Scourge from the West is back in the west, but her legacy stays strong: the orc race is once again upon the brink of destruction!", "西方天灾回到了西方，但她的影响依旧深远：整个兽人种族再次濒临毁灭！", "_t")
 t("But not all hope is lost.", "即使如此，希望仍存。", "_t")
-t("On the isolated Clork Peninsula lies the fifth pride: Kruk's Pride; unseen and unharmed by the Scourge.", "在与世隔绝的克拉克半岛上坐落着第五部落：克鲁克部落；他们未被西方天灾发现，也未遭其伤害。", "_t")
+t("On the isolated Clork Peninsula lies the fifth pride: Kruk's Pride; unseen and unharmed by the Scourge.", "在与世隔绝的克拉克半岛上坐落着第五部落——克鲁克部落。他们避开了西方天灾的耳目，得以幸免于难。", "_t")
 t("Yet not all is great there either, the Sunwall offensive has set up an outpost blocking the way to the mainland.", "不幸的是，太阳堡垒建立了前哨站阻断了通向大陆的道路。", "_t")
 t("But the worst threat comes from the peninsula itself, the main inhabitants are not the orcs, but the Atmos Tribe.", "然而，最大的威胁来自半岛本身。半岛上的主要居民并非兽人，而是气之部族。", "_t")
-t("A civilization of steam giants whose mastery of steamtech makes them incredible foes.", "蒸汽巨人的文明掌控蒸汽科技，他们是无比强大的敌人。", "_t")
+t("A civilization of steam giants whose mastery of steamtech makes them incredible foes.", "那是一个由蒸汽巨人组成的文明，他们精通蒸汽科技，是无比强大的劲敌。", "_t")
 t("Play an orc, prove your worth! Use steamtech against the giants, reclaim the far east and free it from Sunwall scum!", "扮演兽人，证明你的价值！运用蒸汽科技对抗巨人，收复远东，将它从太阳堡垒的渣滓手中解放出来！", "_t")
-t("Craft your own steamsaws, rocket boots, steam powered armours, and all kind of steamy technology!", "制造自己的蒸汽链锯，火箭靴，蒸汽护甲，以及其他各式各样的蒸汽科技！", "_t")
-t("This is your destiny! For Garkul's Legacy, for the Glory of the Pride!", "这是你的天命！为了加库尔的遗产，为了部落的荣耀！", "_t")
+t("Craft your own steamsaws, rocket boots, steam powered armours, and all kind of steamy technology!", "制造属于自己的蒸汽链锯、火箭靴、蒸汽护甲，以及其他各式各样的蒸汽科技造物！", "_t")
+t("This is your destiny! For Garkul's Legacy, for the Glory of the Pride!", "这是你的天命！为了加库尔的遗志，为了部落的荣耀！", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/aaa.lua"
@@ -675,7 +675,7 @@ t("arcane and psi", "奥术和灵能", "_t")
 t("runes and infusions", "符文和纹身", "_t")
 t("tools", "工具", "_t")
 t("Ancient Automated Archive (%s)", "远古自动宝库 (%s)", "tformat")
-t("An ancient archive of knowledge! You've heard tales of those triangular store devices, holding items and restoring them. For a price.", "一个古老的知识档案！你听说过那些三角形存储设备的故事：它们可以保存物品，也可以让人付费取回。", "_t")
+t("An ancient archive of knowledge! You've heard tales of those triangular store devices, holding items and restoring them. For a price.", "一座古老的知识宝库！你听说过关于这种三角形存储装置的传说：它们可以保存物品，也可以让人付费取回。", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/general/events/campfire.lua"
@@ -715,7 +715,7 @@ t("Strange conduit", "奇怪的管道", "_t")
 t("Crack open?", "要砸开吗？", "_t")
 t("#GOLD#The conduit shatters open, releasing huge angry alligators!", "#GOLD#管道破裂，释放出愤怒的巨大鳄鱼！", "logSeen")
 t("open conduit on the wall", "墙上打开的管道", "_t")
-t("#CRIMSON#The conduit is smashed and impassible.", "#CRIMSON#管道被砸了，无法通行。", "logPlayer")
+t("#CRIMSON#The conduit is smashed and impassible.", "#CRIMSON#管道已被砸毁，无法通行。", "logPlayer")
 t("Open", "打开", "_t")
 t("Leave", "离开", "_t")
 
@@ -1177,7 +1177,7 @@ t("A stylish kruk-style cloak, to look awesome.", "一件时髦的克鲁克风�
 t("Teleporter to the Tinker's Cave", "前往工匠洞穴的传送器", "entity name")
 t("A strange metal contraption imbued with some kind of teleportation magic.", "一种带有某种传送魔法的奇怪金属装置。", "_t")
 t("teleport.", "传送。", "_t")
-t("The teleporter's delicate systems are perturbed by foes on this level. You must have no foes left to be able to use it.", "传送器的精密系统被这个楼层中的敌人扰乱了。你必须在没有敌人的情况下使用。", "logPlayer")
+t("The teleporter's delicate systems are perturbed by foes on this level. You must have no foes left to be able to use it.", "传送器的精密系统受到了本层敌人的干扰。你必须在没有敌人的情况下才能使用它。", "logPlayer")
 
 ------------------------------------------------
 section "tome-orcs/data/general/objects/steamgun.lua"
@@ -1382,7 +1382,7 @@ t("Steam Powered Armour", "蒸汽动力装甲", "entity name")
 t("Using small steam engines and the miracles of the latest automation discoveries you are able to create Steam Powered Armour. A full plate armour that helps your movement and has intrinsic protection mechanisms.", "借助小型蒸汽机与最新自动化技术的奇迹，你可以制造出蒸汽动力装甲。这是一套能辅助你行动并配有内置防护机构的全身板甲。", "_t")
 t("The more steam the better!", "蒸汽越多越好！", "_t")
 t("#GOLD#Your steam-powered boots, helm and gauntlets automatically connect to your steam-powered armour, enabling new functions.", "#GOLD#你的蒸汽动力鞋、头盔和手套自动连接到你的蒸汽动力装甲，获得新的功能。", "logSeen")
-t("#GOLD#Your steam-powered armor disconnects from the other pieces.", "#GOLD#你的蒸汽动力装甲与其他组件断线了。", "logPlayer")
+t("#GOLD#Your steam-powered armor disconnects from the other pieces.", "#GOLD#你的蒸汽动力装甲与其他组件断开了连接。", "logPlayer")
 t("%s saw projector", "%s链锯发射装置", "tformat")
 t("%s kinetic stabiliser", "%s动能稳定装置", "tformat")
 
@@ -3626,7 +3626,7 @@ section "tome-orcs/data/quests/amakthel.lua"
 t("The Dead God Awaits", "已死之神在等待", "_t")
 t("Deep within Eyal you found a huge cavern containing some of the remains of the great dead god Amakthel...", "在埃亚尔的深处，你找到了一个巨大的山洞，那里面有已死的巨神阿马克泰尔的部分遗骸……", "_t")
 t("Along with what appears to be a living Sher'tul that seems to be trying to resurrect him.", "此外还有一个看似活着的夏·图尔人，似乎正试图复活这尊古神。", "_t")
-t("It must be stopped at all cost, the Prides only just got their freedom back, you can not allow anything to take it away again!", "必须不惜一切代价阻止他的可怕行径，部落才刚重获自由，你绝不能让任何东西再次夺走它！", "_t")
+t("It must be stopped at all cost, the Prides only just got their freedom back, you can not allow anything to take it away again!", "必须不惜一切代价阻止他的可怕行径，部落才刚重获自由，你绝不能让任何事物再次夺走这份自由！", "_t")
 t("The Sher'tul Priest has been taken care of, Amakthel will keep on sleeping forever now. The Prides and the world are safe.", "夏·图尔祭司已被除掉，阿马克泰尔将永远沉睡下去。部落和世界都安全了。", "_t")
 t("#LIGHT_GREEN#You have won the game!.#WHITE#", "#LIGHT_GREEN#你通关了！#WHITE#", "_t")
 t("#CRIMSON#You feel as if your Rod of Recall is working again in this area.", "#CRIMSON#你感觉到你的回归之杖似乎又能在这个区域使用了。", "log")
@@ -3636,8 +3636,8 @@ t("#GOLD#Well done! You have won the Tales of Maj'Eyal: Embers of Rage!#WHITE#",
 t("You have thwarted the Steam Giants' genocidal plans, and avenged those killed in the attack on Kruk Pride.  Their desperate pact with the High Priest did nothing to stop you; the priest and his god lay dead at your feet, and you have ensured they will #{italic}#stay#{normal}# dead for the foreseeable future.", "你挫败了蒸汽巨人灭绝你们的计划，并为在克鲁克部落遇袭时丧生的同胞复仇。他们绝望中与夏·图尔高阶祭司订立的契约也未能阻止你，祭司和他的神倒在你的脚下，你已经确保他们在可预见的将来会#{italic}#一直#{normal}#长眠下去。", "_t")
 t("The humans, elves, and halflings will not be able to hurt your people again.  By destroying the farportal and denying King Tolak's army its glorious battle, you have ensured the safety of your people from the Allied Kingdoms, and by storming the Gates of Morning you have eliminated the last bearers of the West's hateful aggression in Var'Eyal.", "无论是人类、精灵还是半身人，都再也无法伤害你的族人。你摧毁了远行传送门，让托拉克国王的军队无从打响他们期盼的光荣之战，从而确保族人免受联合王国侵害。你攻下晨曦之门，也消灭了西方在瓦·埃亚尔施行可恨侵略的最后一批爪牙。", "_t")
 t("For now, peace reigns.  You know that this will not last forever.  You may have repelled its vanguard, but the Kar'Haïb Dominion bides its time waiting for a weakness it can exploit; the smugglers' portals from Maj'Eyal remain undiscovered, and while neither you nor King Tolak has any remaining desire to take the other's continent, the fear of invasion will linger in the backs of your minds.", "眼下，和平降临了。但你知道这不会永远持续下去。虽然你击退了卡尔·亥巴巨魔帝国的先锋，它却仍在等待可乘之机；走私者们从马基·埃亚尔通往这里的传送门依然没有被发现。即使你和托拉克国王都已无意夺取对方的大陆，对入侵的恐惧仍会萦绕在你们心底。", "_t")
-t("  The messages of the Lost City give you cause to remain ever vigilant for the threats they warned of, including their authors, and you wonder what your people will do now that their struggle to escape eradication, one that has defined them for their entire recorded history, has ceased to be a concern.", "  来自失落之城的消息让你时刻警惕他们所警告的种种威胁，包括他们自己。你的人民为摆脱灭亡而进行的抗争贯穿了你们有记载以来的全部历史，如今这已不再需要担忧，你不禁思索他们将何去何从。", "_t")
-t("Regardless...  You just killed a god and gave your people the first chance to relax in thousands of years.  It's been a pretty good day.", "不管怎样…你杀死了一个神，而你的人民在数千年的征战中终于有了放松的机会。多么愉快的一天。", "_t")
+t("  The messages of the Lost City give you cause to remain ever vigilant for the threats they warned of, including their authors, and you wonder what your people will do now that their struggle to escape eradication, one that has defined them for their entire recorded history, has ceased to be a concern.", "  来自失落之城的消息让你时刻警惕他们所警告的种种威胁——包括发信者自己。你的族人为免遭灭绝而进行的抗争贯穿了有史以来的全部岁月，如今灭顶之灾已不再是忧患，你不禁思索他们今后将何去何从。", "_t")
+t("Regardless...  You just killed a god and gave your people the first chance to relax in thousands of years.  It's been a pretty good day.", "不管怎样……你刚刚弑杀了一尊神明，让你的族人数千年来头一次有了喘息之机。今天真是不错的一天。", "_t")
 t("You may continue playing and enjoy the rest of the world.  Your soldiers may want to speak with you outside...", "你可以继续游戏，享受这个世界。你的士兵在外面，有些话要说……", "_t")
 -- untranslated text
 --[==[
@@ -3671,11 +3671,11 @@ section "tome-orcs/data/quests/free-prides.lua"
 
 t("Children of Garkul, Unite!", "加库尔的子民们，联合起来！", "_t")
 t("All the few remaining orcs of the mainland have been captured by Sunwall and their western allies.", "大陆上仅存的少数兽人都被太阳堡垒及其西方盟友抓了起来。", "_t")
-t("To ensure a future, any future, for our race they must be freed.", "为了我们种族的未来，他们必须被解放。", "_t")
+t("To ensure a future, any future, for our race they must be freed.", "为了保住我们种族的未来——哪怕只有一线希望，也必须解放他们。", "_t")
 t("The internment camp is located somewhere to the north. The orcs are subdued into obedience by a powerful #{halfling}# psionic, Mindwall, and guarded by elite Sunwall troops.", "拘留营位于北方某处。兽人受到一名强大的 #{halfling}#半身人灵能者“意念之墙”的精神压制，被迫服从，并由太阳堡垒的精锐部队看守。", "_t")
 t("Mindwall must be taken care of and the prides set free.", "必须除掉意念之墙，让被囚禁的各部落重获自由。", "_t")
 t("But #{bold}#BEFORE#{normal}# that you should go and destroy the Sunwall Observatory to the east, as our spies have found a way to resist Mindwall's psionic powers which requries #{italic}#ingredients#{normal}# from there.", "但在那#{bold}#之前#{normal}#，你应该前往东边摧毁太阳堡垒观星台。我们的间谍已经找到了抵抗意念之墙灵能力量的方法，但需要从那里取得#{italic}#材料#{normal}#。", "_t")
-t("#LIGHT_GREEN#* You have destroyed Mindwall body but he managed to split his mind into many pieces and taken direct control of the subdued orcs. Destroy the pillars in each level four other levels.#WHITE#", "#LIGHT_GREEN#* 你摧毁了意念之墙的身躯，但他设法把自己的心智分裂成许多块，直接控制了那些被他压服的兽人。摧毁其他四个关卡中的心灵控制柱。#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have destroyed Mindwall body but he managed to split his mind into many pieces and taken direct control of the subdued orcs. Destroy the pillars in each level four other levels.#WHITE#", "#LIGHT_GREEN#* 你摧毁了意念之墙的肉身，但他设法将心智分裂成许多碎片，直接控制了那些被压服的兽人。摧毁其余四层中的心灵控制柱。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have freed all the Vor Pride orcs.#WHITE#", "#LIGHT_GREEN#* 你解放了沃尔部落的兽人。#WHITE#", "_t")
 t("#GREY#* You need to have free the Vor Pride orcs.#WHITE#", "#GREY#* 你必须解放沃尔部落的兽人。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have freed all the Rak'Shor Pride orcs.#WHITE#", "#LIGHT_GREEN#* 你解放了拉克·肖部落的兽人。#WHITE#", "_t")
@@ -3695,8 +3695,8 @@ t("", "", "_t")
 section "tome-orcs/data/quests/gem.lua"
 
 t("Mole Down, Two To Go", "鼹鼠已除，还剩两个", "_t")
-t("As you left the Gates of Morning in ruins you noticed a strange powerful tremor that seems to come from nearby.", "当你离开晨曦之门的废墟，你注意到周围有一股强大的震感。", "_t")
-t("Investigating you have found a huge mechanical mole of obvious steam giant origin.", "一番调查后，你找到了一个巨大的机械鼹鼠，一定是蒸汽巨人们造的。", "_t")
+t("As you left the Gates of Morning in ruins you noticed a strange powerful tremor that seems to come from nearby.", "离开晨曦之门的废墟时，你察觉到附近传来一阵奇异而剧烈的震动。", "_t")
+t("Investigating you have found a huge mechanical mole of obvious steam giant origin.", "一番调查后，你发现了一台巨大的机械鼹鼠，显然出自蒸汽巨人之手。", "_t")
 t("#LIGHT_GREEN#* You have crushed both the horrors and the giants, making sure no precious information will come back to the Palace of Fumes.#WHITE#", "#LIGHT_GREEN#* 你击败了巨人和恐魔们，他们无法把珍贵的信息带回烟雾宫殿了。#WHITE#", "_t")
 -- untranslated text
 --[==[
@@ -3720,7 +3720,7 @@ section "tome-orcs/data/quests/kill-dominion.lua"
 t("This is our land!", "这是我们的土地！", "_t")
 t("A group of trolls from the Kar'Haïb Dominion is trying to take foot on the mainland.", "一群来自卡尔·亥巴巨魔帝国的巨魔试图染指这片土地。", "_t")
 t("With the Sunwall at full force we can not have the luxury of having to fight on both fronts, the Dominion port of the south must be destroyed.", "由于太阳堡垒已经全军戒备，我们决不能两面受敌。南方的巨魔帝国港口必须被摧毁。", "_t")
-t("A potent bomb was given to you, you must place it at a weak spot of the tower where it will detonate and destroy the port.", "我们给了你一个强力的炸弹，你必须把它放在塔楼的脆弱处，它会爆炸并摧毁港口。", "_t")
+t("A potent bomb was given to you, you must place it at a weak spot of the tower where it will detonate and destroy the port.", "我们给了你一枚强力炸弹，你必须将它安放在塔楼的薄弱处，引爆并摧毁这座港口。", "_t")
 t("It would be a good idea for you to not be there anymore when the bomb explodes however.", "在炸弹爆炸前，你最好提前逃走。", "_t")
 t("#LIGHT_GREEN#* You have destroyed the Dominion port, the trolls will not be a problem in the near future.#WHITE#", "#LIGHT_GREEN#* 你已经摧毁了巨魔帝国的港口，巨魔侵袭的危险短期内不会再出现了。#WHITE#", "_t")
 t("Tower Detonator", "塔楼炸弹", "_t")
@@ -3757,7 +3757,7 @@ t("Homeland", "家园", "_t")
 t("The giants have breached the mountain-side of Kruk pride!", "巨人们已经攻破了克鲁克部落依山的一侧！", "_t")
 t("They are invading the town just when most of our forces are outside.", "他们偏偏趁着我军主力大多在外时进犯城镇。", "_t")
 t([[Only you and few others are left to close the breach by collapsing the tunnel from the inside.
-]], [[只有你和少量同伴还留在这里，必须炸毁他们的隧道，封锁突破口。
+]], [[只有你和寥寥数名同伴还留在这里，必须从内部炸塌隧道，封锁突破口。
 ]], "_t")
 t("#LIGHT_GREEN#* You have collapsed the tunnel, saving the Pride. For now.#WHITE#", "#LIGHT_GREEN#* 你成功炸毁了隧道，暂时拯救了部落。#WHITE#", "_t")
 t("#LIGHT_GREY#* You must place the bomb at the end of the tunnel to destroy it.#WHITE#", "#LIGHT_GREY#* 你必须在隧道尽头安装炸弹来炸毁它。#WHITE#", "_t")
@@ -3773,7 +3773,7 @@ section "tome-orcs/data/quests/palace.lua"
 
 t("No Fumes Without Fire", "无火不起烟", "_t")
 t("The time for revenge is at hand! The Tribe stands crippled under your assaults.", "复仇的时刻终于到了！气之部族在你的攻击下濒临瘫痪。", "_t")
-t("Enter the Palace of Fumes and crush their leaders once and for all!", "攻入烟雾宫殿，彻底粉碎他们的领袖！", "_t")
+t("Enter the Palace of Fumes and crush their leaders once and for all!", "攻入烟雾宫殿，彻底铲除他们的领袖！", "_t")
 t("For Kruk!", "为了克鲁克！", "_t")
 t("For the Prides!", "为了部落！", "_t")
 t("For the Garkul!", "为了加库尔！", "_t")
@@ -3796,7 +3796,7 @@ section "tome-orcs/data/quests/quarry.lua"
 
 t("Hunter, Quarry", "猎手与猎物", "_t")
 t("The Steam Quarry is a strategic zone for the Atmos tribe, it provides them with much of their energy needs.", "蒸汽采石场是气之部族的重要战略设施，为他们供应能量。", "_t")
-t("If you are to assault the Palace of Fumes you need to cut that supply off. Destroy the three giant steam valves to make the Palace vulnerable.", "如果你想要进攻烟雾宫殿你必须切断他们的供应。摧毁三个巨大的蒸汽阀来破坏宫殿的防御。", "_t")
+t("If you are to assault the Palace of Fumes you need to cut that supply off. Destroy the three giant steam valves to make the Palace vulnerable.", "若想进攻烟雾宫殿，你必须先切断他们的能源供应。摧毁三座巨大的蒸汽阀，削弱宫殿的防御。", "_t")
 t("#LIGHT_GREEN#* The first valve has been destroyed.#WHITE#", "#LIGHT_GREEN#* 第一个蒸汽阀已被摧毁。#WHITE#", "_t")
 t("#LIGHT_GREEN#* The second valve has been destroyed.#WHITE#", "#LIGHT_GREEN#* 第二个蒸汽阀已被摧毁。#WHITE#", "_t")
 t("#LIGHT_GREEN#* The third valve has been destroyed.#WHITE#", "#LIGHT_GREEN#* 第三个蒸汽阀已被摧毁。#WHITE#", "_t")
@@ -3811,10 +3811,10 @@ t("Go to the Ritch Hive in the mountains north of the Erúan desert and collect 
 t("When you have enough, find a tunnel leading north and use the special sand shredder gloves tinker to open a path under the Gates of Morning.", "当你有了足够的里奇虫卵，找到一条向北的隧道，使用特殊的掘沙者手套配件，在晨曦之门下方挖出一条通道。", "_t")
 t("Finally, place the eggs in a protected spot to hatch.  With luck, they will provide a distraction while you later assault the city.", "最后，将虫卵放在安全的地方让它们孵化。运气好的话，等你日后进攻城市时，它们能帮你分散敌人的注意力。", "_t")
 t("#LIGHT_GREEN#* You have collected enough eggs.#WHITE#", "#LIGHT_GREEN#* 你收集了足够多的虫卵#WHITE#", "_t")
-t("#LIGHT_GREEN#* You have tunnelled close enough to the Gates of Morning.#WHITE#", "#LIGHT_GREEN#* 你的隧道已经向北挖到足够接近晨曦之门的位置。#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have tunnelled close enough to the Gates of Morning.#WHITE#", "#LIGHT_GREEN#* 你已经把隧道挖到了离晨曦之门足够近的地方。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have placed the little surprise.#WHITE#", "#LIGHT_GREEN#* 你已经安放好了这个小小的“惊喜”。#WHITE#", "_t")
 t("Stralite Sand Shredder", "蓝锆石掘沙者", "_t")
-t("Automatically deploy a huge rotating drill when you hit a sandwall, carving out a big part of it quickly.", "当你碰到沙墙时，会自动部署一个巨大的旋转钻头，很快就钻出一个大洞。", "_t")
+t("Automatically deploy a huge rotating drill when you hit a sandwall, carving out a big part of it quickly.", "当你碰到沙墙时，会自动弹出一个巨大的旋转钻头，迅速钻开一大片沙墙。", "_t")
 t("You cannot bring yourself to drop the %s", "你无法丢弃 %s", "logPlayer")
 -- untranslated text
 --[==[
@@ -3855,7 +3855,7 @@ t("You Shall Pass!", "你必须通过！", "_t")
 t("The Atmos tribe is not our sole problem. The Sunwall as grown in strength since the Scourge from the West came and murdered the other Prides leaders.", "气之部族不是我们唯一的问题。自从西方天灾到来并屠杀了其他兽人部落的领袖，太阳堡垒便日益壮大。", "_t")
 t("Our brothers on the mainland lay enslaved, but before we free them you must secure a way to the mainland.", "我们在大陆上的兄弟惨遭奴役；在解放他们之前，你必须先打通前往大陆的道路。", "_t")
 t([[Go to the sunwall outpost. Show them the wrath of Garkul, show no mercy for they have none for us.
-]], [[前去太阳堡垒前哨站。让他们领教加库尔的怒火，绝不仁慈，因为他们对我们也不曾仁慈。
+]], [[前往太阳堡垒前哨站。让他们领教加库尔的怒火，绝不留情，因为他们对我们也从未心慈手软。
 ]], "_t")
 t("#LIGHT_GREEN#* You have destroyed the sunwall outpost, and secured a way to the mainland.#WHITE#", "#LIGHT_GREEN#* 你已经摧毁了太阳堡垒前哨站，确保了通向大陆的安全通路。#WHITE#", "_t")
 t("To the mainland!", "前往大陆！", "_t")
@@ -3867,9 +3867,9 @@ Travel there using the bridge on the worldmap.]], [[前往大陆的障碍已经�
 section "tome-orcs/data/quests/voyage.lua"
 
 t("Voyage to the Center of Eyal", "直探地心！", "_t")
-t("In the Palace of Fumes you found a geothermal vent that digs deep into the planet's core.", "在烟雾宫殿中，你找到了一个冒出地热的排风口，直探这颗星球的地心。", "_t")
-t("Strange mutated giants came out. You must find the source of those titans!", "奇怪的变异巨人从里面走了出来。你必须找出泰坦的来源！", "_t")
-t("#LIGHT_GREEN#* Travelling deep within Eyal you found the source of all corruptions: the dead god #{bold}##CRIMSON#Amakthel#LAST##{normal}#.#WHITE#", "#LIGHT_GREEN#* 在埃亚尔的深核中寻找，你终于找到了一切腐化的源头：已死之神#{bold}##CRIMSON#阿马克泰尔#LAST##{normal}#。#WHITE#", "_t")
+t("In the Palace of Fumes you found a geothermal vent that digs deep into the planet's core.", "在烟雾宫殿中，你发现了一处地热喷口，直通这颗星球的地心。", "_t")
+t("Strange mutated giants came out. You must find the source of those titans!", "诡异的变异巨人从中现身。你必须查明这些泰坦的源头！", "_t")
+t("#LIGHT_GREEN#* Travelling deep within Eyal you found the source of all corruptions: the dead god #{bold}##CRIMSON#Amakthel#LAST##{normal}#.#WHITE#", "#LIGHT_GREEN#* 深入埃亚尔地心后，你终于找到了一切腐化的源头：已死之神#{bold}##CRIMSON#阿马克泰尔#LAST##{normal}#。#WHITE#", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/quests/weissi.lua"
@@ -3895,7 +3895,7 @@ t("#LIGHT_GREY#* Captured %d/8 yetis.#WHITE#", "#LIGHT_GREY#* 捕获了 %d/8 个
 t("Yeti's Psychoportation Beacon", "雪人精神传送信标", "_t")
 t("Call a trained yeti to your side.", "召唤一只受过训练的雪人到你身边。", "_t")
 t("Yetis left to call: %d", "剩余可召唤的雪人：%d", "tformat")
-t("call a trained yeti for help", "召唤受训练的雪人来帮助你", "_t")
+t("call a trained yeti for help", "召唤受过训练的雪人前来协助", "_t")
 t("The yetis are not ready yet.", "雪人还没有准备好。", "log")
 t("Yeti", "雪人", "_t")
 t("You extract the psychoportation beacon from the mind controller. Yetis will require some time to train before being usable.", "你从精神控制仪上取下了精神传送信标。雪人需要训练一段时间才能投入使用。", "log")
@@ -7360,7 +7360,7 @@ t("schematic: Life Support Suit", "配方：生命支持服", "entity name")
 section "tome-orcs/data/zones/primal-forest/zone.lua"
 
 t("Primal Forest", "原始森林", "_t")
-t("#YELLOW_GREEN#One of the trees shakes for a moment and awakens!", "#YELLOW_GREEN#其中一棵树摇了一下，醒了！", "logSeen")
+t("#YELLOW_GREEN#One of the trees shakes for a moment and awakens!", "#YELLOW_GREEN#其中一棵树晃动了片刻，苏醒了！", "logSeen")
 
 ------------------------------------------------
 section "tome-orcs/data/zones/ritch-hive/grids.lua"
@@ -7439,7 +7439,7 @@ But there it is, half alive, half dead but you can feel his thoughts in your hea
 但他就在这里，半生半死，而你能在脑海中感受到他的思维，没有错：#{bold}#已死之神就在这里！#{normal}#]], "_t")
 t("Amakthel's Mouth", "阿马克泰尔的嘴", "entity name")
 t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s叫着：“你逃不掉的！”", "saySimple")
-t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s叫着：“你逃不掉的！”", "log")
+t("#PURPLE#%s shouts: 'YOU DO NOT GET AWAY!'", "#PURPLE#%s大喊道：“你逃不掉的！”", "log")
 t("Amakthel's Eye", "阿马克泰尔的眼睛", "entity name")
 t("spiked tentacle", "尖刺触手", "entity name")
 t("A huge tentacle, ready to crush you with its many spikes.", "一条巨大的触手，正准备用密布的尖刺将你碾碎。", "_t")
@@ -8162,7 +8162,7 @@ t("gained knowledge of tinker technology", "获得蒸汽科技的奥秘", "_t")
 t("Steamtech", "蒸汽科技", "_t")
 t("I've changed my mind.", "我改变主意了。", "_t")
 t("Which kind of item would you like ?", "你想要哪种类型的装备？", "_t")
-t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种已经预设好的结局没有任何作用。", "_t")
+t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种既定的结局没有任何作用。", "_t")
 t([[Do you want to name your item?
 %s]], [[你想要命名你的物品吗？
 %s]], "tformat")

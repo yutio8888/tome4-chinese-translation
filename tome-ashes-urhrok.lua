@@ -91,7 +91,7 @@ t("Demonic Tatoos 8", "恶魔纹身8", "_t")
 ------------------------------------------------
 section "tome-ashes-urhrok/data/general/events/demon-statue.lua"
 
-t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种已经预设好的结局没有任何作用。", "_t")
+t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种既定的结局没有任何作用。", "_t")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving no traces.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，没留下一点痕迹。", "logSeen")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a nasty looking %s nearby.", "#CRIMSON#恶魔空间的力量触及了%s，随后消散，在附近留下了一个面目狰狞的%s。", "logSeen")
 t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a nasty effect upon you.", "#CRIMSON#恶魔空间的力量触及了%s，然后消褪了，留下一个负面效果。", "logPlayer")
@@ -195,15 +195,15 @@ This band of gothic obsidian menaces with an embossed image of a grinning skull.
 
 这枚哥特式黑曜石指环上浮刻着一颗狞笑的骷髅，透着不祥的凶意。它正诱惑你挑战命运、将它戴在手上。你会戴上吗？]], "_t")
 t("strange black ring", "奇怪的黑色戒指", "_t")
-t("#RED#The ring refuses to be removed!", "#RED#戒指拒绝被卸下！", "logPlayer")
+t("#RED#The ring refuses to be removed!", "#RED#戒指抗拒着，不肯让你摘下！", "logPlayer")
 t("Cannot be unequipped or rerolled until level %d.", "在达到等级%d之前，不能解除装备和重置。", "tformat")
 t("Can be unequipped, can't be rerolled.", "能解除装备，不能重置。", "_t")
 t("Can be unequipped or rerolled.", "能解除装备或重置。", "_t")
 t("re-generate the item with random stats. Can only be done three levels after the last reroll. Cannot be unequipped unless a reroll is available, or you are level 50", "重置戒指属性。每3级能重置一次。除非有重置机会或者人物50级，否则不能解除装备。", "_t")
 t("#RED#The ring does not react.", "#RED#戒指没有反应。", "logPlayer")
-t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种已经预设好的结局没有任何作用。", "_t")
+t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种既定的结局没有任何作用。", "_t")
 t("Wheel of Fate", "命运之轮", "_t")
-t("#GREEN#The skull embossed in the ring twists around momentarily. ...Did it just laugh?", "#GREEN#戒指里的头骨似乎扭曲了一瞬间……它刚才笑了么？", "logPlayer")
+t("#GREEN#The skull embossed in the ring twists around momentarily. ...Did it just laugh?", "#GREEN#戒指上雕刻的骷髅猛地扭动了一下……它刚才是不是笑了？", "logPlayer")
 t("Helm of the Dominated", "受支配者之盔", "entity name")
 t("horned helm", "长角的头盔", "_t")
 t("An experimental helmet designed to enhance the effects of the Doomelf corruption.", "这是一顶实验性头盔，旨在增强魔化精灵所受腐化的效果。", "_t")
@@ -688,7 +688,7 @@ As you recover, and your platform of searing earth splits from the main continen
 t("#LIGHT_GREEN#* You have destroyed the controlling crystal. The demons can no track you down anymore.#WHITE#", "#LIGHT_GREEN#* 你摧毁了控制水晶，恶魔们不能再追踪你了。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have destroyed the Planar Controller. Flee now!#WHITE#", "#LIGHT_GREEN#* 你摧毁了空间控制者。趁现在逃跑吧！#WHITE#", "_t")
 t("#SLATE#* You have to destroy the Planar Controller to escape.#WHITE#", "#SLATE#* 想要逃跑，你必须摧毁空间控制者。#WHITE#", "_t")
-t("#SLATE#* You have to destroy the controlling crystal before leaving or the demons will be able to track you down.#WHITE#", "#SLATE#* 你必须在逃跑前摧毁控制水晶，否则恶魔能利用那个东西追踪你。#WHITE#", "_t")
+t("#SLATE#* You have to destroy the controlling crystal before leaving or the demons will be able to track you down.#WHITE#", "#SLATE#* 你必须在逃离前摧毁控制水晶，否则恶魔仍能追踪到你。#WHITE#", "_t")
 
 ------------------------------------------------
 section "tome-ashes-urhrok/data/talents/corruptions/black-magic.lua"
@@ -1642,7 +1642,7 @@ t("portal to the arrival platform", "通向到达平台的传送门", "entity na
 t("portal to previous level", "通向上一层的传送门", "entity name")
 t("portal to next level", "通向下一层的传送门", "entity name")
 t("portal to Eyal", "通向埃亚尔的传送门", "entity name")
-t("#CRIMSON#The portal is kept shut for you by a malovelant creature nearby.", "#CRIMSON#这附近有一个不怀好意的生物阻止你使用这个传送门。", "log")
+t("#CRIMSON#The portal is kept shut for you by a malovelant creature nearby.", "#CRIMSON#附近有充满恶意的生物封住了传送门，令你无法通行。", "log")
 t("torture rack", "刑讯架", "entity name")
 t("iron maiden", "铁处女", "entity name")
 t("mural painting", "壁画", "entity name")
