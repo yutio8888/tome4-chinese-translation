@@ -1,7 +1,9 @@
-# 当前恢复入口（2026-12-05，v0.3.19 已发布）
+# 当前恢复入口（2026-12-06，v0.3.20 已发布）
 
-**交接快照（2026-12-05，优先阅读）**
+**交接快照（2026-12-06，优先阅读）**
 
+- `tome4-chn-mod` 于 2026-12-06 将 `v0.3.20` 发布为最新版。`master` 已快进至 `6aac440`，注释标签指向同一提交，重新下载的资产已通过 SHA-256（`d045c5ab…dec276`）和 43 文件逐字节归档核验。源仓库通过 `tools/push_github.sh` 将全部译文提交与发布凭据同步到过滤镜像。[公开发布](https://github.com/yutio8888/tome4-chn-mod/releases/tag/v0.3.20) · [发布凭据](evidence/releases/addon-0.3.20.json) · [发布说明](evidence/releases/addon-0.3.20-release-notes.md)
+- 本次译文来自 `2e7eab3cd`（14,519 条，含核心 8,836、引擎 222、三大 DLC 5,461），涵盖 12 批全库纯 Gemini 中文流畅度系统润色（A/B 档全部 11 板块共 3,438 处，含 A 档 82 处与 B 档 110 处原版回退止血及 6 条宝库首领头衔对齐）与 1 批 GPT-6.2 Astra 独立源码复审收口（17 处共识修订）。全套源仓库 17 项门禁、冒烟、Lua 5.1 / LuaJIT 插件测试及动态说明双路径回归全数通过。
 - `tome4-chn-mod` 于 2026-12-05 将 `v0.3.19` 发布为最新版。`master` 已快进至 `d4601c6`，注释标签指向同一提交，重新下载的资产已通过 SHA-256 和归档内容核验。源仓库通过 `tools/push_github.sh` 将发布凭据同步到过滤镜像。版本清单沿用既有插件提交 pin。[公开发布](https://github.com/yutio8888/tome4-chn-mod/releases/tag/v0.3.19) · [发布凭据](evidence/releases/addon-0.3.19.json) · [发布说明](evidence/releases/addon-0.3.19-release-notes.md)
 - 本次译文来自 `1a083679d`，涵盖 `0576–0583`、首轮 T3 抽检修订和飞爪擒拿。飞爪擒拿按本地公开 Orcs 1.1.10 源码核验，DLC 源码提交未固定。`0582` 的四条 Possessors 修订保留在源仓库，插件覆盖层只纳入三款已映射官方 DLC。[T3 抽检报告](evidence/quality/sample-20261130.md) · [0582 裁决](evidence/lite-review/batches/0582/decision.json)
 - 插件补入七个固定 Boss 名称的静态排除项，按静态 874 条、运行时 815 条和当前译文更新测试基线，保留排除集成员与 R1–R3 碰撞断言。Lua 5.1 和 LuaJIT 上随机 Boss 命名、随机神器命名及汉化设置测试全数通过，源仓库 17 项门禁通过。[发布凭据](evidence/releases/addon-0.3.19.json)
