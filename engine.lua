@@ -140,7 +140,7 @@ t("main", "主线", "ft-illusory-castle branch name")
 t("right", "右线", "ft-illusory-castle branch name")
 t("nil", "空", "ft-illusory-castle branch name")
 -- old translated text
-t("shortcut to chapter \"%s\"", "通向章节\"%s\"的近路", "tformat")
+t("shortcut to chapter \"%s\"", "章节捷径：“%s”", "tformat")
 t("[actual level %d, on branch %s]", "[实际楼层%d，分支%s]", "tformat")
 t("Illusory Castle", "虚幻城堡", "_t")
 t("Something blocks the way to this chapter...", "有东西挡住了通往这一章的路……", "_t")

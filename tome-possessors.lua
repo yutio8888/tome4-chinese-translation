@@ -1,7 +1,7 @@
 ------------------------------------------------
 section "tome-possessors/data/achievements/possessors.lua"
 
-t("Bill Kill!", "比尔杀死！", "achievement name")
+t("Bill Kill!", "比尔反杀！", "achievement name")
 t("Kill your own Doomed Shade in the body of Bill.", "附身于比尔时，杀死你自己的末日使者之影。", "_t")
 t("Unneshasshhary Kryl'ty", "相爱相杀", "achievement name")
 t("Kill Kryl'Feijan with the body of Shasshhiy'Kaish, or vice-versa.", "使用卡洛·斐济的身体杀死莎西·凯希，或者使用莎西·凯希的身体杀死卡洛·斐济。", "_t")
@@ -179,17 +179,17 @@ t([[You call upon one of your reserve bodies, assuming its form.
 		附身时你现有的装备被#{italic}#合并#{normal}#到你身上，你无法更换装备。
 		拥有的身体 :
 		%s]], "tformat")
-t("Possess", "附身", "talent name")
+t("Possess", "夺躯", "talent name")
 t("You do not have enough room in your bodies storage.", "你的身体存储空间不够。", "logPlayer")
-t("This creature is immune to possession.", "这个生物免疫附身。", "logPlayer")
-t("You may not possess a creature which you summoned.", "你不能附身你自己召唤的生物。", "logPlayer")
-t("You may not possess a creature which has an expiration time or a master.", "你不能附身带有时间限制或拥有主人的生物。", "logPlayer")
-t("You may not possess a creature of this rank (%s%s#LAST#).", "你不能附身这个阶级的生物（%s%s#LAST#）。", "logPlayer")
-t("Possess", "附身", "_t")
-t("Permanently learn to possess creatures of type #LIGHT_BLUE#%s#LAST# (you may only do that a few times, based on talent level) ?", "确认要永久性地学习占据#LIGHT_BLUE#%s#LAST#身体的能力吗（你只能学习有限次，基于技能等级）？", "tformat")
+t("This creature is immune to possession.", "这个生物免疫夺躯。", "logPlayer")
+t("You may not possess a creature which you summoned.", "你不能对你自己召唤的生物使用夺躯。", "logPlayer")
+t("You may not possess a creature which has an expiration time or a master.", "你不能对带有时间限制或拥有主人的生物使用夺躯。", "logPlayer")
+t("You may not possess a creature of this rank (%s%s#LAST#).", "你不能对这个阶级的生物使用夺躯（%s%s#LAST#）。", "logPlayer")
+t("Possess", "夺躯", "_t")
+t("Permanently learn to possess creatures of type #LIGHT_BLUE#%s#LAST# (you may only do that a few times, based on talent level) ?", "确认要永久性地学习对#LIGHT_BLUE#%s#LAST#类生物使用夺躯吗（你只能学习有限次，基于技能等级）？", "tformat")
 t("No", "否", "_t")
 t("Yes", "是", "_t")
-t("You may not possess this kind of creature.", "你不能附身这类生物。", "logPlayer")
+t("You may not possess this kind of creature.", "你不能对这类生物使用夺躯。", "logPlayer")
 t("You have no more room available to store a new body.", "你没有足够的位置来存放新的身体。", "logPlayer")
 t("Your target is dead!", "你的目标死了！", "logPlayer")
 t([[You cast a psionic web at a target that lasts for %d turns. Each turn it deals %0.2f mind damage.
@@ -214,7 +214,7 @@ t([[You cast a psionic web at a target that lasts for %d turns. Each turn it dea
 		等级 7 时最多可偷取 %s%s#LAST#。
 
 		你可能只会偷走以下类型的生物的尸体 : #LIGHT_BLUE#%s#LAST#
-		当你尝试附身不同类型的生物时，你可以永久学习此类型，你还可以执行 %d 次。]], "tformat")
+		当你尝试对不同类型的生物使用夺躯时，你可以永久学习该类型，你还可以学习 %d 次。]], "tformat")
 t("Self Persistence", "自我坚持", "talent name")
 t("When you assume the form of an other body you can still keep %d%% of the values (defences, crits, powers, save, ...) of your own body.", "当你附身时，你还可以保留自己身体的属性 %d%% （闪避，暴击，强度，豁免……）。", "tformat")
 t("Improved Form", "身体改进", "talent name")
@@ -282,7 +282,7 @@ section "tome-possessors/data/talents/psionic/psionic.lua"
 
 t("psionic", "灵能", "talent category")
 t("possession", "支配", "talent type")
-t("Learn to possess the bodies of your foes!", "学会附身敌人的身体！", "_t")
+t("Learn to possess the bodies of your foes!", "学会夺取敌人的躯体！", "_t")
 t("body snatcher", "躯体夺取", "talent type")
 t("Manipulate your dead foes bodies for power and success!", "操纵敌人的尸体，获取力量与胜利！", "_t")
 t("psionic menace", "灵能威吓", "talent type")
@@ -386,13 +386,13 @@ t("#Target# is stunned!", "#Target#被震慑！", "_t")
 t("+Stunned", "+震慑", "_t")
 t("#Target# is not stunned anymore.", "#Target#不再被震慑。", "_t")
 t("-Stunned", "-震慑", "_t")
-t("possess", "附身", "effect subtype")
+t("possess", "夺躯", "effect subtype")
 t("mind", "精神", "effect subtype")
-t("Possess", "附身", "_t")
-t("The victim is snared in a psionic web that is destroying its mind and preparing its body for possession.  It takes %0.2f Mind damage per turn.", "目标被困在灵能网中，其心智正被摧毁，身体正为附身做准备。每回合受到 %0.2f 精神伤害。", "tformat")
+t("Possess", "夺躯", "_t")
+t("The victim is snared in a psionic web that is destroying its mind and preparing its body for possession.  It takes %0.2f Mind damage per turn.", "目标被困在灵能网中，其心智正被摧毁，躯体正为夺躯做准备。每回合受到 %0.2f 精神伤害。", "tformat")
 t("#Target#'s mind is convulsing.", "#Target#的精神在抽搐。", "_t")
 t("#Target#'s mind is not convulsing anymore.", "#Target#的精神不再抽搐。", "_t")
-t("#PURPLE##Source# shatters #Target#'s mind and takes possession of its body.", "#PURPLE##Source#粉碎了#Target#的精神，控制了它的身体。", "logCombat")
+t("#PURPLE##Source# shatters #Target#'s mind and takes possession of its body.", "#PURPLE##Source#粉碎了#Target#的精神，夺取了它的躯体。", "logCombat")
 t("#PURPLE##Source# shatters #Target#'s mind, utterly destroying it.", "#PURPLE##Source#粉碎了#Target#的精神，完全摧毁了它。", "logCombat")
 t("Psychic Wipe", "精神抹除", "_t")
 t("Ethereal fingers destroy the brain dealing %0.2f mind damage per turn and reducing mental save by %d.", "空灵手指摧毁目标大脑，每回合造成 %0.2f 精神伤害，并减少 %d 精神豁免。", "tformat")

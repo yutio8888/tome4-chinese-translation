@@ -27,7 +27,7 @@ Limmir the Jeweler	珠宝匠利米尔	T.PN.PERSON	society	entity name	existing	c
 Melinda	梅琳达	T.PN.PERSON	society	entity name	existing	core		
 Argoniel	艾格尼尔	T.PN.PERSON	society	entity name	existing	core		
 Lady Zoisla the Tidebringer	潮汐使者佐西拉夫人	T.PN.PERSON	society	entity name	preferred	core	Tidebringer 统一译作“潮汐使者”	
-Epoch	亚伯契	T.PN.PERSON	society	nil	preferred	core	时空位面具名实体专名；同名天赋及神器 Epoch's Curve 均沿用音译，不按普通名词“纪元”处理	
+Epoch	亚伯契	T.PN.PERSON	society	entity name	preferred	core	时空位面具名实体专名；实体及神器 Epoch's Curve 沿用音译，同名老化天赋 Epoch 译作“纪元更迭”	""
 Norgos	诺尔格斯	T.PN.PERSON	society	entity name	preferred	core	自然精灵开场的守护巨熊；统一巢穴、任务、实体名及人物代词	
 Tantalos	坦塔洛斯	T.PN.PERSON	society	entity name	preferred	dlc	气之部族首席议员；统一书信署名、叙事引用与实体名，不写作“坦塔罗斯”	
 Gerlyk	盖里克	T.PN.PERSON	society	_t	preferred	core	人类造物主专名；统一巅峰剧情、虚空任务及创世传说，不写作“加莱克”	

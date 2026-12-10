@@ -57,7 +57,7 @@ entropy	熵	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Ent
 timethief	窃时	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
 oblivion	毁灭	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
 rift	裂隙	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
-chronophage	噬宙	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
+chronophage	噬时	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Cults of Entropy 技能树/技能类别名；时间吞噬之意，不译作“噬宙”	""
 doom	末日	T.GAME.TALENT_CATEGORY	talents	talent type	preferred	dlc	Cults of Entropy 技能树/技能类别名；P1 审核确认	
 prophecy	预言	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
 calamity	灾厄	T.GAME.TALENT_CATEGORY	talents	talent type	existing	dlc	Cults of Entropy 技能树/技能类别名	
@@ -104,7 +104,7 @@ Garkul's Revenge	加库尔的复仇	T.GAME.TALENT	talents	talent name	existing	c
 Life Tap	生命分流	T.GAME.TALENT	talents	talent name	existing	core		
 Paradox Clone	悖论分身	T.GAME.TALENT	talents	talent name	preferred	core	召唤未来的自己并随后将本体拉回过去，形成时间悖论；不译作“无序克隆”	
 Cursed Sentry	诅咒护卫	T.GAME.TALENT	talents	talent name	existing	core		
-Ghoulish Leap	定向跳跃	T.GAME.TALENT	talents	talent name	existing	core		
+Ghoulish Leap	食尸鬼跳跃	T.GAME.TALENT	talents	talent name	existing	core	与实装技能名同步	""
 Psionic Disruption	灵能瓦解	T.GAME.TALENT	talents	talent name	existing	dlc		
 Mana Clash	奥术对撞	T.GAME.TALENT	talents	talent name	existing	core		
 Acid Spray	酸液喷吐	T.GAME.TALENT	talents	talent name	existing	global		
@@ -151,7 +151,7 @@ Shockwave Bomb	冲击波炸弹	T.GAME.TALENT	talents	talent name	preferred	core	
 Forced Gestalt	强制格式塔	T.GAME.TALENT	talents	talent name	existing	dlc	Embers of Rage 技能名；表示将格式塔强加于敌人，并非“强力”	
 Foul Convergence	污秽夹击	T.GAME.TALENT	talents	talent name	preferred	dlc	与蠕行者一同传送到敌人身边夹击（WORM_THAT_STABS）；官方“夹击”；P2 审核确认	
 Electron Incantation	电子咒式	T.GAME.TALENT	talents	talent name	existing	dlc	Embers of Rage 科技法术技能名；与同名状态统一	
-Resolve	坚定意志	T.GAME.TALENT	talents	talent name	existing	core	反魔技能名；与同名临时效果及状态日志统一	
+Resolve	抗逆决意	T.GAME.TALENT	talents	talent name	preferred	core	反魔技能名；与同名临时效果及状态日志统一，避撞觉醒技 Unbreakable Will“坚定意志”	""
 Slime Roots	史莱姆根须	T.GAME.TALENT	talents	talent name	preferred	core	史莱姆系位移技能名；roots 指钻入地下的根须，避免与 Tentacle Grab 的触须混淆	
 Cosmic Cycle	宇宙圈	T.GAME.TALENT	talents	talent name	preferred	core	时空系天赋名及机制称谓；描述中统一不用“宇宙轮回”	
 Polarity Shift	极性转换	T.GAME.TALENT	talents	talent name	preferred	core	宇宙圈极性切换天赋；polarity 译作“极性”，不是“奇点”	
@@ -291,7 +291,7 @@ Kinetic Shield	动能护盾	T.GAME.TALENT	talents	talent name	existing	core	Spik
 Last Stand	破釜沉舟	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，其中 0 处含本译名，其余为省略或改写（2026-10-01 补录）	
 Leeching Poison	吸血毒素	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
 Lucid Dreamer	清晰梦境	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
-Mana Gale	法力风暴	T.GAME.TALENT	talents	talent name	preferred	core	教学技能；符文与习得提示同名；2026-10-01 三方讨论统一（原技能名“魔法风暴”）	
+Mana Gale	魔法风暴	T.GAME.TALENT	talents	talent name	preferred	core	教学技能；符文与习得提示同名；回调旧官译以避撞红线 Rune: Manasurge“符文：法力风暴”	""
 Master Summoner	召唤精通	T.GAME.TALENT	talents	talent name	existing	core	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	
 Metaphasic Spin	相位旋转	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 2 处，引用译名一致（2026-10-01 补录）	
 Miasma Engine	瘴气引擎	T.GAME.TALENT	talents	talent name	existing	dlc	技能名；被其他文本引用 3 处，引用译名一致（2026-10-01 补录）	

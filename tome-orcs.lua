@@ -57,7 +57,7 @@ t("The Dead God Rests", "亡神沉眠", "achievement name")
 t("You have defeated the Sher'tul Priest trying to resurrect Amakthel, saving both the Prides and the world.", "你消灭了试图复活阿马克泰尔的夏·图尔牧师，拯救了部落和世界。", "_t")
 t("To the Bitter End", "直至最后", "achievement name")
 t("You have destroyed the last remnants of the Atmos Tribe, ending their civilization.", "你消灭了气之部族最后的残部，终结了他们的文明。", "_t")
-t("Imp'ing Away", "飞走的小鬼", "achievement name")
+t("Imp'ing Away", "一炮轰飞小鬼", "achievement name")
 t("You have spared the last remnants of the Atmos Tribe, showing mercy where others gave none to the orcs.", "你饶恕了气之部族最后的残部，展现了兽人未曾得到的仁慈。", "_t")
 
 ------------------------------------------------
@@ -1085,8 +1085,8 @@ section "tome-orcs/data/general/objects/egos/steamgun.lua"
 
 t(" of tinkering (#STATBONUS#)", "工匠之(#STATBONUS#)", "entity name")
 t("tinker", "工匠", "entity keyword")
-t("gunslinger's ", "快枪手的", "entity name")
-t("gunslinger", "快枪手", "entity keyword")
+t("gunslinger's ", "枪手的", "entity name")
+t("gunslinger", "枪手", "entity keyword")
 t("strafer's ", "扫射的", "entity name")
 t("strafer", "扫射", "entity keyword")
 t(" of life draining", "吸血之", "entity name")
@@ -7015,8 +7015,8 @@ t("Caves of Morning (%d)", "晨曦洞穴（%d）", "tformat")
 ------------------------------------------------
 section "tome-orcs/data/zones/gem/grids.lua"
 
-t("giant mole hull", "巨大的鼹鼠外壳", "entity name")
-t("breach into the giant mole hull", "通往巨大的鼹鼠内部的缺口", "entity name")
+t("giant mole hull", "巨型机械鼹鼠的机身", "entity name")
+t("breach into the giant mole hull", "通往巨型机械鼹鼠内部的缺口", "entity name")
 t("dug rubble", "挖出的碎石", "entity name")
 t("wall", "墙壁", "entity type")
 t("cracks", "裂缝", "entity subtype")

@@ -7918,7 +7918,7 @@ t("void", "虚空", "entity name")
 t("void", "虚空", "entity type")
 t("wall", "墙壁", "entity type")
 t("rift", "裂隙", "entity subtype")
-t("crack in spacetime", "时空裂隙", "entity name")
+t("crack in spacetime", "时空裂缝", "entity name")
 t("rocks", "岩石", "entity subtype")
 t("floating rocks", "浮石", "entity name")
 
@@ -22086,7 +22086,7 @@ t([[When a creature enters your expanding Cosmic Cycle, you heal %d life at the 
 		The healing will scale with your Spellpower.]], [[宇宙圈膨胀期间，每当有生物进入其中，你会在下回合开始时恢复 %d 点生命值。
 		宇宙圈收缩期间，每当有生物离开其中，你会在下回合开始时使自身一个负面效果的持续时间减少 %d 回合。
 		治疗量受法术强度加成。]], "tformat")
-t("Epoch", "亚伯契", "talent name")
+t("Epoch", "纪元更迭", "talent name")
 t("%s resists the blindness!", "%s抵抗了致盲！", "logSeen")
 t("%s resists the pin!", "%s抵抗了定身！", "logSeen")
 t("%s resists the confusion!", "%s抵抗了混乱！", "logSeen")
@@ -23889,7 +23889,7 @@ t([[You displace %d%% of any damage you receive onto a random bleeding enemy wit
 #{italic}#All living things are linked by blood. It is one river, flowing through all.#{normal}#]], [[你将所受伤害的 %d%% 转移至 5 格内随机一名流血敌人身上。转移过去的伤害会变为原来的 %d%% 。
 
 #{italic}#一切生灵皆因鲜血相连。那是同一条大河，奔流于万物之中。#{normal}#]], "tformat")
-t("Splatter Sigils", "溅射污印", "talent name")
+t("Splatter Sigils", "溅射咒印", "talent name")
 t("sacrificed themself", "自我牺牲", "_t")
 t([[When you kill an enemy, their death forms a cursed magical pattern on the ground. This creates a circle of radius %d which blinds enemies and deals them %0.2f light damage, while giving you %d positive energy per turn. The circle lasts for %d turns.
 							The damage will increase with your Spellpower.
@@ -26960,7 +26960,7 @@ t("Tutorial-specific talents.", "只能用于教程的技能。", "_t")
 t("Shove", "击退攻击", "talent name")
 t("%s resists the shove!", "%s抵抗了推挤！", "logSeen")
 t("Give the target a good old-fashioned shove, knocking it back a square.", "结结实实地推目标一把，将它击退一格。", "tformat")
-t("Mana Gale", "法力风暴", "talent name")
+t("Mana Gale", "魔法风暴", "talent name")
 t("%s is knocked back by the gale!", "%s被大风吹退了！", "logSeen")
 t("%s remains firmly planted in the face of the gale!", "%s在大风中依然稳稳站立！", "logSeen")
 t("Conjure up a powerful magical wind, pushing the target back a distance of %d.", "施放一股强力的魔法风暴，将目标击退 %d 格。", "tformat")
@@ -27978,7 +27978,7 @@ t([[Forge a guardian from your thoughts alone.  Your guardian's primary stat wil
 		同一时间只能有一种具象之弧处于激活状态，属性加成会随你的精神强度提高。]], "tformat")
 t("Transcendent Thought-Forms", "具象之弧：卓越", "talent name")
 t("Your thought-forms now know Lucid Dreamer, Biofeedback, and Psychometry at talent level %d.", "你的精神体习得技能等级为 %d 的清晰梦境、生物反馈和共鸣之心。", "tformat")
-t("Over Mind", "思维支配", "talent name")
+t("Over Mind", "具象之弧：支配", "talent name")
 t("You must have an active Thought-Form to use this talent!", "你必须维持一种具象之弧才能使用该技能！", "logPlayer")
 t([[Take direct control of your active thought-form, improving its damage, attack speed, and maximum life by %d%%, but leaving your body a defenseless shell.
 		At talent level 1, any Feedback your Thought-Forms gain will be given to you as well. At level 3, your Thought-Forms gain a bonus to all saves equal to your Mental Save. At level 5, they gain a bonus to all damage equal to your bonus mind damage.
@@ -33109,7 +33109,7 @@ Can you identify the new mechanic?
 section "mod-tome/data/texts/tutorial/stats-tier/tier1.lua"
 
 t([[If you don't notice anything, try examining each monster's tooltip immediately after using Mana Gale on it.
-]], [[如果你没发现什么，试试对每一个敌人使用法力风暴后，立即查看它的鼠标提示。
+]], [[如果你没发现什么，试试对每一个敌人使用魔法风暴后，立即查看它的鼠标提示。
 ]], "_t")
 
 ------------------------------------------------
@@ -33230,7 +33230,7 @@ The effects last one turn per tier difference in the attacker's and defender's #
 
 精神效果造成“思维封锁”效果。
 
-攻击方的 #GOLD#战斗属性#WHITE# 每高出防御方一个层级，这些效果就持续 1 回合。例如，以 #8d55ff#层级 5#WHITE# #LIGHT_GREEN#法术强度#WHITE# 对一个 #B4B4B4#层级 1#WHITE# #LIGHT_GREEN#物理豁免#WHITE# 的目标施放法力风暴，会施加持续 4 回合的“失去平衡”效果。
+攻击方的 #GOLD#战斗属性#WHITE# 每高出防御方一个层级，这些效果就持续 1 回合。例如，以 #8d55ff#层级 5#WHITE# #LIGHT_GREEN#法术强度#WHITE# 对一个 #B4B4B4#层级 1#WHITE# #LIGHT_GREEN#物理豁免#WHITE# 的目标施放魔法风暴，会施加持续 4 回合的“失去平衡”效果。
 
 ]], "_t")
 
@@ -38729,7 +38729,7 @@ t("snowy passage", "落雪的道路", "entity name")
 t("Temporal Rift", "时空裂隙", "entity name")
 t("The rift leads to another floor of the dungeon.", "这道裂隙通往地城的另一层。", "_t")
 t("rift", "裂隙", "entity subtype")
-t("crack in spacetime", "时空裂隙", "entity name")
+t("crack in spacetime", "时空裂缝", "entity name")
 t("underwater", "水下", "entity subtype")
 t("underwater", "水下", "entity name")
 t("coral wall", "珊瑚墙", "entity name")
@@ -40509,7 +40509,7 @@ t("thalore", "自然精灵", "entity subtype")
 t("Catch @himher@!", "抓住@himher@！", "_t")
 t("thalore hunter", "自然精灵猎人", "entity name")
 t("A stern-looking guard, he will not let you disturb the town.", "一名严肃的守卫，他不会允许任何人打扰镇子的宁静。", "_t")
-t("thalore wilder", "自然精灵自然师", "entity name")
+t("thalore wilder", "自然精灵荒野行者", "entity name")
 t("A tall elf, his skin covered in green moss.", "一名高大的精灵，他的皮肤覆有青苔。", "_t")
 
 ------------------------------------------------
@@ -40674,7 +40674,7 @@ t("Enter", "进入", "_t")
 t("floor", "地板", "entity type")
 t("grass", "草地", "entity subtype")
 t("grass", "草地", "entity name")
-t("Sign", "标志", "entity name")
+t("Sign", "告示牌", "entity name")
 t("Contains a snippet of ToME wisdom.", "蕴含着一则 ToME 的智慧箴言。", "_t")
 t("Rune of Enlightenment: Summer Vacation", "启蒙符文：暑假", "entity name")
 t("Causes the player's brain to jettison all recently-acquired knowledge.", "可以净化玩家的大脑，使玩家遗忘所有最近所学的技能。", "_t")
@@ -40683,9 +40683,9 @@ t("Rune of Enlightenment: Shove", "启蒙符文：击退攻击", "entity name")
 t("Teaches the player 'Shove'.", "可习得技能“击退攻击”。", "_t")
 t("#VIOLET#You have learned the talent Shove.", "#VIOLET#你学会了技能击退攻击。", "logPlayer")
 t("#VIOLET#The sound of an ancient door grinding open echoes down the tunnel!", "#VIOLET#古老大门摩擦开启的声响在通道中回荡！", "logPlayer")
-t("Rune of Enlightenment: Mana Gale", "启蒙符文：法力风暴", "entity name")
-t("Teaches the player 'Mana Gale'.", "可习得技能“法力风暴”。", "_t")
-t("#VIOLET#You have learned the talent Mana Gale.", "#VIOLET#你学会了技能法力风暴。", "logPlayer")
+t("Rune of Enlightenment: Mana Gale", "启蒙符文：魔法风暴", "entity name")
+t("Teaches the player 'Mana Gale'.", "可习得技能“魔法风暴”。", "_t")
+t("#VIOLET#You have learned the talent Mana Gale.", "#VIOLET#你学会了技能魔法风暴。", "logPlayer")
 t("Rune of Enlightenment: Telekinetic Punt", "启蒙符文：念力推送", "entity name")
 t("Teaches the player 'Telekinetic Punt'.", "可习得技能“念力推送”。", "_t")
 t("#VIOLET#You have learned the talent Telekinetic Punt.", "#VIOLET#你学会了技能念力推送。", "logPlayer")
@@ -40816,7 +40816,7 @@ A temporal defiler is attacking the town, all the Keepers in range are attacking
 一只时空污秽魔正在攻击圣域，附近所有的现实守护者都在攻击它！]], "_t")
 t("wall", "墙壁", "entity type")
 t("rift", "裂隙", "entity subtype")
-t("crack in spacetime", "时空裂隙", "entity name")
+t("crack in spacetime", "时空裂缝", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/unhallowed-morass/npcs.lua"

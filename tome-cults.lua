@@ -14,7 +14,7 @@ t("Win without having saved Kroshkkur, Derth, the lost merchant, Melinda and lad
 t("Sequence Master", "序列大师", "achievement name")
 t("Use 5 different glyph sequences.", "使用5种不同的符文序列。", "_t")
 t("Is that how it feels to be an escort quest?!", "这就是被护送的感受么？！", "achievement name")
-t("Got saved from death in the Godfeaster by Malyu and managed to escape.", "在噬神者中被马虑从死亡边缘救下，并成功逃脱。", "_t")
+t("Got saved from death in the Godfeaster by Malyu and managed to escape.", "在噬神者中被玛露从死亡边缘救下，并成功逃脱。", "_t")
 t("Not Really Yourself", "并非自我", "achievement name")
 t("Let a parasitic horror take over your body and watch it grow in power.", "让寄生恐魔占据身体，日渐强大。", "_t")
 t("Myths of an age past", "神代奥秘", "achievement name")
@@ -208,10 +208,10 @@ t("Who..what.. YES!", "是谁…什么…对！我在里面！", "_t")
 t([[#DARK_SEA_GREEN##{italic}#As the sack gets cut and you regain your mobility you see your savior is some kind of adventurer, she was probably eaten by the Godfeaster too.#{normal}##LAST#
 This thing ate you too? Hey, at least you've got company. Name's Malyu, I've been stuck in here for a few days now and had to tough it out alone. I was about to go for this thing's brain when you showed up. What say we team up and get out of here together?
 ]], [[#DARK_SEA_GREEN##{italic}#袋子被割开后，你恢复了行动能力。你发现救你的是位冒险者，看来她也被噬神者吞进了肚里。#{normal}##LAST#
-这家伙也把你给吞了？嘿，至少你现在有个伴了。我叫马虑，被困在这里好几天了，一直只能孤身硬撑。我正打算去直捣这家伙的大脑，结果碰上了你。咱们联手逃出这里怎么样？
+这家伙也把你给吞了？嘿，至少你现在有个伴了。我叫玛露，被困在这里好几天了，一直只能孤身硬撑。我正打算去直捣这家伙的大脑，结果碰上了你。咱们联手逃出这里怎么样？
 ]], "_t")
 t("I am glad for the help, you saved me. Let's kill this thing and get out!", "感谢你的帮助，你救了我。我们一起杀了这个怪物，逃出去吧！", "_t")
-t("Malyu", "马虑", "_t")
+t("Malyu", "玛露", "_t")
 
 ------------------------------------------------
 section "tome-cults/data/chats/space-dwarf-trinket.lua"
@@ -466,12 +466,12 @@ t("floor", "地板", "entity subtype")
 t("exit to the worldmap", "通往世界地图的出口", "entity name")
 t("previous level", "通往上一层的通道", "entity name")
 t("next level", "通往下一层的通道", "entity name")
-t("slimy_godfeaster", "史莱姆噬神者", "entity subtype")
+t("slimy_godfeaster", "黏液噬神者", "entity subtype")
 t("floor", "地板", "entity name")
 t("wall", "墙壁", "entity type")
-t("slimy_godfeaster wall", "史莱姆噬神者墙", "entity name")
-t("slimy_godfeaster door", "史莱姆噬神者门", "entity name")
-t("open slimy_godfeaster door", "打开的史莱姆噬神者门", "entity name")
+t("slimy_godfeaster wall", "黏液噬神者墙", "entity name")
+t("slimy_godfeaster door", "黏液噬神者门", "entity name")
+t("open slimy_godfeaster door", "打开的黏液噬神者门", "entity name")
 t("This door seems to have been sealed off. You think you can open it.", "这扇门似乎被封住了，你觉得自己能打开它。", "_t")
 
 ------------------------------------------------
@@ -531,38 +531,38 @@ t("#CRIMSON#The %s glows ominously.", "#CRIMSON#%s发出不祥的光芒。", "lo
 section "tome-cults/data/general/npcs/blobs.lua"
 
 t("vermin", "害虫", "entity type")
-t("blob", "生物质团", "entity subtype")
+t("blob", "细胞团", "entity subtype")
 t("Ewwww.", "呕……", "_t")
-t("plasmic disruptor", "浆胞破坏者", "entity name")
+t("plasmic disruptor", "质浆破坏细胞", "entity name")
 t("A green oozing defence cell of the Maggot.", "这团绿泥是巨大蛆虫的防御细胞。", "_t")
-t("mastocytic feeder", "肥大胞吞噬者", "entity name")
+t("mastocytic feeder", "摄食型肥大细胞", "entity name")
 t("A reddish attack cell that will crawl to you to distract you while the rest of the organism attacks.", "一团红色的攻击细胞，它会爬到你的身边，在这个生物体的其余部分发动攻击时分散你的注意力。", "_t")
 t("protoplasmic controller", "原生质操控者", "entity name")
 t("Acid. Fire. Pain.", "酸液。火焰。痛苦。", "_t")
-t("dendritic hemospinner", "树突胞织血者", "entity name")
+t("dendritic hemospinner", "树突织血细胞", "entity name")
 t("This strange cell can somehow connect to Eyal itself.", "这个奇怪的细胞似乎能以某种方式与埃亚尔本身相连。", "_t")
-t("acidic digestor", "酸胞消化者", "entity name")
+t("acidic digestor", "酸液消化细胞", "entity name")
 t("You look like nutriments.", "你看起来像是养分。", "_t")
-t("protosentient globula", "原知觉球体", "entity name")
+t("protosentient globula", "初具感知的原生质球", "entity name")
 t("A huge globula of protoplasma. You can feel a kind of protosentience emanating from it, and you can tell it is hungry.", "一个巨大的原生质球体。你能感觉到它正散发出某种原始意识，也能看出它非常饥饿。", "_t")
 
 ------------------------------------------------
 section "tome-cults/data/general/npcs/corrupted_blobs.lua"
 
 t("vermin", "害虫", "entity type")
-t("blob", "生物质团", "entity subtype")
+t("blob", "细胞团", "entity subtype")
 t("Ewwww.", "呕……", "_t")
-t("corrupted plasmic disruptor", "腐化的浆胞破坏者", "entity name")
+t("corrupted plasmic disruptor", "腐化的质浆破坏细胞", "entity name")
 t("A green oozing defence cell of the Maggot.", "这团绿泥是巨大蛆虫的防御细胞。", "_t")
-t("corrupted mastocytic feeder", "腐化的肥大胞吞噬者", "entity name")
+t("corrupted mastocytic feeder", "腐化的摄食型肥大细胞", "entity name")
 t("A reddish attack cell that will crawl to you to distract you while the rest of the organism attacks.", "一团红色的攻击细胞，它会爬到你的身边，在这个生物体的其余部分发动攻击时分散你的注意力。", "_t")
 t("corrupted protoplasmic controller", "腐化的原生质操控者", "entity name")
 t("Acid. Fire. Pain.", "酸液。火焰。痛苦。", "_t")
-t("corrupted dendritic hemospinner", "腐化的树突胞织血者", "entity name")
+t("corrupted dendritic hemospinner", "腐化的树突织血细胞", "entity name")
 t("This strange cell can somehow connect to Eyal itself.", "这个奇怪的细胞似乎能以某种方式与埃亚尔本身相连。", "_t")
-t("corrupted acidic digestor", "腐化的酸胞消化者", "entity name")
+t("corrupted acidic digestor", "腐化的酸液消化细胞", "entity name")
 t("You look like nutriments.", "你看起来像是养分。", "_t")
-t("corrupted protosentient globula", "腐化的原知觉球体", "entity name")
+t("corrupted protosentient globula", "腐化的初具感知的原生质球", "entity name")
 t("A huge globula of protoplasma. You can feel a kind of protosentience emanating from it, and you can tell it is hungry.", "一个巨大的原生质球体。你能感觉到它正散发出某种原始意识，也能看出它非常饥饿。", "_t")
 
 ------------------------------------------------
@@ -645,8 +645,8 @@ section "tome-cults/data/general/objects/special-misc.lua"
 
 t("Robe of the Worm", "蠕虫长袍", "entity name")
 t("worm", "蠕虫", "entity short_name")
-t("Rags of the Sanctuary", "庇护所敝衣", "entity name")
-t("rags", "敝衣", "entity short_name")
+t("Rags of the Sanctuary", "庇护所布衣", "entity name")
+t("rags", "布衣", "entity short_name")
 t("misc", "杂项", "entity type")
 t("tool", "工具", "entity subtype")
 t("Bizzare Contraption", "奇怪的装置", "entity name")
@@ -663,7 +663,7 @@ t("It's a head... but is it yours?", "这是一颗头颅……但它是你的吗
 ------------------------------------------------
 section "tome-cults/data/general/objects/world-artifacts.lua"
 
-t("Spinal Cage", "脊笼", "entity name")
+t("Spinal Cage", "脊柱笼甲", "entity name")
 t("gross mass of spinal matter", "一大团脊柱物质", "_t")
 t("A gross mass of spinal matter hastily assembled into armour.", "一大团令人作呕的脊柱组织，被人匆忙拼凑成了护甲。", "_t")
 t("Infused Cerebrum", "被灌注的大脑", "entity name")
@@ -841,10 +841,10 @@ t("%s: \"%s\"", "%s: \"%s\"", "tformat")
 ------------------------------------------------
 section "tome-cults/data/general/stores/cults.lua"
 
-t("That Which Teaches History", "教历史的东西", "entity name")
+t("That Which Teaches History", "历史教师", "entity name")
 t("The Face of the Deep", "深渊之貌", "entity name")
 t("The Crawler", "爬行者", "entity name")
-t("The Sightless Acolyte", "盲目的侍僧", "entity name")
+t("The Sightless Acolyte", "无目侍僧", "entity name")
 t("The One That Defends", "防御者", "entity name")
 t("The Conjointed", "合体者", "entity name")
 
@@ -2741,7 +2741,7 @@ t("oblivion", "毁灭", "talent type")
 t("Channel the essence of entropy to reduce your foes to dust.", "引导熵的本质，将你的敌人化为灰烬。", "_t")
 t("rift", "裂隙", "talent type")
 t("Tear holes in space and time to unleash devastating forces on your foes.", "在时空中撕开裂口，向敌人释放毁灭性的力量。", "_t")
-t("chronophage", "噬宙", "talent type")
+t("chronophage", "噬时", "talent type")
 t("Feast upon the ruined timelines of your enemies.", "吞噬你敌人被毁的时间线。", "_t")
 t("scourge drake", "天谴龙", "talent type")
 t("Take on the defining aspects of a Scourge Drake.", "获得天谴龙的标志性特征。", "_t")
@@ -3093,7 +3093,7 @@ t("%s emerges from a space-time rift!", "%s从时空裂隙中出现！", "logSee
 t([[You briefly open a tunnel through spacetime, teleporting to a void rift in range %d. This destroys the rift, granting you a shield for %d turns absorbing %d damage.
 		The damage absorbed will scale with your Spellpower]], [[你短暂地在时空中打开一个通道，传送到范围 %d 内的一个虚空裂隙。这将摧毁那个虚空裂隙，使你获得一个可吸收 %d 点伤害、持续 %d 回合的护盾。
 		护盾吸收的伤害随法术强度提升。]], "tformat", {1,3,2})
-t("Pierce the Veil", "刺破境界", "talent name")
+t("Pierce the Veil", "刺穿帷幕", "talent name")
 t("nether breach", "彼世裂隙", "_t")
 t("temporal vortex", "时空漩涡", "_t")
 t("dimensional gateway", "维度之门", "_t")
@@ -4129,7 +4129,7 @@ t("#CRIMSON#You hear a terrible shriek, followed by the rustling of pen and pape
 ------------------------------------------------
 section "tome-cults/data/zones/ft-horrors/npcs.lua"
 
-t("The One That Writes", "写故事的东西", "entity name")
+t("The One That Writes", "故事撰写者", "entity name")
 t("Even as this creature focuses its attention on you, many of its tentacles are preoccupied with writing letters onto sheets of strange, wispy parchment. With every word it finishes, the environment around you changes its shape, objects become more defined and patches of ground appear to be more detailed. You don't want to know the ending it has planned for your story.", "即便这个生物将注意力集中在你身上，它的许多触手仍忙着在一张张奇异而缥缈的羊皮纸上书写文字。每写完一个词，你周围的环境便随之变形，物体变得更加清晰，地面也浮现出更多细节。你绝不会想知道它为你的故事安排了怎样的结局。", "_t")
 t("and written off the story", "并将其从故事里抹去", "_t")
 
@@ -4170,7 +4170,7 @@ t("The Place Which Does Not Exist", "不存在的地方", "_t")
 ------------------------------------------------
 section "tome-cults/data/zones/ft-illusory-castle/generatorMap.lua"
 
-t("shortcut to chapter \"%s\"", "通向章节\"%s\"的近路", "tformat")
+t("shortcut to chapter \"%s\"", "章节捷径：“%s”", "tformat")
 t("[actual level %d, on branch %s]", "[实际楼层%d，分支%s]", "tformat")
 t("Illusory Castle", "虚幻城堡", "_t")
 t("Something blocks the way to this chapter...", "有东西挡住了通往这一章的路……", "_t")
@@ -4181,7 +4181,7 @@ section "tome-cults/data/zones/ft-illusory-castle/grids.lua"
 t("floor", "地板", "entity type")
 t("underground", "地下", "entity subtype")
 t("exit to reality", "返回现实", "entity name")
-t("shortcut to chapter", "近路：到章节", "entity name")
+t("shortcut to chapter", "章节捷径", "entity name")
 t("book", "书", "entity type")
 t("book of binding", "束缚之书", "entity name")
 t("#YELLOW#As you close the book you feel the castle shaking.", "#YELLOW#当你合上这本书时，你感到城堡在摇晃。", "say")
@@ -4310,7 +4310,7 @@ t("#CRIMSON#You hear a terrible shriek, followed by the rustling of pen and pape
 ------------------------------------------------
 section "tome-cults/data/zones/ft-yaech/npcs.lua"
 
-t("The One That Writes", "写故事的东西", "entity name")
+t("The One That Writes", "故事撰写者", "entity name")
 t("A strange creature sporting 7 formless tentacles each with some kind of pen attached. It is ever focused on its book and does not seem to notice you, yet you can feel its hatred and hostility towards you.", "一只奇怪的生物，长着七条无定形的触手，每条触手上都绑着某种笔。它始终专注地盯着自己的书，似乎没有注意到你，但你却能感受到它对你的仇恨与敌意。", "_t")
 t("and written off the story", "并将其从故事里抹去", "_t")
 
@@ -4338,7 +4338,7 @@ section "tome-cults/data/zones/godfeaster/npcs.lua"
 
 t("The Divine Writhing Mass", "神性蠕动肉团", "entity name")
 t("Once the nervous system of the Maggot, it transformed into something... else after the Maggot ate some remains of a long dead god. If severed the Godfeaster will surely wither and die.", "这曾经是巨大蛆虫的神经系统，在蛆虫吃下某个死去已久的古神的部分残骸之后，它变成了某种……别的东西。如果将其切断，噬神者必将枯萎死去。", "_t")
-t("Malyu", "马虑", "entity name")
+t("Malyu", "玛露", "entity name")
 t("humanoid", "人形生物", "entity type")
 t("shalore", "永恒精灵", "entity subtype")
 t("This gritty adventurer saved you.", "这个勇敢的冒险家救了你。", "_t")
@@ -4471,7 +4471,7 @@ t("humanoid", "人形生物", "entity type")
 t("thalore", "自然精灵", "entity subtype")
 t("some merchant", "某个商人", "entity name")
 t("A stern-looking guard, he will not let you disturb the town.", "一名严肃的守卫，他不会允许任何人打扰镇子的宁静。", "_t")
-t("thalore wilder", "自然精灵自然师", "entity name")
+t("thalore wilder", "自然精灵荒野行者", "entity name")
 t("A tall elf, his skin covered in green moss.", "一名高大的精灵，他的皮肤覆有青苔。", "_t")
 
 ------------------------------------------------
@@ -4517,9 +4517,9 @@ t("drem seeker of knowledge", "德瑞姆知识探求者", "entity name")
 t("A drem in long red robes, minding its own business.", "一位身穿红袍的德瑞姆，正只顾着做自己的事。", "_t")
 t("disfigured creature", "畸形生物", "entity name")
 t("A vaguely humanoid shape, wandering around to some unknown goals.", "一个隐约呈人形的生物，怀着某些不为人知的目的四处游荡。", "_t")
-t("That Which Teaches History", "教历史的东西", "entity name")
+t("That Which Teaches History", "历史教师", "entity name")
 t("This creature manages the sanctuary's library.", "这个生物掌管着避难所的图书馆。", "_t")
-t("The Sightless Acolyte", "盲目的侍僧", "entity name")
+t("The Sightless Acolyte", "无目侍僧", "entity name")
 t("This creature sells weapons for the sanctuary.", "这个生物在避难所出售武器。", "_t")
 t("The Crawler", "爬行者", "entity name")
 t("This creature sells staves and wands for the sanctuary.", "这个生物在避难所出售法杖和魔杖。", "_t")
