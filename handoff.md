@@ -1,7 +1,9 @@
-# 当前恢复入口（2026-12-06，v0.3.20 已发布）
+# 当前恢复入口（2026-12-11，v0.3.21 已发布）
 
-**交接快照（2026-12-06，优先阅读）**
+**交接快照（2026-12-11，优先阅读）**
 
+- `tome4-chn-mod` 于 2026-12-11 发布 `v0.3.21`。远端 `master` 已由 `6aac440` 快进至 `0fea738`，注释标签指向同一提交。回下载安装包的 SHA-256（`96440d40…2875fe`）与本地包及 GitHub digest 一致，43 个文件通过逐字节归档核验。[公开发布](https://github.com/yutio8888/tome4-chn-mod/releases/tag/v0.3.21) · [发布凭据](evidence/releases/addon-0.3.21.json) · [发布说明](evidence/releases/addon-0.3.21-release-notes.md)
+- 译文源提交 `7bc38a8ea` 落地 2026-12-09 专名可理解性审核的 23 项获批修订。插件译文共 14,522 条（核心 8,838、引擎 223、三大 DLC 5,461），另独立加载 443 条 `null_translation`。17 项完整门禁、发布预演与应用、运行时冒烟、Lua 5.1 和 LuaJIT 插件测试及 42 个文件的字节码检查均通过。源仓库发版凭据在 `develop` 本地提交。[专名审核](evidence/quality/proper-noun-comprehensibility-20261209.md)
 - `tome4-chn-mod` 于 2026-12-06 将 `v0.3.20` 发布为最新版。`master` 已快进至 `6aac440`，注释标签指向同一提交，重新下载的资产已通过 SHA-256（`d045c5ab…dec276`）和 43 文件逐字节归档核验。源仓库通过 `tools/push_github.sh` 将全部译文提交与发布凭据同步到过滤镜像。[公开发布](https://github.com/yutio8888/tome4-chn-mod/releases/tag/v0.3.20) · [发布凭据](evidence/releases/addon-0.3.20.json) · [发布说明](evidence/releases/addon-0.3.20-release-notes.md)
 - 本次译文来自 `2e7eab3cd`（14,519 条，含核心 8,836、引擎 222、三大 DLC 5,461），涵盖 12 批全库纯 Gemini 中文流畅度系统润色（A/B 档全部 11 板块共 3,438 处，含 A 档 82 处与 B 档 110 处原版回退止血及 6 条宝库首领头衔对齐）与 1 批 GPT-6.2 Astra 独立源码复审收口（17 处共识修订）。全套源仓库 17 项门禁、冒烟、Lua 5.1 / LuaJIT 插件测试及动态说明双路径回归全数通过。
 - `tome4-chn-mod` 于 2026-12-05 将 `v0.3.19` 发布为最新版。`master` 已快进至 `d4601c6`，注释标签指向同一提交，重新下载的资产已通过 SHA-256 和归档内容核验。源仓库通过 `tools/push_github.sh` 将发布凭据同步到过滤镜像。版本清单沿用既有插件提交 pin。[公开发布](https://github.com/yutio8888/tome4-chn-mod/releases/tag/v0.3.19) · [发布凭据](evidence/releases/addon-0.3.19.json) · [发布说明](evidence/releases/addon-0.3.19-release-notes.md)
