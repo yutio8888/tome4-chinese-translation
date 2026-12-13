@@ -288,7 +288,7 @@ t("[access store]", "[进入商店]", "_t")
 t("[reprogram it to order it to relocate to Kruk Pride]", "[改写程序，令其迁移至克鲁克部落]", "_t")
 t("[leave]", "[离开]", "_t")
 t("#LIGHT_GREEN#*You tinker with the store bot and manage to activate the relocation function.*#WHITE#", "#LIGHT_GREEN#*你操作了商店设备，执行了迁移程序。*#WHITE#", "_t")
-t("[order it to go to Kruk Pride]", "[目的地：克鲁克部落]", "_t")
+t("[order it to go to Kruk Pride]", "[命令它前往克鲁克部落]", "_t")
 
 ------------------------------------------------
 section "tome-orcs/data/chats/aaf.lua"
@@ -438,8 +438,8 @@ No sudden moves, @playername@. Kaltor's orders are to consider you a customer fo
 t("I have gold, you have equipment. This doesn't need to be any more complicated than that.", "我有钱，你们有装备。事情就这么简单。", "_t")
 t("Those are some pretty fancy guns. Think it'll be hard to get your blood out of the gears?", "这些枪挺花哨的。你觉得把你们的血从齿轮里清出来会很费劲吗？", "_t")
 t([[#LIGHT_GREEN#*She smiles, relieved but also slightly disappointed.*#WHITE#
-Couldn't have said it better myself. Come on in - and try not to scare the other patrons.]], [[#LIGHT_GREEN#*她微微一笑，轻松却似乎有些失望。*#WHITE#
-那再好不过。进来吧 - 别吓到其他顾客。]], "_t")
+Couldn't have said it better myself. Come on in - and try not to scare the other patrons.]], [[#LIGHT_GREEN#*她笑了笑，松了口气，却又有点失望。*#WHITE#
+说得再好不过了。进来吧——别吓着其他客人。]], "_t")
 t("[enter]", "[进入]", "_t")
 t([[Good luck with that, savage.
 #LIGHT_GREEN#*She smirks, and pulls a cord on the wall beside her as her and her partner duck behind cover; a loud bell rings, and you hear a commotion from further inside the shop.*#WHITE#]], [[祝你好运，野蛮人。
@@ -566,8 +566,8 @@ Thank you @playername@, this is indeed a suitable specimen. We shall honor our b
 t("What do you wish to learn?", "你想学什么？", "_t")
 t("You cannot use your %s anymore; it is tainted by magic.", "你不能再使用 %s，它已被魔法所污染。", "logPlayer")
 t([[Antimagic is a very special category. If you learn it you will never be able to use arcane powered items or talents again.
-Do you still wish to take this path?]], [[反魔法是一系非常特殊的技能。你学习后将不能使用奥术装备和法术技能。
-确定要学习么？]], "_t")
+Do you still wish to take this path?]], [[反魔法是一个非常特殊的技能树。一旦学习，你将再也无法使用奥术驱动的物品或技能。
+你仍然要走这条路吗？]], "_t")
 t("No.", "不。", "_t")
 t("Yes!", "好的！", "_t")
 t("Select the party member to receive the reward:", "选择队伍中获得奖励的成员：", "_t")
@@ -578,13 +578,13 @@ t("Nature/Psionic talents", "自然/灵能", "_t")
 t("Hum no let me change my mind.", "啊，不，让我再想想。", "_t")
 t("[Allow training of talent category %s (at mastery %0.2f)]", "[允许训练技能树 %s（熟练度 %0.2f）]", "tformat")
 t("Very well. We can teach you a talent.  Which do you want?", "很好。我们能教授你技能。你想学哪个？", "_t")
-t("Very well. We can teach you a talent; which type do you want?", "很好。我们能教授你技能；你想学哪个？", "_t")
+t("Very well. We can teach you a talent; which type do you want?", "很好。我们能教授你技能；你想学哪一类？", "_t")
 t("[%s talent %s (+%d level(s))]", "[%s技能 %s（+%d 级）]", "tformat")
 t("Improve", "提升", "_t")
 t("Learn", "学习", "_t")
 t([[Antimagic talents are very special. To learn one means you will never be able to use arcane powered items or talents again.
-Do you still wish to take this path?]], [[反魔法技能是非常特殊的。你学习后将不能使用奥术装备和法术技能。
-确定要学习么？]], "_t")
+Do you still wish to take this path?]], [[反魔法技能非常特殊。学习任何一项，都意味着你将再也无法使用奥术驱动的物品或技能。
+你仍然要走这条路吗？]], "_t")
 t("Very well. We can teach you a talent (unlocking the talent category is separate). Which do you want?", "很好。我们可以教你一个技能（解锁该技能树需另计）。你想选哪个？", "_t")
 t("[Improve %s by +%d]", "[提升 %s +%d]", "tformat")
 t("Very well. We can increase one of your core stats by 4, which one?", "很好，我们能让你的一项属性提高4点。你想选哪项？", "_t")
@@ -1492,14 +1492,14 @@ t("These boots have a %d%% chance to fail to operate properly (reduced by Cunnin
 t("jump to a nearby location within range %d, blasting everything within radius 2 (%d burning fire damage, 2 tile knockback) of the jump point and within radius 3 (%d burning fire damage, 3 tile knockback) of the landing point (damage based on Cunning)", "跳向 %d 格范围内的地点，轰击起跳点周围半径2格内的一切目标（%d 点火焰燃烧伤害，击退2格）以及落地点周围半径3格内的一切目标（%d 点火焰燃烧伤害，击退3格）（伤害随灵巧值提升）", "tformat")
 t("#LIGHT_RED#You see no place to land near there.", "#LIGHT_RED#附近没有可以着陆的地点。", "logPlayer")
 t("#Source# ignites %s %s, creating a #LIGHT_RED#blast of fire#LAST# that %s!", "#Source#点燃了%s%s，引发一场#LIGHT_RED#火焰爆炸#LAST#，%s！", "logCombat")
-t("engulfs %s spectacularly", "，壮观的火焰吞没了%s", "tformat")
-t("launches %s in the air", "，将%s送上天空", "tformat")
+t("engulfs %s spectacularly", "壮观地吞没了%s", "tformat")
+t("launches %s in the air", "将%s送上天空", "tformat")
 t("#Source# lands in a #LIGHT_RED#firey explosion#LAST#!", "#Source#在#LIGHT_RED#火焰爆炸#LAST#中落地！", "logCombat")
 t("Assassin's Surprise", "暗杀奇袭", "entity name")
 t("glistening steel gauntlets", "闪耀光辉的钢铁手套", "_t")
 t("These steel gauntlets feature a hidden contraption embedded in the left index finger that fires poisonous bolts.", "这对钢铁手套的左手食指中藏有一个能发射毒箭的精巧机关。", "_t")
 t("fire a poisonous bolt out to range %d that deals %d nature damage and afflicts the target with crippling poison (%d%% fail chance) that deals %d addition nature damage over %d turns (damage based on Cunning)", "发射一支射程最远为 %d 格的毒箭，造成 %d 点自然伤害，并使目标感染致残毒素（%d%% 使用技能失败几率），在 %d 回合内造成 %d 点额外自然伤害（伤害受灵巧值加成）", "tformat", {1,2,3,5,4})
-t("#Source# fires a bolt of #GREEN#poison#LAST# at #target# from %s %s!", "#Source#使用%s%s朝#target#发射#GREEN#毒液#LAST#！", "logCombat")
+t("#Source# fires a bolt of #GREEN#poison#LAST# at #target# from %s %s!", "#Source#用%s%s向#target#发射了一支#GREEN#毒箭#LAST#！", "logCombat")
 t("something", "某物", "_t")
 t("Nacrush's Decimator", "纳克拉什的屠杀者", "entity name")
 t("unwieldy gun", "笨重的枪", "_t")
@@ -2190,8 +2190,8 @@ t("erratic scribblings", "潦草的字迹", "_t")
 t("why is it down there why is it ANYWHERE", "它怎么会在下面？这东西怎么会存在啊？！", "_t")
 t("If anyone finds this, tell the Jarsovi brothers their father lov", "如果有人能找到这张纸，请告诉贾索维兄弟，他们的父亲爱…", "_t")
 t("Too many of them.  Couldn't pull more Atmos back in, wasn't safe, couldn't tell them from the others.  Hope we've got enough fuel to get us to the surface.", "它们太多了！我们没法把更多同胞拉回来了，太危险了，已经分不清哪些是自己人、哪些是那些东西了。希望燃料还够我们钻出地面。", "_t")
-t("What have we done...  why didn't I stop it?", "我们到底做了什么…为什么我没有阻止这一切！", "_t")
-t("nothing living should have that many", "任何生物都不应该有这么多只…", "_t")
+t("What have we done...  why didn't I stop it?", "我们到底做了什么……为什么我没有阻止它？", "_t")
+t("nothing living should have that many", "任何活物都不该长着那么多……", "_t")
 t("so that's what it looks like.  what THEY look like.  now I see why so many depictions were destroyed", "原来这就是它的样子。这就是它们的样子。我现在终于明白，为什么那么多描绘它们的图像都被毁掉了。", "_t")
 -- untranslated text
 --[==[
@@ -2679,7 +2679,7 @@ We will miss their company, their ancient wisdom, and their cautious kindness.  
 section "tome-orcs/data/lore/palace-fumes.lua"
 
 t("palace of fumes", "烟雾宫殿", "newLore category")
-t("a reminder", "一个公示", "_t")
+t("a reminder", "一则提醒", "_t")
 t([[A Reminder to Our Constituents:
 
 Any votes for an individual candidate for office cease to be valid once the primaries are over, and the field has been narrowed down to two (or rarely three, in a close race) candidates.  At this point, you cannot vote for your candidate; instead, a competition will be held, after which its victor will be awarded with the position.  The vote you are submitting now determines how they will be competing.  While we cannot enforce how or why you vote, we request that you respect the spirit of our system, and select a competition which reflects the candidates' capability to handle the responsibilities of the Chief Councilor position.]], [[敬告广大选民：
@@ -2703,7 +2703,7 @@ The consumer edition of this game, v6.0, has won countless awards for its engagi
 第9.8版采用“破碎两极”地图，其中的一道屏障杜绝了激进玩家速战速决的可能，从而考验玩家长远布局的能力；然而，由于屏障两侧都存在非玩家控制的敌人，玩家仍须制定短期规划，以确保自身存活，并在屏障消散时占据有利态势。非玩家敌人遵循一套可预测的规则，排除了运气因素的干扰；同时，我们的通灵师已经找到了一种将同一个灵魂意识复制到两尊棋子人偶中的方法，这意味着双方玩家将使用完全相同的谈判者人偶组合来展现自己的外交手腕。（与往常一样，这些人偶在设计上确保至多一个月后便会释放其中的灵魂，从而尽可能人道地对待亡者。）
 
 这款游戏的消费级版本——第6.0版，已凭借其引人入胜且极具挑战性的玩法斩获了无数奖项，其中它那丰富多样的可行策略与所考验的各类技能更是备受瞩目。在城市卫兵队长的选举中，当时采用的第1.0版便被双方公认为一场公平的博弈；如今用来选拔我们的下一任领袖，第9.8版想必同样不负众望。今年请为[i]汽车与机器人第9.8版[/i]投上一票吧，最终的胜出者定不会令您失望。]], "_t")
-t("a fading poster", "一个发旧的海报", "_t")
+t("a fading poster", "一张褪色的海报", "_t")
 t([[Councilor Tantalos, unlike that cowardly wimp Chief Councilor Kasyros, knows just what to do to solve the steam shortages, and isn't afraid to do it!  Even though he can't reveal his plan yet for security reasons, the Geothermal Authority and our military's highest generals have assured us that his plan would work, without requiring us to ration steam usage or regulate our appliances; let's see Tantalos show that old geezer what-for, and end this drought for good!
 
 VOTE FISTICUFFS]], [=[坦塔洛斯议员可不像那个懦弱的窝囊废卡西罗斯议长，他清楚怎样解决蒸汽短缺，也敢于付诸行动！虽然出于安全考虑，他还不能公布计划，但地热局和我军的最高将领已向我们保证，这个计划会奏效，既不用配给蒸汽，也不用管制我们的器具；就让坦塔洛斯给那个老家伙点颜色看看，彻底结束这场蒸汽荒！
@@ -3632,7 +3632,7 @@ t("#LIGHT_GREEN#You have won the game!.#WHITE#", "#LIGHT_GREEN#你通关了！#W
 t("#CRIMSON#You feel as if your Rod of Recall is working again in this area.", "#CRIMSON#你感觉到你的回归之杖似乎又能在这个区域使用了。", "log")
 t("Orc Warrior", "兽人战士", "_t")
 t("Winner", "游戏胜利", "_t")
-t("#GOLD#Well done! You have won the Tales of Maj'Eyal: Embers of Rage!#WHITE#", "#GOLD#干得不错！你通关了马基·埃亚尔的传说：余烬怒火#WHITE#", "_t")
+t("#GOLD#Well done! You have won the Tales of Maj'Eyal: Embers of Rage!#WHITE#", "#GOLD#干得好！你通关了《马基·埃亚尔的传说：余烬怒火》！#WHITE#", "_t")
 t("You have thwarted the Steam Giants' genocidal plans, and avenged those killed in the attack on Kruk Pride.  Their desperate pact with the High Priest did nothing to stop you; the priest and his god lay dead at your feet, and you have ensured they will #{italic}#stay#{normal}# dead for the foreseeable future.", "你挫败了蒸汽巨人灭绝你们的计划，并为在克鲁克部落遇袭时丧生的同胞复仇。他们绝望中与夏·图尔高阶祭司订立的契约也未能阻止你，祭司和他的神倒在你的脚下，你已经确保他们在可预见的将来会#{italic}#一直#{normal}#长眠下去。", "_t")
 t("The humans, elves, and halflings will not be able to hurt your people again.  By destroying the farportal and denying King Tolak's army its glorious battle, you have ensured the safety of your people from the Allied Kingdoms, and by storming the Gates of Morning you have eliminated the last bearers of the West's hateful aggression in Var'Eyal.", "无论是人类、精灵还是半身人，都再也无法伤害你的族人。你摧毁了远行传送门，让托拉克国王的军队无从打响他们期盼的光荣之战，从而确保族人免受联合王国侵害。你攻下晨曦之门，也消灭了西方在瓦·埃亚尔施行可恨侵略的最后一批爪牙。", "_t")
 t("For now, peace reigns.  You know that this will not last forever.  You may have repelled its vanguard, but the Kar'Haïb Dominion bides its time waiting for a weakness it can exploit; the smugglers' portals from Maj'Eyal remain undiscovered, and while neither you nor King Tolak has any remaining desire to take the other's continent, the fear of invasion will linger in the backs of your minds.", "眼下，和平降临了。但你知道这不会永远持续下去。虽然你击退了卡尔·亥巴巨魔帝国的先锋，它却仍在等待可乘之机；走私者们从马基·埃亚尔通往这里的传送门依然没有被发现。即使你和托拉克国王都已无意夺取对方的大陆，对入侵的恐惧仍会萦绕在你们心底。", "_t")
@@ -3676,13 +3676,13 @@ t("The internment camp is located somewhere to the north. The orcs are subdued i
 t("Mindwall must be taken care of and the prides set free.", "必须除掉意念之墙，让被囚禁的各部落重获自由。", "_t")
 t("But #{bold}#BEFORE#{normal}# that you should go and destroy the Sunwall Observatory to the east, as our spies have found a way to resist Mindwall's psionic powers which requries #{italic}#ingredients#{normal}# from there.", "但在那#{bold}#之前#{normal}#，你应该前往东边摧毁太阳堡垒观星台。我们的间谍已经找到了抵抗意念之墙灵能力量的方法，但需要从那里取得#{italic}#材料#{normal}#。", "_t")
 t("#LIGHT_GREEN#* You have destroyed Mindwall body but he managed to split his mind into many pieces and taken direct control of the subdued orcs. Destroy the pillars in each level four other levels.#WHITE#", "#LIGHT_GREEN#* 你摧毁了意念之墙的肉身，但他设法将心智分裂成许多碎片，直接控制了那些被压服的兽人。摧毁其余四层中的心灵控制柱。#WHITE#", "_t")
-t("#LIGHT_GREEN#* You have freed all the Vor Pride orcs.#WHITE#", "#LIGHT_GREEN#* 你解放了沃尔部落的兽人。#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have freed all the Vor Pride orcs.#WHITE#", "#LIGHT_GREEN#* 你解放了沃尔部落的全部兽人。#WHITE#", "_t")
 t("#GREY#* You need to have free the Vor Pride orcs.#WHITE#", "#GREY#* 你必须解放沃尔部落的兽人。#WHITE#", "_t")
-t("#LIGHT_GREEN#* You have freed all the Rak'Shor Pride orcs.#WHITE#", "#LIGHT_GREEN#* 你解放了拉克·肖部落的兽人。#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have freed all the Rak'Shor Pride orcs.#WHITE#", "#LIGHT_GREEN#* 你解放了拉克·肖部落的全部兽人。#WHITE#", "_t")
 t("#GREY#* You need to have free the Rak'Shor Pride orcs.#WHITE#", "#GREY#* 你必须解放拉克·肖部落的兽人。#WHITE#", "_t")
-t("#LIGHT_GREEN#* You have freed all the Gorbat Pride orcs.#WHITE#", "#LIGHT_GREEN#* 你解放了加伯特部落的兽人。#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have freed all the Gorbat Pride orcs.#WHITE#", "#LIGHT_GREEN#* 你解放了加伯特部落的全部兽人。#WHITE#", "_t")
 t("#GREY#* You need to have free the Gorbat Pride orcs.#WHITE#", "#GREY#* 你必须解放加伯特部落的兽人。#WHITE#", "_t")
-t("#LIGHT_GREEN#* You have freed all the Grushnak Pride orcs.#WHITE#", "#LIGHT_GREEN#* 你解放了格鲁希纳克部落的兽人。#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have freed all the Grushnak Pride orcs.#WHITE#", "#LIGHT_GREEN#* 你解放了格鲁希纳克部落的全部兽人。#WHITE#", "_t")
 t("#GREY#* You need to have free the Grushnak Pride orcs.#WHITE#", "#GREY#* 你必须解放格鲁希纳克部落的兽人。#WHITE#", "_t")
 t("#LIGHT_GREEN#* The Pride is once again free and united.#WHITE#", "#LIGHT_GREEN#* 部落重获自由，更加团结。#WHITE#", "_t")
 -- untranslated text
@@ -3727,7 +3727,7 @@ t("Tower Detonator", "塔楼炸弹", "_t")
 t("This bomb was tailored to weaken the structure of the Dominion's port tower. If placed at the right spot it will explode after 100 turns and destroy the whole port.", "这枚炸弹是为削弱帝国港口塔楼的结构而特制的。如果放在正确的位置，它会在100回合后爆炸并摧毁整个港口。", "_t")
 t("place the bomb on the structural weakness.", "将炸弹放在建筑的弱点处。", "_t")
 t("Sewer Detonator", "下水道炸弹", "_t")
-t("You must first locate the structural weakness in the Dominion's port tower.", "你需要先找到塔楼的结构弱点。", "_t")
+t("You must first locate the structural weakness in the Dominion's port tower.", "你必须先找到帝国港口塔楼的结构弱点。", "_t")
 t([[You place the detonator, you have 100 turns to get out or be destroyed by the explosion.
 Use your #{bold}##GOLD#Rod of Recall#LAST##{normal}#!]], [[你安置好了炸弹，只有 100 回合的时间撤离，否则将被爆炸吞没。
 快使用#{bold}##GOLD#回归之杖#LAST##{normal}#！]], "_t")
@@ -3810,7 +3810,7 @@ t("To do that we will prepare a special surprise to help our final attack.", "�
 t("Go to the Ritch Hive in the mountains north of the Erúan desert and collect a big pile of ritch eggs.  About 30 viable eggs should be sufficient.", "前去艾露安沙漠以北群山中的里奇虫巢，收集大量的里奇虫卵。大约 30 个可孵化的虫卵便已足够。", "_t")
 t("When you have enough, find a tunnel leading north and use the special sand shredder gloves tinker to open a path under the Gates of Morning.", "当你有了足够的里奇虫卵，找到一条向北的隧道，使用特殊的掘沙者手套配件，在晨曦之门下方挖出一条通道。", "_t")
 t("Finally, place the eggs in a protected spot to hatch.  With luck, they will provide a distraction while you later assault the city.", "最后，将虫卵放在安全的地方让它们孵化。运气好的话，等你日后进攻城市时，它们能帮你分散敌人的注意力。", "_t")
-t("#LIGHT_GREEN#* You have collected enough eggs.#WHITE#", "#LIGHT_GREEN#* 你收集了足够多的虫卵#WHITE#", "_t")
+t("#LIGHT_GREEN#* You have collected enough eggs.#WHITE#", "#LIGHT_GREEN#* 你收集了足够多的虫卵。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have tunnelled close enough to the Gates of Morning.#WHITE#", "#LIGHT_GREEN#* 你已经把隧道挖到了离晨曦之门足够近的地方。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have placed the little surprise.#WHITE#", "#LIGHT_GREEN#* 你已经安放好了这个小小的“惊喜”。#WHITE#", "_t")
 t("Stralite Sand Shredder", "蓝锆石掘沙者", "_t")
@@ -5406,7 +5406,7 @@ t("The life support suit allows using therapeutics with %d%% efficiency and cool
 t("Create Tinker", "制造配件", "talent name")
 t("Allows you to create tinkers.", "允许你制造配件。", "_t")
 t("Weapon Automaton: One Handed", "武装机器人：单手模式", "talent name")
-t("You cannot use %s without a one handed melee weapon in your inventory!", "你的物品栏里面没有单手武器，无法使用%s！", "logPlayer")
+t("You cannot use %s without a one handed melee weapon in your inventory!", "你的物品栏里面没有单手近战武器，无法使用%s！", "logPlayer")
 t("Select a weapon for your Automaton", "选择用于武装机器人的武器", "_t")
 t("Weapon Automaton: %s", "武装机器人：%s", "tformat")
 t("An Automaton wielding a chosen weapon.", "手握武器的武装机器人。", "_t")
@@ -7183,7 +7183,7 @@ section "tome-orcs/data/zones/krimbul/npcs.lua"
 t("Nektosh the One-Horned", "独角者纳克托什", "entity name")
 t("A withered Whitehoof, with two horns that curve over his head and spiral into a cone.  The tip of his \"horn\" glows intensely, but is slowly fading; he acts confident, but his darting, wild eyes reveal panic behind them.", "一个干瘪的白蹄，他的两只角在头上弯曲，螺旋合拢成锥形。角尖发出强烈的闪光，但正逐渐消退。他努力让自己显得充满自信，但他飘忽不定的眼神展露出了内心的恐惧。", "_t")
 t("KNOW MY POWER, FOOLISH MORTAL!", "感受我的力量吧，愚蠢的凡人！", "_t")
-t("Stop--  stop moving and this will be over before you can feel pain!  STOP!", "停…停下不要动，这样你在死前就不会感受到任何痛苦！停下！", "_t")
+t("Stop--  stop moving and this will be over before you can feel pain!  STOP!", "停——停下别动，这样你还没感觉到痛苦就结束了！停下！", "_t")
 t("No...  come on, come on, there has to be something left...", "不……拜托，拜托，肯定还剩一点的……", "_t")
 t("...it's gone...  FINE!  I don't need that power to destroy you!", "……全都没有了……好吧！我不需要这种力量也能摧毁你！", "_t")
 
@@ -8156,7 +8156,7 @@ t("She looks tired and wounded.", "她看起来很疲惫，还受了伤。", "_t
 t("[Ask where to learn tinkers crafting]", "[询问哪里可以学习配件制作]", "_t")
 t("Reveal the location of a teacher.", "揭示工匠大师的位置。", "_t")
 t("Tinker's Master", "工匠大师", "_t")
-t("She points a location on your map, in a remote area to the north.", "她指出了地图上的一个位置，在北方的某地。", "_t")
+t("She points a location on your map, in a remote area to the north.", "她在你的地图上指出了一个位置，位于北方的一处偏远地区。", "_t")
 t("You are given a strange metal contraption, explaining that using it will transport you to tinker's cave.", "你获得了一个奇怪的金属装置，使用它可以进入工匠大师的山洞。", "_t")
 t("gained knowledge of tinker technology", "获得蒸汽科技的奥秘", "_t")
 t("Steamtech", "蒸汽科技", "_t")
