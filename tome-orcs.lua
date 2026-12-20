@@ -1683,8 +1683,8 @@ t("5 turns after use, mirror yourself across the map (centered around the locati
 t("Razorlock", "连锁刀片", "entity name")
 t("interlocked steamsaws", "连锁在一起的蒸汽链锯", "_t")
 t([[This intricate set of steamsaws lock together in a nearly indecipherable system.
-They sure seem sharp though.]], [[这套错综复杂的蒸汽链锯以一种几乎无法看懂的方式锁合在一起。
-不过看起来确实很锋利。]], "_t")
+They sure seem sharp though.]], [[这套精巧复杂的蒸汽链锯彼此咬合，结构晦涩得令人摸不着头脑。
+不过，锯刃看起来倒是相当锋利。]], "_t")
 t("Ramroller", "碾压战车", "entity name")
 t("a... chariot?", "一个……战车？", "_t")
 t("\"So we were thinking. You know what's better than saws? Really BIG saws. Unfortunately, no one could lift them. So we came up with an innovative new solution: Mount them on a motorized platform, allowing easy transportation and unparalleled cutting power!\"", "“我们当时就在琢磨：还有什么比锯子更棒的？超大的锯子！可惜没人扛得动。于是我们想出了一个极具创意的新方案：把它们装在机动平台上，既便于运输，又能带来无与伦比的切割威力！”", "_t")
@@ -1756,7 +1756,7 @@ The circuit will do one of:
 #AQUAMARINE#if below 50% life#LAST#: increase all resistances by 20% for 5 turns
 #AQUAMARINE#if below 20 steam#LAST#: supercharge the arcane dynamo to produce 4 more steam per 10 mana spent for 5 turns
 #AQUAMARINE#otherwise#LAST#: reset the cooldown of the spell with the highest remaining cooldown
-]], [[当你释放科技法术的时候，你有20%几率（释放普通法术的时候几率为10%）激活长袍内部的防御电路。
+]], [[施放科技法术时有 20% 几率（普通法术为 10%）激活长袍内部的防御电路。
 防御电路会带来以下效果之一：
 #AQUAMARINE#如果近战范围内有超过一个敌人#LAST#：将所有敌人传送走
 #AQUAMARINE#如果生命值在50%以下#LAST#：提升所有抗性20%，持续5回合
@@ -5342,8 +5342,8 @@ t("#Target# resists the pincer strike from #Source#!", "#Target#抵抗了#Source
 t("You strike the target with your tailsaw for %d%% damage. If this hits, you attempt to clamp them with your pincers for %d turns. This pins, reduces their attack, spell and mind speed by %d%%, and lets you make a free, unavoidable strike with your tailsaw against them each turn for %d%% damage. This ends if you move more than 1 tile from the target.", "你用尾部蒸汽链锯攻击目标，造成 %d%% 伤害。若命中，你会尝试用钳爪将目标钳制 %d 回合，使其定身，并使其攻击、法术和精神速度降低 %d%%。 在此期间，你每回合都会用尾部蒸汽链锯对其发动一次额外且无法闪避的攻击，造成 %d%% 伤害。若你与目标的距离超过 1 格，该效果结束。", "tformat")
 t("Automated Repair System", "自动修复系统", "talent name")
 t([[On falling below 0 life, you engage an automated repair mode. While in this mode you cannot act, but can survive below -%d life, heal for %0.1f life each turn and have all resistances increased by %d%%. This will last until you are destroyed or until you are fully healed.
-		This effect has a cooldown.]], [[当生命值降至 0 以下时，你会启动自动修理模式。该模式下你无法行动，但生命值下限为 -%d ，每回合恢复 %0.1f 点生命值，且所有抗性提高 %d%% 。此效果持续至生命值完全回满或自身被摧毁为止。
-		该效果存在冷却时间。]], "tformat")
+		This effect has a cooldown.]], [[当受到致命伤害时，自动进入修复模式。此模式下无法行动，死亡阈值降低 %d 点，每回合恢复 %0.1f 点生命值，且所有抗性提高 %d%%。 该效果持续至生命值回满或自身被摧毁为止。
+		该效果有冷却时间。]], "tformat")
 t("Gauss Cannon", "电磁炮", "talent name")
 t("You require a tail-mounted steamgun for this talent.", "你必须在尾部安装蒸汽枪才能使用这一技能。", "logPlayer")
 t([[Fire a charged shot at the farthest target with your tail-mounted steamgun that pierces through your enemies, ignoring armor and dealing %d%% weapon damage as lightning.

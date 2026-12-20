@@ -1131,7 +1131,7 @@ t([[You infuse your shield with the energies of Urh'Rok, bringing about a magica
 t("Hardened Core", "硬化之核", "talent name")
 t([[Taking example from Mal'Rok, the demon's homeworld you harden yourself.
 		Increases total armour by %d%% + 10 and spellpower by %d.]], [[效法恶魔故乡玛·洛克，强化自身。
-		总护甲值提高 10 + %d%% ，法术强度提高 %d 点。]], "tformat")
+		总护甲值提高 %d%% 并额外 +10，法术强度提高 %d 点。]], "tformat")
 t("Demonic Madness", "疯狂旋转", "talent name")
 t([[You spin around madly with your shield, bashing all those around you for %d%% shield damage as darkness, confusing your foes for %d turns.
 		At level 4 you also automatically block at the end.]], [[你持盾疯狂旋身，猛击周围生物，造成 %d%% 暗影属性的盾牌伤害并使其混乱 %d 回合。

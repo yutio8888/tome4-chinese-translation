@@ -8435,7 +8435,7 @@ t("dúathedlen", "多瑟顿", "entity name")
 t("Under a shroud of darkness you discern an evil shape.", "在一片黑暗的笼罩下，依稀可见一道邪恶的身影。", "_t")
 t("uruivellas", "乌尔维拉斯", "entity name")
 t([[This demon would look like a minotaur, if a minotaur had a fiery aura surrounding it and horns all over its body.
-Oh, and it is twice as big, too.]], "这只恶魔长得像一只米诺陶，如果米诺陶周身环绕着炽焰光环、全身长满尖角的话。\n哦，而且它还有两倍大。", "_t")
+Oh, and it is twice as big, too.]], "这只恶魔看起来就像一只周身燃着烈焰、浑身长满尖角的米诺陶——\n哦，而且体型还要大上一倍。", "_t")
 t("thaurhereg", "修尔希瑞格", "entity name")
 t("This terrible demon is covered in blood, which flows *on* its skin in ever-changing patterns that disturb you simply when looking at it.", "这只可怕的恶魔浑身是血，鲜血在它皮肤*表面*流淌，不断变幻出种种图案，光是看着就令你浑身不适。", "_t")
 t("daelach", "达莱奇", "entity name")
@@ -13195,7 +13195,7 @@ t("This very thin sword cuts through the air with ease, allowing remarkably quic
 t("Crimson Robe", "深红之袍", "entity name")
 t("blood-stained robe", "被血污染的长袍", "_t")
 t("This robe was formerly owned by Callister the Psion, a powerful Psionic that pioneered many Psionic abilities. After his wife was murdered, Callister became obsessed with finding her killer, using his own hatred as a fuel for new and disturbing arts. After forcing the killer to torture himself to death, Callister walked the land, forcing any he found to kill themselves - his way of releasing them from the world's horrors. One day, he simply disappeared. This robe, soaked in blood, was the only thing he left behind.", "这件长袍曾属于强大的灵能者卡利斯特，他开创了诸多灵能技艺。妻子遭人谋杀后，卡利斯特执着于追寻凶手，以自身仇恨为燃料，钻研出种种令人不安的新奇诡术。在逼迫凶手自我折磨致死后，卡利斯特开始游荡于大地之上，强迫沿途遇到的每一个人自尽——这便是他让世人从尘世恐怖中解脱的方式。终于有一天，他凭空消失了，只留下这件浸满鲜血的长袍。", "_t")
-t("Increases your solipsism threshold by 20% (if you have one). If you do, also grants 15% global speed when worn.", "增加 20% 唯我临界点（如果你有的话）。若有，穿戴时还将获得 15% 整体速度。", "_t")
+t("Increases your solipsism threshold by 20% (if you have one). If you do, also grants 15% global speed when worn.", "若你拥有唯我临界点，则使其提高 20%，且穿戴时额外获得 15% 整体速度。", "_t")
 t("#RED#You feel yourself lost in the aura of the robe.", "#RED#你感到自己迷失在长袍的光环中。", "logPlayer")
 t("#RED#The robe drapes comfortably over your doomed body.", "#RED#长袍舒服地披在你被诅咒的身躯上。", "logPlayer")
 t("Exiler", "放逐者", "entity name")
@@ -21133,7 +21133,7 @@ t([[Infuse your weapon with overwhelming gravitational power while spinning arou
 							Then, all adjacent creatures take %d%% weapon damage.  This second strike shields you for between %d and %d, increasing with more enemies hit.  The shield lasts for 2 turns.
 The shield strength will increase with your Spellpower.]], [[旋转一周，同时将毁灭性的重力注入武器。
 							半径2以内的生物受到 %d%% 物理（重力）武器伤害并被拉近。
-							然后所有相邻的生物受到 %d%% 武器伤害。这第二次攻击给予你 %d 到 %d 的护盾，数值随被击中的敌人数量增大，持续2回合。
+							然后所有相邻的生物受到 %d%% 武器伤害。第二次攻击会为你提供 %d 到 %d 点护盾，数值随被击中的敌人数量增大，持续2回合。
 护盾量受法术强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -22515,7 +22515,7 @@ t("Temporal Vigour", "时空活力", "talent name")
 t([[Your hounds can now survive for up to %d turns after their hit points are reduced below 1.  While in this state they deal 50%% less damage but are immune to additional damage.
 		Command Blink will now regenerate your hounds for %d life per turn and increase their global speed by %d%% for five turns.  Hounds below 1 life when this effect occurs will have the bonuses doubled.
 		When you learn this talent, your hounds gain %d%% stun, blind, confusion, and pin resistance.
-		The regeneration scales with your Spellpower.]], [[你的猎犬现在在生命值降至 1 以下后还能生存至多 %d 回合，免疫所有伤害但造成的伤害减少 50%%。
+		The regeneration scales with your Spellpower.]], [[你的猎犬如今在生命值降至 1 以下后还能存活至多 %d 回合，免疫所有伤害但造成的伤害减少 50%%。
 		闪烁命令可使猎犬每回合回复 %d 点生命，并为其提供 %d%% 的整体速度加成，持续 5 回合。生命值低于 1 的猎犬会获得双倍加成。
 		当你学会该技能后，你的猎犬获得 %d%% 的震慑、致盲、混乱和定身免疫。
 		生命回复受法术强度加成。]], "tformat")
@@ -22827,11 +22827,11 @@ t([[Infects the target with a very contagious disease, doing %0.2f damage per tu
 		Creatures suffering from that disease will also suffer healing reduction (%d%%) and diseases immunity reduction (%d%%).
 		Epidemic is an extremely potent disease; as such, it fully ignores the target's diseases immunity.
 		The damage will increase with your Spellpower, and the spread chance increases with the amount of blight damage dealt.]], [[使目标感染一种传染性极强的疾病，每回合造成 %0.2f 伤害，持续 6 回合。
-		如果目标受到非疾病来源的枯萎伤害，传染病可能被触发，并将一种随机疾病传播给半径 2 的球形范围内的附近目标。
+		如果目标受到非疾病来源的枯萎伤害，可能触发传染，将一种随机疾病传播给半径 2 格内的附近目标。
 		传播几率随造成的枯萎伤害提高；当该伤害至少达到目标最大生命值的 %d%% 时，传播几率为 100%%。
 		感染该疾病的生物，其治疗效果还会降低 %d%%， 疾病免疫降低 %d%%。
 		传染病威力极强，会完全无视目标的疾病免疫。
-		伤害随法术强度提高，传播几率随造成的枯萎伤害量提高。]], "tformat")
+		伤害随法术强度提高，传播几率随本次枯萎伤害量提高。]], "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/corruptions/reaving-combat.lua"
@@ -23473,7 +23473,7 @@ t([[Channel raw magical energy into your melee attacks; each blow you land will 
 		The damage will improve with your Spellpower.]], [[将原始的魔法能量灌注到你的近战攻击中，你每次成功命中都会额外造成 %.2f 暗影伤害。
 		伤害受法术强度加成。]], "tformat")
 t("Shadow Cunning", "影之狡诈", "talent name")
-t("Your preparations give you greater magical capabilities. You gain a bonus to Spellpower equal to %d%% of your Cunning (Current bonus: %d).", "你的充分准备提高了你的魔法运用能力。增加相当于你 %d%% 灵巧的法术强度。目前的法术强度加成： %d。", "tformat")
+t("Your preparations give you greater magical capabilities. You gain a bonus to Spellpower equal to %d%% of your Cunning (Current bonus: %d).", "充分的准备提升了你的施法能力，法术强度增加灵巧值的 %d%% （当前加成： %d）。", "tformat")
 t("Shadow Feed", "暗影充能", "talent name")
 t([[You draw energy from the depths of the shadows.
 		While sustained, you regenerate %0.2f mana per turn, and your physical and spell attack speed increases by %0.1f%%.]], [[你学会从暗影中汲取能量。
@@ -24990,7 +24990,7 @@ t("Learn to channel your mental power through mindstars, forming powerful psioni
 t("mucus", "黏液", "talent type")
 t("Cover the floor with natural mucus.", "用自然黏液覆盖地面。", "_t")
 t("ooze", "软泥", "talent type")
-t("Your body and internal organs are becoming more ooze-like in nature, allowing you to spawn more of you.", "你的身体和内脏正变得越来越像软泥怪，使你能够分裂出更多的自己。", "_t")
+t("Your body and internal organs are becoming more ooze-like in nature, allowing you to spawn more of you.", "你的躯体与脏器愈发接近软泥怪，足以分裂出更多的自己。", "_t")
 t("moss", "苔藓", "talent type")
 t("You learn to control moss, making it grow at will to help you on the battlefield.", "你学会控制苔藓生长，帮助战斗。", "_t")
 t("malleable body", "可塑形体", "talent type")
@@ -31121,7 +31121,7 @@ t("Hit your target with your shield 3 times for %d%% damage then quickly return 
 		这次额外格挡既不检查也不触发格挡技能的冷却。]], "tformat")
 t("Assault", "强袭", "talent name")
 t("You cannot use Assault without a mainhand weapon and shield!", "没有主手武器和盾牌，无法使用强袭！", "logPlayer")
-t("Hits the target with your shield, doing %d%% damage. If it hits, you follow up with two automatic critical hits with your weapon, doing %d%% base damage each.", "用你的盾牌攻击目标并造成 %d%% 伤害，如果此次攻击命中，那么你将会发动 2 次武器暴击，每击分别造成 %d%% 基础伤害。", "tformat")
+t("Hits the target with your shield, doing %d%% damage. If it hits, you follow up with two automatic critical hits with your weapon, doing %d%% base damage each.", "用盾牌击打目标，造成 %d%% 伤害；若命中，随后会以武器发动 2 次必定暴击的追击，每次造成 %d%% 基础伤害。", "tformat")
 t("Shield Wall", "盾墙", "talent name")
 t("You cannot use Shield Wall without a shield!", "必须装备一面盾牌才能施展该技能！", "logPlayer")
 t([[Enter a protective battle stance allowing you to defend yourself more proficiently while using a shield.
@@ -35439,7 +35439,7 @@ t("-Braided", "-生命线编织", "_t")
 t("#CRIMSON##Source# damages #Target# through the Braid!", "#CRIMSON##Source#通过生命编织伤害了#Target#！", "delayedLogMessage")
 t("#PINK#%d braided #LAST#", "#PINK#%d 生命编织#LAST#", "tformat")
 t("Precognition", "预知未来", "_t")
-t("Peer into the future, detecting enemies, increasing defense by %d, and granting a %d%% chance to ignore critical hits.", "预知未来，感知敌人，并增加 %d 闪避与 %d%% 暴击摆脱率。", "tformat")
+t("Peer into the future, detecting enemies, increasing defense by %d, and granting a %d%% chance to ignore critical hits.", "预知未来，感知敌人，闪避提高 %d 点，并使受到的直接暴击额外伤害降低 %d%%。", "tformat")
 t("Webs of Fate", "命运之网", "_t")
 t("Displacing %d%% of all damage on to a random enemy.", "将 %d%% 伤害转移至随机敌人。", "tformat")
 t("+Webs of Fate", "+命运之网", "_t")
