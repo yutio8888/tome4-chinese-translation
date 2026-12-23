@@ -16,7 +16,7 @@
 ### 2. 查源码与跨组件同键
 
 - **核心与引擎**：以固定提交 `t-engine4 @ 624a67329` 为准（如 `git -C <engine-root> show 624a67329:<path>`），勿用未固定工作树覆盖。
-- **官方 DLC**（GPL v3 公开源码）：核验实际源码并明确标注「DLC 来源提交未固定」。`tome-possessors.lua` 与 `tome-items-vault.lua` 暂未映射至插件覆盖层（`addon_eligible: false`）。
+- **官方 DLC**（GPL v3 公开源码）：核验实际源码并明确标注「DLC 来源提交未固定」。`tome-possessors.lua` 已纳入 `dlc-addon` 发布层（`addon_eligible: true`）；`tome-items-vault.lua` 暂未映射至插件覆盖层。
 - **键位与冲突排查**：
   - 核对 `t(...)` 第三参数 `source_tag` 与所属 section，确认不是死键（参考 `evidence/quality/dead-key-scan-20261111/`）。
   - 检查同文件及跨组件是否存在相同运行键（参考 [`runtime-key-collisions.md`](runtime-key-collisions.md)），需要同步时一并修改，避免无意覆盖其他语义。
@@ -24,7 +24,7 @@
 
 ### 3. 修改与快检
 
-- 修改顺序：高复用术语先更新 `terminology/*.tsv`，再改对应 `*.lua`（尽量不增删总行数，保持单测 931 数据行断言有效）。
+- 修改顺序：高复用术语先更新 `terminology/*.tsv`，再改对应 `*.lua`。
 - 编辑准则：遵循三条防过矫铁律——源码防错不注水、经典高识别度译名优先、保留占位符 / 标记 / 换行 / `args_order` 不变量。
 - 运行门禁：
   - 日常译文小修：
@@ -36,8 +36,8 @@
     ```bash
     bash tools/ci-gates.sh
     ```
-    （完整 17 项本地 CI 门禁；步骤细节见 [`agent-workflow.md`](agent-workflow.md)。）
-- 常用环境提示：如门禁涉及 Lua 5.1 / LuaJIT，按 [`i18n/README.md`](../i18n/README.md) 配置 `TOME_LUAJIT` 与 `TOME_LUAROCKS_ROOT`（必要时将 node/pi 工具目录前置到 `PATH`）。
+    （干净环境默认 15 项本地 CI 门禁，无需额外 `PATH` 或 `TOME_PASEO_WORKSPACE`；加 `--include-legacy` 可运行含旧环境依赖测试的 17 项，步骤细节见 [`agent-workflow.md`](agent-workflow.md)。）
+- 常用环境提示：如本地直接运行 Lua 5.1 / LuaJIT，按 [`i18n/README.md`](../i18n/README.md) 配置 `TOME_LUAJIT` 与 `TOME_LUAROCKS_ROOT`。
 
 ### 4. 轻量复核与提交
 
@@ -53,12 +53,12 @@
 
 发版须获得维护者明确授权，本地发布验收只做版本、包完整性与门禁核对，不阻断于本地长流程游玩测试。
 
-1. **源仓库完整门禁**：在待发版提交上跑通 `bash tools/ci-gates.sh`（17/17 PASS）。
+1. **源仓库完整门禁**：在待发版提交上跑通 `bash tools/ci-gates.sh`（默认 15/15 PASS）。
 2. **发布预演（dry-run）**：
    ```bash
    python3 -B tools/i18n publish --json
    ```
-   确认 `ok: true`，运行时键校验 `missing / mismatched / redundant / unexpected` 全部为 0；核对核心 / 引擎 / 三大 DLC（Ashes、Cults、Embers）条目数及 `null_translation.lua` 条数无异常。
+   确认 `ok: true`，运行时键校验 `missing / mismatched / redundant / unexpected` 全部为 0；核对核心 / 引擎 / 官方 DLC（Ashes、Cults、Embers、Possessors）条目数及 `null_translation.lua` 条数无异常。
 3. **写入发布仓库**：
    ```bash
    python3 -B tools/i18n publish --apply --bump --commit

@@ -13,7 +13,7 @@
 
 ## 有效红线（不得突破）
 
-1. **术语表 S2.4 `reject` 红线**：`terminology/*.tsv` 为 9 列（含 `reject` 阻断列），命中即由 `tools/audit_dynamic.py` 退出码 1 拦截。修改高复用术语时先改 `terminology/` 再改 Lua；保留 `t(...)` 第三参数 `source_tag`；勿随意增删总行数（单测断言 931 数据行 / 含表头 942 行）。
+1. **术语表 S2.4 `reject` 红线**：`terminology/*.tsv` 为 9 列（含 `reject` 阻断列），命中即由 `tools/audit_dynamic.py` 退出码 1 拦截。修改高复用术语时先改 `terminology/` 再改 Lua；保留 `t(...)` 第三参数 `source_tag`（单测已改为结构与红线校验，可按需正常增删术语行）。
 2. **跨组件运行键冲突检查**：改译文前排查同文件与跨组件共享运行键，严禁仅按英文原文全局替换；由 `tools/scan_runtime_collisions.py` 守卫。
 3. **固定引擎源码核验**：核心与引擎机制以 manifest 固定的公开源码 **`t-engine4 @ 624a67329`**（完整 commit 见 [`i18n/versions/tome-1.7.6.json`](i18n/versions/tome-1.7.6.json)）实际行为为准；三大官方 DLC 为 GPL v3 公开源码，可直接核验，但源码提交未固定，记录证据时必须如实标注。
 4. **禁止直接 `git push origin develop`**：推送远端必须走 [`tools/push_github.sh`](tools/push_github.sh) 过滤镜像脚本（排除本地 `evidence/full-review`）。
@@ -26,7 +26,7 @@
 | 改动类型 | 必跑命令 | 说明 |
 |---|---|---|
 | 日常译文小修 | `bash tools/quick-gate.sh` | 快速门禁（~5 秒），覆盖日常译文校验 |
-| 工具 / 结构 / 发版前改动 | `bash tools/ci-gates.sh` | 完整 17 项本地 CI 门禁（步骤与限制见 [`docs/agent-workflow.md`](docs/agent-workflow.md)） |
+| 工具 / 结构 / 发版前改动 | `bash tools/ci-gates.sh` | 默认 15 项本地 CI 门禁（加 `--include-legacy` 运行含旧环境依赖测试的 17 项；步骤见 [`docs/agent-workflow.md`](docs/agent-workflow.md)） |
 | 译文严格语法检查 | `python3 -B tools/i18n lint --strict` | 译文修改后必过 0 errors / 0 warnings |
 | 纯文档改动 | 相对链接核对 + `git diff --check` | 若改动本文或契约，按影响范围补跑对应检查 |
 
