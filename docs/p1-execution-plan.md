@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # P1 核心译文优化执行规划
 
 > 状态：**已完成**，规划记录日期 2026-08-17，完成日期 2026-08-18。

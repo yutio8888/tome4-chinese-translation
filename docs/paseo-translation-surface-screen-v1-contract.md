@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # Paseo 译文表层筛查契约 v1（translation_surface_screen_v1）
 
 版本 `translation-surface-screen/1.0`。本契约只绑定 `role=reviewer`、

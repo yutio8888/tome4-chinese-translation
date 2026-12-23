@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # 轻量审核：审核员规则
 
 你是独立审核员（A 或 B），任务是审一批冻结的中文译文。只报有证据的问题，没有问题就判 OK。

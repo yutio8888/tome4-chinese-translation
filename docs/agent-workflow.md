@@ -1,3 +1,5 @@
+> **[参考文档]** 项目已进入稳定维护期，日常维护流程请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)；本文保留为 `tools/ci-gates.sh` 完整门禁验证矩阵与早期批次规则参考。
+
 # 代理操作与门禁手册
 
 本文件承载任务分流、操作步骤、验证矩阵和完成标准。仓库授权、不变量、外发边界和失败关闭顺序以上位文档 [`AGENTS.md`](../AGENTS.md) 为准；本文件不得放宽这些规则。工具与 Lua 的详细说明见 [`i18n/README.md`](../i18n/README.md)。按任务读取对应章节，无须通读全部操作流程。

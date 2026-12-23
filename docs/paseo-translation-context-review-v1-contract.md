@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # Paseo 译文语境审核 v1 技术契约（translation_contextual_v1）
 
 > 状态：规范，运行时解耦版。

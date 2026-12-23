@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # ToME4 翻译质量评价与可复用译文库整体方案
 
 > 状态：设计草案 v0.1，工程与 Facts 因果研究阶段已收口。第一阶段 M0–M3、

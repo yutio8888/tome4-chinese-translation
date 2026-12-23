@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # 翻译质量系统第一阶段：质量清单与校准试点
 
 > 状态：实施计划 v0.1。M0–M3 已实现并通过门禁（2026-08-04）：

@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # 生产译文审核收敛实施规格（分阶段实施）
 
 > **状态：分阶段实施的设计 SPEC，非当前契约。** `translation_surface_screen_v1`

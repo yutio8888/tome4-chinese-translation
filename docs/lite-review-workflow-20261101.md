@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # 轻量审核流程（2026-11-01 起）
 
 用户于 2026-11-01 授权把全量审核从 release-20261013 的审计级流程改为轻量流程（方案 B）。

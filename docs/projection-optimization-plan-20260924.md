@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # 投影重放优化方案：个人项目版
 
 状态：修订方案，尚未实施，也尚未对本修订稿进行独立复审。

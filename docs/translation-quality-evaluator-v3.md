@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # 翻译质量 AI Evaluator v3：可观察差异与确定性定级
 
 v3 与 v2 平行存在，方法版本为 `mqm-pilot-v3`。它不重解释历史 v1/v2

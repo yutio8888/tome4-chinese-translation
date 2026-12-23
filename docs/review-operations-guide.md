@@ -1,3 +1,5 @@
+> **[历史归档]** 本合同属于早期批量生产阶段，仅供旧单测与历史追溯；日常维护请见 [AGENTS.md](../AGENTS.md) 与 [docs/maintenance-workflow.md](maintenance-workflow.md)。
+
 # 译文审核操作指南
 
 本指南是译文审核（每批 80 条）与合并修复窗口的**现行操作入口**，整理自第 1–372 批与修复窗口 1–56
