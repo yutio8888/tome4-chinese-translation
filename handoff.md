@@ -25,10 +25,12 @@
   - 瘦身 `AGENTS.md` / `handoff.md`、新建 `docs/maintenance-workflow.md` 并归档 11 份历史文档至 `docs/archive/`；本地历史缓存从 100 GB 瘦身至 <1 GB。
   - 打通 `tome-possessors.lua` 发布链路（纳入 `dlc-addon` 发布层，临时目录 publish 实测导出 208 条、0 跨组件冲突）。
 
-## 三、待推送 / 待发版事项
+- **2026-12-23 主分支切换为 `master`**：将本地与 GitHub 默认分支无损 fast-forward 切换为基于干净过滤历史的 `master`（告别 `tools/push_github.sh` 镜像分叉，恢复常规 `git push origin master`；旧本地 `master` 与旧 `develop` 已分别留存于本地标签 `archive/old-local-master-202608` 与 `archive/local-develop-pre-master-20261223`）。
 
-1. **源仓库同步与下一版本发版**（均须维护者明确授权）：
-   - 本地 `develop` 较 `origin/develop` 新增 `53fcb29d17` 及本次工程优化提交；推送须经 `tools/push_github.sh` 过滤镜像脚本（严禁直接 `git push origin develop`）。
+## 三、待发版事项
+
+1. **下一插件版本发版**（须维护者明确授权）：
+   - 源仓库 `master` 已与 `origin/master` 同步（含 `v0.3.21` 之后的 `8a9fe6cd48`、`b57d7a8024`、`5e7af4ac2` 及本次工程优化）。
    - 发布下一插件版本前跑通 `bash tools/ci-gates.sh` 与 `python3 -B tools/i18n publish --json`（dry-run），将最新译文（含首次纳入发布层的 `tome-possessors.lua` 208 条）同步至 `tome4-chn-mod`。
 
 ## 四、已知待决事项

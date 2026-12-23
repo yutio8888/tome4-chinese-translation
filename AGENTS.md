@@ -16,7 +16,7 @@
 1. **术语表 S2.4 `reject` 红线**：`terminology/*.tsv` 为 9 列（含 `reject` 阻断列），命中即由 `tools/audit_dynamic.py` 退出码 1 拦截。修改高复用术语时先改 `terminology/` 再改 Lua；保留 `t(...)` 第三参数 `source_tag`（单测已改为结构与红线校验，可按需正常增删术语行）。
 2. **跨组件运行键冲突检查**：改译文前排查同文件与跨组件共享运行键，严禁仅按英文原文全局替换；由 `tools/scan_runtime_collisions.py` 守卫。
 3. **固定引擎源码核验**：核心与引擎机制以 manifest 固定的公开源码 **`t-engine4 @ 624a67329`**（完整 commit 见 [`i18n/versions/tome-1.7.6.json`](i18n/versions/tome-1.7.6.json)）实际行为为准；三大官方 DLC 为 GPL v3 公开源码，可直接核验，但源码提交未固定，记录证据时必须如实标注。
-4. **禁止直接 `git push origin develop`**：推送远端必须走 [`tools/push_github.sh`](tools/push_github.sh) 过滤镜像脚本（排除本地 `evidence/full-review`）。
+4. **主开发分支与推送方式**：主分支与 GitHub 默认分支均为 **`master`**（基于已过滤干净历史），获授权后直接常规 `git push origin master`；[`tools/push_github.sh`](tools/push_github.sh) 仅作为旧 `develop` 分叉历史的退役镜像脚本保留，日常不再使用。
 5. **禁止未经授权的外部写入**：未经当前会话明确授权，不得执行 push、开 PR、发布版本或写入发布仓库。
 6. **开源与工具不变量**：保留 GPL v3 版权声明与源码对应关系；Lua 仅按 Lua 5.1 / LuaJIT + LPeg 0.10.2 运行（配置 `TOME_LUAJIT` 与 `TOME_LUAROCKS_ROOT`）；派生文件放 `.artifacts/i18n/`，含人工裁决的核验锚点放 `evidence/`。
 7. **历史编排兼容说明**：旧项目 Skill（`$tome4-pi-review`、`$tome4-pi-file-review`、`$tome4-pi-subagent`）已归档（见 `archive/`），不再参与路由；原路径保留的 Paseo 契约仅供旧单测与历史追溯，仅在显式修改 `.ai/roles/` 或契约时跑 `python3 -B tools/paseo_contract_check.py`。

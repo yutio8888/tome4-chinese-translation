@@ -44,9 +44,9 @@
 - 对涉及数值、条件、机制或跨文件联动的修改做轻量独立复核；将重要核验结论与裁决记录到 `evidence/quality/<topic-date>.md`（可重生成的临时文件留在 `.artifacts/i18n/`）。
 - 按需更新 [`../handoff.md`](../handoff.md) 的近期进展与待办。
 - 本地提交前跑 `git diff --check` 确认无空白错误，commit message 简洁说明改动文件、原因与验证结果。
-- **推送远端**（需授权）：必须使用过滤镜像脚本，严禁直接 `git push origin develop`：
+- **推送远端**（需授权）：主分支与远端默认分支均为 `master`，直接常规推送即可（`tools/push_github.sh` 仅留作旧 `develop` 历史参考，不再使用）：
   ```bash
-  bash tools/push_github.sh
+  git push origin master
   ```
 
 ## 二、发版流程（`tools/i18n publish` → `tome4-chn-mod`）
@@ -69,7 +69,7 @@
    - 生成并上传 `tome-chn-mod.teaa`（`ZIP_STORED`），回下载校验 SHA-256 与归档文件数一致。
 5. **归档凭据与同步**：
    - 在源仓库写入 `evidence/releases/addon-<version>.json` 与 `evidence/releases/addon-<version>-release-notes.md`。
-   - 更新 `handoff.md`，经授权后用 `tools/push_github.sh` 同步源仓库，并在发布仓库打标签发布。
+   - 更新 `handoff.md`，经授权后推送 `origin/master`，并在发布仓库打标签发布。
 
 ## 三、玩家实机抽查项（发布后验收）
 
