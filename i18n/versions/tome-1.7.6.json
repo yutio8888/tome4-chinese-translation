@@ -92,11 +92,12 @@
       "components": [
         "ashes-urhrok",
         "cults",
-        "orcs"
+        "orcs",
+        "possessors"
       ],
       "external_requirements": [],
       "status": "baseline-pending",
-      "notes": "Optional DLC layer for Ashes of Urh'Rok, Cults of Entropy, and Embers of Rage. Items Vault and Possessors are temporarily ignored: their canonical translations remain in the repository, but they have no active source mapping or addon eligibility."
+      "notes": "Publish merges DLC-specific runtime keys in component order after core and engine. Ashes of Urh'Rok, Cults of Entropy and Embers of Rage have extraction snapshots but unpinned sources. Possessors uses its canonical translation only, without a source mapping or snapshot. No DLC has a pinned official locale. Items Vault remains excluded."
     },
     {
       "id": "legacy-lore-addon",
@@ -323,7 +324,7 @@
       "sources": [],
       "official_locale": null,
       "full_output": null,
-      "addon_eligible": false
+      "addon_eligible": true
     }
   ]
 }

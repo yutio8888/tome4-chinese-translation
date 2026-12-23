@@ -563,13 +563,70 @@ class AddonBuildTests(unittest.TestCase):
         entries = _dlc_overlay_entries(self.manifest, self.loader, official)
         self.assertGreater(len(entries), 0)
         keys = {(e["source"], e["source_tag"]) for e in entries}
+        self.assertEqual(len(keys), len(entries))
         self.assertTrue(
             keys.isdisjoint(official),
             "DLC overlay entries must not shadow official locale keys",
         )
-        for component_id in ("ashes-urhrok", "cults", "orcs"):
+        for component_id in ("ashes-urhrok", "cults", "orcs", "possessors"):
             count = sum(1 for e in entries if e.get("section") == component_id)
             self.assertGreater(count, 0, f"no overlay entries for {component_id}")
+
+    def test_possessors_build_matches_published_section(self) -> None:
+        from i18nlib.publish import publish_addon
+
+        build = build_addon_locale(
+            self.manifest, self.loader, [self.manifest.component("possessors")],
+            include_external_requirements=False,
+        )
+        self.assertTrue(build["complete"])
+        entries = build["delta_entries"]
+        self.assertEqual(len(entries), 208)
+        self.assertEqual(build["components"][0]["inherited_entries"], 42)
+        with tempfile.TemporaryDirectory() as directory:
+            root = Path(directory)
+            locale = root / "data/locales/zh_hans.lua"
+            locale.parent.mkdir(parents=True)
+            locale.write_text('locale "zh_hans"\n', encoding="utf-8")
+            (root / "init.lua").write_text("", encoding="utf-8")
+            with patch.dict(os.environ, {"TOME_ADDON_ROOT": directory}):
+                report = publish_addon(
+                    self.manifest, self.loader, apply=True, bump=False, commit=False
+                )
+            published = self.loader.load_path(locale).translations
+
+        self.assertEqual(report["dlc_entries_by_component"]["possessors"], len(entries))
+        published_keys = {(e["source"], e.get("source_tag")) for e in published}
+        self.assertEqual(len(published_keys), len(published))
+        section = [e for e in published if e["section"] == "possessors"]
+        self.assertEqual(
+            [(e["source"], e["source_tag"], e["target"]) for e in section],
+            [(e["source"], e["source_tag"], e["target"]) for e in entries],
+        )
+        targets = {(e["source"], e["source_tag"]): e["target"] for e in section}
+        self.assertEqual(
+            targets["Rank of body too low.", "logPlayer"], "这具躯体的阶级太低。"
+        )
+        self.assertNotIn(("You are disarmed.", "logPlayer"), targets)
+
+    def test_publish_reserves_new_core_and_engine_keys_before_dlc(self) -> None:
+        import i18nlib.publish as publish
+
+        core = dict(source="Rank of body too low.", source_tag="logPlayer", target="核心")
+        engine = dict(source="Bill Kill!", source_tag="achievement name", target="引擎")
+        with (
+            patch.object(publish, "build_addon_locale", return_value=self._publish_build_report(core)),
+            patch.object(publish, "_engine_overlay_entries", return_value=([engine], 0)),
+            patch.object(publish, "_official_locale_keys", return_value=set()),
+            patch.object(publish, "_dlc_overlay_entries", return_value=[]) as overlay,
+        ):
+            publish.publish_addon(
+                self.manifest, self.loader, apply=False, bump=False, commit=False
+            )
+        overlay.assert_called_once_with(
+            self.manifest, self.loader,
+            {("Rank of body too low.", "logPlayer"), ("Bill Kill!", "achievement name")},
+        )
 
     def test_publish_dry_run_reports_dlc_merge(self) -> None:
         from i18nlib.publish import publish_addon
@@ -587,7 +644,7 @@ class AddonBuildTests(unittest.TestCase):
             report["new_entries"],
             report["delta_runtime_keys"] + report["engine_entries"] + report["dlc_entries"],
         )
-        for component_id in ("ashes-urhrok", "cults", "orcs"):
+        for component_id in ("ashes-urhrok", "cults", "orcs", "possessors"):
             self.assertGreater(report["dlc_entries_by_component"][component_id], 0)
 
     def test_publish_commit_rejects_staged_target_before_build_or_loader(

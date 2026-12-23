@@ -341,6 +341,51 @@ def _verify_overlay(
     }
 
 
+def _official_locale_keys(manifest: Manifest, loader: LocaleLoader) -> set[tuple[str, str | None]]:
+    """(source, source_tag) keys of the official zh_hans locales (tome/engine/boot)."""
+    repository = GitRepository(manifest.repository_path("engine"))
+    commit = manifest.repositories["engine"].commit
+    keys: set[tuple[str, str | None]] = set()
+    for component_id in ("tome", "engine", "boot"):
+        component = manifest.component(component_id)
+        if not component.official_locale:
+            continue
+        document = loader.load_bytes(
+            repository.read_blob(commit, component.official_locale),
+            logical_path=f"{commit}:{component.official_locale}",
+        )
+        keys.update(map(_translation_runtime_key, document.translations))
+    return keys
+
+
+def _dlc_components(manifest: Manifest) -> tuple[str, ...]:
+    for layer in manifest.release_layers:
+        if layer.id == "dlc-addon" and layer.artifact_profile == "addon":
+            return layer.components
+    raise ValidationError("manifest has no dlc-addon layer for the addon profile")
+
+
+def _dlc_overlays(
+    manifest: Manifest,
+    loader: LocaleLoader,
+    reserved: set[tuple[str, str | None]],
+) -> Iterable[tuple[str, LocaleDocument, list[dict[str, Any]]]]:
+    """Give each key to the core or the first DLC declaring it, in release order."""
+    seen = set(reserved)
+    for component_id in _dlc_components(manifest):
+        component = manifest.component(component_id)
+        document = loader.load_path(
+            manifest.root / component.translation, logical_path=component.translation
+        )
+        overlay = []
+        for entry in document.translations:
+            key = _translation_runtime_key(entry)
+            if key not in seen:
+                seen.add(key)
+                overlay.append(dict(entry, section=component_id))
+        yield component_id, document, overlay
+
+
 def build_addon_locale(
     manifest: Manifest,
     loader: LocaleLoader,
@@ -370,8 +415,12 @@ def build_addon_locale(
     override_entries = 0
     new_entries = 0
 
+    dlc_selection: set[str] = set()
     for component in selected:
         if component.source_repository is None or component.official_locale is None:
+            if component.id in _dlc_components(manifest):
+                dlc_selection.add(component.id)
+                continue
             skipped.append(
                 {
                     "component": component.id,
@@ -457,6 +506,37 @@ def build_addon_locale(
                 "delta_entries": len(component_delta),
             }
         )
+
+    if dlc_selection:
+        reserved = _official_locale_keys(manifest, loader)
+        reserved.update(delta_keys_seen)
+        # Select after deduplication so a single DLC matches its published section.
+        for component_id, document, overlay in _dlc_overlays(manifest, loader, reserved):
+            if component_id not in dlc_selection:
+                continue
+            key_count = len(runtime_map([document]))
+            inherited = key_count - len(overlay)
+            inherited_entries += inherited
+            new_entries += len(overlay)
+            delta_entries.extend(overlay)
+            canonical_documents.append(
+                LocaleDocument(f"overlay:{component_id}", "", tuple(overlay))
+            )
+            component_reports.append(
+                {
+                    "component": component_id,
+                    "canonical_entries": len(document.translations),
+                    "canonical_runtime_keys": key_count,
+                    "official_entries": 0,
+                    "inherited_entries": inherited,
+                    "override_entries": 0,
+                    "new_entries": len(overlay),
+                    "delta_entries": len(overlay),
+                }
+            )
+            dlc_selection.remove(component_id)
+            if not dlc_selection:
+                break
 
     if include_external_requirements:
         skipped.extend(

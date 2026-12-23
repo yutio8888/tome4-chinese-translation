@@ -4,11 +4,9 @@ Explicit install command (AGENTS.md: no canonical Lua or release repository is
 ever rewritten without an explicit publish invocation).  Defaults to a dry run;
 ``--apply`` performs the actual write into the release repository.
 
-The published file is the deterministic core addon artifact
-(``build --profile addon --component tome --require-complete``) written to
-``<addon-repo>/data/locales/zh_hans.lua``.  Everything else in the release
-repository (lore/nullpack translation data, runtime hooks, superloads,
-overloads, init.lua metadata) is left untouched.
+The published file combines the core addon delta, engine overrides and the
+manifest's ordered DLC overlays in <addon-repo>/data/locales/zh_hans.lua.
+Only --bump also updates init.lua.
 """
 
 from __future__ import annotations
@@ -25,7 +23,15 @@ from pathlib import Path
 from subprocess import SubprocessError
 from typing import Any, Iterable
 
-from .build import _final_entries, _render_addon_locale, build_addon_locale
+from .build import (
+    _dlc_components,
+    _dlc_overlays,
+    _final_entries,
+    _official_locale_keys,
+    _render_addon_locale,
+    _translation_runtime_key,
+    build_addon_locale,
+)
 from .config import Manifest
 from .errors import ValidationError
 from .git_source import GitRepository
@@ -292,26 +298,6 @@ def _assert_publish_targets_unstaged(
     )
 
 
-def _official_locale_keys(manifest: Manifest, loader: LocaleLoader) -> set[tuple[str, str | None]]:
-    """(source, source_tag) keys of the official zh_hans locales (tome/engine/boot)."""
-    repository = GitRepository(manifest.repository_path("engine"))
-    commit = manifest.repositories["engine"].commit
-    keys: set[tuple[str, str | None]] = set()
-    for component_id in ("tome", "engine", "boot"):
-        component = manifest.component(component_id)
-        if not component.official_locale:
-            continue
-        document = loader.load_bytes(
-            repository.read_blob(commit, component.official_locale),
-            logical_path=f"{commit}:{component.official_locale}",
-        )
-        keys.update(
-            (entry.get("source"), entry.get("source_tag"))
-            for entry in document.translations
-        )
-    return keys
-
-
 def _engine_overlay_entries(
     manifest: Manifest,
     loader: LocaleLoader,
@@ -371,36 +357,17 @@ def _engine_overlay_entries(
     return entries, skipped
 
 
-_DLC_COMPONENTS = ("ashes-urhrok", "cults", "orcs")
-
-
 def _dlc_overlay_entries(
     manifest: Manifest,
     loader: LocaleLoader,
     official_keys: set[tuple[str, str | None]],
 ) -> list[dict[str, Any]]:
-    """DLC entries whose runtime key is absent from the official locales.
-
-    These are DLC-specific texts; entries that already exist in the official
-    zh_hans locales are left to the core overlay/official inheritance so the
-    DLC layer never shadows main-game strings.
-    """
-    entries: list[dict[str, Any]] = []
-    seen: set[tuple[str, str | None]] = set()
-    for component_id in _DLC_COMPONENTS:
-        component = manifest.component(component_id)
-        document = loader.load_path(
-            manifest.root / component.translation, logical_path=component.translation
-        )
-        for entry in document.translations:
-            key = (entry.get("source"), entry.get("source_tag"))
-            if key in official_keys or key in seen:
-                continue
-            seen.add(key)
-            rendered = dict(entry)
-            rendered["section"] = component_id
-            entries.append(rendered)
-    return entries
+    """Flatten the same ordered DLC overlays used by addon builds."""
+    return [
+        entry
+        for _, _, overlay in _dlc_overlays(manifest, loader, official_keys)
+        for entry in overlay
+    ]
 
 
 def publish_addon(
@@ -448,12 +415,13 @@ def publish_addon(
         components,
         include_external_requirements=False,
     )
-    # Merge DLC-specific entries (runtime keys absent from official locales)
-    # into the same zh_hans.lua, in their own sections.
-    official_keys = _official_locale_keys(manifest, loader)
-    dlc_entries = _dlc_overlay_entries(manifest, loader, official_keys)
     engine_entries, engine_skipped = _engine_overlay_entries(manifest, loader)
-    merged_entries = list(build_report["delta_entries"]) + engine_entries + dlc_entries
+    merged_entries = list(build_report["delta_entries"]) + engine_entries
+    # Also reserve new core keys and engine tags rewritten during rendering.
+    reserved = _official_locale_keys(manifest, loader)
+    reserved.update(map(_translation_runtime_key, merged_entries))
+    dlc_entries = _dlc_overlay_entries(manifest, loader, reserved)
+    merged_entries.extend(dlc_entries)
     artifact_bytes = _render_addon_locale(manifest, merged_entries, skipped=[])
     new_entries = len(merged_entries)
     try:
@@ -487,7 +455,7 @@ def publish_addon(
         ) from error
     dlc_entries_by_component = {
         component_id: sum(1 for e in dlc_entries if e.get("section") == component_id)
-        for component_id in _DLC_COMPONENTS
+        for component_id in _dlc_components(manifest)
     }
 
     old_version = None

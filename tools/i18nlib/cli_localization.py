@@ -83,7 +83,7 @@ def register(subparsers: argparse._SubParsersAction) -> None:
     publish = subparsers.add_parser(
         "publish",
         help=(
-            "publish the core addon overlay into the release addon repository "
+            "publish core, engine and DLC overlays into the release addon repository "
             "(dry run by default; use --apply to write)"
         ),
     )

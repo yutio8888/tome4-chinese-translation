@@ -264,12 +264,25 @@ class ManifestTests(unittest.TestCase):
         dlc_layer = next(
             layer for layer in manifest.release_layers if layer.id == "dlc-addon"
         )
-        self.assertEqual(dlc_layer.components, ("ashes-urhrok", "cults", "orcs"))
-        for component_id in ("items-vault", "possessors"):
-            ignored = manifest.component(component_id)
-            self.assertIsNone(ignored.protected_source)
-            self.assertFalse(ignored.addon_eligible)
-            self.assertTrue((manifest.root / ignored.translation).is_file())
+        self.assertEqual(
+            dlc_layer.components, ("ashes-urhrok", "cults", "orcs", "possessors")
+        )
+        for component_id in dlc_layer.components:
+            component = manifest.component(component_id)
+            self.assertTrue(component.addon_eligible)
+            self.assertIsNone(component.official_locale)
+            self.assertTrue((manifest.root / component.translation).is_file())
+            if component_id == "possessors":
+                self.assertEqual(component.translation, "tome-possessors.lua")
+                self.assertIsNone(component.protected_source)
+                self.assertIsNone(component.source_baseline)
+            else:
+                self.assertEqual(component.protected_source.source_pinning, "unpinned")
+                self.assertIsNotNone(component.source_baseline)
+        ignored = manifest.component("items-vault")
+        self.assertIsNone(ignored.protected_source)
+        self.assertFalse(ignored.addon_eligible)
+        self.assertTrue((manifest.root / ignored.translation).is_file())
 
     def test_manifest_integer_fields_reject_json_true(self) -> None:
         cases = (
