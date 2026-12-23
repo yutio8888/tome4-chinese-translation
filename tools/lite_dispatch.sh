@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# Lightweight review dispatch for one batch: create A (Gemini 4 Neon/Carbon) and B (GPT 6.1 Sol), wait, collect, archive.
-# Override defaults via LITE_LANE_A_PROVIDER (e.g. antigravity/gemini-4-carbon), LITE_LANE_A_MODE, LITE_LANE_A_THINKING (and LITE_LANE_B_*).
+# Lightweight review dispatch for one batch: create A (language) and B (source and mechanics), wait, collect, archive.
+# Override defaults via LITE_LANE_A_PROVIDER, LITE_LANE_A_MODE, LITE_LANE_A_THINKING (and LITE_LANE_B_*).
 # usage: tools/lite_dispatch.sh BATCH            (needs Paseo CLI and PASEO_AGENT_ID)
 # LITE_LANE=B dispatches only B (B backfill batches, 2026-11-02; also used to re-dispatch one failed lane after
 # moving its /tmp/lite-review/BATCH/*-LANE files aside).
@@ -51,12 +51,12 @@ create() {
   }
   printf '%s\n' "$id" > "$S/agent-$lane"
 }
-LANE_A_PROVIDER=${LITE_LANE_A_PROVIDER:-antigravity/gemini-4-neon}
+LANE_A_PROVIDER=${LITE_LANE_A_PROVIDER:-antigravity/gemini-helium}
 LANE_A_MODE=${LITE_LANE_A_MODE:-full-access}
 LANE_A_THINKING=${LITE_LANE_A_THINKING:-high}
-LANE_B_PROVIDER=${LITE_LANE_B_PROVIDER:-codex/gpt-6.1-sol}
+LANE_B_PROVIDER=${LITE_LANE_B_PROVIDER:-codex/gpt-6.3-astra}
 LANE_B_MODE=${LITE_LANE_B_MODE:-auto-review}
-LANE_B_THINKING=${LITE_LANE_B_THINKING:-medium}
+LANE_B_THINKING=${LITE_LANE_B_THINKING:-high}
 for lane in $LN; do
   [ -s "$S/agent-$lane" ] && continue
   if [ "$lane" = A ]; then

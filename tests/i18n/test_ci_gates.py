@@ -41,6 +41,34 @@ class GateResultsTests(unittest.TestCase):
         with redirect_stdout(io.StringIO()):
             return gates.run(self.root, self.selected, execute=self.execute, **kwargs)
 
+    def test_standalone_check_sets_bind_only_executed_groups(self):
+        for legacy in (False, True):
+            for skip_build in (False, True):
+                with self.subTest(legacy=legacy, skip_build=skip_build), redirect_stdout(io.StringIO()):
+                    self.calls.clear()
+                    result = gates.run(self.root, execute=self.execute, skip_build=skip_build,
+                                       include_legacy=legacy)
+                    gates.validate(result, root=self.root, require_full=not skip_build,
+                                   expected_binding=gates.binding(self.root, skip_build=skip_build,
+                                                                  include_legacy=legacy))
+                    groups = [argv[-1] for argv in self.calls if "--group" in argv]
+                    expected = ["toolchain", "semantic-claim", "production-shadow-surface-ledger"]
+                    if legacy:
+                        expected.extend(["quality-facts", "contract-suite"])
+                    self.assertCountEqual(groups, expected)
+                    self.assertIn(["python3", "-B", "tools/test_groups.py", "--check"], self.calls)
+                    self.assertEqual(len(self.calls), (17 if legacy else 15) - skip_build)
+                    self.assertEqual("tests/i18n/test_contextual_result_check.py" in result["coverage"], legacy)
+                    self.assertEqual("build" in self.calls[-1], not skip_build)
+
+    def test_production_rejects_reduced_check_set_even_with_matching_digest(self):
+        result = self.run_gates()
+        result["checks"] = [r for r in result["checks"] if r["id"] not in gates.LEGACY_CHECKS]
+        result["coverage"].pop("tests/i18n/test_contextual_result_check.py")
+        result["binding"]["check_set_sha256"] = gates.digest(gates.checks())
+        with self.assertRaisesRegex(gates.GateError, "ID/command mismatch"):
+            gates.validate(result, selected=self.selected)
+
     def test_once_complete_coverage_logs_and_isolated_runs(self):
         result = self.run_gates()
         gates.validate(result, selected=self.selected, expected_binding=gates.binding(self.root, self.selected), root=self.root)

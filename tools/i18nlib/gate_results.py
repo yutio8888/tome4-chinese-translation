@@ -45,6 +45,8 @@ CHECKS = [
     ("11-staged-whitespace", ["git", "diff", "--cached", "--check"]),
     ("12-core-addon-build", PYTHON + ["tools/i18n", "build", "--profile", "addon", "--component", "tome", "--require-complete"]),
 ]
+# Keep all groups registered. Only standalone CI can omit the Pi and Paseo suites.
+LEGACY_CHECKS = frozenset({"04-quality-facts-unit-tests", "05-contract-suite-unit-tests"})
 COVERAGE = {
     "tests/i18n/test_surface_screen_manifest.py": "05-production-shadow-surface-ledger-tests",
     "tests/i18n/test_surface_screen_result_check.py": "05-production-shadow-surface-ledger-tests",
@@ -68,8 +70,15 @@ def digest(value):
     return hashlib.sha256(canonical(value)).hexdigest()
 
 
-def checks(skip_build=False):
-    return copy.deepcopy(CHECKS[:-1] if skip_build else CHECKS)
+def checks(skip_build=False, *, include_legacy=False):
+    commands = CHECKS[:-1] if skip_build else CHECKS
+    return copy.deepcopy([(name, argv) for name, argv in commands
+                          if include_legacy or name not in LEGACY_CHECKS])
+
+
+def _coverage(include_legacy):
+    return {path: owner for path, owner in COVERAGE.items()
+            if include_legacy or owner not in LEGACY_CHECKS}
 
 
 def candidate(batch_id, catalog_id, base_commit, policy_sha256, revisions):
@@ -98,7 +107,7 @@ def _file_identity(path):
     return [stat.S_IMODE(mode), h.hexdigest()]
 
 
-def binding(root, selected=None, skip_build=False, *, use_cache=None):
+def binding(root, selected=None, skip_build=False, *, use_cache=None, include_legacy=False):
     root = Path(root).resolve()
     # Include index blobs and actual file bytes (including untracked nonignored inputs).
     # Ignored prospective/log files cannot invalidate a receipt; tracked ignored files can.
@@ -118,7 +127,8 @@ def binding(root, selected=None, skip_build=False, *, use_cache=None):
             "tool_commit": _git(root, "rev-parse", "HEAD").decode().strip(),
             "tool_version": TOOL_VERSION, "runner_version": VERSION,
             "python_version": platform.python_version(), "config_sha256": digest(config),
-            "check_set_sha256": digest(checks(skip_build)), "skip_build": skip_build}
+            "check_set_sha256": digest(checks(skip_build, include_legacy=selected is not None or include_legacy)),
+            "skip_build": skip_build}
 
 
 def _now():
@@ -134,14 +144,16 @@ def _execute(argv, root, log):
             return 127
 
 
-def run(root, selected=None, skip_build=False, *, execute=None, reuse_round=None, reuse=True):
+def run(root, selected=None, skip_build=False, *, include_legacy=False, execute=None, reuse_round=None, reuse=True):
     """Default schema 2; full-review opts into explicit schema-3 same-round reuse."""
     root = Path(root).resolve()
     log_root = root / ".artifacts/i18n/ci-gates"
     log_root.mkdir(parents=True, exist_ok=True)
     directory = Path(tempfile.mkdtemp(prefix="run.", dir=log_root))
     print(f"CI gate log directory: {directory}", flush=True)
-    result = {"schema_version": 2, "binding": None, "coverage": COVERAGE.copy(),
+    # Production candidates retain the complete check set and consumer coverage.
+    include_legacy = selected is not None or include_legacy
+    result = {"schema_version": 2, "binding": None, "coverage": _coverage(include_legacy),
               "started_at": _now(), "finished_at": None, "complete": False,
               "success": False, "checks": [], "error": None}
     execute = _execute if execute is None else execute
@@ -150,11 +162,11 @@ def run(root, selected=None, skip_build=False, *, execute=None, reuse_round=None
         reuse_round = _round_path(root, reuse_round)
         result.update(schema_version=3, reuse_round=reuse_round)
     try:
-        result["binding"] = binding(root, selected, skip_build)
+        result["binding"] = binding(root, selected, skip_build, include_legacy=include_legacy)
         if reuse_round is not None:
             identities = test_identities(root, skip_build)
         sources = _reuse_sources(root, reuse_round, identities) if reuse_round and reuse and os.environ.get("I18N_GATE_TEST_REUSE") != "off" else {}
-        for check_id, argv in checks(skip_build):
+        for check_id, argv in checks(skip_build, include_legacy=include_legacy):
             if check_id in sources:
                 record = copy.deepcopy(sources[check_id])
                 result["checks"].append(record)
@@ -171,7 +183,7 @@ def run(root, selected=None, skip_build=False, *, execute=None, reuse_round=None
                 record['test_identity_sha256'] = identities[check_id]
             result["checks"].append(record)
             print(f"{'PASS' if code == 0 else 'FAIL'}  {check_id} (log: {log})", flush=True)
-        if result["binding"] != binding(root, selected, skip_build):
+        if result["binding"] != binding(root, selected, skip_build, include_legacy=include_legacy):
             raise GateError("gate binding changed during execution")
         if identities and identities != test_identities(root, skip_build):
             raise GateError("gate test identity changed during execution")
@@ -271,7 +283,8 @@ def _validate(result, *, selected, expected_binding=None, require_full=True, roo
         definitions.append((check_id, argv))
     _require(b["check_set_sha256"] == digest(definitions), "gate check set binding mismatch")
     if not historical:
-        _require(definitions == checks(b["skip_build"]), "gate check ID/command mismatch")
+        include_legacy = selected is not None or bool(seen & LEGACY_CHECKS)
+        _require(definitions == checks(b["skip_build"], include_legacy=include_legacy), "gate check ID/command mismatch")
     if expected_binding is not None:
         _require(b == expected_binding, "gate live binding mismatch")
     coverage = result["coverage"]
@@ -280,7 +293,7 @@ def _validate(result, *, selected, expected_binding=None, require_full=True, roo
                      and isinstance(owner, str) and owner in seen for name, owner in coverage.items()),
              "invalid gate consumer coverage")
     if not historical:
-        _require(coverage == COVERAGE, "gate consumer coverage mismatch")
+        _require(coverage == _coverage(include_legacy), "gate consumer coverage mismatch")
     if result['schema_version'] == 3 and expected_test_identities is not None:
         for record in records:
             _require(record.get('test_identity_sha256') == expected_test_identities.get(record['id']),
@@ -425,7 +438,7 @@ def test_identities(root, skip_build=False):
         # Do not evict the large full binding's excluded evidence hashes.
         cache.save(keep_existing=True)
     return {name: digest(dict(narrow if name in NARROW_TESTS else broad, argv=argv))
-            for name, argv in checks(skip_build) if name in REUSABLE_TESTS}
+            for name, argv in checks(skip_build, include_legacy=True) if name in REUSABLE_TESTS}
 
 
 def _record_schema(record, schema):

@@ -93,7 +93,7 @@ class FullRoundTests(unittest.TestCase):
         b = {'candidate':selected,'candidate_sha256':gates.digest(selected),
              'worktree_sha256':'b'*64,'tool_commit':'a'*40,'tool_version':'1.0.0',
              'runner_version':gates.VERSION,'python_version':'3.11.0',
-             'config_sha256':'c'*64,'check_set_sha256':gates.digest(gates.checks()),'skip_build':False}
+             'config_sha256':'c'*64,'check_set_sha256':gates.digest(gates.checks(include_legacy=True)),'skip_build':False}
         def execute(argv, root, log):
             log.write_bytes(b'controlled receipt test; not production execution')
             return 0

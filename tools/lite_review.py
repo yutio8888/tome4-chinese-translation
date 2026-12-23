@@ -278,7 +278,13 @@ def entry(u):
             'source_lines': locate(text, o['source'])}
 
 
+REVIEW_LIMITS = """防过矫三条铁律
+1. 源码核验用于防错。禁止把底层实现细节或尚未修复的引擎 bug 塞进玩家技能说明。
+2. 优先保留老玩家熟悉的社区约定译名，包括蓝锆石、整体速度、经典神器和觉醒技名称。不要仅凭字面重构改名。
+3. 以单人本地正常游戏为边界，保持克制。不要为假想的对抗性场景提出过度防御要求。"""
+
 PROMPT = """轻量审核 {lane}（{batch}）。逐条审 {path} 中的译文，有源码或语境证据的问题报 ISSUE，否则 OK。
+""" + REVIEW_LIMITS + """
 读完 docs/lite-review-reviewer.md 的规则后开始。核心源码只用固定提交（git -C /workspace/t-engine4 show {core}:<path>），DLC 读 /workspace/tome4-dlcs 下公开检出。
 只读本批输入、源码、terminology/ 和上述规则；不要读其他批次文件、账本、handoff、维护记录或 git 历史（盲审）。仓库只读；把结果 JSON 写到 {out}。最终回复只写一行摘要，不要贴 JSON：`{batch} {lane}: N verdicts, ISSUE k: [id, ...]`。"""
 
@@ -567,6 +573,7 @@ def attest(batch, units_file=None, all_pending=False, exclude_file=None, reason=
 
 
 T3_PROMPT = """T3 抽样质量复核（{tag} / {stratum}）。逐条盲审 {path} 中的译文，有源码或语境证据的问题报 ISSUE，否则 OK。
+""" + REVIEW_LIMITS + """
 读完 docs/lite-review-reviewer.md 的规则后开始。核心源码只用固定提交（git -C /workspace/t-engine4 show {core}:<path>），DLC 读 /workspace/tome4-dlcs 下公开检出。
 只读本批输入、源码、terminology/ 统一术语表和上述规则；不要读账本、handoff、维护记录或 git 历史（盲审）。仓库只读；把结果 JSON 写到 {out}。最终回复只写一行摘要：`T3 {tag} {stratum}: N verdicts, ISSUE k: [id, ...]`。"""
 

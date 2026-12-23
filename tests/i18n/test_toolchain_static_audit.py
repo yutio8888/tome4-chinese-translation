@@ -18,6 +18,8 @@ from unittest.mock import call, patch
 import annotate_domains
 import audit_static
 from audit_static_rules import normalize_typo_pairs
+from i18nlib.lint import lint_terminology
+from i18nlib.terminology import load_terminology_rows
 
 
 class StaticAuditTests(unittest.TestCase):
@@ -273,7 +275,11 @@ class StaticAuditTests(unittest.TestCase):
         self.assertGreater(report["total_rows"], 0)
         self.assertIs(report["ok"], True)
         self.assertEqual(report["blocking_count"], 0)
-        self.assertGreater(report["advisory_count"], 0)
+        self.assertEqual(
+            report["advisory_count"],
+            report["sections"]["S1.1_same_source_multi_target"]["count"]
+            + report["sections"]["S1.4_category_boundary"]["count"],
+        )
         typo_items = report["sections"]["S1.2_typos"]["items"]
         finding_keys = [
             (item["line"], item["bad"], item["good"]) for item in typo_items
@@ -495,6 +501,25 @@ class DomainAnnotationTests(unittest.TestCase):
                     self.assertNotIn("Traceback", stdout.getvalue())
                     self.assertEqual(alarm.call_args_list, [call(60), call(0)])
 
+    def test_real_terminology_structure_and_redlines(self) -> None:
+        store = ROOT / "terminology"
+        # Apply the actual header, width and duplicate-context rules, including
+        # the allowed preferred + historical alternative migration case.
+        issues, metrics = lint_terminology(store)
+        self.assertEqual(issues, [])
+        rows = load_terminology_rows(store)
+        self.assertTrue(rows)
+        self.assertEqual(metrics["rows"], len(rows))
+        self.assertEqual({row["_source"] for row in rows}, {p.name for p in store.glob("*.tsv")})
+        redlines = {
+            (row["source"], row["source_tag"], row["scope"], row["target"]):
+                {term.strip() for term in row["reject"].split("|")}
+            for row in rows if row["status"] == "preferred" and row["reject"]
+        }
+        self.assertLessEqual({"斯莱特", "蓝皓石"}, redlines["stralite", "nil", "global", "蓝锆石"])
+        for tag in ("_t", "tformat"):
+            self.assertLessEqual({"全局速度", "全体速度"}, redlines["Global speed", tag, "core", "整体速度"])
+
     def test_real_terminology_is_fully_mapped(self) -> None:
         completed = subprocess.run(
             [sys.executable, "-B", str(TOOLS / "annotate_domains.py")],
@@ -518,11 +543,14 @@ class DomainAnnotationTests(unittest.TestCase):
             / "domain_annotation.json"
         )
         report = json.loads(report_path.read_text(encoding="utf-8"))
-        self.assertEqual(len(report["domains"]), 11)
-        self.assertEqual(len(report["rows"]), 931)
-        self.assertEqual(sum(report["counts"].values()), 931)
+        rows = load_terminology_rows(ROOT / "terminology")
+        self.assertCountEqual(report["domains"], report["counts"])
+        self.assertEqual([r["line"] for r in report["rows"]], [r["_line"] for r in rows])
+        self.assertEqual(sum(report["counts"].values()), len(rows))
         self.assertEqual(report["unmapped_count"], 0)
-        self.assertEqual(report["declared_domain_mismatch_count"], 7)
+        mismatches = [r for r in report["rows"] if r["domain"] != r["declared_domain"]]
+        self.assertEqual(report["declared_domain_mismatches"], mismatches)
+        self.assertEqual(report["declared_domain_mismatch_count"], len(mismatches))
         self.assertIs(report["ok"], True)
 
 
