@@ -2611,7 +2611,7 @@ t([[.elpoep sih yduts ot ecneserp ym detseuqer eh dna ,htiw railimafnu erew elpo
 
 。友盟的定坚们我是将都们他，里月岁长漫的来未在证保以足这，图企的[b]者虐肆空天的耻无，号灭焚[/b]夺强领首军叛了败挫并，乱叛克鲁克了定平们我助协们他。采风的市城们他睹一眼亲准获能也久不人外他其的外之我除许或，触接面当人族多更与会机有就快很们我但，行进来体装构投空艇飞靠仍多大来往的族部之气与们我前目管尽，样怎管不？用之物弃废理处作来拿门送传行远用索探把要说是像好——面会雄英的尔亚埃·基马与要好排安经已他为因，了我陪再能不他，我诉告斯罗西卡。了容内多更到解了法无，间时的长够足究研里这在能没我，惜可只]], "_t")
 t("races...?", "种族……？", "newLore category")
-t("Scholar Graynot's Assessment of the Species, Chapter 48: Steam Giants", "博学者格雷诺特关于人种的调查——第四十八章——蒸汽巨人", "_t")
+t("Scholar Graynot's Assessment of the Species, Chapter 48: Steam Giants", "博学者格雷诺特关于种族的调查——第四十八章——蒸汽巨人", "_t")
 t([[To think such an advanced civilization was hiding nearly right under our noses!  Not that the proximity made it any easier for me to conduct my research - it seems that unless you're a Sunwall citizen, a blood relative of King Tolak, or a merchant with enough gold to bribe the guards to look the other way, it's nearly impossible for a civilian to use the portal to the East.  Fortunately, Grand Councilor Kasyros himself was shown my writings to give him a basic overview of all the species his people were unfamiliar with, and he requested my presence to study his people.
 
 Steam Giants are strikingly similar to what humans would look like, were they 8-10 feet tall and slightly on the stocky side (in contrast to the gangly, yet deceptively strong giants of Daikara).  Their most distinguishing physical trait is almost certainly their steam, for which they are named - their skin has numerous pores and vents which are capable of emitting pressurized steam.  They have limited conscious control over this; at rest they are nearly invisible and emit either a gentle mist or nothing at all, but they can will them to seal shut or distend widely, which, in addition to being rather disconcerting to watch, emits a stream or burst of pressurized steam.
@@ -2633,7 +2633,7 @@ Alas, I was not able to study them for long enough to learn more than this.  Kas
 据卡西罗斯所言，这种与世隔绝的状态虽为他们的社会发展提供了安宁的环境，却也滋生出了一种崇尚诡辩、脱离现实的风气；为此，他已开始与太阳堡垒及联合王国开展公开贸易，以期让族人获得一些全新的视角。我停留的时间太短，不敢奢望能对这个社会作出全面剖析；我所观察到的唯一值得记录的深层洞见在于，他们对强健体魄的重视程度几乎与对智识的追求不相上下——这或许是因为，要想增强蒸汽科技的威力，既可以通过改进机械构造的效率来实现，也可以单纯靠自身的排气口强行喷出更多蒸汽。相应地，他们的政府也是通过一种显然折中了民主制度与血腥竞技的方式选举产生的（唯一的例外是特拉格拉玛国王统治的短暂时期，对此卡西罗斯只肯向我透露，那“对所有当事者而言都尴尬至极”）。虽说我不好断定这在更宏观的层面上反映了气之部族怎样的特质，但我觉得必须特别记上一笔：他们掌握了酿造苦艾酒的技艺，那是我尝过的最棒的苦艾酒。
 
 只可惜，我没能在这里研究足够长的时间，无法了解到更多内容了。卡西罗斯告诉我，他不能再陪我了，因为他已经安排好要与马基·埃亚尔的英雄会面——好像是说要把探索远行传送门拿来作处理废弃物之用？不管怎样，尽管目前我们与气之部族的往来大多仍靠飞艇空投构装体来进行，但我们很快就有机会与更多族人当面接触，或许除我之外的其他外人不久也能获准亲眼一睹他们城市的风采。他们协助我们平定了克鲁克叛乱，并挫败了叛军首领强夺[b]焚灭号，无耻的天空肆虐者[/b]的企图，这足以保证在未来的漫长岁月里，他们都将是我们坚定的盟友。]], "_t")
-t("Scholar Graynot's Assessment of the Species, Chapter 83: Wei...", "博学者格雷诺特关于人种的调查——第八十三章——Wei……", "_t")
+t("Scholar Graynot's Assessment of the Species, Chapter 83: Wei...", "博学者格雷诺特关于种族的调查——第八十三章——维……", "_t")
 t("(This note had already caught fire when the paradox anomaly pulled it in from another timeline.  You only had time to read part of the title before it burned away completely.)", "（时空异常将这张纸条从另一条时间线拉过来时，它就已经着火了。你还没来得及看完标题，它便已烧得一干二净。）", "_t")
 
 ------------------------------------------------
@@ -5331,7 +5331,7 @@ t("Close combat mecharachnid abilities.", "机械蜘蛛的近身战斗技能。"
 t("Overrun", "超速撞击", "talent name")
 t("You require a tail-mounted steamsaw for this talent.", "你必须在尾部安装蒸汽链锯才能使用这一技能。", "logPlayer")
 t("Your mecharachnid cannot do that currently.", "你的机械蜘蛛目前不能这么做。", "logPlayer")
-t("#Source# provokes #Target# to attack it.", "#Source#迫使#Target#攻击自己。", "logCombat")
+t("#Source# provokes #Target# to attack it.", "#Source#发起嘲讽，迫使#Target#攻击嘲讽者。", "logCombat")
 t([[You rush to the target and strike with your tailsaw, dealing %d%% damage and taunting enemies within radius %d.
 		You now also use your Dexterity in place of Strength when equipping Steamsaws as well as when calculating weapon damage, and have your Steamsaw damage increased by %d%% and Physical Power by %d.]], [[你冲向敌人，用尾部蒸汽链锯攻击，造成 %d%% 伤害，并嘲讽该目标（不会波及周围 %d 格内的其他敌人）。
 		装备蒸汽链锯时，你以敏捷代替力量来计算装备需求和武器伤害，并使你的蒸汽链锯伤害提高 %d%%， 物理强度提高 %d。]], "tformat")

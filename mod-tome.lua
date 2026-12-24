@@ -5998,8 +5998,8 @@ t("This is great news! I will tell her at once.", "太好了！我马上告诉�
 ------------------------------------------------
 section "mod-tome/data/chats/shertul-fortress-caldizar.lua"
 
-t("\"You should not be here. How di-\"#{normal}# It stops abruptly, and its attention seems to turn to the staff in your hands. #{italic}#\"How did you get that?! You fool, you do not know what forces you play with! Get it away from here - BEGONE!\"", "\"你不该来这里。你怎——\"#{normal}# 它的话戛然而止，注意力似乎转向你手中的法杖。#{italic}#\"你是怎么得到它的？！蠢货，你根本不知道自己在玩弄怎样的力量！把它带离这里——滚！\"", "_t")
-t("\"You should not be here. How did you get here?! BEGONE!\"", "\"你不该来这里。你是怎么进来的？！滚！\"", "_t")
+t("\"You should not be here. How di-\"#{normal}# It stops abruptly, and its attention seems to turn to the staff in your hands. #{italic}#\"How did you get that?! You fool, you do not know what forces you play with! Get it away from here - BEGONE!\"", "“你不该来这里。你怎——”#{normal}# 它的话戛然而止，注意力似乎转向你手中的法杖。#{italic}#“你是怎么得到它的？！蠢货，你根本不知道自己在玩弄怎样的力量！把它带离这里——滚！”", "_t")
+t("\"You should not be here. How did you get here?! BEGONE!\"", "“你不该来这里。你是怎么进来的？！滚！”", "_t")
 t([[#{italic}#As you open the door you stare in amazement at what is beyond. A creature stands before you, with long tentacle-like appendages and a squat bump in place of a head. An intense aura of power radiates from this being unlike anything you've ever felt before. It can only be a Sher'Tul. A living Sher'Tul!
 
 But your wonder is cut short as the Sher'Tul notices you, and you feel its intense concentration bear down on you like an unstoppable force. A voice in your head booms, #{normal}#%s#{italic}#
@@ -12416,7 +12416,7 @@ t("You fix the crystal on the %s and create the %s.", "你将水晶安装在%s�
 t("The fusing fails!", "熔合失败了！", "logPlayer")
 t("#CRIMSON#Telos's gem seems to flare and glows an unearthly colour.", "#CRIMSON#泰勒斯的宝石骤然耀动，散发出诡异的光彩。", "logSeen")
 t("#CRIMSON#The unearthly glow fades away.", "#CRIMSON#诡异的光芒消退了。", "logPlayer")
-t("Telos Golem (reluctant follower of %s)", "泰勒斯傀儡 (不情愿地追随%s)", "tformat")
+t("Telos Golem (reluctant follower of %s)", "泰勒斯傀儡（不情愿地追随%s）", "tformat")
 t("#ROYAL_BLUE#The golem decides to change it's name to #{bold}#%s#{normal}#.", "#ROYAL_BLUE#傀儡决定将名字更改为 #{bold}#%s#{normal}#。", "log")
 t("I feel lost!", "我感觉迷失了！", "_t")
 t("Voice of Telos", "泰勒斯之声", "entity name")
@@ -23636,14 +23636,14 @@ t([[This talent allows you to prepare up to %d different trap(s) of tier %d or l
 		Traps prepared this way are difficult to detect (%d detection 'power') and disarm (%d disarm 'power') based on your Cunning.  They gain %+d%% effectiveness, and can be deployed without breaking stealth %d%% of the time.
 		You are immune to the damage and negative effects of your traps, and traps may critically strike based on your physical crit chance.
 		Most traps last %d turns if not triggered, and refund 80%% of their stamina cost on expiration.
-		More designs may be discovered via disarming or learned from special instructors in the world.]], [[该技能允许你最多准备 %d 个不同的陷阱，最高阶级为 %d。 （使用该技能选择需要准备的陷阱。）
+		More designs may be discovered via disarming or learned from special instructors in the world.]], [[该技能允许你最多准备 %d 个不同的陷阱，最高阶级为 %d。（使用该技能选择需要准备的陷阱。）
 		已知陷阱：
 %s
 
-		准备好的陷阱更难被发现和解除（侦测强度 %d， 解除强度 %d， 基于灵巧）。它们的效果提高 %+d%%， 且有 %d%% 几率在布设时不打破潜行。
+		准备好的陷阱更难被发现和解除（侦测强度 %d，解除强度 %d，基于灵巧）。它们的效果提高 %+d%%，且有 %d%% 几率在布设时不打破潜行。
 		你免疫自己陷阱的伤害和负面效果；陷阱可按你的物理暴击率造成暴击。
 		大多数陷阱未触发时持续 %d 回合；到期时返还 80%% 的体力消耗。
-		解除陷阱或向世界各地的特殊导师学习，可以发现更多设计。]], "tformat")
+		解除陷阱或向世界各地的特殊导师学习，可以发现更多陷阱设计。]], "tformat")
 t("Lure", "诱饵", "talent name")
 t("Not enough space to summon!", "没有足够的空间召唤！", "logPlayer")
 t("lure", "诱饵", "_t")
@@ -28881,7 +28881,7 @@ t([[Your golem rushes to the target, dealing %d%% damage and knocking it back.
 		击退成功率取决于傀儡的物理强度和目标的物理豁免。
 		冲刺期间，傀儡会化为虚体，安全穿过通往目标路径上的生物。]], "tformat")
 t("Taunt", "嘲讽", "talent name")
-t("#Source# provokes #Target# to attack it.", "#Source#迫使#Target#攻击自己。", "logCombat")
+t("#Source# provokes #Target# to attack it.", "#Source#发起嘲讽，迫使#Target#攻击嘲讽者。", "logCombat")
 t("The golem taunts targets in a radius of %d, forcing them to attack it.", "你的傀儡嘲讽半径 %d 格内的敌人，强制他们攻击傀儡。", "tformat")
 t("Crush", "压碎", "talent name")
 t("%s resists the crushing!", "%s抵抗了压碎！", "logSeen")
@@ -29842,7 +29842,7 @@ t("Stunning Blow", "震慑打击", "talent name")
 t("You require a two handed weapon to use this talent.", "你需要装备一把双手武器来施展这个技能。", "logPlayer")
 t("%s resists the stunning blow!", "%s抵抗了震慑打击！", "logSeen")
 t([[Hit the target twice with your two-handed weapon, doing %d%% damage. Each hit will try to stun the target for %d turns.
-		The stun chance increases with your Physical Power.]], [[用你的双手武器攻击目标两次并造成 %d%% 伤害。每次攻击都会试图震慑目标 %d 回合。
+		The stun chance increases with your Physical Power.]], [[用双手武器攻击目标两次，每次造成 %d%% 武器伤害。每次命中都会尝试震慑目标 %d 回合。
 		受物理强度影响，震慑概率有加成。]], "tformat")
 t("Fearless Cleave", "无畏跳斩", "talent name")
 t("You must be able to move to use this talent.", "你必须处于可以移动的状态才能使用该技能。", "logPlayer")
@@ -35515,7 +35515,7 @@ t("#Target# is nearing the end.", "#Target#接近末日。", "_t")
 t("+Fold Fate", "+命运折叠", "_t")
 t("Spatial Tether", "空间系绳", "_t")
 t("The target has been tethered to the location and has a %d%% chance of being teleported back, creating an explosion for %0.2f physical and %0.2f temporal warp damage at both ends of the teleport.", "目标被系缚在某处，有 %d%% 几率被传送回去，并在传送起点和终点各引发一次爆炸，造成 %0.2f 物理伤害和 %0.2f 时空翘曲伤害。", "tformat")
-t("#Target# has been tethered!", "#Target#被空间系绳固定！", "_t")
+t("#Target# has been tethered!", "#Target#被空间系绳系住了！", "_t")
 t("+Tether", "+系绳", "_t")
 t("#Target# is no longer tethered.", "#Target#不再被空间系绳固定。", "_t")
 t("-Tether", "-系绳", "_t")

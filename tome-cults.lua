@@ -2386,7 +2386,7 @@ What became of The Teacher is unknown. Perhaps it didn't survive the encounter w
 
 至于导师的下落，则无人知晓。它或许未能从不可名状之物手中幸存，又或许已回到了远在埃亚尔之外的故乡。]], "_t")
 t("races", "种族", "newLore category")
-t("Loremaster Greynot's Analysis of the Races - Chapter 12 - Krogs", "博学者格雷诺特关于人种的调查——第十二章——克罗格", "_t")
+t("Loremaster Greynot's Analysis of the Races - Chapter 12 - Krogs", "博学者格雷诺特关于种族的调查——第十二章——克罗格", "_t")
 t([[The krog are perhaps the youngest of the intelligent races of Maj'Eyal, only coming into existence recently. They claim that they were formerly ogres that have had their runes removed, somehow surviving having their runes replaced by a combination of natural infusions and drakes blood. The removal of their runes was orchestrated by the Ziguranth, who apparently decided action needed to be taken to prevent all ogres from being horribly and brutally killed as a result of the Spellhunt, leading to the creation of the krog. The official reasons given by the Ziguranth for this action was that the ogres were unfortunate victims of magic rather then perpetrators of it, and the Ziguranth were just looking to help to free them from the taint of the arcane.
 
 Due to the fact that they were originally ogres, it comes as no surprise that the two races share much with each other. They tend to have similar hair coloring, facial features, and other similar traits. The average krog is a bit shorter then a ogre at 8'2" and perhaps a little leaner, but otherwise the rest of their body dimensions remain the same. One would likely be hard pressed to distinguish a krog from an ogre or vice versa if it wasn't for the heavy tint of greens and browns within their eyes and skin, likely a side effect of whatever natural process the Ziguranth employed to strip them of their runes.
@@ -2404,7 +2404,7 @@ Of course no analysis of the krog would be complete without mentioning the many 
 一般来说，当他们没有受雇于伊格兰斯，也没有响应号召去与不法法师作战时，克罗格常会作为劳工，接受任何人的雇佣。就像食人魔一样，克罗格也以惊人的食量闻名；人们可以看到许多克罗格农民耕种田地，为自己种植口粮。他们还以调配纹身的才华闻名，大陆各地市场上的大部分纹身都出自他们之手。
 
 当然，若不提及围绕克罗格种种追求而创作的许多故事、歌曲和艺术作品，对他们的分析便不完整。同伴们大力鼓励年轻克罗格走向世界，完成英雄壮举。这种做法与其说是出于人们通常认为“冒险家”会追求的勇气、荣耀或财富，不如说是源于他们曾为食人魔而招致的不信任。为扭转世人对他们曾为食人魔的固有印象，克罗格致力于通过完成令人惊叹的壮举来树立新的形象。从讲述他们事迹的众多艺术作品来看，他们似乎相当成功。]], "_t")
-t("Loremaster Greynot's Analysis of the Races - Chapter 13 - Drems", "博学者格雷诺特关于人种的调查——第十三章——德瑞姆", "_t")
+t("Loremaster Greynot's Analysis of the Races - Chapter 13 - Drems", "博学者格雷诺特关于种族的调查——第十三章——德瑞姆", "_t")
 t([[Eyal's underground is abundant with strange, and not particularly wholesome, creatures. Many of them are mindless monstrosities, unable to be reasoned with and best left alone. However, perhaps the most unusual of these creatures are the Drem. For the longest time, Drem were presumed to simply be another form of horror which dwelled in Eyal's underground. The recent emergence of thinking Drem, however, has forced many scholars to reassess their race as a whole.
 
 A Drem is roughly the same height as a Dwarf and has a vaguely similar facial structure as well. This is where the similarities between the two races tend to end. Drem have no distinguishing facial features and are incapable of growing beards like dwarves, instead growing wiry and unkempt patches of hair which vary greatly in thickness. Due to the lack of facial features such as eyes, ears, a mouth and a nose, it is not currently known how a Drem eats or how they sense things around them. The mental faculties of thinking Drem seems to vary wildly from each individual as well. Some are barely more capable of rational thought than feral Drem, while others have gained intellect comparable to the brightest minds of Eyal.
@@ -3661,7 +3661,7 @@ t("Increases spell critical chance by %d%%. At 5 stacks, next Nether spell is em
 t("%d Halo of Ruin", "%d 毁灭光环", "tformat")
 t("Voidburn", "虚空灼烧", "_t")
 t("The target has been seared by the void, taking %0.2f darkness and %0.2f temporal damage each turn.", "目标被虚空灼烧，每回合受到 %0.2f 暗影和 %0.2f 时空伤害。", "tformat")
-t("#Target# is ignited by voidfire!", "#Target#被虚空之火点燃", "_t")
+t("#Target# is ignited by voidfire!", "#Target#被虚空之火点燃！", "_t")
 t("+Voidburn", "+虚空灼烧", "_t")
 t("#Target# is no longer ignited.", "#Target#不再燃烧。", "_t")
 t("-Voidburn", "-虚空灼烧", "_t")
