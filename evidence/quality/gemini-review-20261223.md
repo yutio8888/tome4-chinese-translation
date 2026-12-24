@@ -77,7 +77,7 @@
 
 以下改动涉及机制措辞、属性/条件或效果精简，虽已逐条对照源码核验，仍建议按维护态路由交由 `codex/gpt-6.3-astra` 轻量抽检：
 
-1. `mod-tome.lua:23913`（`Sanguine Sleep` 失眠机制精简表述是否准确且未丢关键信息）
+1. `mod-tome.lua:23913`（`Rosebloom` / 血绽，`crimson-templar.lua`：失眠机制精简表述是否准确且未丢关键信息）
 2. `mod-tome.lua:24123`（`Stalk` 压缩后「仅对该猎物生效」及层数升降语义是否清晰准确）
 3. `mod-tome.lua:30260`（`Unflinching Resolve` 压缩后 2/3/4 级解锁与优先级语义）
 4. `mod-tome.lua:21101`（`Righteous Strength` `法强` → `法术强度` 及双手条件语义）
@@ -118,3 +118,13 @@
   - `12-core-addon-build`: PASS
 - `git diff --check`：**PASS**（0 空白错误）
 - `LocaleLoader` 全量不变量核对：94/94 改动条目 `source_tag`、`args_order` 完全一致；目标五文件中「按比例加成」清零。
+
+---
+
+## 七、GPT-6.3 Astra 抽检与闭环记录
+
+- **抽检对象**：commit `0aec59373`（94 条改动）。
+- **结论**：8 条机制抽检项中 **7 条直接通过**，仅 `mod-tome.lua:24127`（`Stalk` / 跟踪）在压缩文案时遗漏「每回合」结算限定；其余 **86 条全部通过**，94/94 零冲突。
+- **源码核验与最小修正**：对照固定源码 `t-engine4 @ 624a67329` 的 `class/interface/Combat.lua:729-735` 与 `class/Actor.lua:465-480`，`Stalk` 每次行动结算（每回合）最多增减 1 层，并非每次攻击独立增减。已将 `mod-tome.lua:24127` 调整为：`追踪的命中和近战伤害增益仅对该猎物生效。每回合若命中猎物，增益提升 1 层，否则降低 1 层。`（保持 5 行简洁排版）。
+- **记录修正**：已将第四节中 `mod-tome.lua:23913` 的技能名笔误 `Sanguine Sleep` 更正为 `Rosebloom`（血绽）。
+- **不改项备忘**：`tome-orcs.lua:6283` 上游动态数值显示 bug 按防过矫铁律不在玩家译文中追加免责声明，保持现状。

@@ -24124,7 +24124,7 @@ t([[When you focus your attacks on a single foe and strike them in melee for two
 		Bonus level 1: +%d Accuracy, +%d%% melee damage, +%0.2f hate/turn prey was hit
 		Bonus level 2: +%d Accuracy, +%d%% melee damage, +%0.2f hate/turn prey was hit
 		Bonus level 3: +%d Accuracy, +%d%% melee damage, +%0.2f hate/turn prey was hit
-		The accuracy bonus improves with your Willpower, and the melee damage bonus with your Strength.]], [[当你连续两回合以近战攻击命中同一个目标时，对它的憎恨会吞没你的心神，令你开始一心追踪它，持续 %d 回合或直到目标死亡。追踪增益仅对该猎物生效，命中猎物时提升 1 层，未命中则降低 1 层。
+		The accuracy bonus improves with your Willpower, and the melee damage bonus with your Strength.]], [[当你连续两回合以近战攻击命中同一个目标时，对它的憎恨会吞没你的心神，令你开始一心追踪它，持续 %d 回合或直到目标死亡。追踪的命中和近战伤害增益仅对该猎物生效。每回合若命中猎物，增益提升 1 层，否则降低 1 层。
 		1 层增益： +%d 命中， +%d%% 近战伤害，命中猎物的回合 +%0.2f 仇恨值。
 		2 层增益： +%d 命中， +%d%% 近战伤害，命中猎物的回合 +%0.2f 仇恨值。
 		3 层增益： +%d 命中， +%d%% 近战伤害，命中猎物的回合 +%0.2f 仇恨值。
