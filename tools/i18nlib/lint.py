@@ -303,18 +303,13 @@ def _invalid_percent_issue(
 
 
 # Level-up preview (tome class/Actor.lua:6851) splits t.info() with
-# tokenize(" ()[],") and diffs token by token (engine utils.lua:1969).  Full-width
-# punctuation does not split, so a numeric placeholder whose token also holds CJK text
-# highlights the whole run.  Maintainer rule (2026-10-01, "minimal necessary"): in talent
-# tformat strings put one ASCII space where that token would reach CJK text; full-width
-# closing punctuation stays with the preceding text, signs and opening brackets with the
-# number.  %s is exempt: it carries names, markup prefixes and fragments.
+# tokenize(" ()[],") and diffs token by token (engine utils.lua:1969).
+# For natural typography, lint also accepts Chinese punctuation as a boundary.
+# Keep signs with the number. %s is exempt as it can carry names or markup.
 _SPACING_NUMERIC_RE = re.compile(r"%[-+ #0]*\d*(?:\.\d+)?[diuxXeEfgG](?:%%)?")
-_SPACING_SEPARATORS = frozenset(" \t\n()[],")
+_SPACING_SEPARATORS = frozenset(" \t\n()[],，。、；：！？（）【】《》「」『』“”‘’…")
 _SPACING_MARKUP_RE = re.compile(r"#[A-Za-z0-9_]+#|#\{[a-z]+\}#")
 _SPACING_CJK_RE = re.compile(r"[一-鿿]")
-_SPACING_CLOSE = frozenset("，。、；：）！？…」』”》")
-_SPACING_OPEN = frozenset("（「『“《")
 _SPACING_SIGN = frozenset("+-±")
 
 
@@ -334,16 +329,9 @@ def placeholder_spacing_offsets(text: str) -> tuple[int, ...]:
             point = start
             while point > left and masked[point - 1] in _SPACING_SIGN:
                 point -= 1
-            while point > left and masked[point - 1] in _SPACING_OPEN:
-                point -= 1
-            if point > left:
-                offsets.add(point)
+            offsets.add(point)
         if _SPACING_CJK_RE.search(masked[end:right]):
-            point = end
-            while point < right and masked[point] in _SPACING_CLOSE:
-                point += 1
-            if point < right:
-                offsets.add(point)
+            offsets.add(end)
     return tuple(sorted(offsets))
 
 

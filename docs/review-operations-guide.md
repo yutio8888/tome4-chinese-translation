@@ -272,8 +272,8 @@ confirmed；反之 contextual 的 ISSUE 也要宿主自己核验源码后才能�
 - 「这个技能」指代技能本身；对话中对非人生物（如堡垒之影）用「它」。
 - 意译专名只要概括机制且同族引用一致即可（「击退射击」）。
 - 表层短标签是误报重灾区：判技能名、专名、面板标签之前先查同条 info、同族译法、区域正式名。
-- 技能说明数值占位符旁的 ASCII 空格（「抗性， %d」「加成： %d）」「陷阱 （%d」「%d%%， 持续」）：
-  按 §6.4「技能说明占位符补空格」是有意为之，不报多余空格；反过来删掉这些空格会挂 strict lint。
+- 技能说明中，数值占位符与汉字之间保留 ASCII 空格，如「造成 %d 点伤害」。有中文标点分隔时
+  无需另加空格，如「加成：%d」「提高 %d%%，持续」。详见 §6.4。
 
 ### 6.4 持续生效的维护者裁决
 
@@ -315,7 +315,7 @@ confirmed；反之 contextual 的 ISSUE 也要宿主自己核验源码后才能�
 | -goroth 族（2026-11-11） | 统一「格罗斯」：泰鲁格罗斯、赫斯格罗斯；档位 greater＝强化、ultimate＝究极 |
 | Kar'Krul | 「卡库罗尔」（官方与库内多数） |
 | age of allure／Allure Wars | 「厄流纪」／「厄流战争」，不按普通词义译「诱惑」 |
-| 技能说明占位符补空格（2026-10-01） | 升级预览按 `tokenize(" ()[],")` 切分后逐段对比（tome `class/Actor.lua:6851`、engine `utils.lua:1969`），全角标点不算分隔。`*/talents/*` 段 `tformat` 译文中，数值占位符（`%d`、`%0.2f%%` 等；`%s` 除外）所在片段不得连带汉字：插一个 ASCII 空格，全角闭合标点随前文、正负号与全角开括号随数字，不在全角括号内侧加空格。由 strict lint `talent-placeholder-spacing` 强制；全库已清扫（`a2a2d6b7`，394 条，证据 `evidence/quality/maintenance-placeholder-spacing-20261001/`） |
+| 技能说明占位符补空格 | 升级预览按 `tokenize(" ()[],")` 切分后逐段对比（tome `class/Actor.lua:6851`、engine `utils.lua:1969`）。`*/talents/*` 段 `tformat` 译文中，数值占位符（`%d`、`%0.2f%%` 等，`%s` 除外）与汉字之间用一个 ASCII 空格分隔，正负号随数字。按[维护者裁决](../evidence/quality/gemini-review-20261223.md)，strict lint 的 `talent-placeholder-spacing` 也接受常用中文标点作为分隔符。 |
 
 新增或修改高复用术语时先改 `terminology/`，再改 Lua 译文；候选译名要双向查冲突
 （候选是否撞别人，以及它是否已被别的英文词占用，例如 crypt→「地窖」撞 cellar）。

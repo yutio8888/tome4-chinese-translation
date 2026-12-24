@@ -2673,7 +2673,7 @@ The decaying horrors cannot move and will attack all hostile creatures around th
 All its primary stats will be set to %d (based on your Magic stat), life rating increased by %d, and all talent levels set to %d.  Many other stats will scale with level.
 Your increased damage, damage penetration, critical strike chance, and critical strike multiplier stats will all be inherited.]], [[你利用和恐魔的联系召唤三个腐败的吞噬者，持续 %d 回合。
 腐败的吞噬者不能移动，能攻击周围所有敌对生物。它们拥有浴血奋战、咬牙切齿和狂乱撕咬技能。
-它们的所有主属性将设为 %d （基于你的魔力属性），生命成长增加 %d， 所有技能等级设为 %d。 许多其他属性随等级成长。
+它们的所有主属性将设为 %d（基于你的魔力属性），生命成长增加 %d， 所有技能等级设为 %d。 许多其他属性随等级成长。
 它们将继承你的伤害加成、伤害抗性穿透、暴击几率和暴击伤害系数。]], "tformat")
 t("Decayed Bloated Horror", "腐败的浮肿恐魔", "talent name")
 t("bloated horror", "浮肿恐魔", "_t")
@@ -2684,7 +2684,7 @@ All its primary stats will be set to %d (based on your Magic stat), life rating 
 Your increased damage, damage penetration, critical strike chance, and critical strike multiplier stats will all be inherited.
 		]], [[你利用与恐魔的联系召唤一只腐败的浮肿恐魔，持续 %d 回合。
 腐败的恐魔不能移动，能攻击范围内的所有敌对生物。它拥有精神干扰和心灵灼烧技能。
-它的所有主属性将设为 %d （基于你的魔力属性），生命成长增加 %d ，所有技能等级设为 %d 。许多其他属性随等级成长。
+它的所有主属性将设为 %d（基于你的魔力属性），生命成长增加 %d，所有技能等级设为 %d。许多其他属性随等级成长。
 它将继承你的伤害加成、伤害抗性穿透、暴击几率和暴击伤害系数。
 		]], "tformat")
 t("Horrific Display", "恐魔具现化", "talent name")
@@ -2700,7 +2700,7 @@ t("Call of Amakthel", "阿马克泰尔的呼唤", "talent name")
 t([[You attune your horrors to the dead god Amakthel, increasing your summoned horrors damage by %d%%.
 At talent level 3, your Decaying Devourers spell will summon 4 additional Devourers adjacent to random enemies nearby and your Bloated Horror will learn the Agony talent.
 At talent level 5, victims of your Horrific Display spell will pull enemies in radius 10 1 space towards them each turn.
-The damage increase is based on your Spellpower.]], [[你令召唤的恐魔与已死之神阿马克泰尔产生共鸣，使其伤害提高 %d%% 。
+The damage increase is based on your Spellpower.]], [[你令召唤的恐魔与已死之神阿马克泰尔产生共鸣，使其伤害提高 %d%%。
 技能等级达到 3 级时，你的腐败的吞噬者法术将在附近随机敌人身边额外召唤 4 只吞噬者，你的浮肿恐魔也将学会极度痛苦。
 技能等级达到 5 级时，受恐魔具现化影响的目标每回合会将半径 10 格内的敌人向自身拉近 1 格。
 伤害增幅受法术强度加成。]], "tformat")
@@ -2764,7 +2764,7 @@ t("Your tongue turns into a diseased tentacle that you use to #{italic}#lick#{no
 t("Dissolved Face", "溶解之脸", "talent name")
 t([[Your face melts, exploding in a targeted gush of blood and gore dealing %0.2f darkness damage (%0.2f total) in a cone over 5 turns.
 		Each turn the target will be dealt an additional %0.2f blight damage per disease.
-		Damage will increase with your Spellpower.]], [[你的面庞融化爆裂，向前方喷涌出一团血肉，对锥形范围内的敌人造成 %0.2f 点暗影伤害，持续 5 回合（总伤害 %0.2f ）。
+		Damage will increase with your Spellpower.]], [[你的面庞融化爆裂，向前方喷涌出一团血肉，对锥形范围内的敌人造成 %0.2f 点暗影伤害，持续 5 回合（总伤害 %0.2f）。
 		每回合目标身上的每种疾病都会使其额外受到 %0.2f 点枯萎伤害。
 		伤害受法术强度加成。]], "tformat")
 t("Writhing Hairs", "蜿蜒之发", "talent name")
@@ -2858,7 +2858,7 @@ t([[Your knowledge of entropy allows you to defy the laws of physics, allowing y
 t("Black Hole", "黑洞", "talent name")
 t([[On casting Entropic Gift, a radius 1 rift in spacetime will be opened underneath the target for %d turns, increasing in radius by 1 each turn to a maximum of %d.
 		All caught within the rift are pulled towards the center and take %0.2f darkness and %0.2f temporal damage, plus %d%% of your total entropy each turn (currently %d).]], [[每次施放熵之礼物时，都会在目标脚下撕开一道持续 %d 回合、初始半径为 1 格的时空裂隙，每回合半径扩大 1 格，最大为 %d 格。
-		范围内的所有敌对生物每回合都会被拉向裂隙中心，受到 %0.2f 点暗影和 %0.2f 点时空伤害，以及相当于你熵总量 %d%% 的伤害（当前 %d ）。]], "tformat")
+		范围内的所有敌对生物每回合都会被拉向裂隙中心，受到 %0.2f 点暗影和 %0.2f 点时空伤害，以及相当于你熵总量 %d%% 的伤害（当前 %d）。]], "tformat")
 t("Power Overwhelming", "能量过载", "talent name")
 t("You empower your spells with dangerous levels of entropic energy, increasing your darkness and temporal damage by %d%% and resistance penetration by %d%% at the cost of suffering %0.2f entropic backlash for each non-instant spell.", [[你用危险的熵能大幅强化你的法术，增加 %d%% 暗影和时空伤害与 %d%% 抗性穿透。作为代价，战斗中每施放一个非瞬发的主动法术会带来 %0.2f 熵能反冲。]], "tformat")
 
@@ -2935,8 +2935,8 @@ t([[You shed the outer layer of your mutated skin and empower it to act as a dam
 t("Pustulent Growth", "脓包生长", "talent name")
 t([[Each time your shed skin looses %d%% of its max power or you take damage over 15%% of your maximum life a black putrescent pustule grows on your body for 5 turns.
 		Each pustule increases all your resistances by %d%%. You can have up to %d pustules at once.
-		Resistance scales with your Spellpower.]], [[每当你的蜕皮护盾损失其最大护盾量的 %d%% ，或你受到超过最大生命值 15%% 的伤害时，你身上都会长出一个黑色腐败脓包，持续 5 回合。
-		每个脓包使你的全体伤害抗性提高 %d%% 。你最多能同时拥有 %d 个脓包。
+		Resistance scales with your Spellpower.]], [[每当你的蜕皮护盾损失其最大护盾量的 %d%%，或你受到超过最大生命值 15%% 的伤害时，你身上都会长出一个黑色腐败脓包，持续 5 回合。
+		每个脓包使你的全体伤害抗性提高 %d%%。你最多能同时拥有 %d 个脓包。
 		抗性受法术强度加成。]], "tformat")
 t("Pustulent Fulmination", "脓包爆裂", "talent name")
 t("You make all your putrescent pustules explode at once, splashing all creatures in radius %d with black fluids that deal %0.2f darkness damage per pustule and healing you for %0.1f per pustule.", "你同时引爆身上所有脓包，将黑色液体溅射到半径 %d 格内的所有敌人身上，每个脓包造成 %0.2f 暗影伤害并治疗你 %0.1f 生命。", "tformat")
@@ -3132,7 +3132,7 @@ t([[You project tentacles in a cone of radius %d in front of you.
 		任何在范围内的敌人都会被触手缠绕并受到 %d%% 枯萎武器伤害；若攻击命中，还会被拉向你。]], "tformat")
 t("Decaying Grounds", "腐朽之地", "talent name")
 t([[You blight a zone as a decaying ground for %d turns. All creatures inside take %0.2f blight damage per turn and have all their cooldowns increased by %d%% for 3 turns.
-		The damage will scale with the highest of your spell or mind power.]], [[你使一片区域枯萎，化为腐朽之地，持续 %d 回合。区域内所有生物每回合受到 %0.2f 点枯萎伤害，且所有技能冷却时间增加 %d%% ，持续 3 回合。
+		The damage will scale with the highest of your spell or mind power.]], [[你使一片区域枯萎，化为腐朽之地，持续 %d 回合。区域内所有生物每回合受到 %0.2f 点枯萎伤害，且所有技能冷却时间增加 %d%%，持续 3 回合。
 		伤害受法术强度与精神强度中较高一项加成。]], "tformat")
 t("Augment Despair", "扩大绝望", "talent name")
 t([[You target a single creature with all your hatred and insanity, augmenting its despair, increasing the duration of detrimental effects by %d turns and dealing %0.2f blight damage per detrimental effect (each effect deals 75%% of the previous one).
@@ -3143,7 +3143,7 @@ t("@Source@ breathes a wave of maggots!", "@Source@吐出一波蛆虫！", "_t")
 t([[You breathe a wave of dead maggots in a cone of radius %d. Any target caught in the area will take %0.2f blight damage and be infected with a crippling disease for 10 turns.
 		Crippling disease slows creatures by %d%% and deals %0.2f blight damage per turn.
 		The damage will increase with your Magic, and the critical chance is based on your Spell crit rate.]], [[你向半径 %d 的锥形区域喷出一股死蛆浪潮。区域内的目标会受到 %0.2f 点枯萎伤害，并感染残废恶疾，持续 10 回合。
-		残废恶疾会使目标减速 %d%% ，且每回合造成 %0.2f 点枯萎伤害。
+		残废恶疾会使目标减速 %d%%，且每回合造成 %0.2f 点枯萎伤害。
 		伤害受魔力属性加成，暴击率取决于你的法术暴击率。]], "tformat")
 
 ------------------------------------------------
@@ -3268,8 +3268,8 @@ t("#LIGHT_STEEL_BLUE#%s's Temporal Clone#LAST#", "#LIGHT_STEEL_BLUE#%s的时空�
 t("A warped image resembling the creature it appeared from, its features a flickering blur of all possible futures.", "一个扭曲的影像，形似它所源自的生物，其面貌是所有可能未来交织闪烁的模糊残影。", "_t")
 t("Summon", "召唤", "_t")
 t([[The target enemy will be partially removed from the normal flow of time for %d turns, inhibiting their ability to interact with the world. All damage taken will be reduced by %d%%, while all damage dealt will be reduced by %d%%.
-While active, you form the frayed threads of their timeline into a temporal clone of them for the same duration, which assists you in combat. This clone is identical, but has %d%% reduced life and deals %d%% damage.]], [[将目标敌人从正常时间流中部分剥离，持续 %d 回合，抑制其与现实世界交互的能力。效果期间，敌人受到的伤害降为原来的 %d%% ，造成的伤害降低 %d%% 。
-		生效期间，你会从其残破的时间线中具现出敌人的时空克隆体协助你战斗，持续时间相同。克隆体与本体一致，但生命值降低 %d%% ，且只造成 %d%% 伤害。]], "tformat")
+While active, you form the frayed threads of their timeline into a temporal clone of them for the same duration, which assists you in combat. This clone is identical, but has %d%% reduced life and deals %d%% damage.]], [[将目标敌人从正常时间流中部分剥离，持续 %d 回合，抑制其与现实世界交互的能力。效果期间，敌人受到的伤害降为原来的 %d%%，造成的伤害降低 %d%%。
+		生效期间，你会从其残破的时间线中具现出敌人的时空克隆体协助你战斗，持续时间相同。克隆体与本体一致，但生命值降低 %d%%，且只造成 %d%% 伤害。]], "tformat")
 
 ------------------------------------------------
 section "tome-cults/data/talents/demented/void.lua"
@@ -3326,7 +3326,7 @@ t("Mutated Hereragegand", "异变之手", "talent name")
 t([[		Also increases Physical Power by %d, and increases weapon damage by %d%% for your tentacles attacks.
 
 		Your tentacle hand currently has those stats%s:
-		%s]], [[		同时增加 %d 点物理强度，并使触手攻击的武器伤害提高 %d%% 。
+		%s]], [[		同时增加 %d 点物理强度，并使触手攻击的武器伤害提高 %d%%。
 
 		你的触手当前具有以下属性%s：
 		%s]], "tformat")
@@ -3497,7 +3497,7 @@ t([[Since ziguranth removed those filthy magic runes from your body you have nee
 		你可以主动开启该技能切换龙血类型，从而改变对应的元素属性。
 		抗性和附加伤害受意志加成。
 
-		切换龙血类型需要战斗经验，你必须杀死 100 个敌人后才能切换（当前 %d ）。
+		切换龙血类型需要战斗经验，你必须杀死 100 个敌人后才能切换（当前 %d）。
 
 		学会该技能后，你将拥有强大的力量，可以在副手装备任意类型的单手武器。]], "tformat", {1,3,2,4,5,6})
 t("Fuel Pain", "升华痛苦", "talent name")

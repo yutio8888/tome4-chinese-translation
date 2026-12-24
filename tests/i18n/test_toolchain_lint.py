@@ -38,16 +38,28 @@ class FormatTests(unittest.TestCase):
         self.assertEqual(invalid_percent_offsets("100%"), (3,))
         self.assertEqual(invalid_percent_offsets("25%% 几率，%0.2f 伤害，%d%% 概率"), ())
 
-    def test_placeholder_spacing_offsets_follow_preview_tokens(self) -> None:
+    def test_placeholder_spacing_allows_chinese_punctuation(self) -> None:
+        for text in (
+            "物理抗性，%d 物理豁免",
+            "（当前加成：%d）。",
+            "降低 %d%%，持续 3 回合",
+            "陷阱（+%d 侦查",
+            "提高（%d%%）并持续",
+            "伤害 %0.1f。下一击",
+            "降低 %d%%。\n下一行",
+        ):
+            self.assertEqual(placeholder_spacing_offsets(text), (), text)
+        for mark in "，。、；：！？（）【】《》「」『』“”‘’…":
+            text = f"前{mark}%d{mark}后"
+            self.assertEqual(placeholder_spacing_offsets(text), (), text)
+
+    def test_placeholder_spacing_offsets_for_adjacent_text(self) -> None:
+        self.assertEqual(placeholder_spacing_offsets("造成%d伤害"), (2, 4))
         self.assertEqual(placeholder_spacing_offsets("造成 %d点伤害"), (5,))
-        self.assertEqual(placeholder_spacing_offsets("物理抗性，%d 物理豁免"), (5,))
-        self.assertEqual(placeholder_spacing_offsets("（当前加成：%d）。"), (6,))
-        self.assertEqual(placeholder_spacing_offsets("降低 %d%%，持续 3 回合"), (8,))
-        self.assertEqual(placeholder_spacing_offsets("陷阱（+%d 侦查"), (2,))
-        self.assertEqual(placeholder_spacing_offsets("降低 %d%%。\n下一行"), ())
+        self.assertEqual(placeholder_spacing_offsets("陷阱+%d，侦查"), (2,))
+        self.assertEqual(placeholder_spacing_offsets("降低：%d%%几率"), (7,))
         self.assertEqual(placeholder_spacing_offsets("#RED#%d#LAST#点"), ())
         self.assertEqual(placeholder_spacing_offsets("%s的时空克隆体"), ())
-        self.assertEqual(placeholder_spacing_offsets("造成 %d 点伤害，%d%% 几率"), (10,))
 
 
 class LintCommandTests(unittest.TestCase):
@@ -269,7 +281,7 @@ class LintCommandTests(unittest.TestCase):
 
         talent = "mod-tome/data/talents/fixture.lua"
         glued = self._document(
-            "canonical.lua", (record("造成 %d 伤害，%d%% 几率。", talent, "tformat"),)
+            "canonical.lua", (record("造成%d伤害，%d%% 几率。", talent, "tformat"),)
         )
         issues, metrics = lint_documents([("fixture", glued)], EMPTY_POLICY)
         self.assertEqual([issue.code for issue in issues], ["talent-placeholder-spacing"])
@@ -278,8 +290,10 @@ class LintCommandTests(unittest.TestCase):
 
         for target, section, tag in (
             ("造成 %d 伤害， %d%% 几率。", talent, "tformat"),
-            ("造成 %d 伤害，%d%% 几率。", "mod-tome/data/zones/fixture.lua", "tformat"),
-            ("造成 %d 伤害，%d%% 几率。", talent, "logSeen"),
+            ("造成 %d 伤害，%d%% 几率。", talent, "tformat"),
+            ("伤害（%d），几率（%d%%）。", talent, "tformat"),
+            ("造成%d伤害，%d%% 几率。", "mod-tome/data/zones/fixture.lua", "tformat"),
+            ("造成%d伤害，%d%% 几率。", talent, "logSeen"),
         ):
             document = self._document("canonical.lua", (record(target, section, tag),))
             issues, _ = lint_documents([("fixture", document)], EMPTY_POLICY)

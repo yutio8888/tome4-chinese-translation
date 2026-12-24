@@ -90,13 +90,12 @@
 
 ---
 
-## 五、仅建议 / 待维护者裁决（未直接修改）
+## 五、维护者裁决与待决项
 
-1. **「暴击摆脱」（`ignore_direct_crits`）全局命名策略**：
+1. **「暴击摆脱」（`ignore_direct_crits`）命名已结案**。维护者裁决保留经典主词「暴击摆脱」。
    - 涉及 `mod-tome.lua:1906`（`TooltipsData.lua` `#GOLD#暴击摆脱#LAST#`）、`:11811`（`generic ignore crit` → `通用暴击摆脱`）、`:41388`（`Crit. Shrug Off :` → `暴击摆脱：`）、`:41947`（本轮已去「率」改为 `暴击摆脱：`）。
-   - 建议维护者裁决：是保留经典译名「暴击摆脱」并仅靠 tooltip 说明「降低额外暴击伤害」，还是在后续版本统一更名为「暴击伤害减免」/「暴击削减」并先更新 `terminology/`。
-2. **「通用 / 技能」既有中英文标点空格风格**：
-   - 当前仓库有约 170 处因 `tools/i18nlib/lint.py` 的 `talent-placeholder-spacing` 规则要求（`_SPACING_SEPARATORS` 未包含中文全角标点 `，。；：（）`），而在 `%d` / `%d%%` 与中文标点之间保留了单个 ASCII 空格（如 `提高 %d%% ，持续`、`（强度 %d ）`）。本轮未强改工具规则，仅保留合规空格；如希望进一步美化玩家端排版，建议后续评估调整 `placeholder_spacing_offsets` 的分隔符集合。
+2. **占位符与中文标点间距已结案**。按维护者裁决，`tools/i18nlib/lint.py` 的 `_SPACING_SEPARATORS` 已纳入常用中文标点。`talent-placeholder-spacing` 允许 `提高 %d%%，持续`、`（强度 %d）`，仍拦截 `造成%d伤害`。
+   - 已扫描 7 个活跃译文文件，清理 214 条译文中的 318 个 ASCII 空格。`LocaleLoader` 核对全部改动条目的原文、来源标签、参数顺序、占位符和标记均未变，跨组件运行键冲突为 0。
 3. **既有待决项沿用（见 [`handoff.md`](../../handoff.md)）**：`失防诅咒`（`Curse of Defenselessness`）、`乌瑞斯拉克沉睡处`（`Ureslak's Host`）维持现状，待维护者拍板。
 4. **遗留可选小项**：`tome-orcs.lua:6520`、`tome-orcs.lua:4362`、`mod-tome.lua:29338`（`Nightfall` `（灾祸自身的伤害除外）`）均属简短且影响决策的正确提示，本轮未删；`mod-tome.lua:28234`（`Chain Lightning` 选点与距离说明）准确但略偏细，暂不回退。
 

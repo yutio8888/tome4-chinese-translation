@@ -359,7 +359,7 @@ t([[As long as you have at least a stack of Sadist you can radiate agony to all 
 t("Torture Mind", "精神拷打", "talent name")
 t([[As long as you have at least a stack of Sadist you can mentally lash out at a target, sending horrible images to its mind.
 		The target will reel from the effect for %d turns, rendering %d random talents unusable for the duration.]], [[至少拥有 1 层“虐待狂”时，向目标发动精神鞭挞，将骇人的幻象强行灌入其脑海。
-		持续 %d 回合，随机封锁目标至多（ %d - 1 ）项主动技能。]], "tformat")
+		持续 %d 回合，随机封锁目标至多（%d - 1 ）项主动技能。]], "tformat")
 
 ------------------------------------------------
 section "tome-possessors/data/timed_effects.lua"
@@ -433,7 +433,7 @@ t("#Target# focuses on pain!", "#Target#专注于痛苦！", "_t")
 t("#Target# is no longer focusing on pain.", "#Target#不再专注于痛苦。", "_t")
 t("lock", "封锁", "effect subtype")
 t("Tortured Mind", "精神拷打", "_t")
-t("%d talents unusable.", "至多（ %d - 1 ）项主动技能无法使用。", "tformat")
+t("%d talents unusable.", "至多（%d - 1 ）项主动技能无法使用。", "tformat")
 t("#Target# is tormented!", "#Target#饱受折磨！", "_t")
 t("#Target# is less tormented.", "#Target#的折磨减轻了。", "_t")
 t("%s can not use %s because of Tortured Mind!", "受精神拷打影响，%s无法使用%s！", "_t")

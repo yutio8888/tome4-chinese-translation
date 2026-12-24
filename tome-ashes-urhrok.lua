@@ -870,7 +870,7 @@ t("In a fiery display of speed you raise your shield to block instantly.", "你�
 t("Blackice", "黑冰", "talent name")
 t([[Each time your kill a creature with non-fire damage you gain a blackice charge for 20 turns (stacking to %d).
 		At any moment you can use a charge to infect a creature with blackice, reducing its fire and physical resistance by %d%% for 7 turns.]], [[每当你用非火焰伤害击杀生物时，都会获得一层黑冰充能，持续 20 回合（最多叠加 %d 层）。
-		你可以随时消耗一层充能，用黑冰感染一名生物，使其火焰和物理抗性降低 %d%% ，持续 7 回合。]], "tformat")
+		你可以随时消耗一层充能，用黑冰感染一名生物，使其火焰和物理抗性降低 %d%%，持续 7 回合。]], "tformat")
 t("Doomfire", "毁灭之火", "talent name")
 t([[Raging flames burn foes and allies alike, doing %0.2f fire damage in a radius of %d each turn for %d turns.
 		Demons standing in the doomfire will instead be healed.
@@ -1196,7 +1196,7 @@ t("Flame Leash", "火焰束缚", "talent name")
 t([[Tendrils of flame fire from your hands in a narrow cone. Any foes caught inside will be pulled in towards you and have its movement speed reduced by %d%% for 4 turns.
 		Each tendril will leave a trail of fire in its path dealing %0.2f fire damage for 4 turns.
 		The damage increases with spellpower.]], [[火焰触须自你手中射出，呈狭窄锥形向前蔓延。
-		被触须缠住的敌人会被拉向你，同时移动速度降低 %d%% ，持续 4 回合。
+		被触须缠住的敌人会被拉向你，同时移动速度降低 %d%%，持续 4 回合。
 		每条触须都会在路径上留下火焰轨迹，每回合造成 %0.2f 点火焰伤害，持续 4 回合。
 		伤害受法术强度加成。]], "tformat")
 t("Demon Blade", "恶魔之刃", "talent name")
@@ -1260,7 +1260,7 @@ t([[Your successful melee hits apply a stacking effect that decreases damage don
 		此技能无视豁免和免疫。
 		]], "tformat")
 t("Mass Hysteria", "恐惧之潮", "talent name")
-t("Amplifies the power of your fear on the target by %d%% per stack and sets its duration to %d.  The amplified fear spreads to all enemies in a radius of %d.", "强化目标身上的恐惧效果：每层恐惧使其效果增强 %d%% ，并将持续时间设为 %d 回合。强化后的恐惧还会扩散至半径 %d 格内的所有敌对生物。", "tformat")
+t("Amplifies the power of your fear on the target by %d%% per stack and sets its duration to %d.  The amplified fear spreads to all enemies in a radius of %d.", "强化目标身上的恐惧效果：每层恐惧使其效果增强 %d%%，并将持续时间设为 %d 回合。强化后的恐惧还会扩散至半径 %d 格内的所有敌对生物。", "tformat")
 t("Fearfeast", "恐惧盛宴", "talent name")
 t("You gain %.1f turns!", "你获得了%.1f个回合！", "logPlayer")
 t("You consume the fear of enemies in radius %d, healing for %d life and gaining %0.1f%% of a turn for each stack up to a max of %.1f turns.", [[你汲取 %d 格内敌对生物的恐惧（不会移除恐惧），每层恐惧为你恢复 %d 点生命，并获得 %0.1f%% 回合的行动时间，至多 %.1f 回合。]], "tformat")
@@ -1363,14 +1363,14 @@ t([[Your body overflows with the power of the Fearscape, turning you into a powe
 		-Abduction: If it hits, get an additional %d attacks at 35%% weapon damage.
 		-Incinerating Blows: Increases chance of bonus damage to %d%%.
 		-Fearfeast: Gain %0.1f vim per stack.
-		-Maw of Urh'rok: Increases cone width by %d degrees.]], [[恶魔空间的力量充溢你的身躯，令你化身为强大的恶魔，持续 %d 回合。变身期间，体力恢复和物理强度提高 %d ，缴械和震慑免疫提高 %d%% 。
+		-Maw of Urh'rok: Increases cone width by %d degrees.]], [[恶魔空间的力量充溢你的身躯，令你化身为强大的恶魔，持续 %d 回合。变身期间，体力恢复和物理强度提高 %d，缴械和震慑免疫提高 %d%%。
 		物理强度、体力恢复和状态抗性加值受法术强度加成。
 		变身期间，其他技能也会获得强化：
-		-汲魂痛击：冷却时间减少 %d 。
+		-汲魂痛击：冷却时间减少 %d。
 		-舍身一击：获得 %d%% 全体抗性穿透，持续 %d 回合。
-		-歼灭挥斩：半径增加 %d 。
+		-歼灭挥斩：半径增加 %d。
 		-锁魂之链：如果命中，额外附加 %d 次 35%% 武器伤害的攻击。
-		-焚尽强击：额外伤害的触发几率提高至 %d%% 。
+		-焚尽强击：额外伤害的触发几率提高至 %d%%。
 		-恐惧盛宴：每汲取一层恐惧，获得 %0.1f 点活力。
 		-乌鲁洛克之口：锥形角度增加 %d 度。]], "tformat")
 
@@ -1392,7 +1392,7 @@ t([[Hasten yourself out of phase, teleporting you to a specific location up to %
 t("Resilience of the Doomed", "末日强韧", "talent name")
 t([[The tortures you had to endure on the Fearscape have increased your resilience.
 		All detrimental status effects last %d%% less on you and all direct critical hits (physical, mental, spells) against you have a %d%% lower critical multiplier (but always do at least normal damage).]], [[你在恶魔空间忍受的折磨让你更加强韧。
-		所有负面状态持续时间减少 %d%%， 所有对你造成的直接暴击（物理、精神、法术）的额外暴击伤害降低 %d%% （但至少仍会造成普通伤害）。]], "tformat")
+		所有负面状态持续时间减少 %d%%， 所有对你造成的直接暴击（物理、精神、法术）的额外暴击伤害降低 %d%%（但至少仍会造成普通伤害）。]], "tformat")
 t("Corruption of the Doomed", "末日腐化", "talent name")
 t([[Your original invisibility talent was corrupted and twisted.
 		You have %d%% chance to turn into a dúathedlen for 5 turns, when hit by a blow doing at least 10%% of your total life.

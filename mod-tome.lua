@@ -21004,11 +21004,11 @@ t([[You have learned to sing the praises of the Sun, in the form of three defens
 			You may only have one Chant active at a time.]], [[你学会了三种防御赞歌，以此咏唱对太阳的赞颂：
 			坚韧赞歌：增加 %d 精神豁免， %d%% 最大生命值
 			堡垒赞歌：增加 %d 物理豁免， %d%% 物理抗性， %d 护甲，15%% 护甲强度
-			元素赞歌：增加 %d 法术豁免， %d%% 火焰/寒冷/闪电/酸性抗性，距离三格及以上的敌人对你造成的伤害调整 %d%% （负值表示降低）。
+			元素赞歌：增加 %d 法术豁免， %d%% 火焰/寒冷/闪电/酸性抗性，距离三格及以上的敌人对你造成的伤害调整 %d%%（负值表示降低）。
 			你同时只能激活一种赞歌。]], "tformat")
 t("Chant Illuminate", "初现光芒", "talent name")
 t([[Your Chants now bathe you in a cloak of light, which increases your stamina and mana regenerations by %0.2f per turn and does %0.2f light damage to anyone who hits you in melee.
-		These values scale with your Spellpower.]], [[咏唱赞歌为你披上光辉斗篷，使你的体力与法力每回合回复量提高 %0.2f ，并对所有近战命中你的敌人造成 %0.2f 点光系伤害。
+		These values scale with your Spellpower.]], [[咏唱赞歌为你披上光辉斗篷，使你的体力与法力每回合回复量提高 %0.2f，并对所有近战命中你的敌人造成 %0.2f 点光系伤害。
 		效果受法术强度加成。]], "tformat")
 t("Chant Adept", "赞歌专家", "talent name")
 t("%s is cured!", "%s被治愈！", "logSeen")
@@ -21025,7 +21025,7 @@ t("Chant Radiant", "辉耀绽放", "talent name")
 t([[Your passion for singing the praises of the Sun reaches its zenith.
 		Your Chanting now increases your light and fire damage by %d%% and, up to %d times per turn when you are hit by a weapon attack, you will gain %0.1f Positive Energy.
 		These values scale with your Spellpower.]], [[你歌颂太阳的热情达到了顶峰。
-		你的赞歌现在使火焰与光系伤害提高 %d%% 。被武器攻击命中时，恢复 %0.1f 点正能量，该效果每回合最多触发 %d 次。
+		你的赞歌现在使火焰与光系伤害提高 %d%%。被武器攻击命中时，恢复 %0.1f 点正能量，该效果每回合最多触发 %d 次。
 		效果受法术强度加成。]], "tformat", {1,3,2})
 
 ------------------------------------------------
@@ -21046,7 +21046,7 @@ t([[Conjure a surge of celestial power through your circles. Any foe standing wi
 		Residual power from the surge will emanate from your circles for %d turns; each circle you stand in will increase your celestial resources.
 		Shifting Shadows: +1 negative.
 		Sanctity: +1 postive.
-		Warding: +0.5 postive and negative.]], [[借由法阵唤起涌动的天体能量。站在你法阵中的敌人将在 %d 回合内被减速 %d%% ，并受到 %d 点光系和 %d 点暗影伤害。
+		Warding: +0.5 postive and negative.]], [[借由法阵唤起涌动的天体能量。站在你法阵中的敌人将在 %d 回合内被减速 %d%%，并受到 %d 点光系和 %d 点暗影伤害。
 		此后 %d 回合内，能量潮涌的余波会在法阵中持续激荡；你身处的每个法阵都会为你提供额外的天体能量回复。
 		暗影之阵：+1 负能量。
 		圣洁之阵：+1 正能量。
@@ -21174,7 +21174,7 @@ Every %d points of positive energy increase the radius by 1 (up to 10).]], [[将
 攻击所有相邻敌人，造成 %d%% 武器伤害并使其眩晕 3 回合（按你的最高强度计算）。
 
 使用此技能会耗尽你的正能量，且 5 回合内无法回复正能量。
-每点正能量使伤害提高 %.2f%% 。
+每点正能量使伤害提高 %.2f%%。
 每 %d 点正能量使作用半径增加 1 格（最高 10 格）。]], "tformat")
 
 ------------------------------------------------
@@ -21185,7 +21185,7 @@ t([[Sing a song of wasting and desolation which sustains you in hard times.
 
 This dirge increases your health regeneration by %d.  The regeneration will increase with your level.]], [[咏唱一曲凋零与荒芜的挽歌，在困境中支撑自身。
 
-使你的生命回复提高 %d 。回复量受等级加成。]], "tformat")
+使你的生命回复提高 %d。回复量受等级加成。]], "tformat")
 t("Dirge of Conquest", "征服挽歌", "talent name")
 t([[Sing a song of violence and victory (mostly violence) and sustain yourself through cruelty.
 Each time you deal a critical strike you gain 10%% of a turn (only once per turn).
@@ -21221,7 +21221,7 @@ t([[Your dirges echo mournfully through the air.  When you end a dirge, you cont
 
 Furthermore, you are given focus by the song.  Your dirges increase your resistance to confusion and fear by %d%%.]], [[你的挽歌在空中凄婉回荡。结束挽歌后，你仍能持续享有其入门效果 %d 回合。同时只能受到一种挽歌的余音影响。
 
-此外，歌声令你更加专注。挽歌使你的混乱和恐惧抗性提高 %d%% 。]], "tformat")
+此外，歌声令你更加专注。挽歌使你的混乱和恐惧抗性提高 %d%%。]], "tformat")
 t("Dirge Nihilist", "挽歌虚无者", "talent name")
 t([[Your dirges deaden you to the outside world, reducing all incoming damage by %d.
 The damage reduction will increase with your Spellpower.]], [[你的挽歌使你对外界变得迟钝，减免所有伤害 %d。
@@ -21276,7 +21276,7 @@ t([[When one of your spells goes critical, you bind glyphs in radius 1 centered 
 
 		可用的圣印包括：
 		#ffd700#日光圣印#LAST#——将阳光注入圣印。触发时释放耀眼强光，造成 %0.2f 点光系伤害，并为你恢复 %d 点生命值。
-		#7f7f7f#月光圣印#LAST#——将月光注入圣印。触发时释放令人疲乏的黑暗，造成 %0.2f 点暗影伤害，并使目标造成的伤害降低 %d%% ，持续 %d 回合。
+		#7f7f7f#月光圣印#LAST#——将月光注入圣印。触发时释放令人疲乏的黑暗，造成 %0.2f 点暗影伤害，并使目标造成的伤害降低 %d%%，持续 %d 回合。
 		#9D9DC9#暮光圣印#LAST#——将暮光注入圣印。触发时迸发暮光冲击，造成 %0.2f 点光系和 %0.2f 点暗影伤害，并将目标击退 %d 格。
 		]], "tformat")
 t("Glyphs of Fury", "愤怒之印", "talent name")
@@ -21448,21 +21448,21 @@ t("glyph of paralysis", "麻痹圣印", "_t")
 t("Dazes for %d turns.", "眩晕 %d 回合。", "tformat")
 t([[You bind light in a glyph on the floor. All enemies walking over the glyph will be dazed for %d turns.
 		The glyph is a hidden trap (%d detection and %d disarm power based on your Magic) and lasts for %d turns.]], [[你用光能在地上刻画圣印。所有经过的敌人会被眩晕 %d 回合。
-		圣印视为隐藏陷阱（侦测强度 %d ，解除强度 %d ，受魔力加成），持续 %d 回合。]], "tformat")
+		圣印视为隐藏陷阱（侦测强度 %d，解除强度 %d，受魔力加成），持续 %d 回合。]], "tformat")
 t("Glyph of Repulsion", "冲击圣印", "talent name")
 t("glyph of repulsion", "冲击圣印", "_t")
 t("Deals %d physical damage, knocking the target back.", "造成 %d 物理伤害，击退目标。", "tformat")
 t([[You bind light in a glyph on the floor. All enemies walking over the glyph will be hit by a blast that does %0.2f physical damage and knocks them back.
 		The glyph is a hidden trap (%d detection and %d disarm power based on your Magic) and lasts for %d turns.
 		The damage will increase with your Spellpower.]], [[你用光能在地上刻画圣印。所有经过圣印的敌人会受到 %0.2f 点物理伤害并被击退。
-		圣印视为隐藏陷阱（侦测强度 %d ，解除强度 %d ，受魔力加成），持续 %d 回合。
+		圣印视为隐藏陷阱（侦测强度 %d，解除强度 %d，受魔力加成），持续 %d 回合。
 		伤害受法术强度加成。]], "tformat")
 t("Glyph of Fatigue", "疲劳圣印", "talent name")
 t("glyph of fatigue", "疲劳圣印", "_t")
 t("Slows (%d%%) for 5 turns.", "减速 (%d%%) 5 回合。", "tformat")
 t([[You bind light in a glyph on the floor. All enemies walking over the glyph will be slowed by %d%% for 5 turns.
-		The glyph is a hidden trap (%d detection and %d disarm power based on your Magic) and lasts for %d turns.]], [[你用光能在地上刻画圣印。所有经过圣印的敌人会减速 %d%% ，持续 5 回合。
-		圣印视为隐藏陷阱（侦测强度 %d ，解除强度 %d ，受魔力加成），持续 %d 回合。]], "tformat")
+		The glyph is a hidden trap (%d detection and %d disarm power based on your Magic) and lasts for %d turns.]], [[你用光能在地上刻画圣印。所有经过圣印的敌人会减速 %d%%，持续 5 回合。
+		圣印视为隐藏陷阱（侦测强度 %d，解除强度 %d，受魔力加成），持续 %d 回合。]], "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/celestial/radiance.lua"
@@ -21479,7 +21479,7 @@ t("Judgement", "裁决", "talent name")
 t("Judgement", "裁决", "_t")
 t([[Fire a glowing orb of light at each enemy within your Radiance.  Each orb will slowly follow its target until it connects, dealing %d light damage to anything else it contacts along the way.  When the target is reached the orb will explode dealing %d light damage in radius 1 and healing you for 50%% of the damage dealt.
 		All targets struck by your Judgement will be blighted by light, reducing saves by %d, reducing critical power by %d%%, and causing light damage received to splash in radius 2 for %d%% damage against all hostile targets for 4 turns.]], [[向你光辉范围内的每一名敌人发射一颗光球。光球会缓慢追踪目标直至命中，对沿途触及的其他单位造成 %d 点光系伤害。抵达目标后，光球会爆炸，在半径 1 格范围内造成 %d 点光系伤害，并为你恢复相当于该伤害 50%% 的生命值。
-		每个被光球追踪的目标都会受到光之枯萎效果，持续 4 回合：全豁免降低 %d ，暴击伤害加成降低 %d%% ；每当受到你造成的超过 80 点的光系伤害时，该伤害的 %d%% 会溅射至半径 2 格内的所有敌对目标（每回合最多一次）。]], "tformat")
+		每个被光球追踪的目标都会受到光之枯萎效果，持续 4 回合：全豁免降低 %d，暴击伤害加成降低 %d%%；每当受到你造成的超过 80 点的光系伤害时，该伤害的 %d%% 会溅射至半径 2 格内的所有敌对目标（每回合最多一次）。]], "tformat")
 t("Searing Sight", "灼热之视", "talent name")
 t([[Your Radiance is so powerful it burns all foes caught in it, dealing %0.1f light damage to all foes caught inside every turn.
 		Each enemy effected has a %d%% chance of being dazed and blinded by the light for 3 turns. The daze and blind can be applied to each enemy at most once every 7 turns.
@@ -21491,8 +21491,8 @@ t([[The light of your Radiance allows you to see that which would normally be un
 		All enemies in your Radiance aura have their invisibility and stealth power reduced by %d; all actors affected by illumination have their defense reduced by %d as well as all evasion bonuses from being unseen negated.
 		In addition, your light damage is increased by %d%% and your strikes ignore %d%% of the light resistance of your targets.
 		The invisibility, stealth power, and defense reductions increase with your Spellpower.]], [[光辉让你得以洞察常人难见之敌，打击原本受防护的目标。
-		身处光辉光环中的敌人，其隐形和潜行强度降低 %d ；所有受光照影响的目标，闪避值降低 %d ，且因不可见获得的闪避加成全部失效。
-		此外，你的光系伤害提高 %d%% ，攻击无视目标 %d%% 的光系抗性。
+		身处光辉光环中的敌人，其隐形和潜行强度降低 %d；所有受光照影响的目标，闪避值降低 %d，且因不可见获得的闪避加成全部失效。
+		此外，你的光系伤害提高 %d%%，攻击无视目标 %d%% 的光系抗性。
 		隐形强度、潜行强度和闪避值降低效果受法术强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -21679,7 +21679,7 @@ t("@Source@ creates a bubble of slow time.", "@Source@制造出减速时间气�
 t("Slows up to five targets in a radius %d ball by %d%%.", "让半径 %d 范围内最多五个单位减速 %d%%。", "tformat")
 t("Anomaly Haste", "异常：加速", "talent name")
 t("@Source@ creates a bubble of fast time.", "@Source@制造出加速时间气泡。", "_t")
-t("Increases global speed of up to five targets in a radius %d ball by %d%%.", "使半径 %d 范围内最多五个单位的整体速度提高 %d%% 。", "tformat")
+t("Increases global speed of up to five targets in a radius %d ball by %d%%.", "使半径 %d 范围内最多五个单位的整体速度提高 %d%%。", "tformat")
 t("Anomaly Stop", "异常：停止", "talent name")
 t("@Source@ creates a bubble of nul time.", "@Source@制造出停滞时间气泡。", "_t")
 t("Stuns up to five targets in a radius %d ball.", "震慑半径 %d 范围内最多五个单位。", "tformat")
@@ -21804,7 +21804,7 @@ t([[Fire an arrow for %d%% weapon damage and call up to 2 wardens, depending on 
 		The wardens are out of phase with normal reality and deal %d%% less damage but shoot through friendly targets. All your arrows, including arrows from Shoot and other talents, now phase through friendly targets without causing them harm.
 		
 		Bow Threading talents will freely swap to your bow when activated if you have one in your secondary slot. You may use the Shoot talent in a similar manner.]], [[发射一支灵矢造成 %d%% 武器伤害，并根据可用空间召唤最多两个守卫，各自发射一支灵矢后返回原本的时间线。
-		守卫处于现实位面之外，造成的伤害降低 %d%% ，但他们的灵矢能够穿过友方目标。同时，你发射的所有箭矢（包括射击和其他技能射出的箭矢）现在都可以穿过友方目标而不对其造成伤害。
+		守卫处于现实位面之外，造成的伤害降低 %d%%，但他们的灵矢能够穿过友方目标。同时，你发射的所有箭矢（包括射击和其他技能射出的箭矢）现在都可以穿过友方目标而不对其造成伤害。
 
 		激活螺旋灵弓系技能时，如果副武器栏位中有弓，便会自动切换至弓，且不消耗时间。射击技能也能以同样方式切换。]], "tformat")
 t("Singularity Arrow", "奇点之矢", "talent name")
@@ -21814,7 +21814,7 @@ t([[Fire an arrow for %d%% weapon damage. When the arrow reaches its destination
 		Each target moved beyond the first increases the damage %0.2f (up to %0.2f bonus damage).
 		Targets take reduced damage the further they are from the epicenter (20%% less per tile).
 		The additional damage scales with your Spellpower.]], [[发射一支箭，造成 %d%% 武器伤害。当箭矢到达目的地或命中目标时，会牵引半径 %d 内的所有其他目标，并造成 %0.2f 物理伤害。
-		从第二个被移动的目标起，每多移动一个目标，伤害增加 %0.2f （额外伤害上限为 %0.2f）。
+		从第二个被移动的目标起，每多移动一个目标，伤害增加 %0.2f（额外伤害上限为 %0.2f）。
 		目标距中心点越远，受到的伤害越低（每远一格减少 20%% 伤害）。
 		额外伤害受法术强度加成。]], "tformat")
 t("Arrow Echoes", "灵矢回声", "talent name")
@@ -21946,8 +21946,8 @@ section "mod-tome/data/talents/chronomancy/fate-weaving.lua"
 
 t("Spin Fate", "命运之丝", "talent name")
 t([[Each time you would take damage from someone else you gain one Spin, increasing your defense and saves by %d for three turns.
-		This effect may occur once per turn and stacks up to three Spin (for a maximum bonus of %d).]], [[每当你即将受到他人造成的伤害时，便会编织一层命运之丝，使你的闪避和豁免提高 %d ，持续三回合。
-		这个效果每回合只能触发一次，命运之丝最多叠加三层（最高加成为 %d ）。]], "tformat")
+		This effect may occur once per turn and stacks up to three Spin (for a maximum bonus of %d).]], [[每当你即将受到他人造成的伤害时，便会编织一层命运之丝，使你的闪避和豁免提高 %d，持续三回合。
+		这个效果每回合只能触发一次，命运之丝最多叠加三层（最高加成为 %d）。]], "tformat")
 t("Seal Fate", "命运封印", "talent name")
 t([[Activate to Seal Fate for %d turns.  When you damage a target while Seal Fate is active you gain Spin and have a %d%% chance to increase the duration of one detrimental status effect on it by one turn.
 		If you have Spin Fate active the chance will be increased by 33%% per Spin (for %d%% at three Spin.)
@@ -22020,12 +22020,12 @@ t([[Creates a gravity spike in a radius of %d that moves all targets towards the
 		Each target moved beyond the first increases the damage by %0.2f (up to a maximum of %0.2f bonus damage).
 		Targets take reduced damage the further they are from the epicenter (20%% less per tile).
 		The damage dealt will scale with your Spellpower.]], [[在半径 %d 范围内制造一个重力钉刺，将所有目标牵引至法术中心，造成 %0.2f 物理（重力）伤害。
-		从第二个单位起，每牵引一个单位将会使伤害增加 %0.2f （最多增加 %0.2f 额外伤害）。
+		从第二个单位起，每牵引一个单位将会使伤害增加 %0.2f（最多增加 %0.2f 额外伤害）。
 		离法术中心越远，目标受到的伤害越少（每远一格减少 20%% 伤害）。
 		伤害受法术强度加成。]], "tformat")
 t("Gravity Locus", "重力核心", "talent name")
 t([[Create a gravity field around you that converts %d%% all damage you deal into physical damage, slows incoming projectiles by %d%%, and protects you from all gravity damage and effects.
-		Additionally, damage dealt by Repulsion Blast has a %d%% chance to reduce the target's knockback resistance by half for two turns.]], [[在你身边制造一个重力场，将你所造成伤害的 %d%% 转化为物理伤害，使来袭的飞行物减速 %d%% ，并使你免受重力伤害和效果的影响。
+		Additionally, damage dealt by Repulsion Blast has a %d%% chance to reduce the target's knockback resistance by half for two turns.]], [[在你身边制造一个重力场，将你所造成伤害的 %d%% 转化为物理伤害，使来袭的飞行物减速 %d%%，并使你免受重力伤害和效果的影响。
 		此外，排斥冲击对目标造成伤害时，有 %d%% 几率使目标的击退抗性减半，持续两回合。]], "tformat")
 t("Gravity Well", "重力之井", "talent name")
 t([[Increases local gravity in a radius of %d for %d turns, dealing %0.2f physical (gravity) damage as well as decreasing the global speed of all affected targets by %d%%.
@@ -22048,13 +22048,13 @@ t("#STEEL_BLUE##Source# shares damage with %s guardian!", "#STEEL_BLUE##Source#�
 t("Not enough space to summon warden!", "没有足够的空间召唤守卫！", "logPlayer")
 t([[When a single hit deals more than %d%% of your maximum life another you appears and takes %d%% of the damage as well as %d%% of all damage you take for the next %d turns.
 		The clone is out of phase with this reality and deals 50%% less damage but its arrows will pass through friendly targets.
-		This talent has a cooldown.]], [[当你单次受到超过最大生命值 %d%% 的伤害时，会出现另一个你替你承受此次伤害的 %d%% ，并在之后替你承受你所受全部伤害的 %d%% ，持续 %d 回合。
+		This talent has a cooldown.]], [[当你单次受到超过最大生命值 %d%% 的伤害时，会出现另一个你替你承受此次伤害的 %d%%，并在之后替你承受你所受全部伤害的 %d%%，持续 %d 回合。
 		该克隆体游离于现实位面之外，造成的伤害降低 50%%，但其射出的箭矢可以穿过友军。
 		此技能有冷却时间。]], "tformat")
 t("Vigilance", "严阵以待", "talent name")
 t("#ORCHID#%s has recovered!#LAST#", "#ORCHID#%s恢复了！#LAST#", "logSeen")
 t([[Improves your capacity to see invisible foes by +%d and to see through stealth by +%d.  Additionally you have a %d%% chance to recover from a single negative status effect each turn.
-		Sense abilities will scale with your Magic stat.]], [[使你的侦测隐形提高 %d ，侦测潜行提高 %d 。此外，每回合你有 %d%% 的几率摆脱一个负面状态。
+		Sense abilities will scale with your Magic stat.]], [[使你的侦测隐形提高 %d，侦测潜行提高 %d。此外，每回合你有 %d%% 的几率摆脱一个负面状态。
 		侦测能力受魔力属性加成。]], "tformat")
 t("Warden's Focus", "守卫者专注", "talent name")
 t("You require a weapon to use this talent.", "你需要武器来施展这个技能。", "logPlayer")
@@ -22078,7 +22078,7 @@ t("Polarity Bolt", "极性飞弹", "_t")
 t([[Reverses the polarity of your Cosmic Cycle.  If it's currently contracting, it will begin to expand, firing a homing missile at each target within the radius that deals %0.2f temporal damage.
 		If it's currently expanding, it will begin to contract, braiding the lifelines of all targets within the radius for %d turns.  Braided targets take %d%% of all damage dealt to other braided targets.
 		The damage will scale with your Spellpower.]], [[逆转宇宙圈的极性。若当前正在收缩，则转为膨胀，向范围内的每个目标发射一枚追踪飞弹，造成 %0.2f 时空伤害。
-		若当前正在膨胀，则转为收缩，将范围内所有目标的生命线编织在一起，持续 %d 回合。生命线被编织的目标会承受其他此类目标所受全部伤害的 %d%% 。
+		若当前正在膨胀，则转为收缩，将范围内所有目标的生命线编织在一起，持续 %d 回合。生命线被编织的目标会承受其他此类目标所受全部伤害的 %d%%。
 		伤害受法术强度加成。]], "tformat")
 t("Reverse Causality", "逆转因果", "talent name")
 t([[When a creature enters your expanding Cosmic Cycle, you heal %d life at the start of your next turn.
@@ -22174,14 +22174,14 @@ t([[You begin to gather energy from other timelines. Your Spellpower will increa
 		此法术不会打断时空调谐，激活时空调谐也同样不会打断此法术。]], "tformat")
 t("Entropic Field", "熵能领域", "talent name")
 t([[You encase yourself in a field that slows incoming projectiles by %d%%, and increases your physical resistance by %d%%.
-		The effect will scale with your Spellpower.]], [[在自身周围制造一个力场，使飞来的抛射物速度降低 %d%% ，并使你的物理抗性增加 %d%%。
+		The effect will scale with your Spellpower.]], [[在自身周围制造一个力场，使飞来的抛射物速度降低 %d%%，并使你的物理抗性增加 %d%%。
 		效果受法术强度加成。]], "tformat")
 t("Fade From Time", "时光凋零", "talent name")
 t([[You partially remove yourself from the timeline for 10 turns.
 		This increases your resistance to all damage by %d%%, reduces the duration of all detrimental effects on you by %d%%, and reduces all damage you deal by 20%%.
 		The resistance bonus, effect reduction, and damage penalty will gradually lose power over the duration of the spell.
 		The effects scale with your Spellpower.]], [[你将自身部分移出时间线，持续 10 回合。
-		期间你的所有伤害抗性提高 %d%% ，负面状态持续时间缩短 %d%% ，造成的伤害降低 20%%。
+		期间你的所有伤害抗性提高 %d%%，负面状态持续时间缩短 %d%%，造成的伤害降低 20%%。
 		抗性加成、负面状态缩减效果和伤害惩罚都会在法术持续期间逐渐衰减。
 		效果受法术强度加成。]], "tformat")
 t("Paradox Clone", "悖论分身", "talent name")
@@ -22207,7 +22207,7 @@ t("Temporal Clone", "时空复制", "talent name")
 t("Temporal Clone", "时空复制", "_t")
 t([[Clones the target creature for up to %d turns.  The duration of the effect will be divided by half the target's rank, and the target will have have %d%% of its normal life and deal %d%% less damage.
 		If you clone a hostile creature the clone will target the creature it was cloned from.
-		The life and damage penalties will be lessened by your Spellpower.]], [[复制目标生物，复制体至多存在 %d 回合。持续时间会除以目标分级的一半，复制体仅拥有原生物 %d%% 的生命值，且造成的伤害减少 %d%% 。
+		The life and damage penalties will be lessened by your Spellpower.]], [[复制目标生物，复制体至多存在 %d 回合。持续时间会除以目标分级的一半，复制体仅拥有原生物 %d%% 的生命值，且造成的伤害减少 %d%%。
 		如果复制的是敌对生物，复制体会以本体为目标。
 		法术强度越高，生命值与伤害惩罚越轻。]], "tformat")
 t("Damage Smearing", "时空转化", "talent name")
@@ -22428,7 +22428,7 @@ t("Unerring Shot", "必中射击", "talent name")
 t("You focus your aim and fire a shot with great accuracy, inflicting %d%% weapon damage.  Afterwords your attack will remain improved for one turn as the chronomantic effects linger.", "你凝神瞄准，射出极其精准的一箭，造成 %d%% 武器伤害。随后一回合内，由于时空效果残留，你的攻击强化仍会保持。", "tformat")
 t("Perfect Aim", "完美瞄准", "talent name")
 t([[You focus your aim, increasing your critical damage multiplier by %d%% and your physical and spell critical strike chance by %d%%
-		The effect will scale with your Spellpower.]], [[凝神瞄准，使暴击伤害倍率提高 %d%% ，物理和法术暴击率提高 %d%% 。
+		The effect will scale with your Spellpower.]], [[凝神瞄准，使暴击伤害倍率提高 %d%%，物理和法术暴击率提高 %d%%。
 		效果随法术强度提高。]], "tformat")
 t("Quick Shot", "快速射击", "talent name")
 t([[You pause time around you long enough to fire a single shot, doing %d%% damage.
@@ -22594,7 +22594,7 @@ t("%s resists!", "%s抵抗了效果！", "logSeen")
 t([[Over the next %d turns, you attempt to remove the target from the timeline, lowering its resistance to physical and temporal damage by %d%%.
 		If you manage to kill the target while the spell is in effect, you'll be returned to the point in time you cast this spell and the target will be slain.
 		This spell splits the timeline.  Attempting to use another spell that also splits the timeline while this effect is active will be unsuccessful.
-		The resistance penalty will scale with your Spellpower.]], [[接下来 %d 回合，你尝试抹杀目标在当前时间线的存在，使其物理和时空抗性降低 %d%% 。
+		The resistance penalty will scale with your Spellpower.]], [[接下来 %d 回合，你尝试抹杀目标在当前时间线的存在，使其物理和时空抗性降低 %d%%。
 		若在法术生效期间击杀目标，你将回到施放该法术的时间点，同时目标会被击杀。
 		该法术会分裂时间线。法术生效期间，其他会分裂时间线的法术均无法成功施放。
 		抗性降低幅度随技能等级提高。]], "tformat")
@@ -22684,7 +22684,7 @@ t("Blood Boil", "鲜血沸腾", "talent name")
 t([[Make the impure blood of all creatures around you in radius %d boil.
 				Each enemy afflicted by a disease, poison, or wound will have one removed at random dealing %0.2f blight damage, healing you for %d, and slowing them by %d%% for 5 turns.
 			The damage will increase with your Spellpower.]], [[使你周围半径 %d 格内所有生物的不洁之血沸腾。
-		对每名身受疾病、毒素或伤口影响的敌人，都会随机移除其中一种效果，对其造成 %0.2f 枯萎伤害，为你恢复 %d 点生命值，并使其减速 %d%% ，持续 5 回合。
+		对每名身受疾病、毒素或伤口影响的敌人，都会随机移除其中一种效果，对其造成 %0.2f 枯萎伤害，为你恢复 %d 点生命值，并使其减速 %d%%，持续 5 回合。
 		伤害受法术强度加成。]], "tformat")
 t("Blood Fury", "鲜血狂怒", "talent name")
 t([[Concentrate on the corruption you bring, increasing your spell critical chance by %d%%.
@@ -22838,7 +22838,7 @@ section "mod-tome/data/talents/corruptions/reaving-combat.lua"
 
 t("Corrupted Strength", "堕落力量", "talent name")
 t([[Allows you to dual wield any type of one handed weapons, and increases the damage of the off-hand weapon to %d%%.
-		Also, casting a spell (which uses a turn) will give a free melee attack at a random target in melee range for %d%% blight damage.]], [[允许你双持任意单手武器，并使副手武器伤害提高至 %d%% 。
+		Also, casting a spell (which uses a turn) will give a free melee attack at a random target in melee range for %d%% blight damage.]], [[允许你双持任意单手武器，并使副手武器伤害提高至 %d%%。
 		同时，每施放 1 个法术（消耗 1 回合），都会对近战范围内的 1 个随机目标发动一次额外近战攻击，造成 %d%% 枯萎伤害。]], "tformat")
 t("Bloodlust", "嗜血杀戮", "talent name")
 t([[Each time you hit an enemy with a melee weapon you enter a bloodlust-infused frenzy, increasing your Spellpower by %0.1f.
@@ -22970,7 +22970,7 @@ t([[Call upon the essence of the supreme demon overlord Urh'Rok to turn into a d
 		While in demon form, you gain %d%% fire resistance, %d%% darkness resistance, and your global speed is increased by %d%%.
 		The flames of the Fearscape will heal you while in demon form.
 		The resistances and heal will increase with your Spellpower.]], [[唤请至高恶魔领主乌鲁洛克的本源之力，化身为恶魔。
-		在恶魔形态下，你获得 %d%% 火焰抗性和 %d%% 暗影抗性，整体速度提升 %d%% 。
+		在恶魔形态下，你获得 %d%% 火焰抗性和 %d%% 暗影抗性，整体速度提升 %d%%。
 		处于恶魔形态时，恶魔空间的火焰会治疗你。
 		抗性和治疗量受法术强度加成。]], "tformat")
 t("Fearscape", "恶魔空间", "talent name")
@@ -23200,7 +23200,7 @@ t("Smokescreen", "烟雾弹", "talent name")
 t("Throw a smokebomb creating a radius 2 cloud of smoke, lasting %d turns, that blocks sight and reduces enemies' vision by %d. 15 turn cooldown.", "投掷一枚烟雾弹，生成半径 2 的烟云，持续 %d 回合，阻挡视线并使敌人视野降低 %d。15 回合冷却。", "tformat")
 t([[Throw a vial of volatile liquid that explodes in a radius %d cloud of smoke lasting %d turns.  The smoke blocks line of sight, and enemies within will have their vision range reduced by %d.
 		Use of this talent will not break stealth, and creatures affected by the smokes can never prevent you from activating stealth, even if their proximity would normally forbid it.
-		#YELLOW#Prepared with: %s#LAST#]], [[扔出烟雾弹，产生半径 %d 格的烟雾，持续 %d 回合。烟雾会阻挡视线，烟雾中的所有敌人视野降低 %d 。
+		#YELLOW#Prepared with: %s#LAST#]], [[扔出烟雾弹，产生半径 %d 格的烟雾，持续 %d 回合。烟雾会阻挡视线，烟雾中的所有敌人视野降低 %d。
 		使用该技能不会打破潜行；受烟雾影响的生物无法阻止你进入潜行，即使它们离你过近也不例外。
 		#YELLOW#准备于：%s#LAST#]], "tformat")
 t("Smokescreen Mastery", "烟雾弹精通", "talent name")
@@ -23255,7 +23255,7 @@ t("Kneecapper", "膝盖杀手", "talent name")
 t("%s resists being knocked down.", "%s抵抗了击倒。", "logSeen")
 t([[Strike your opponent in the knee (or other critical point in an ambulatory appendage) for %d%% weapon damage, knocking them down (%d turn pin) and slowing their movement by %d%% for %d turns afterwards.
 		This shot will bypass other enemies between you and your target.
-		The slow effect becomes more powerful with your Cunning.]], [[射击敌人的膝盖（或其他行动肢体的要害），造成 %d%% 武器伤害，将敌人击倒（定身 %d 回合），同时使其移动速度降低 %d%% ，持续 %d 回合。
+		The slow effect becomes more powerful with your Cunning.]], [[射击敌人的膝盖（或其他行动肢体的要害），造成 %d%% 武器伤害，将敌人击倒（定身 %d 回合），同时使其移动速度降低 %d%%，持续 %d 回合。
 		本次射击会越过你与目标之间的其他敌人。
 		减速效果受灵巧加成。]], "tformat")
 t("Kill Shot", "致命狙击", "talent name")
@@ -23265,7 +23265,7 @@ t([[Employ a specialized sniping shot at a target.
 		The ranged bonus is %d%% (penalty) at point blank range, while at your maximum range of %d it is %d%%.
 		This shot will bypass other enemies between you and your target.]], [[对目标发动一次特化狙击。
 		该射击专注于远程精准打击，造成 %d%% 基础远程伤害，并附带随距离提高的额外伤害加成。
-		在零距离时，伤害加成（惩罚）为 %d%% ；在最大射程（ %d 格）时，伤害加成为 %d%% 。
+		在零距离时，伤害加成（惩罚）为 %d%%；在最大射程（%d 格）时，伤害加成为 %d%%。
 		本次射击会越过你与目标之间的其他敌人。]], "tformat")
 t("Noggin Knocker", "爆头连射", "talent name")
 t("%s resists the stunning shot!", "%s抵抗了震慑！", "logSeen")
@@ -23389,7 +23389,7 @@ t([[Learn how to enhance your Deadly Poison, adding additional effects. Each lev
 	等级 4：吸血毒素
 	等级 5：易爆毒素
 	还能向世界中的特殊导师学习新的毒素强化。
-	毒素效果提高 %d%% （具体效果因毒素而异）。
+	毒素效果提高 %d%%（具体效果因毒素而异）。
 	调整武器涂层不消耗时间，也不会打破潜行。
 	同时最多激活两种毒素强化；激活第三种时，会随机取消一种已激活的强化。]], "tformat")
 t("Venomous Strike", "剧毒打击", "talent name")
@@ -23459,7 +23459,7 @@ t([[Your melee and ranged attacks leave your foes unable to focus on any complex
 		If any effect causes the target's turn to fail they fumble and injure themself, taking %0.2f physical damage.
 		If the turn loss was caused by this effect then Fumble is removed.
 		The damage dealt increases with your Cunning.
-		]], [[你的近战和远程攻击会让敌人难以集中精力进行复杂行动，使其下一次使用技能的失败几率叠加 3%%（最高 %d%% ）。
+		]], [[你的近战和远程攻击会让敌人难以集中精力进行复杂行动，使其下一次使用技能的失败几率叠加 3%%（最高 %d%%）。
 		如果任何效果导致目标该回合行动失败，对方会失手伤到自己，受到 %0.2f 点物理伤害。
 		如果此次行动失败是由笨拙效果引起的，则会移除笨拙效果。
 		伤害受灵巧加成。
@@ -23473,7 +23473,7 @@ t([[Channel raw magical energy into your melee attacks; each blow you land will 
 		The damage will improve with your Spellpower.]], [[将原始的魔法能量灌注到你的近战攻击中，你每次成功命中都会额外造成 %.2f 暗影伤害。
 		伤害受法术强度加成。]], "tformat")
 t("Shadow Cunning", "影之狡诈", "talent name")
-t("Your preparations give you greater magical capabilities. You gain a bonus to Spellpower equal to %d%% of your Cunning (Current bonus: %d).", "充分的准备提升了你的施法能力，法术强度增加灵巧值的 %d%% （当前加成： %d）。", "tformat")
+t("Your preparations give you greater magical capabilities. You gain a bonus to Spellpower equal to %d%% of your Cunning (Current bonus: %d).", "充分的准备提升了你的施法能力，法术强度增加灵巧值的 %d%%（当前加成： %d）。", "tformat")
 t("Shadow Feed", "暗影充能", "talent name")
 t([[You draw energy from the depths of the shadows.
 		While sustained, you regenerate %0.2f mana per turn, and your physical and spell attack speed increases by %0.1f%%.]], [[你学会从暗影中汲取能量。
@@ -23505,7 +23505,7 @@ t([[Enters stealth mode (power %d, based on Cunning), making you harder to detec
 		Any non-instant, non-movement action will break stealth if not otherwise specified.
 
 		Enemies uncertain of your location will still make educated guesses at it.
-		While stealthed, enemies cannot share information about your location with each other and will be delayed in telling their allies that you exist at all.]], [[进入潜行模式（潜行强度 %d ，基于灵巧），让你更难被察觉。
+		While stealthed, enemies cannot share information about your location with each other and will be delayed in telling their allies that you exist at all.]], [[进入潜行模式（潜行强度 %d，基于灵巧），让你更难被察觉。
 		如果潜行成功（每回合重新判定），敌人将无法确切知晓你的位置，甚至可能根本注意不到你。
 		潜行会使光照范围降至 0，夜视范围增加 3，且装备重甲或板甲时无法生效。
 		如果半径 %d %s 内有能看见你的敌人，你无法进入潜行。
@@ -23519,14 +23519,14 @@ t([[You know how to make the most out of being unseen.
 		Your critical multiplier against targets that cannot see you is increased by up to %d%%. (You must be able to see your target and the bonus is reduced from its full value at range 3 to 0 at range 10.)
 		Also, after exiting stealth for any reason, the critical multiplier persists for %d turns (with no range limitation).]], [[你深谙如何充分发挥隐匿的优势。
 		潜行状态下攻击时，若目标在命中前一刻仍未发现你，该次攻击必定暴击。（即使目标察觉到你，你的法术和精神攻击仍会暴击。）
-		对看不见你的目标，暴击伤害最高提高 %d%% 。（你必须能看见目标，且该加成随距离衰减：3 格内为满额，至 10 格时降至 0。）
+		对看不见你的目标，暴击伤害最高提高 %d%%。（你必须能看见目标，且该加成随距离衰减：3 格内为满额，至 10 格时降至 0。）
 		此外，无论因何原因脱离潜行，该暴击伤害加成仍会持续 %d 回合（不受距离限制）。]], "tformat")
 t("Soothing Darkness", "黑暗亲和", "talent name")
 t([[You have a special affinity for darkness and shadows.
 		When standing in an unlit grid, the minimum range to your foes for activating stealth or for maintaining it after a Shadow Dance is reduced by %d.
 		While stealthed, your life regeneration is increased by %0.1f (based on your Cunning) and your stamina regeneration is increased by %0.1f.  The regeneration effects persist for %d turns after exiting stealth, with 5 times the normal rate.]], [[你对黑暗和阴影有特殊的亲和力。
 		站在未照明的地格中时，激活潜行或在暗影之舞结束后维持潜行所要求的敌人最小距离减少 %d 格。
-		潜行时，生命回复提高 %0.1f （基于灵巧），体力回复提高 %0.1f。 退出潜行后，这些回复效果仍会以五倍强度持续 %d 回合。]], "tformat")
+		潜行时，生命回复提高 %0.1f（基于灵巧），体力回复提高 %0.1f。 退出潜行后，这些回复效果仍会以五倍强度持续 %d 回合。]], "tformat")
 t("Shadow Dance", "暗影之舞", "talent name")
 t([[Your mastery of stealth allows you to vanish from sight at any time.
 		You automatically enter stealth and cause it to not break from unstealthy actions for %d turns.]], [[你对潜行的精通让你能够随时从视野中消失。
@@ -23558,8 +23558,8 @@ t([[You have an enhanced sense of self preservation, and your keen intuition all
 		You also gain an additional chance (at your normal save %+d, effective) to resist detrimental status effects that can be resisted.
 		The detection and additional save chance improve with Cunning.]], [[你拥有更敏锐的自保本能，过人的直觉让你能察觉他人忽略的危险。
 		你侦测陷阱的能力提升了（ +%d 点侦测强度）。
-		对你发动的暴击，其暴击额外伤害降低 %0.1f%% ；攻击者因未被你看见而获得的伤害加成降低 %d%% 。
-		对于可以豁免的负面效果，若豁免失败，你还有一次额外的抵抗机会（有效豁免值为正常豁免 %+d ）。
+		对你发动的暴击，其暴击额外伤害降低 %0.1f%%；攻击者因未被你看见而获得的伤害加成降低 %d%%。
+		对于可以豁免的负面效果，若豁免失败，你还有一次额外的抵抗机会（有效豁免值为正常豁免 %+d）。
 		侦测强度和额外豁免几率随灵巧提升。]], "tformat")
 t("Disarm Trap", "解除陷阱", "talent name")
 t("#CADET_BLUE#Disarm A Trap: (direction keys to select where to disarm, shift+direction keys to move freely)", "#CADET_BLUE#解除陷阱：（方向键选择解除方向，Shift+方向键可以移动）", "log")
@@ -23674,7 +23674,7 @@ A trap with a primed trigger gains %+d%% effectiveness (replacing the normal bon
 		已知可加装启动机关的陷阱：
 %s
 
-带有特殊启动机关的陷阱强度增加 %+d%% （取代陷阱专精的加成），有 %d%% 几率不破坏潜行。
+带有特殊启动机关的陷阱强度增加 %+d%%（取代陷阱专精的加成），有 %d%% 几率不破坏潜行。
 #YELLOW#当前选择的陷阱：%s#LAST#]], "tformat")
 t("Springrazor Trap", "刀锋陷阱", "talent name")
 t("springrazor trap", "刀锋陷阱", "_t")
@@ -23863,7 +23863,7 @@ Each point in Bloodstained talents reduces the amount of damage you take from bl
 t("Blood Rage", "血腥暴怒", "talent name")
 t([[Cut into an enemy and twist the blade, dealing %d%% damage and increasing the intensity of their existing bleed effects by %d%%.
 
-Each point in Bloodstained talents reduces the amount of damage you take from bleed effects by 2%%]], [[将刀刃刺入敌人体内并拧转，造成 %d%% 伤害，并使其现有流血效果的强度提高 %d%% 。
+Each point in Bloodstained talents reduces the amount of damage you take from bleed effects by 2%%]], [[将刀刃刺入敌人体内并拧转，造成 %d%% 伤害，并使其现有流血效果的强度提高 %d%%。
 
 每一点血染系技能使你受到的流血伤害减少 2%%。]], "tformat")
 t("Blood Bath", "血洗", "talent name")
@@ -23875,7 +23875,7 @@ Each point in Bloodstained talents reduces the amount of damage you take from bl
 t("Blood Thirst", "嗜血狂魔", "talent name")
 t([[Your hunger for violence and suffering sustains you.  All damage you do heals you for a portion of the damage done, from %d%% (at 0 Hate to) %d%% (at max Hate).  You can recover no more than 1/6 of your max life each turn this way.
 
-Each point in Bloodstained talents reduces the amount of damage you take from bleed effects by 2%%]], [[你对暴力与痛苦的渴求维系着你的生命。你造成的所有伤害都会按 %d%% （0 仇恨）至 %d%% （满仇恨）的比例为你回复生命。每回合通过这种方式最多回复你最大生命值的 1/6。
+Each point in Bloodstained talents reduces the amount of damage you take from bleed effects by 2%%]], [[你对暴力与痛苦的渴求维系着你的生命。你造成的所有伤害都会按 %d%%（0 仇恨）至 %d%%（满仇恨）的比例为你回复生命。每回合通过这种方式最多回复你最大生命值的 1/6。
 
 每一点血染系技能使你受到的流血伤害减少 2%%。]], "tformat")
 
@@ -23886,7 +23886,7 @@ t("Shared Agony", "共享痛苦", "talent name")
 t("%s(%d shared agony)#LAST#", "%s(%d 共享痛苦)#LAST#", "tformat")
 t([[You displace %d%% of any damage you receive onto a random bleeding enemy within range 5. This redirected damage is amplified by %d%%.
 
-#{italic}#All living things are linked by blood. It is one river, flowing through all.#{normal}#]], [[你将所受伤害的 %d%% 转移至 5 格内随机一名流血敌人身上。转移过去的伤害会变为原来的 %d%% 。
+#{italic}#All living things are linked by blood. It is one river, flowing through all.#{normal}#]], [[你将所受伤害的 %d%% 转移至 5 格内随机一名流血敌人身上。转移过去的伤害会变为原来的 %d%%。
 
 #{italic}#一切生灵皆因鲜血相连。那是同一条大河，奔流于万物之中。#{normal}#]], "tformat")
 t("Splatter Sigils", "溅射咒印", "talent name")
@@ -23905,7 +23905,7 @@ t([[When you kill an enemy, their death forms a cursed magical pattern on the gr
 t("Mark of the Vampire", "吸血鬼印记", "talent name")
 t([[Dooms all enemies within a radius 2 ball for 20 turns. Each time an affected target uses a talent, it takes %0.2f physical damage as its life is drawn out. In addition, any bleed applied to the target will have its power increased by %d%%.
 							The damage will increase with your Spellpower.
-							The chance to apply will increase with your Spellpower.]], [[对半径 2 格球形范围内的敌人降下劫数，持续 20 回合。受影响的目标每次使用技能时，都会因生命被抽离而受到 %0.2f 物理伤害。此外，施加到目标身上的任何流血效果强度都会提高 %d%% 。
+							The chance to apply will increase with your Spellpower.]], [[对半径 2 格球形范围内的敌人降下劫数，持续 20 回合。受影响的目标每次使用技能时，都会因生命被抽离而受到 %0.2f 物理伤害。此外，施加到目标身上的任何流血效果强度都会提高 %d%%。
 							伤害受法术强度加成。
 							异常状态施加概率受法术强度加成。]], "tformat")
 t("Rosebloom", "血绽", "talent name")
@@ -23962,7 +23962,7 @@ t("Dark Gifts", "黑暗礼物", "talent name")
 t([[Your curses bring you dark gifts. Unlocks bonus level %d effects on all of your curses, allowing you to gain that effect when the power level of your curse reaches that level. At talent level 5, the luck penalty of cursed effects is reduced to 1.
 		Talent levels above 5 add bonus power levels to your curses, increasing their effects (currently %0.1f).]], [[你的诅咒为你带来黑暗的馈赠。解锁所有诅咒的第 %d 级效果，当诅咒达到该强度等级时即可生效。
 		技能达到 5 级时，诅咒带来的幸运惩罚降至 1。
-		技能超过 5 级时，为所有诅咒提供额外的强度等级，增强其效果（当前增加 %0.1f ）。]], "tformat")
+		技能超过 5 级时，为所有诅咒提供额外的强度等级，增强其效果（当前增加 %0.1f）。]], "tformat")
 t("Ruined Earth", "毁灭大地", "talent name")
 t("Curse the earth around you in a radius of %d for %d turns. Any who stand upon it are weakened, reducing the damage they inflict by %d%%", [[诅咒你周围半径 %d 格范围的大地，持续 %d 回合。任何站在这片大地上的目标都会陷入虚弱，造成的伤害减少 %d%%。]], "tformat")
 t("Choose Cursed Sentry", "选择诅咒护卫", "talent name")
@@ -24000,7 +24000,7 @@ t("You have learned to hold onto your hate and use your suffering to fuel your b
 		凡是受到伤害的回合，你造成的伤害都会提高，5 回合后达到上限 +%d%%。
 		若有回合未受到伤害，该增益效果便会降低。]], "tformat")
 t("Grim Resolve", "冷酷决心", "talent name")
-t("You rise to meet the pain that others would inflict on you. Every turn you take damage, your Strength and Willpower increase until they reach a maximum of +%d after 5 turns. Any turn in which you do not take damage will reduce the bonus. While in effect, your body also has a %d%% chance to overcome poisons and diseases each turn.", [[你迎难而上，直面他人施加的痛苦。每回合受到伤害时，你的力量和意志都会提高，5 回合后达到上限 +%d 。
+t("You rise to meet the pain that others would inflict on you. Every turn you take damage, your Strength and Willpower increase until they reach a maximum of +%d after 5 turns. Any turn in which you do not take damage will reduce the bonus. While in effect, your body also has a %d%% chance to overcome poisons and diseases each turn.", [[你迎难而上，直面他人施加的痛苦。每回合受到伤害时，你的力量和意志都会提高，5 回合后达到上限 +%d。
 		若有回合未受到伤害，该增益效果会降低。
 		此效果生效期间，每回合你有 %d%% 的几率清除身上的毒素和疾病效果。]], "tformat")
 
@@ -24102,7 +24102,7 @@ t([[Creeping dark slowly spreads from the target location and %d spots in a radi
 		伤害随精神强度提高。你对任何进入你的黑暗之雾的目标额外造成 +%d%% 伤害。]], "tformat")
 t("Dark Vision", "黑暗视觉", "talent name")
 t([[Your eyes penetrate the darkness to find anyone that may be hiding there. This allows you to see through creeping darkness out to a radius of %d. You can also find your way through the darkness with greater speed (+%d%% movement into creeping darkness).
-		You do +%d%% damage to anything that has entered your creeping dark.]], [[你的目光穿透黑暗，洞悉藏身其中的敌人。你的视线可以穿透黑暗之雾，看清半径 %d 格范围，同时你能更快地穿行其中（移入黑暗之雾所在的格子时，移动速度提高 %d%% ）。
+		You do +%d%% damage to anything that has entered your creeping dark.]], [[你的目光穿透黑暗，洞悉藏身其中的敌人。你的视线可以穿透黑暗之雾，看清半径 %d 格范围，同时你能更快地穿行其中（移入黑暗之雾所在的格子时，移动速度提高 %d%%）。
 		你对任何进入你黑暗之雾的目标造成 +%d%% 伤害。]], "tformat")
 t("Dark Torrent", "黑暗迸发", "talent name")
 t([[Sends a torrent of searing darkness through your foes, doing %d darkness damage. There is a 25%% chance the rushing darkness will blind them for 3 turns and cause them to lose track of their target.
@@ -24133,7 +24133,7 @@ t("Harass Prey", "袭扰猎物", "talent name")
 t("#F53CBE#%s's %s is disrupted!", "#F53CBE#%s的%s中断了！", "logSeen")
 t([[Harass your stalked victim with two quick attacks for %d%% (at 0 Hate) to %d%% (at 100+ Hate) damage each. Each attack that scores a hit disrupts one talent, rune or infusion for %d turns. Your opponent will be unnerved by the attacks, reducing the damage they deal by %d%% for %d turns.
 
-		This talent will also attack with your shield, if you have one equipped.]], [[以两次迅疾的攻击折磨你追踪的目标，每次造成 %d%% （0 仇恨）～ %d%% （100+ 仇恨）伤害。每次命中都会干扰目标的一项技能、纹身或符文，持续 %d 回合。目标会因你的攻势而心神动摇，造成的伤害降低 %d%% ，持续 %d 回合。
+		This talent will also attack with your shield, if you have one equipped.]], [[以两次迅疾的攻击折磨你追踪的目标，每次造成 %d%%（0 仇恨）～ %d%%（100+ 仇恨）伤害。每次命中都会干扰目标的一项技能、纹身或符文，持续 %d 回合。目标会因你的攻势而心神动摇，造成的伤害降低 %d%%，持续 %d 回合。
 
 		如果你装备了盾牌，这一技能也会用盾牌进行攻击。]], "tformat")
 t("Beckon", "引诱思维", "talent name")
@@ -24170,8 +24170,8 @@ t([[Instill fear in your foes within %d radius of a target location dealing %0.2
 
 		可能的恐惧效果如下：
 		#ORANGE#妄想症：#LAST# 目标有 %d%% 几率对附近生物发动物理攻击，无论敌友。如果攻击命中，被攻击者也会陷入妄想症。
-		#ORANGE#绝望：#LAST# 精神伤害抗性、精神豁免、护甲值和闪避各降低 %d 。
-		#ORANGE#惊惧：#LAST# 每回合受到 %0.2f 精神和 %0.2f 暗影伤害，技能冷却时间增加 %d%% 。
+		#ORANGE#绝望：#LAST# 精神伤害抗性、精神豁免、护甲值和闪避各降低 %d。
+		#ORANGE#惊惧：#LAST# 每回合受到 %0.2f 精神和 %0.2f 暗影伤害，技能冷却时间增加 %d%%。
 		#ORANGE#恶灵缠身：#LAST# 目标每有一个负面精神效果，每回合便受到 %0.2f 精神和 %0.2f 暗影伤害。
 		]], "tformat")
 t("Heighten Fear", "恐惧加深", "talent name")
@@ -24199,7 +24199,7 @@ t("%s was blasted back %d spaces!", "%s被击退%d格！", "logSeen")
 t([[Focusing your hate, you strike your foe with unseen force for %d damage and %d knockback.
 		In addition, your ability to channel force with this talent increases all critical damage by %d%% (currently: %d%%)
 		Damage increases with your Mindpower.]], [[凝聚你的仇恨，以无形之力打击敌人，造成 %d 点伤害并击退 %d 格。
-		此外，你引导力量的能力使所有暴击伤害提高 %d%% （当前： %d%% ）。
+		此外，你引导力量的能力使所有暴击伤害提高 %d%%（当前： %d%%）。
 		伤害受精神强度加成。]], "tformat")
 t("Deflection", "念力折射", "talent name")
 t("Deflection (%d)", "念力折射 (%d)", "tformat")
@@ -24213,13 +24213,13 @@ t("Blast", "怒火爆炸", "talent name")
 t([[You rage coalesces at a single point, and then explodes outward, blasting enemies within a radius of %d in all directions. The blast causes %d damage and %d knockback at the center, that decreases with distance. Anyone caught in the explosion will also be dazed for 3 turns.
 		In addition, your ability to channel force with this talent increases all critical damage by %d%% (currently: %d%%)
 		Damage increases with your Mindpower.]], [[你的愤怒汇聚于一点，随后向外爆发，轰击半径 %d 格内四面八方的敌人。爆炸中心造成 %d 点伤害并击退 %d 格，击退距离随距爆心越远而递减。爆炸范围内的所有生物还会被眩晕 3 回合。
-		此外，你借此技能引导力量的能力会使所有暴击伤害提高 %d%% （当前： %d%% ）。
+		此外，你借此技能引导力量的能力会使所有暴击伤害提高 %d%%（当前： %d%%）。
 		伤害受精神强度加成。]], "tformat")
 t("Unseen Force", "无形之力", "talent name")
 t([[Your fury becomes an unseen force that randomly lashes out at foes around you. For %d turns you strike %d (%d%% chance for %d) nearby target(s) within range %d doing %d damage and %d knockback. The number of extra strikes increases at higher talent levels.
 		In addition, your ability to channel force with this talent increases all critical damage by %d%% (currently: %d%%)
-		Damage increases with your Mindpower.]], [[你的愤怒化作一股无形之力，随机猛烈鞭笞周围的敌人。在 %d 回合内，你每回合攻击 %d 个（ %d%% 几率攻击 %d 个）半径 %d 格内的敌人，造成 %d 点伤害并击退 %d 格。额外攻击次数随技能等级提升。
-		此外，你借此技能引导力量的能力会使所有暴击伤害提高 %d%% （当前： %d%% ）。
+		Damage increases with your Mindpower.]], [[你的愤怒化作一股无形之力，随机猛烈鞭笞周围的敌人。在 %d 回合内，你每回合攻击 %d 个（%d%% 几率攻击 %d 个）半径 %d 格内的敌人，造成 %d 点伤害并击退 %d 格。额外攻击次数随技能等级提升。
+		此外，你借此技能引导力量的能力会使所有暴击伤害提高 %d%%（当前： %d%%）。
 		伤害受精神强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -24244,12 +24244,12 @@ t([[Enhance your Gesture of Pain with a malicious curse that causes any victim t
 		]], "tformat")
 t("Gesture of Power", "力量手势", "talent name")
 t([[Enhance your mental attacks with a single gesture. You gain +%d mindpower and +%d%% chance to inflict critical damage with mind-based attacks (current chance is %d%%).
-		Requires two free or mindstar-equipped hands; does not require Gesture of Pain to be sustained.]], [[以一个手势强化你的精神攻击。你的精神强度提高 %d 点，精神类攻击的暴击几率提高 %d%% （当前为 %d%%）。
+		Requires two free or mindstar-equipped hands; does not require Gesture of Pain to be sustained.]], [[以一个手势强化你的精神攻击。你的精神强度提高 %d 点，精神类攻击的暴击几率提高 %d%%（当前为 %d%%）。
 		要求两只手均为空手或装备灵晶；无需维持痛苦手势。]], "tformat")
 t("Gesture of Guarding", "守护手势", "talent name")
 t("#F53CBE##Source# lashes back at #Target#!", "#F53CBE##Source#反击#Target#！", "logCombat")
 t([[You guard against melee damage with a sweep of your hand. So long as you can use Gestures (Requires two free or mindstar-equipped hands), you deflect up to %d damage (%0.1f%% of your best free hand melee damage) from up to %0.1f melee attack(s) each turn (based on your cunning). Deflected attacks cannot be crits.
-		If Gesture of Pain is active, you also have a %0.1f%% chance to counterattack.]], [[你挥手招架近战伤害。只要满足手势条件（双手均为空手或装备灵晶），你最多可偏斜 %d 点伤害（单手最大近战伤害的 %0.1f%% ），每回合最多偏斜 %0.1f 次近战攻击（基于灵巧）。成功偏斜的攻击不会暴击。
+		If Gesture of Pain is active, you also have a %0.1f%% chance to counterattack.]], [[你挥手招架近战伤害。只要满足手势条件（双手均为空手或装备灵晶），你最多可偏斜 %d 点伤害（单手最大近战伤害的 %0.1f%%），每回合最多偏斜 %0.1f 次近战攻击（基于灵巧）。成功偏斜的攻击不会暴击。
 		若痛苦手势处于激活状态，你还有 %0.1f%% 几率发动反击。]], "tformat")
 
 ------------------------------------------------
@@ -24267,9 +24267,9 @@ t([[A terrible gloom surrounds you, affecting all those who approach to within r
 t("Weakness", "黑暗衰竭", "talent name")
 t([[Each turn, those caught in your gloom must save against your Mindpower, or have a %d%% chance to be crippled by fear for %d turns, reducing damage they inflict by %d%%. The first time you melee strike a foe after they have been weakened will give you %d hate.
 		The chance increases with your mind speed.
-		Each point in Gloom talents increases your Mindpower (current total: %d).]], [[每回合，黑暗光环内的敌人必须以精神豁免对抗你的精神强度；若豁免失败，则有 %d%% 几率因恐惧而虚弱，持续 %d 回合，造成的伤害变化 %d%% 。你对被削弱目标的首次近战攻击可获得 %d 点仇恨值。
+		Each point in Gloom talents increases your Mindpower (current total: %d).]], [[每回合，黑暗光环内的敌人必须以精神豁免对抗你的精神强度；若豁免失败，则有 %d%% 几率因恐惧而虚弱，持续 %d 回合，造成的伤害变化 %d%%。你对被削弱目标的首次近战攻击可获得 %d 点仇恨值。
 		几率受精神速度影响。
-		黑暗光环系技能每投入 1 点，都会提高你的精神强度（当前总计： %d ）。]], "tformat")
+		黑暗光环系技能每投入 1 点，都会提高你的精神强度（当前总计： %d）。]], "tformat")
 t("Mindrot", "思维腐蚀", "talent name")
 t([[Every turn, all enemies in your gloom take %0.2f mind damage and %0.2f darkness damage.
 		This damage is increased by your global speed but only happens ever game turn.
@@ -24327,10 +24327,10 @@ t([[Upon making a critical melee attack the savagery of your predation causes a 
 		触发凶残猎手会消耗 #ffa0ff#8 点仇恨值#LAST#，且你身处诅咒瘴气中时不会触发。]], "tformat")
 t("Shrouded Hunter", "隐匿猎手", "talent name")
 t([[While shrouded in cursed miasma you gain stealth (%d power) and %d physical power.
-		The stealth power and physical power will increase with your mindpower.]], [[笼罩于诅咒瘴气中时，你获得潜行（强度 %d ）与 %d 点物理强度。
+		The stealth power and physical power will increase with your mindpower.]], [[笼罩于诅咒瘴气中时，你获得潜行（强度 %d）与 %d 点物理强度。
 		潜行强度和物理强度受精神强度加成。]], "tformat")
 t("Mark Prey", "猎杀标记", "talent name")
-t("Focus your predation on the most worthy prey. Upon entering a level for the first time, up to %d foes are marked as your prey. You gain vision of them, wherever they are. Additionally, all damage you receive from their subtype is reduced by %d%%.", "将你的猎杀欲望集中在最有价值的猎物身上。初次进入某层地图时，你会将最多 %d 个敌人标记为你的猎物。无论它们身处何地，你都能获得其视野。此外，所有与它们同子类的敌人对你造成的伤害降低 %d%% 。", "tformat")
+t("Focus your predation on the most worthy prey. Upon entering a level for the first time, up to %d foes are marked as your prey. You gain vision of them, wherever they are. Additionally, all damage you receive from their subtype is reduced by %d%%.", "将你的猎杀欲望集中在最有价值的猎物身上。初次进入某层地图时，你会将最多 %d 个敌人标记为你的猎物。无论它们身处何地，你都能获得其视野。此外，所有与它们同子类的敌人对你造成的伤害降低 %d%%。", "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/cursed/primal-magic.lua"
@@ -24378,7 +24378,7 @@ The damage increases with your Mindpower.]], [[将你的憎恨灼入目标心智
 
 伤害受精神强度加成。]], "tformat")
 t("Madness", "疯狂", "talent name")
-t("Your hateful will splinters into the minds of those you torture, breaking them down. Each time you inflict Mind damage, the victim has a %0.1f%% chance of going mad for 3 turns unless they save against your Mindpower. The madness will lower the victim's Mind resistance by %0.1f%% and cause them to become confused (50%% power), slowed (30%% power), or stunned for the duration.", "你充满仇恨的意志会刺入受折磨者的心智，令其崩溃。每当你造成精神伤害时，目标有 %0.1f%% 几率陷入疯狂 3 回合（可进行精神豁免对抗你的精神强度）。疯狂会使其精神抗性降低 %0.1f%% ，并在此期间陷入混乱（50%% 强度）、减速（30%% 强度）或震慑。", "tformat")
+t("Your hateful will splinters into the minds of those you torture, breaking them down. Each time you inflict Mind damage, the victim has a %0.1f%% chance of going mad for 3 turns unless they save against your Mindpower. The madness will lower the victim's Mind resistance by %0.1f%% and cause them to become confused (50%% power), slowed (30%% power), or stunned for the duration.", "你充满仇恨的意志会刺入受折磨者的心智，令其崩溃。每当你造成精神伤害时，目标有 %0.1f%% 几率陷入疯狂 3 回合（可进行精神豁免对抗你的精神强度）。疯狂会使其精神抗性降低 %0.1f%%，并在此期间陷入混乱（50%% 强度）、减速（30%% 强度）或震慑。", "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/cursed/rampage.lua"
@@ -24424,7 +24424,7 @@ t([[At the start of each turn, if you're bleeding, you gain %d hate.
 
 You can activate this talent to use your own life for power, bleeding yourself for a small portion of your maximum life (%0.2f damage) over the next 5 turns. This bleed cannot be resisted or removed, but can be reduced by Bloodstained.]], [[每回合开始时，若你处于流血状态，则获得 %d 点仇恨。
 
-你可以主动激活此技能，以自身生命换取力量，使自己在接下来的 5 回合内承受相当于一小部分最大生命值的流血伤害（ %0.2f 点伤害）。此流血效果无法抵抗或移除，但可被血染系技能削减。]], "tformat")
+你可以主动激活此技能，以自身生命换取力量，使自己在接下来的 5 回合内承受相当于一小部分最大生命值的流血伤害（%0.2f 点伤害）。此流血效果无法抵抗或移除，但可被血染系技能削减。]], "tformat")
 t("Self-Loathing", "自愤", "talent name")
 t([[Increases critical chance by %d%% (at all times) and critical strike power by up to %d%% (based on hate).
 
@@ -24453,7 +24453,7 @@ t("damage", "伤害", "_t")
 t("%s(%d bled out#LAST#%s)#LAST#", "%s(%d 转为流血伤害#LAST#%s)#LAST#", "tformat")
 t([[Any direct damage that exceeds %d%% of your maximum life has the excess damage converted to a shallow wound that bleeds over the next %d turns. This bleed cannot be resisted or removed, but can be reduced by Bloodstained. Extremely powerful hits (more than %d%% of your max life) are not fully converted.
 
-#{italic}#You can't just die. That would be too easy.#{normal}#]], [[当你受到超过最大生命值 %d%% 的直接伤害时，超出部分会转化为一道浅表伤口，在接下来的 %d 回合内造成流血伤害。此流血效果无法抵抗或移除，但强度可被血染系技能削减。过于猛烈的打击（超过最大生命值的 %d%% ）无法完全转化。
+#{italic}#You can't just die. That would be too easy.#{normal}#]], [[当你受到超过最大生命值 %d%% 的直接伤害时，超出部分会转化为一道浅表伤口，在接下来的 %d 回合内造成流血伤害。此流血效果无法抵抗或移除，但强度可被血染系技能削减。过于猛烈的打击（超过最大生命值的 %d%%）无法完全转化。
 
 #{italic}#你不能就这么死了，那可太轻松了。#{normal}#]], "tformat")
 -- untranslated text
@@ -24488,7 +24488,7 @@ t([[While this ability is active, you will continually call up to %d level %d sh
 		Shadows ignore %d%% of the damage dealt to them by their master.]], [[此技能激活期间，你会持续自动补充至多 %d 个等级为 %d 的阴影来协助战斗。每召唤一个阴影消耗 5 点仇恨值。阴影是脆弱的战士，它们能够：使用奥术重组治疗自己（等级 %d）， 使用闪电突袭攻击敌人（等级 %d）， 使用相位之门进行传送。
 		阴影无视主人对它们造成的 %d%% 伤害。]], "tformat")
 t("Shadow Warriors", "阴影战士", "talent name")
-t("Instill hate in your shadows, strengthening their attacks. They gain %d%% extra Accuracy and %d%% extra damage. The fury of their attacks gives them the ability to try to Dominate their foes, increasing all damage taken by that foe for 4 turns (level %d, %d%% chance at range 1). They also gain the ability to Fade when hit, avoiding all damage until their next turn (%d turn cooldown).", [[将仇恨注入你的阴影，强化它们的攻击，使其获得 %d%% 额外命中和 %d%% 额外伤害加成。狂怒的攻势使阴影能够尝试支配对手，令被支配目标受到的所有伤害提高，持续 4 回合（等级 %d ，1 格范围内有 %d%% 几率触发）。阴影同时获得消隐能力：受击时免疫所有伤害，直到下一回合开始（冷却时间 %d 回合）。]], "tformat")
+t("Instill hate in your shadows, strengthening their attacks. They gain %d%% extra Accuracy and %d%% extra damage. The fury of their attacks gives them the ability to try to Dominate their foes, increasing all damage taken by that foe for 4 turns (level %d, %d%% chance at range 1). They also gain the ability to Fade when hit, avoiding all damage until their next turn (%d turn cooldown).", [[将仇恨注入你的阴影，强化它们的攻击，使其获得 %d%% 额外命中和 %d%% 额外伤害加成。狂怒的攻势使阴影能够尝试支配对手，令被支配目标受到的所有伤害提高，持续 4 回合（等级 %d，1 格范围内有 %d%% 几率触发）。阴影同时获得消隐能力：受击时免疫所有伤害，直到下一回合开始（冷却时间 %d 回合）。]], "tformat")
 t("Shadow Mages", "阴影法师", "talent name")
 t([[Infuse magic into your shadows to give them fearsome spells. Your shadows receive a bonus of %d to their Spellpower.
 		Your shadows can strike adjacent foes with Lightning (level %d, %d%% chance at range 1).
@@ -24517,7 +24517,7 @@ t([[You slash wildly at your target for %d%% (at 0 Hate) to %d%% (at 100+ Hate) 
 		At level 3, any wound you inflict with this carries a part of your curse, reducing the effectiveness of healing by %d%% for %d turns. The effect will stack.
 		The damage multiplier increases with your Strength.
 
-		This talent will also attack with your shield, if you have one equipped.]], [[野蛮地削砍你的目标，造成 %d%% （0仇恨）至 %d%% （100+仇恨）伤害。
+		This talent will also attack with your shield, if you have one equipped.]], [[野蛮地削砍你的目标，造成 %d%%（0仇恨）至 %d%%（100+仇恨）伤害。
 		等级 3 时攻击附带诅咒，降低目标治疗效果 %d%% 持续 %d 回合，效果可叠加。
 		伤害比例受力量值加成。
 
@@ -24527,8 +24527,8 @@ t([[Assault nearby foes with 4 fast attacks for %d%% (at 0 Hate) to %d%% (at 100
 		At level 3 the intensity of your assault overwhelms anyone who is struck, reducing their Defense by %d for 4 turns.
 		The damage multiplier and Defense reduction increase with your Strength.
 
-		This talent will also attack with your shield, if you have one equipped.]], [[对附近目标发动 4 次快速攻击，每次造成 %d%% （0 仇恨值时）至 %d%% （100+ 仇恨值时）伤害。若附近有被追踪的猎物，则必定以它为目标。
-		等级 3 时，猛烈的攻势会压制每个被命中的目标，使其闪避变化 %d ，持续 4 回合。
+		This talent will also attack with your shield, if you have one equipped.]], [[对附近目标发动 4 次快速攻击，每次造成 %d%%（0 仇恨值时）至 %d%%（100+ 仇恨值时）伤害。若附近有被追踪的猎物，则必定以它为目标。
+		等级 3 时，猛烈的攻势会压制每个被命中的目标，使其闪避变化 %d，持续 4 回合。
 		伤害倍率和闪避减值受力量值加成。
 
 		如果你装备了盾牌，此技能也会用盾牌发动攻击。]], "tformat")
@@ -24538,13 +24538,13 @@ t("#Target# blocks #Source#!", "#Target#挡住了#Source#！", "logCombat")
 t("Big", "大", "_t")
 t("Medium-sized", "中", "_t")
 t("Small", "小", "_t")
-t("Charge through your opponents, attacking anyone near your path for %d%% (at 0 Hate) to %d%% (at 100+ Hate) damage. %s opponents may be knocked away from your path. You can attack a maximum of %d times, and can hit targets along your path more than once.", "冲过你的目标，攻击路径附近的所有敌人，造成 %d%% （0仇恨）至 %d%% （100+仇恨）伤害。体型为 %s 或更小的目标可能被你撞离路径。你最多可以攻击 %d 次，并且可以多次攻击路径上的同一敌人。", "tformat")
+t("Charge through your opponents, attacking anyone near your path for %d%% (at 0 Hate) to %d%% (at 100+ Hate) damage. %s opponents may be knocked away from your path. You can attack a maximum of %d times, and can hit targets along your path more than once.", "冲过你的目标，攻击路径附近的所有敌人，造成 %d%%（0仇恨）至 %d%%（100+仇恨）伤害。体型为 %s 或更小的目标可能被你撞离路径。你最多可以攻击 %d 次，并且可以多次攻击路径上的同一敌人。", "tformat")
 t("Cleave", "分裂攻击", "talent name")
 t("#Source# cleaves through #Target#!", "#Source#劈中了#Target#！", "logCombat")
 t([[While active, every swing of your weapon strikes strikes other adjacent enemies for %d%% (at 0 hate) to %d%% (at 100 hate) physical damage. The recklessness of your attacks brings you bad luck (luck -3).
 		Cleave, Repel and Surge cannot be active simultaneously, and activating one will place the others in cooldown.
 		Cleave will deal 25%% additional damage while using a two-handed weapon.
-		The Cleave damage increases with your Strength.]], [[激活时，你的每次武器攻击都会同时攻击另一个相邻敌人，造成 %d%% （0 仇恨值）到 %d%% （100 仇恨值）的物理伤害。如此不顾一切的杀戮会带给你厄运（幸运 -3）。
+		The Cleave damage increases with your Strength.]], [[激活时，你的每次武器攻击都会同时攻击另一个相邻敌人，造成 %d%%（0 仇恨值）到 %d%%（100 仇恨值）的物理伤害。如此不顾一切的杀戮会带给你厄运（幸运 -3）。
 		分裂攻击、无所畏惧和杀意涌动不能同时开启，并且激活一个也会使另外两个进入冷却。
 		当使用双手武器时，分裂攻击会造成 25%% 的额外伤害。
 		分裂攻击伤害受力量值加成。]], "tformat")
@@ -24569,7 +24569,7 @@ t([[Your preternatural senses aid you in your hunt for the next victim. You sens
 t("Blindside", "闪电突袭", "talent name")
 t("The blindside fizzles!", "闪电突袭失败了！", "logSeen")
 t([[With blinding speed, you suddenly appear next to a target up to %d spaces away and attack for %d%% (at 0 Hate) to %d%% (at 100+ Hate) damage. Your sudden appearance catches everyone off-guard, giving you %d extra Defense for 1 turn.
-		The Defense boost improves with your Strength.]], [[你闪电般地出现在 %d 格范围内的敌人身边，造成 %d%% （0仇恨）～ %d%% （100+仇恨）的伤害。你闪电般的突袭让敌人猝不及防，使你获得 %d 点额外闪避，持续 1 回合。
+		The Defense boost improves with your Strength.]], [[你闪电般地出现在 %d 格范围内的敌人身边，造成 %d%%（0仇恨）～ %d%%（100+仇恨）的伤害。你闪电般的突袭让敌人猝不及防，使你获得 %d 点额外闪避，持续 1 回合。
 		闪避值受力量值加成。]], "tformat")
 t("Repel", "无所畏惧", "talent name")
 t([[Rather than hide from the onslaught, you face down every threat. While active you have a %d%% chance of repelling a melee attack. The recklessness of your defense brings you bad luck (Luck -3).
@@ -24599,7 +24599,7 @@ t([[You stand in the way of magical damage. That which does not kill you will ma
 		At talent level 3, the bonus resistance may apply to 3 elements, refreshing the duration with each element added.
 		Additionally, each time you take non-physical, non-mind damage, your equilibrium will decrease and stamina increase by %0.2f.
 		The effects will increase with the greater of your Mindpower or Physical power and the bonus resistance can be a mental crit.]], [[你选择了站在魔法的对立面。未能杀死你的磨难只会令你更加强大。
-		每当你受到来自敌对目标的非物理、非精神伤害时，你对该类型伤害的抗性提高 %d%% ，持续 7 回合。
+		每当你受到来自敌对目标的非物理、非精神伤害时，你对该类型伤害的抗性提高 %d%%，持续 7 回合。
 		技能等级达到 3 级时，此抗性加成最多可同时作用于 3 种伤害类型，每新增一种都会刷新持续时间。
 		此外，每当你受到非物理、非精神伤害时，失衡值降低 %0.2f 并回复等量体力值。
 		技能效果受精神强度或物理强度中较高者加成，抗性加成可触发精神暴击。]], "tformat")
@@ -24795,7 +24795,7 @@ t("Stone Fortress", "岩石壁垒", "talent name")
 t([[When you use your Resilience of the Dwarves racial power your skin becomes so tough that it even absorbs damage from non-physical attacks.
 		Non-physical damage is reduced by %d%% of your total armour value (ignoring hardiness).
 		While this effect is not active, half of it is still applied against foes entangled by your stone vines.]], [[当你使用钢筋铁骨时，你的皮肤会变得非常坚硬，甚至能吸收非物理攻击。
-		非物理伤害减免值为你护甲总值的 %d%% （无视护甲强度）。
+		非物理伤害减免值为你护甲总值的 %d%%（无视护甲强度）。
 		钢筋铁骨未启用时，被你的岩石藤蔓缠绕的敌人对你造成的伤害仍会受到此效果一半的减免。]], "tformat")
 t("Shards", "岩石碎片", "talent name")
 t([[Sharp shards of stone grow from your shields.
@@ -24900,7 +24900,7 @@ t("@Source@ roars!", "@Source@发出咆哮！", "_t")
 t([[You let out a powerful roar that sends your foes in radius %d into utter confusion (power: %d%%) for 3 turns.
 		The sound wave is so strong, your foes also take %0.2f physical damage.
 		The damage improves with your Strength.
-		Each point in fire drake talents also increases your fire resistance by 1%%.]], [[你发出一声震耳咆哮，使半径 %d 格范围内的敌人陷入彻底的混乱（强度 %d%% ），持续 3 回合。
+		Each point in fire drake talents also increases your fire resistance by 1%%.]], [[你发出一声震耳咆哮，使半径 %d 格范围内的敌人陷入彻底的混乱（强度 %d%%），持续 3 回合。
 		强劲的声波还会使敌人受到 %0.2f 点物理伤害。
 		伤害受力量值加成。
 		每投入一点火龙系技能，你的火焰抗性也会提高 1%%。]], "tformat")
@@ -25075,7 +25075,7 @@ t([[You have gained the full power of the various drakes throughout the world, a
 		Your resistance to these elements is increased by %0.1f%% and all damage you deal with them is increased by %0.1f%% with %0.1f%% resistance penetration.
 
 		Learning this talent will add a Willpower bonus to your breath talent damage with the same scaling as Strength, effectively doubling it when the stats are equal.]], [[你获得了世界各地诸龙的完整力量，对物理、火焰、寒冷、闪电、酸性、自然、枯萎和暗影伤害兼具抗性与亲和。
-		你对这些属性的抗性提升 %0.1f%% ，造成的对应伤害提升 %0.1f%% ，并获得 %0.1f%% 抗性穿透。
+		你对这些属性的抗性提升 %0.1f%%，造成的对应伤害提升 %0.1f%%，并获得 %0.1f%% 抗性穿透。
 
 		学习此技能后，你的龙息技能伤害将在原有力量加成的基础上，额外获得等比例的意志加成；意志与力量相等时，龙息伤害相当于翻倍。]], "tformat")
 
@@ -25096,12 +25096,12 @@ t([[Your body is more like that of an ooze, you can split into two for %d turns.
 t([[Improve your fungus to allow it to take a part of any healing you receive and improve it.
 		Each time you are healed you get a regeneration effect for 6 turns that heals you of %d%% of the direct heal you received.
 		The effect will increase with your Mindpower.]], [[强化你的真菌，使其能汲取你所受的部分治疗并加以增幅。
-		每当你受到治疗时，你会获得一个持续 6 回合的回复效果，回复量为你所受直接治疗量的 %d%% 。
+		每当你受到治疗时，你会获得一个持续 6 回合的回复效果，回复量为你所受直接治疗量的 %d%%。
 		效果受精神强度加成。]], "tformat")
 t([[Both of you swap place in an instant, creatures attacking one will target the other.
 		While swaping you briefly merge together, boosting all your nature and acid damage by %d%% for 6 turns and healing you for %d.
 		Damage and healing increase with Mindpower.]], [[你和分裂体瞬间互换位置，原本攻击其中一方的敌人会转而攻击另一方。
-		交换位置时，双方会短暂融合，使你的自然和酸性伤害提高 %d%% ，持续 6 回合，同时为你恢复 %d 点生命值。
+		交换位置时，双方会短暂融合，使你的自然和酸性伤害提高 %d%%，持续 6 回合，同时为你恢复 %d 点生命值。
 		伤害和治疗量受精神强度加成。]], "tformat")
 t("Indiscernible Anatomyblabla", "无定形躯体", "talent name")
 t([[Your body's internal organs are melted together, making it much harder to suffer critical hits.
@@ -25158,7 +25158,7 @@ t([[Instantly grow a moss circle of radius %d at your feet.
 		Moss talents are instant but place all other moss talents on cooldown for 3 turns.
 		The damage will increase with your Mindpower.]], [[在你脚下半径 %d 格的范围内瞬间长出一片苔藓。
 		苔藓每回合对范围内的敌人造成 %0.2f 点自然伤害。
-		这种苔藓又厚又黏，经过的敌人移动速度降低 %d%% ，并有 %d%% 概率被定身 4 回合。
+		这种苔藓又厚又黏，经过的敌人移动速度降低 %d%%，并有 %d%% 概率被定身 4 回合。
 		苔藓持续 %d 回合。
 		苔藓系技能为瞬发，但会让其他苔藓系技能进入 3 回合冷却。
 		伤害受精神强度加成。]], "tformat")
@@ -25194,7 +25194,7 @@ t([[Instantly grow a moss circle of radius %d at your feet.
 		Moss talents are instant but place all other moss talents on cooldown for 3 turns.
 		The damage will increase with your Mindpower.]], [[在你脚下半径 %d 格的范围内瞬间长出一片苔藓。
 		苔藓每回合对范围内的敌人造成 %0.2f 点自然伤害。
-		这种苔藓沾满奇异的液体，每回合有 %d%% 概率使范围内的敌人混乱 2 回合（混乱强度 %d%% ）。
+		这种苔藓沾满奇异的液体，每回合有 %d%% 概率使范围内的敌人混乱 2 回合（混乱强度 %d%%）。
 		苔藓持续 %d 回合。
 		苔藓系技能为瞬发，但会让其他苔藓系技能进入 3 回合冷却。
 		伤害受精神强度加成。]], "tformat")
@@ -25244,7 +25244,7 @@ t([[You temporarily merge with your mucus, cleansing yourself of %d physical or 
 		You can then reemerge on any tile within sight and range that is also covered by mucus.
 		This is quick, performed in only %d%% of the normal time, but you must be in contact with your mucus.]], [[你暂时与自己的黏液融为一体，清除身上 %d 个物理或魔法负面效果。
 		随后，你可以从视野和射程内任意被黏液覆盖的格子中重新现身。
-		你必须站在自己的黏液上才能使用该技能，行动耗时仅为通常的 %d%% 。]], "tformat")
+		你必须站在自己的黏液上才能使用该技能，行动耗时仅为通常的 %d%%。]], "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/gifts/ooze.lua"
@@ -25415,7 +25415,7 @@ t([[You transform into pure lightning, moving %d%% faster for %d game turns.
 		Any actions other than moving will stop this effect.
 		Note: since you will be moving very fast, game turns will pass very slowly.
 		Levels in Lightning Speed additionally raises your Movement Speed by %d%%, passively.
-		Each point in storm drake talents also increases your lightning resistance by 1%%.]], [[你化身为纯粹的闪电，移动速度提高 %d%% ，持续 %d 回合。
+		Each point in storm drake talents also increases your lightning resistance by 1%%.]], [[你化身为纯粹的闪电，移动速度提高 %d%%，持续 %d 回合。
 		同时提供 30%% 物理抗性和 100%% 闪电抗性。
 		除移动外，任何行动都会中止此效果。
 		注意：由于你的移动速度极快，游戏回合的流逝会显得非常缓慢。
@@ -25428,7 +25428,7 @@ t("#PURPLE#%d STATIC#LAST#", "#PURPLE#%d 静电#LAST#", "tformat")
 t([[Generate an electrical field around you in a radius of %d. Any creature caught inside will lose up to %0.1f%% of its current life (%0.1f%% if the target is Elite or Rare, %0.1f%% if the target is a Unique or Boss, and %0.1f%% if they are an Elite Boss.). This life drain is irresistable, but can be saved against with physical save.
 		Additionally, it will deal %0.2f lightning damage afterwards, regardless of target rank.
 		Current life loss and lightning damage will increase with your Mindpower, and the lightning damage element can critically hit with mental critical chances.
-		Each point in storm drake talents also increases your lightning resistance by 1%%.]], [[在半径 %d 范围内制造静电力场。范围内所有生物至多损失其当前生命的 %0.1f%% （精英或稀有为 %0.1f%%， 史诗或 Boss 为 %0.1f%%， 精英 Boss 为 %0.1f%%）。 该生命吸取无视伤害抗性，但可通过物理豁免抵御。
+		Each point in storm drake talents also increases your lightning resistance by 1%%.]], [[在半径 %d 范围内制造静电力场。范围内所有生物至多损失其当前生命的 %0.1f%%（精英或稀有为 %0.1f%%， 史诗或 Boss 为 %0.1f%%， 精英 Boss 为 %0.1f%%）。 该生命吸取无视伤害抗性，但可通过物理豁免抵御。
 		随后，无论目标阶级如何，都会再受到 %0.2f 闪电伤害。
 		当前生命损失和闪电伤害随精神强度提高；闪电伤害可按精神暴击率暴击。
 		每投入 1 点雷龙系技能，还会使你的闪电伤害抗性提高 1%%。]], "tformat")
@@ -25452,7 +25452,7 @@ t("@Source@ breathes lightning!", "@Source@呼出闪电！", "_t")
 t("%s resists the stun!", "%s抵抗了震慑！", "logSeen")
 t([[You breathe lightning in a frontal cone of radius %d. Any target caught in the area will take %0.2f to %0.2f lightning damage (%0.2f average) and be stunned for 3 turns.
 		The damage will increase with your Strength, and the critical chance is based on your Mental crit rate, and the Stun apply power is based on your Mindpower.
-		Each point in storm drake talents also increases your lightning resistance by 1%%.]], [[你在前方 %d 格锥形范围内喷出闪电。范围内的目标会受到 %0.2f ～ %0.2f 闪电伤害（平均 %0.2f ），并被震慑 3 回合。
+		Each point in storm drake talents also increases your lightning resistance by 1%%.]], [[你在前方 %d 格锥形范围内喷出闪电。范围内的目标会受到 %0.2f ～ %0.2f 闪电伤害（平均 %0.2f），并被震慑 3 回合。
 		伤害受力量值加成，暴击率基于你的精神暴击率，震慑施加强度基于你的精神强度。
 		每点雷龙系天赋还会使你的闪电抗性提高 1%%。]], "tformat")
 
@@ -25549,10 +25549,10 @@ t([[Destroys one of your summons, making it detonate in radius of %d.
 		- 雾凇：爆裂成一团冰球，造成 %d 寒冰伤害，可能冰冻受伤敌人。
 		- 火龙：爆裂成一片持续燃烧的火焰，每回合造成 %d 伤害。
 		- 战争猎犬：爆裂出四溅的利刃，割伤周围所有生物，在 6 回合内每回合造成 %0.1f 流血伤害。
-		- 果冻怪：爆裂成一团减速黏液，造成 %d 自然伤害，并使敌人减速 %0.1f%% 。
-		- 米诺陶：使敌人混乱 5 回合（强度 %d%% ）。
+		- 果冻怪：爆裂成一团减速黏液，造成 %d 自然伤害，并使敌人减速 %0.1f%%。
+		- 米诺陶：使敌人混乱 5 回合（强度 %d%%）。
 		- 岩石傀儡：使周围所有友方单位获得 %d 护甲值和 %d%% 护甲强度，持续 5 回合。
-		- 乌龟：为所有友方单位提供甲壳护盾，使全抗性提升 %d%% ，持续 5 回合。
+		- 乌龟：为所有友方单位提供甲壳护盾，使全抗性提升 %d%%，持续 5 回合。
 		- 蜘蛛：将所有敌人击退 %d 格。
 		此外，随机一个召唤技能会立刻冷却完毕。
 		引爆产生的负面效果不会波及你或你的其他召唤兽。
@@ -25759,7 +25759,7 @@ t([[You focus yourself on nature, allowing you to summon natural creatures much 
 		每次召唤都会使疯狂召唤的剩余持续时间减少 1 回合。]], "tformat")
 t("Pheromones", "信息素", "talent name")
 t([[Mark a creature with pheromones, signalling to all of your summons within %d tiles to shift aggression towards the marked creature for %d turns. Marked targets will receive %d%% increased damage from your summons and your summons will change target to it.
-		The increased damage from your summons will increase with your Mindpower]], [[用信息素标记一个生物，向其周围 %d 格内的所有召唤物发出信号，令它们转而攻击该目标，持续 %d 回合。你的召唤物对该目标造成的伤害提高 %d%% ，并会集火攻击它。
+		The increased damage from your summons will increase with your Mindpower]], [[用信息素标记一个生物，向其周围 %d 格内的所有召唤物发出信号，令它们转而攻击该目标，持续 %d 回合。你的召唤物对该目标造成的伤害提高 %d%%，并会集火攻击它。
 		召唤物的伤害加成受精神强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -25988,12 +25988,12 @@ t([[Inflicts %0.2f temporal damage.  If your target survives, it will be sent %d
 		注意，干扰时空连续体可能产生无法预料的后果。]], "tformat")
 t("%0.2f temporal damage, removed from time %d turns", "%0.2f 时空伤害；移出时间 %d 回合", "tformat")
 t("Rune: Blink", "符文：闪烁", "talent name")
-t("Activate the rune to teleport up to %d spaces within line of sight.  Afterwards you stay out of phase for %d turns. In this state all new negative status effects duration is reduced by %d%%, your defense is increased by %d and all your resistances by %d%%.", "激活符文，传送至视野中 %d 格内的指定位置。之后你会脱离现实 %d 回合。在此状态下，新施加的负面效果持续时间减少 %d%% ，闪避增加 %d ，全体伤害抗性增加 %d%% 。", "tformat")
+t("Activate the rune to teleport up to %d spaces within line of sight.  Afterwards you stay out of phase for %d turns. In this state all new negative status effects duration is reduced by %d%%, your defense is increased by %d and all your resistances by %d%%.", "激活符文，传送至视野中 %d 格内的指定位置。之后你会脱离现实 %d 回合。在此状态下，新施加的负面效果持续时间减少 %d%%，闪避增加 %d，全体伤害抗性增加 %d%%。", "tformat")
 t("range %d; phase %d; cd %d", "范围 %d； 相位 %d； 冷却 %d", "tformat")
 t("Rune: Ethereal", "符文：虚幻", "talent name")
 t([[Activate the rune to become ethereal for %d turns.
 		While ethereal all damage you deal is reduced by %d%%, you gain %d%% all resistance, you move %d%% faster, and you are invisible (power %d).]], [[激活符文，使你进入虚幻状态，持续 %d 回合。
-		在虚幻状态下，你造成的伤害减少 %d%% ，获得 %d%% 全体伤害抗性，移动速度提升 %d%% ，并进入隐形状态（强度 %d ）。]], "tformat")
+		在虚幻状态下，你造成的伤害减少 %d%%，获得 %d%% 全体伤害抗性，移动速度提升 %d%%，并进入隐形状态（强度 %d）。]], "tformat")
 t("power %d; resist %d%%; move %d%%; dur %d; cd %d", "强度 %d; 抗性 %d%%; 移动 %d%%; 持续 %d; 冷却 %d", "tformat")
 t("Rune: Stormshield", "符文：风暴护盾", "talent name")
 t([[Activate the rune to summon a protective storm around you for %d turns.
@@ -26059,7 +26059,7 @@ t("Activate the rune to increase your global speed by %d%% for %d turns.", "激�
 t("speed %d%% for %d turns", "加速 %d%%; 持续 %d", "tformat")
 t("Rune: Vision", "符文：视野", "talent name")
 t([[Activate the rune to get a vision of the area surrounding you (%d radius) and to allow you to see invisible and stealthed creatures (power %d) for %d turns.
-		Your mind will become more receptive for %d turns, allowing you to sense any %s around.]], [[激活这个符文可洞察周围区域（范围 %d 格），并看破隐身和潜行生物（强度 %d ），持续 %d 回合。
+		Your mind will become more receptive for %d turns, allowing you to sense any %s around.]], [[激活这个符文可洞察周围区域（范围 %d 格），并看破隐身和潜行生物（强度 %d），持续 %d 回合。
 		你的精神也会变得更加敏锐，持续 %d 回合，使你能感知到周围的任何 %s。]], "tformat", {1,2,3,4,5})
 t("radius %d; dur %d; see %s", "范围 %d; 持续 %d; 感知 %s", "tformat")
 t("Rune: Phase Door", "符文：相位之门", "talent name")
@@ -26078,13 +26078,13 @@ t([[Activate the rune to fire a beam of lightning, doing %0.2f to %0.2f lightnin
 t("%d lightning damage", "%d 闪电伤害", "tformat")
 t("Infusion: Insidious Poison", "纹身：阴险毒素", "talent name")
 t([[Activate the infusion to spit a bolt of poison doing %0.2f nature damage per turn for 7 turns, and reducing the target's healing received by %d%%.
-		The sudden stream of natural forces also strips you of one random detrimental magical effect.]], [[激活这个纹身会发射一枚毒液弹，每回合造成 %0.2f 自然伤害，持续 7 回合，并使目标受到的治疗效果降低 %d%% 。
+		The sudden stream of natural forces also strips you of one random detrimental magical effect.]], [[激活这个纹身会发射一枚毒液弹，每回合造成 %0.2f 自然伤害，持续 7 回合，并使目标受到的治疗效果降低 %d%%。
 		突然涌动的自然力量还会随机解除你身上的一个负面魔法效果。]], "tformat")
 t("%d nature damage, %d%% healing reduction", "%d 自然伤害；治疗下降 %d%%", "tformat")
 t("Rune: Invisibility", "符文：隐身", "talent name")
 t([[Activate the rune to become invisible (power %d) for %d turns.
 		As you become invisible you fade out of phase with reality, all your damage is reduced by 40%%.
-		]], [[激活这个符文使你进入隐形状态（隐形等级 %d ），持续 %d 回合。
+		]], [[激活这个符文使你进入隐形状态（隐形等级 %d），持续 %d 回合。
 		隐形期间你会脱离现实相位，造成的所有伤害降低 40%%。
 		]], "tformat")
 t("power %d for %d turns", "强度 %d; 持续 %d", "tformat")
@@ -26375,7 +26375,7 @@ t([[Sends Dredges in a radius of %d into a frenzy for %d turns.
 		The frenzy will increase global speed by %d%%, physical crit chance by %d%%, and prevent death until -%d%% life.]], [[使半径 %d 格内的挖掘魔陷入狂乱，持续 %d 回合。
 		狂乱使其整体速度提高 %d%%、 物理暴击率提高 %d%%， 并使其在生命值降至 -%d%% 前不会死亡。]], "tformat")
 t("Sever Lifeline", "生命离断", "talent name")
-t("Start to sever the lifeline of the target. After 4 turns, if the target is still in line of sight of you, its existance will be ended (%d temporal damage).", "开始斩断目标的生命线。4 回合后，如果目标仍在你的视线内，便会终结它的存在（ %d 时空伤害）。", "tformat")
+t("Start to sever the lifeline of the target. After 4 turns, if the target is still in line of sight of you, its existance will be ended (%d temporal damage).", "开始斩断目标的生命线。4 回合后，如果目标仍在你的视线内，便会终结它的存在（%d 时空伤害）。", "tformat")
 t("Call of Amakthel", "阿马克泰尔的呼唤", "talent name")
 t("%s is pulled in!", "%s被拉了过来！", "logSeen")
 t("Pull all foes within radius 10 1 grid towards you.", "将 10 格内所有敌人往身边拉 1 格。", "tformat")
@@ -26449,10 +26449,10 @@ t([[Superior cunning and training allows you to outthink and outwit your opponen
 		闪避加成受敏捷影响，精神豁免加成受灵巧影响。]], "tformat")
 t("Maim", "断筋", "talent name")
 t([[Grapples the target and inflicts %0.2f physical damage. If the target is already grappled, the target will be maimed as well, reducing damage by %d and global speed by 30%% for %d turns.
-		The grapple effects will be based off your grapple talent, if you have it, and the damage will scale with your Physical Power.]], [[抓取目标并造成 %0.2f 物理伤害。如果目标已被抓取，目标还会被断筋：造成的伤害减少 %d ，整体速度降低 30%% ，持续 %d 回合。
+		The grapple effects will be based off your grapple talent, if you have it, and the damage will scale with your Physical Power.]], [[抓取目标并造成 %0.2f 物理伤害。如果目标已被抓取，目标还会被断筋：造成的伤害减少 %d，整体速度降低 30%% ，持续 %d 回合。
 		抓取效果取决于你已有的抓取技能，伤害受物理强度加成。]], "tformat")
 t("Bloodrage", "血怒", "talent name")
-t("Each time one of your foes bites the dust, you feel a surge of power, increasing your strength by 2 (stacking up to a maximum of %d) for %d turns.", "每当你击倒一名敌人，便会感到一股力量涌起，使你的力量提高 2 点（最多叠加至 %d ），持续 %d 回合。", "tformat")
+t("Each time one of your foes bites the dust, you feel a surge of power, increasing your strength by 2 (stacking up to a maximum of %d) for %d turns.", "每当你击倒一名敌人，便会感到一股力量涌起，使你的力量提高 2 点（最多叠加至 %d），持续 %d 回合。", "tformat")
 t("Martyrdom", "殉难", "talent name")
 t("Designate a target as a martyr for 10 turns. When the martyr deals damage, it also damages itself for %d%% of the damage dealt.", "将目标标记为殉难者，持续10回合。当殉难者造成伤害时，自身也会受到相当于该伤害 %d%% 的伤害。", "tformat")
 t("Overpower", "强力压制", "talent name")
@@ -26523,7 +26523,7 @@ t([[Using a series of tricks and maneuvers, you switch places with your target.
 		切换位置时，你的武器将会击中目标；这不会造成武器伤害，但武器的命中特效可能会触发。]], "tformat")
 t("Cripple", "致残", "talent name")
 t([[You hit your target, doing %d%% damage. If your attack connects, the target is crippled for %d turns, losing %d%% melee, spellcasting and mind speed.
-		The chance to land the status improves with Accuracy, and the status power improves with Cunning.]], [[攻击目标，造成 %d%% 伤害。若攻击命中，目标会被致残 %d 回合，近战、施法和精神速度降低 %d%% 。
+		The chance to land the status improves with Accuracy, and the status power improves with Cunning.]], [[攻击目标，造成 %d%% 伤害。若攻击命中，目标会被致残 %d 回合，近战、施法和精神速度降低 %d%%。
 		附加异常状态的几率受命中加成，异常状态效果受灵巧加成。]], "tformat")
 t("Nimble Movements", "灵巧移动", "talent name")
 t("@Source@ dashes quickly!", "@Source@快速移动！", "_t")
@@ -26537,25 +26537,25 @@ t([[You have learned how to be stealthy even when in plain sight of your foes.  
 		You always succeed if you are not directly observed.
 		This resets the cooldown of your Stealth talent, and, if successful, all creatures currently following you will lose track of your position.
 		You estimate your current chance to hide as %0.1f%%.]], [[你学会了即使在敌人眼皮底下也能潜行隐身。无论与敌人相距多近，你都可以尝试潜行，但敌人越少、距离越远，成功率越高。
-		成功率取决于你潜行强度的 %0.2f 倍（当前 %d ）与所有能直接看到你的敌人的侦测潜行能力（与你的距离每增加 1 格便降低 10%%）的对比。
+		成功率取决于你潜行强度的 %0.2f 倍（当前 %d）与所有能直接看到你的敌人的侦测潜行能力（与你的距离每增加 1 格便降低 10%%）的对比。
 		如果没有生物能直接看到你，你必定潜行成功。
 		此技能会重置潜行技能的冷却时间；若使用成功，所有正在追踪你的生物都会失去你的行踪。
-		你估计当前隐藏成功率为 %0.1f%% 。]], "tformat")
+		你估计当前隐藏成功率为 %0.1f%%。]], "tformat")
 t("Unseen Actions", "行动如风", "talent name")
 t([[You are able to perform usually unstealthy actions (attacking, using objects, ...) without breaking stealth.	 When you perform such an action while stealthed, you have a chance to stay hidden.
 		Success is more likely against fewer opponents and is determined by comparing %0.2f times your stealth power (currently %d) to the stealth detection (reduced by 10%% per tile distance) of all enemies that have a clear line of sight to you.
 		Your base chance of success is 100%% if you are not directly observed, and good or bad luck may also affect it.
 		You estimate your current chance to maintain stealth as %0.1f%%.]], [[你学会了在潜行时执行通常会暴露行踪的行动（如攻击、使用物品等）而不打破潜行。潜行期间执行此类行动时，你有一定概率继续保持隐藏。
-		面对的敌人越少，成功率越高；成功率取决于你潜行强度的 %0.2f 倍（当前 %d ）与所有能直接看到你的敌人的侦测潜行能力（与你的距离每增加 1 格便降低 10%%）的对比。
+		面对的敌人越少，成功率越高；成功率取决于你潜行强度的 %0.2f 倍（当前 %d）与所有能直接看到你的敌人的侦测潜行能力（与你的距离每增加 1 格便降低 10%%）的对比。
 		若未被敌人直接看到，你的基础成功率为 100%%，运气好坏也会对其产生影响。
-		你估计当前维持潜行的成功率为 %0.1f%% 。]], "tformat")
+		你估计当前维持潜行的成功率为 %0.1f%%。]], "tformat")
 t("Hack'n'Back", "燕回斩", "talent name")
 t("You hit your target, doing %d%% damage, distracting it while you jump back %d squares away.", "攻击目标并造成 %d%% 伤害，分散其注意力的同时向后跃退 %d 格。", "tformat")
 t("Mobile Defence", "轻装防御", "talent name")
 t("Whilst wearing leather or lighter armour, you gain %d%% Defense and %d%% Armour hardiness.", "当你身着轻甲或更轻的护甲时，你会增加 %d%% 闪避和 %d%% 护甲强度。", "tformat")
 t("Light of Foot", "踏雪无痕", "talent name")
 t([[You are light on your feet, handling your armour better. Each step you take regenerates %0.2f stamina, and your fatigue is permanently reduced by %0.1f%%.
-		At level 3 you are able to walk so lightly that you never trigger traps that require pressure.]], [[你步履轻盈，能更好地适应盔甲的重量。每移动一步可回复 %0.2f 点体力，且疲劳值永久降低 %0.1f%% 。
+		At level 3 you are able to walk so lightly that you never trigger traps that require pressure.]], [[你步履轻盈，能更好地适应盔甲的重量。每移动一步可回复 %0.2f 点体力，且疲劳值永久降低 %0.1f%%。
 		技能等级 3 时，你的脚步轻盈至极，绝不会触发压力式陷阱。]], "tformat")
 t("Strider", "凌波微步", "talent name")
 t("You literally dance around your foes, increasing your movement speed by %d%% and reducing the cooldown of Hack'n'Back, Rush, Disengage and Evasion by %d turns.", "你在敌人周围跳起华丽的舞蹈，增加 %d%% 移动速度并减少燕回斩、冲锋、后跳和躲闪的冷却时间 %d 回合。", "tformat")
@@ -26816,7 +26816,7 @@ t([[Nature is with the Thaloren; they can always feel the call of the woods.
 t("dwarf", "矮人", "talent type")
 t("Resilience of the Dwarves", "钢筋铁骨", "talent name")
 t([[Call upon the legendary resilience of the Dwarven race to increase armour (+%d), armour hardiness (+%d%%), spell (+%d) and physical (+%d) saves for 8 turns.
-		The bonuses will increase with your Constitution.]], [[唤起矮人一族传说中的坚韧，使护甲值提高 %d 点、护甲强度提高 %d%% 、法术豁免提高 %d 点、物理豁免提高 %d 点，持续 8 回合。
+		The bonuses will increase with your Constitution.]], [[唤起矮人一族传说中的坚韧，使护甲值提高 %d 点、护甲强度提高 %d%%、法术豁免提高 %d 点、物理豁免提高 %d 点，持续 8 回合。
 		这些加成随体质提高。]], "tformat")
 t("Stoneskin", "石化皮肤", "talent name")
 t([[Dwarf skin is a complex structure; it can automatically react to physical blows and harden itself.
@@ -26829,7 +26829,7 @@ t([[Money is the heart of the Dwarven Empire; it rules over all other considerat
 		Increases Physical, Mental and Spell Saves based on the amount of gold you possess.
 		+1 save every %d gold, up to +%d. (currently +%d)]], [[金钱是矮人帝国的命脉，凌驾于一切其他考量之上。
 		根据你持有的金币数量提高物理、精神和法术豁免。
-		每 %d 金币使豁免提高 1 点，最多 +%d （当前 +%d）。]], "tformat")
+		每 %d 金币使豁免提高 1 点，最多 +%d（当前 +%d）。]], "tformat")
 t("Stone Walking", "穿墙术", "talent name")
 t([[While the origins of the dwarves remain clouded in mystery to the other races, it is obvious that they share strong ties to the stone.
 		You can target any wall and immediately enter it, appearing on the other side.
@@ -26839,7 +26839,7 @@ t([[While the origins of the dwarves remain clouded in mystery to the other race
 t("halfling", "半身人", "talent type")
 t("Luck of the Little Folk", "小不点的幸运", "talent name")
 t([[Call upon the luck and cunning of the Little Folk to increase your critical strike chance by %d%% and your saves by %d for 5 turns.
-		The bonus will increase with your Cunning.]], [[唤起小个子一族的幸运与机智，使你的暴击率提高 %d%% 、豁免提高 %d 点，持续 5 回合。
+		The bonus will increase with your Cunning.]], [[唤起小个子一族的幸运与机智，使你的暴击率提高 %d%%、豁免提高 %d 点，持续 5 回合。
 		此加成受灵巧影响。]], "tformat")
 t("Duck and Dodge", "俯身闪躲", "talent name")
 t([[Halfling's incredible luck always kicks in at just the right moment to save their skin.
@@ -26848,7 +26848,7 @@ t([[Halfling's incredible luck always kicks in at just the right moment to save 
 t("Militant Mind", "好斗精神", "talent name")
 t([[Halflings have always been a very organised and methodical race; the more foes they face, the more organised they are.
 		If two or more foes are in sight your Physical Power, Physical Save, Spellpower, Spell Save, Mental Save, and Mindpower are increased by %0.1f per foe (up to 5 foes).]], [[半身人向来是一个有组织、有条理的种族，敌人越多他们越团结。
-		如果有 2 个或多个敌人在你的视野里，每个敌人都会使你的所有强度和豁免提高 %0.1f （最多 5 个敌人）。]], "tformat")
+		如果有 2 个或多个敌人在你的视野里，每个敌人都会使你的所有强度和豁免提高 %0.1f（最多 5 个敌人）。]], "tformat")
 t("Indomitable", "不屈意志", "talent name")
 t([[Halflings have one of the most powerful military forces in the known world and have been at war with most other races for thousands of years.
 		Removes %d stun, daze, or pin effects and grants immunity to stuns, dazes and pins for %d turns.]], [[半身人拥有已知世界最强大的军事力量之一，数千年来一直与大多数其他种族交战。
@@ -26902,7 +26902,7 @@ t("#RED#%s reacts immediately after taking severe wounds!#LAST#", "#RED#%s在受
 t([[Yeeks live fast, think fast, and sacrifice fast for the Way.
 		Your global speed is increased by %0.1f%%.
 		If your life is below 30%% after taking damage you gain 1.5 turns.  This effect can only happen once every %d turns.]], [[夺心魔生得迅疾、思得飞快，为维网献身亦同样迅速。
-		你的整体速度提高 %0.1f%% 。
+		你的整体速度提高 %0.1f%%。
 		受到伤害后，若生命值低于 30%%，你将获得 1.5 个回合。该效果每 %d 回合最多触发一次。]], "tformat")
 t("Wayist", "快速支援", "talent name")
 t("yeek mindslayer", "夺心魔心灵杀手", "_t")
@@ -26912,7 +26912,7 @@ t([[Reach through the collective psionic gestalt of the yeeks, the Way, to call 
 		All their primary stats will be set to %d (based on your Willpower and Talent Level).
 		Your increased damage, damage penetration, and many other stats will be inherited.]], [[通过夺心魔的集体灵能共同体“维网”，迅速呼唤援手。
 		在你身边召唤最多 3 名夺心魔心灵杀手，持续 6 回合。
-		他们的所有主要属性将设为 %d （基于你的意志与技能等级）。
+		他们的所有主要属性将设为 %d（基于你的意志与技能等级）。
 		他们会继承你的伤害加成、伤害穿透及许多其他属性。]], "tformat")
 t("Knowledge of the Way", "维网之识", "talent name")
 t([[You merge your mind with the rest of the Way for a brief moment; the sum of all yeek knowledge gathers in your mind
@@ -26934,7 +26934,7 @@ t([[An ogre's body is acclimated to spells and inscriptions.
 		Increases spell save by %d and improves the contribution of primary stats on infusions and runes by %d%%.
 		At level 5 your body is so strong you can use a two handed weapon in your main hand while still using an offhand item.
 		When using a two handed weapon this way you suffer a 20%% accuracy, physical power, spellpower and mindpower penalty, decreasing by 5%% per size category above #{italic}#big#{normal}#; further, all damage procs from your weapons are reduced by 50%%.]], [[食人魔的身体对法术和刻印有着极强的适应力。
-		提高 %d 点法术豁免，并使刻印的属性加成效果提高 %d%% 。
+		提高 %d 点法术豁免，并使刻印的属性加成效果提高 %d%%。
 		技能等级达到 5 时，你强壮的身躯足以在主手装备双手武器的同时，副手再装备一件副手物品。
 		以此方式使用双手武器时，你的命中以及物理、法术、精神强度均降低 20%%；体型超过#{italic}#“较大”#{normal}#后，每高一级体型，该惩罚减少 5%%。此外，你武器的附加伤害降低 50%%。]], "tformat")
 t("Scar-Scripted Flesh", "血肉伤痕", "talent name")
@@ -27027,7 +27027,7 @@ t("Skate", "极速滑行", "talent name")
 t([[You telekinetically float just off the ground.
 		This allows you to slide around the battle quickly, increasing your movement speed by %d%%.
 		It also makes you more vulnerable to being pushed around (-%d%% knockback resistance).]], [[用念力使自己离地漂浮。
-		这让你能在战斗中快速滑行，移动速度提高 %d%% 。
+		这让你能在战斗中快速滑行，移动速度提高 %d%%。
 		但同时也让你更容易被推开（ -%d%% 击退抗性）。]], "tformat")
 t("Quick as Thought", "灵动迅捷", "talent name")
 t([[Encase your body in a sheath of thought-quick forces, allowing you to control your body's movements directly without the inefficiency of dealing with crude mechanisms like nerves and muscles.
@@ -27168,7 +27168,7 @@ t([[Fire a bolt of distortion that ignores resistance and inflicts %0.2f physica
 		If the bolt comes in contact with a target that's already distorted, a detonation will occur, inflicting 150%% of the base damage in a radius of %d.
 		Investing in this talent will increase the physical resistance reduction from all of your distortion effects.
 		At talent level 5, you learn to shape your distortion effects, preventing them from hitting you or your allies.
-		The damage will scale with your Mindpower.]], [[射出一枚无视抵抗的扭曲飞弹，造成 %0.2f 物理伤害。此伤害会扭曲目标，使其物理抗性降低 %d%% ，并在 2 回合内易受扭曲效果的额外影响。
+		The damage will scale with your Mindpower.]], [[射出一枚无视抵抗的扭曲飞弹，造成 %0.2f 物理伤害。此伤害会扭曲目标，使其物理抗性降低 %d%%，并在 2 回合内易受扭曲效果的额外影响。
 		如果飞弹命中已处于扭曲状态的目标，则会在 %d 格范围内引发爆炸，造成 150%% 基础伤害。
 		投入技能点会提升你所有扭曲效果的物理抗性削减量。
 		技能等级 5 时，你学会掌控扭曲效果，避免其伤及你或友军。
@@ -27179,7 +27179,7 @@ t([[Creates a distortion wave in a radius %d cone that deals %0.2f physical dama
 		Investing in this talent will increase the physical resistance reduction from all of your distortion effects.
 		If the target is already distorted, they'll be stunned for %d turns as well.
 		The damage will scale with your Mindpower.]], [[在半径 %d 格的锥形范围内掀起一股扭曲之涛，造成 %0.2f 物理伤害并击退范围内的目标。
-		此伤害会扭曲目标，使其物理抗性降低 %d%% ，并在 2 回合内易受扭曲效果的额外影响。
+		此伤害会扭曲目标，使其物理抗性降低 %d%%，并在 2 回合内易受扭曲效果的额外影响。
 		投入技能点会提升你所有扭曲效果的物理抗性削减量。
 		如果目标已处于扭曲状态，还会被震慑 %d 回合。
 		伤害受精神强度加成。]], "tformat")
@@ -27189,7 +27189,7 @@ t([[Ravages the target with distortion, inflicting %0.2f physical damage each tu
 		If the target is already distorted when Ravage is applied, the damage will be increased by 50%% and the target will lose one beneficial physical effect or sustain each turn.
 		Investing in this talent will increase the physical resistance reduction from all of your distortion effects.
 		The damage will scale with your Mindpower.]], [[以扭曲之力肆虐目标，每回合造成 %0.2f 物理伤害，持续 %d 回合。
-		此伤害会扭曲目标，使其物理抗性降低 %d%% ，并在 2 回合内易受扭曲效果的额外影响。
+		此伤害会扭曲目标，使其物理抗性降低 %d%%，并在 2 回合内易受扭曲效果的额外影响。
 		若施放时目标已处于扭曲状态，则伤害提升 50%%，且目标每回合会失去一种物理增益或持续技能效果。
 		投入技能点会提升你所有扭曲效果的物理抗性削减量。
 		伤害受精神强度加成。]], "tformat")
@@ -27200,7 +27200,7 @@ t([[Create a powerful maelstorm for %d turns.  Each turn, the maelstrom will pul
 		This damage will distort affected targets, decreasing physical resistance by %d%% and rendering them vulnerable to distortion effects for two turns.
 		Investing in this talent will increase the physical resistance reduction from all of your distortion effects.
 		The damage will scale with your Mindpower.]], [[创造一个强大的灵能漩涡，持续 %d 回合。每回合漩涡会将半径 %d 格内的目标吸向中心并造成 %0.2f 物理伤害。
-		此伤害会扭曲目标，使其物理抗性降低 %d%% ，并在 2 回合内易受扭曲效果的额外影响。
+		此伤害会扭曲目标，使其物理抗性降低 %d%%，并在 2 回合内易受扭曲效果的额外影响。
 		投入技能点会提升你所有扭曲效果的物理抗性削减量。
 		伤害受精神强度加成。]], "tformat")
 
@@ -27314,7 +27314,7 @@ section "mod-tome/data/talents/psionic/feedback.lua"
 
 t("Biofeedback", "生物反馈", "talent name")
 t([[Your Feedback decay now heals you for %0.1f times the loss, and the decay rate is reduced to %d%% of the normal rate (up to %0.1f%% per turn).  As a result, you are healed for %0.2f%% of your feedback pool each turn.
-		The healing effect improves with your Willpower.]], [[你的反馈值衰减时，会为你提供相当于衰减量 %0.1f 倍的治疗，且衰减速率降至正常速率的 %d%% （每回合至多 %0.1f%% ）。因此，每回合你会获得相当于反馈池 %0.2f%% 的治疗。
+		The healing effect improves with your Willpower.]], [[你的反馈值衰减时，会为你提供相当于衰减量 %0.1f 倍的治疗，且衰减速率降至正常速率的 %d%%（每回合至多 %0.1f%%）。因此，每回合你会获得相当于反馈池 %0.2f%% 的治疗。
 		治疗效果受意志加成。]], "tformat")
 t("Resonance Field", "共鸣领域", "talent name")
 t([[Activate to create a resonance field that will absorb 50%% of all damage you take (%d max absorption).  The field will not interfere with Feedback gain.
@@ -27325,7 +27325,7 @@ t([[Increases your maximum Feedback by %d, and increases your base Feedback gain
 		The Feedback gain will scale with your Mindpower.]], [[增加 %d 最大反馈值，同时反馈值的基础获得比率增加到 %d%%。
 		反馈值增加率受精神强度加成。]], "tformat")
 t([[Increases your maximum Feedback by %d, and increases the Feedback you gain from damage by %0.1f%% (to %0.1f%% of damage received).
-		The Feedback gain will scale with your Mindpower.]], [[增加 %d 最大反馈值，同时反馈值的基础获得比率增加 %0.1f%% （达到所受伤害的 %0.1f%%）。
+		The Feedback gain will scale with your Mindpower.]], [[增加 %d 最大反馈值，同时反馈值的基础获得比率增加 %0.1f%%（达到所受伤害的 %0.1f%%）。
 		反馈值增加率受精神强度加成。]], "tformat")
 t("Conversion", "反馈充能", "talent name")
 t([[Use Feedback to replenish yourself.  This heals you for %d life, and restores %d stamina, %d mana, %d equilibrium, %d vim, %d positive and negative energies, %d psi energy, and %d hate.
@@ -27360,8 +27360,8 @@ t([[By carefully synchronizing your mind to the resonant frequencies of your psi
 		For conventional weapons, this increases the percentage of your willpower and cunning that is used in place of strength and dexterity for all weapon attacks, from 60%% to %d%%.
 		For mindstars, this increases the chance to pull enemies to you by +%d%%.
 		For gems, this increases the bonus stats by %d.]], [[将你的精神与灵能聚焦的共振频率精细同步，从而强化其效果。
-		对于常规武器，所有武器攻击中以意志和灵巧替代力量和敏捷的比例从 60%% 提升至 %d%% 。
-		对于灵晶，将敌人拉向你的几率提升 %d%% 。
+		对于常规武器，所有武器攻击中以意志和灵巧替代力量和敏捷的比例从 60%% 提升至 %d%%。
+		对于灵晶，将敌人拉向你的几率提升 %d%%。
 		对于宝石，额外全属性提升 %d 点。]], "tformat")
 
 ------------------------------------------------
@@ -27453,7 +27453,7 @@ t([[You learn to devote a portion of your attention to mentally swatting, grabbi
 		All projectiles targeting you have a %d%% chance to instead target another spot within radius %d and move %d%% slower.
 		If you choose, you can use your mind to grab all projectiles within radius 10 of you and hurl them toward any location within range %d of you, but this will break your concentration.
 		To do this, deactivate this sustained talent.]], [[你学会分出一部分心神，用精神力拍落、截获或偏转袭来的发射物。
-		所有以你为目标的发射物有 %d%% 几率改为落向半径 %d 格内的其他位置，且飞行速度降低 %d%% 。
+		所有以你为目标的发射物有 %d%% 几率改为落向半径 %d 格内的其他位置，且飞行速度降低 %d%%。
 		你也可以用精神力抓住自身半径 10 格内的所有发射物，并将它们掷向自身半径 %d 格内的任意地点，但这会打断你的专注。
 		关闭该持续技能即可发动此效果。]], "tformat")
 t("Implode", "碎骨压制", "talent name")
@@ -27467,9 +27467,9 @@ section "mod-tome/data/talents/psionic/mental-discipline.lua"
 t("Aura Discipline", "光环训练", "talent name")
 t([[Your expertise in the art of energy projection grows.
 		Aura cooldowns are all reduced by %d turns. Aura damage drains energy more slowly (+%0.2f damage required to lose a point of energy).]], [[你对能量投射之道的造诣愈发精深。
-		所有光环的冷却时间减少 %d 回合。光环造成伤害时消耗灵能值变得更慢（每消耗 1 点灵能值所需的伤害值 +%0.2f ）。]], "tformat")
+		所有光环的冷却时间减少 %d 回合。光环造成伤害时消耗灵能值变得更慢（每消耗 1 点灵能值所需的伤害值 +%0.2f）。]], "tformat")
 t("Shield Discipline", "护盾训练", "talent name")
-t("Your expertise in the art of energy absorption grows. Shield cooldowns are all reduced by %d turns, the amount of damage absorption required to gain a point of energy is reduced by %0.1f, and the maximum energy you can gain from each shield is increased by %0.1f per turn.", "你对能量吸收之道的造诣愈发精深。所有护盾的冷却时间减少 %d 回合，每获得 1 点灵能值所需吸收的伤害量减少 %0.1f ，每个护盾每回合可获得的灵能值上限提高 %0.1f 。", "tformat")
+t("Your expertise in the art of energy absorption grows. Shield cooldowns are all reduced by %d turns, the amount of damage absorption required to gain a point of energy is reduced by %0.1f, and the maximum energy you can gain from each shield is increased by %0.1f per turn.", "你对能量吸收之道的造诣愈发精深。所有护盾的冷却时间减少 %d 回合，每获得 1 点灵能值所需吸收的伤害量减少 %0.1f，每个护盾每回合可获得的灵能值上限提高 %0.1f。", "tformat")
 t("Iron Will", "钢铁意志", "talent name")
 t("Improves Mental Saves by %d, and stun immunity by %d%%.", "精神豁免提高 %d， 震慑免疫提高 %d%%。", "tformat")
 t("Highly Trained Mind", "精神训练", "talent name")
@@ -27483,7 +27483,7 @@ section "mod-tome/data/talents/psionic/mentalism.lua"
 t("Psychometry", "共鸣之心", "talent name")
 t([[Resonate with psionic, nature, and anti-magic powered objects you wear, increasing your physical and mind power by %0.1f or %d%% of the object's material level (whichever is lower).
 		This effect stacks and applies for each qualifying object worn.
-		Current bonus: %d]], [[与你穿戴且蕴含灵能、自然或反魔力量的物品产生共鸣，使你的物理和精神强度提高 %0.1f 点或物品材质等级的 %d%% （取较小值）。
+		Current bonus: %d]], [[与你穿戴且蕴含灵能、自然或反魔力量的物品产生共鸣，使你的物理和精神强度提高 %0.1f 点或物品材质等级的 %d%%（取较小值）。
 		此效果可叠加，对每件符合条件的已穿戴装备均生效。
 		当前加成： %d]], "tformat")
 t("Mental Shielding", "精神屏障", "talent name")
@@ -27796,7 +27796,7 @@ t([[Sends a telepathic attack, trying to destroy the brains of any target in the
 t("Psychic Lobotomy", "心智切除", "talent name")
 t("%s resists the lobotomy!", "%s抵抗了心智切除！", "logSeen")
 t([[Inflicts %0.2f mind damage and cripples the target's higher mental functions, reducing cunning by %d and confusing (%d%% power) the target for %d turns.
-		The damage, cunning penalty, and confusion power will scale with your Mindpower.]], [[造成 %0.2f 点精神伤害并重创目标的高阶心智，使其灵巧降低 %d 点并陷入混乱（ %d%% 强度），持续 %d 回合。
+		The damage, cunning penalty, and confusion power will scale with your Mindpower.]], [[造成 %0.2f 点精神伤害并重创目标的高阶心智，使其灵巧降低 %d 点并陷入混乱（%d%% 强度），持续 %d 回合。
 		伤害、灵巧降幅和混乱强度受精神强度加成。]], "tformat")
 t("Synaptic Static", "心灵爆破", "talent name")
 t([[Sends out a blast of telepathic static in a %d radius, inflicting %0.2f mind damage.  This attack can brainlock affected targets.
@@ -27827,7 +27827,7 @@ t([[Targets you have slept take %0.2f mind damage each turn for five turns upon 
 t("Sandman", "睡魔", "talent name")
 t([[Increases the amount of damage you can deal to sleeping targets before reducing the effect duration by %d%%, and reduces the sleep immunity of your Insomnia effects by %d%%.
 		These effects will be directly reflected in the appropriate talent descriptions.
-		The damage threshold bonus will scale with your Mindpower.]], [[对处于睡眠状态的目标，缩短其睡眠时间前可造成的伤害提高 %d%% ；同时使你施加的失眠效果提供的睡眠免疫降低 %d%% 。
+		The damage threshold bonus will scale with your Mindpower.]], [[对处于睡眠状态的目标，缩短其睡眠时间前可造成的伤害提高 %d%%；同时使你施加的失眠效果提供的睡眠免疫降低 %d%%。
 		这些效果将直接反映在对应技能的描述中。
 		伤害临界点的加成受精神强度影响。]], "tformat")
 t("Dreamscape", "梦境空间", "talent name")
@@ -27845,7 +27845,7 @@ t([[Enter a sleeping target's dreams for %d turns.  While in the Dreamscape, you
 		The damage bonus will improve with your Mindpower.]], [[进入一名睡眠目标的梦境，持续 %d 回合。身处梦境空间内，你会遇到目标处于无敌状态的睡眠形态，且它每 2 回合便会生成 1 个梦境投影来守护心灵。
 		除非目标激活了清晰梦境，否则梦境投影造成的伤害比本体低 50%%。
 		梦境空间结束时，你每摧毁 1 个梦境投影，目标的生命值便减少 10%%，并受到 1 回合的思维封锁。
-		身处梦境空间时，你的伤害提高 %d%% 。
+		身处梦境空间时，你的伤害提高 %d%%。
 		伤害增益受精神强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -27858,9 +27858,9 @@ t([[You believe that your mind is the center of everything.  Permanently increas
 		The first talent point invested will also increase the amount of Psi you gain from Willpower by 0.5, but reduce the amount of life you gain from Constitution by 0.25.
 		The first talent point also increases your solipsism threshold by 20%% (currently %d%%), reducing your global speed by 1%% for each percentage your current Psi falls below this threshold.]], [[你坚信自己的心灵是万物中心。永久使你每级获得的灵能值增加 5 点，并将你的生命成长降低 50%%（影响升级时的生命增益，仅调整一次）。
 		同时，你学会仅凭心灵承受伤害：将所受伤害的 %d%% 转化为灵能值伤害，且你受到的治疗与生命回复中有 %d%% 会改为回复灵能值而非生命值。
-		转化后的灵能值伤害还会进一步减免 %0.1f%% （其中 %0.1f%% 来自角色等级，剩余部分再受技能等级提供的 %0.1f%% 减免）。
+		转化后的灵能值伤害还会进一步减免 %0.1f%%（其中 %0.1f%% 来自角色等级，剩余部分再受技能等级提供的 %0.1f%% 减免）。
 		首次投入技能点时，每点意志提供的灵能值增加 0.5，每点体质提供的生命值减少 0.25。
-		首次投入技能点还会使你的唯我临界点提高 20%%（当前 %d%% ），当前灵能值每低于该临界点 1%%，整体速度便降低 1%%。]], "tformat")
+		首次投入技能点还会使你的唯我临界点提高 20%%（当前 %d%%），当前灵能值每低于该临界点 1%%，整体速度便降低 1%%。]], "tformat")
 t("Balance", "唯我论：均衡", "talent name")
 t([[You now substitute %d%% of your Mental Save for %d%% of your Physical and Spell Saves throws (so at 100%%, you would effectively use mental save for all saving throw rolls).
 		The first talent point invested will also increase the amount of Psi you gain from Willpower by 0.5, but reduce the amount of life you gain from Constitution by 0.25.
@@ -28000,19 +28000,19 @@ section "mod-tome/data/talents/psionic/trance.lua"
 t("Trance of Purity", "净化入定", "talent name")
 t([[Activate to purge negative status effects (100%% chance for the first effect, -%d%% less chance for each subsequent effect).  While this talent is sustained all your saving throws are increased by %d.
 		The chance to purge and saving throw bonus will scale with your mindpower.
-		Only one trance may be active at a time.]], [[开启时清除负面状态（第一个状态 100%% 清除，此后每清除一个，几率再降低 %d%% ）。此技能维持期间，你的所有豁免提高 %d 。
+		Only one trance may be active at a time.]], [[开启时清除负面状态（第一个状态 100%% 清除，此后每清除一个，几率再降低 %d%%）。此技能维持期间，你的所有豁免提高 %d。
 		净化几率和豁免增益受精神强度加成。
 		同一时间只能维持一种入定。]], "tformat")
 t("Trance of Well-Being", "调息入定", "talent name")
 t([[Activate to heal yourself for %0.2f life.  While this talent is sustained your healing modifier will be increased by %d%% and your life regen by %0.2f.
 		The effects will scale with your mindpower.
-		Only one trance may be active at a time.]], [[开启时为你恢复 %0.2f 点生命值。此技能维持期间，你的治疗量提高 %d%% ，生命回复提高 %0.2f 点。
+		Only one trance may be active at a time.]], [[开启时为你恢复 %0.2f 点生命值。此技能维持期间，你的治疗量提高 %d%%，生命回复提高 %0.2f 点。
 		以上效果受精神强度加成。
 		同一时间只能维持一种入定。]], "tformat")
 t("Trance of Focus", "专注入定", "talent name")
 t([[Activate to increase your critical strike damage by %d%% for 10 turns.  While this talent is sustained your critical strike chance is improved by +%d%%.
 		The effects will scale with your mindpower.
-		Only one trance may be active at a time.]], [[开启时使你的暴击伤害提高 %d%% ，持续 10 回合。此技能维持期间，你的暴击率获得 +%d%% 加成。
+		Only one trance may be active at a time.]], [[开启时使你的暴击伤害提高 %d%%，持续 10 回合。此技能维持期间，你的暴击率获得 +%d%% 加成。
 		以上效果受精神强度加成。
 		同一时间只能维持一种入定。]], "tformat")
 t("Deep Trance", "深度入定", "talent name")
@@ -28029,24 +28029,24 @@ t([[You draw kinetic energy from your surroundings to replenish your Psi.
 		This will slow all targets within radius %d by %d%% (max %d%%) for four turns, draining %0.1f (max %0.1f) stamina from each.
 		You replenish %d (max %d) Psi from the first target, with each additional target restoring 20%% less than the one before it.
 		The strength of these effects increases as your Psi depletes and with your Mindpower.]], [[你从周围吸取动能，以补充自己的灵能值。
-		使半径 %d 格内的所有目标减速 %d%% （最多 %d%%）， 持续 4 回合，并从每个目标吸取 %0.1f （最多 %0.1f） 点体力。
-		从第一个目标处恢复 %d （最多 %d） 点灵能值，此后每多一个目标，恢复量比前一个减少 20%%。
+		使半径 %d 格内的所有目标减速 %d%%（最多 %d%%）， 持续 4 回合，并从每个目标吸取 %0.1f（最多 %0.1f） 点体力。
+		从第一个目标处恢复 %d（最多 %d） 点灵能值，此后每多一个目标，恢复量比前一个减少 20%%。
 		灵能值越低、精神强度越高，这些效果就越强。]], "tformat")
 t("Thermal Leech", "热能吸取", "talent name")
 t([[You draw thermal energy from your surroundings to replenish your Psi.
 		This will freeze all targets within radius %d for %d (max %d) turns, and deal %0.1f (max %0.1f) Cold damage.
 		You replenish %d (max %d) Psi from the first target, with each additional target restoring 20%% less than the one before it.
 		The damage and the strength of these effects increases as your Psi depletes and with your Mindpower.]], [[你从周围吸取热能，以补充自己的灵能值。
-		冻结半径 %d 格内的所有目标 %d （最多 %d） 回合，并对其造成 %0.1f （最多 %0.1f） 点寒冷伤害。
-		从第一个目标处恢复 %d （最多 %d） 点灵能值，此后每多一个目标，恢复量比前一个减少 20%%。
+		冻结半径 %d 格内的所有目标 %d（最多 %d） 回合，并对其造成 %0.1f（最多 %0.1f） 点寒冷伤害。
+		从第一个目标处恢复 %d（最多 %d） 点灵能值，此后每多一个目标，恢复量比前一个减少 20%%。
 		灵能值越低、精神强度越高，伤害及其他效果就越强。]], "tformat")
 t("Charge Leech", "电能吸取", "talent name")
 t([[You draw electical potential energy from your surroundings to replenish your Psi.
 		This deals %0.1f (max %0.1f) Lightning damage to all targets around you within radius %d, and has a %d%% (max %d%%) chance to daze them for 3 turns.
 		You replenish %d (max %d) Psi from the first target, with each additional target restoring 20%% less than the one before it.
 		The strength of these effects increases as your Psi depletes and with your Mindpower.]], [[你从周围吸取电能，以补充自己的灵能值。
-		对半径 %d 格内的所有目标造成 %0.1f （最多 %0.1f） 点闪电伤害，并有 %d%% （最多 %d%%） 几率使其眩晕 3 回合。
-		从第一个目标处恢复 %d （最多 %d） 点灵能值，此后每多一个目标，恢复量比前一个减少 20%%。
+		对半径 %d 格内的所有目标造成 %0.1f（最多 %0.1f） 点闪电伤害，并有 %d%%（最多 %d%%） 几率使其眩晕 3 回合。
+		从第一个目标处恢复 %d（最多 %d） 点灵能值，此后每多一个目标，恢复量比前一个减少 20%%。
 		灵能值越低、精神强度越高，这些效果就越强。]], "tformat", {3,1,2,4,5,6,7})
 t("Insatiable", "贪得无厌", "talent name")
 t("Increases your maximum energy by %d. You also gain %0.1f Psi for each kill and %0.1f Psi for each mind critical.", "增加灵能值上限 %d。 每次杀死敌人获得 %0.1f 灵能值，每次精神暴击获得 %0.1f 灵能值。", "tformat")
@@ -28126,7 +28126,7 @@ t([[Surround yourself with protective arcane forces.
 		Each time you receive a direct heal (not a life regeneration effect), you automatically gain a damage shield equal to %d%% of the heal value for 3 turns.
 		This will replace an existing damage shield if the new shield value and duration would be greater than or equal to the old.
 		The shield value will increase with your Spellpower.]], [[以奥术护佑之力环绕周身。
-		每当你受到直接治疗（非持续生命回复效果）时，会自动获得一个伤害护盾，护盾强度为治疗量的 %d%% ，持续 3 回合。
+		每当你受到直接治疗（非持续生命回复效果）时，会自动获得一个伤害护盾，护盾强度为治疗量的 %d%%，持续 3 回合。
 		若新护盾的强度与持续时间均不低于当前伤害护盾，则会将其替换。
 		护盾强度受法术强度加成。]], "tformat")
 t("Aegis", "守护印记", "talent name")
@@ -28218,7 +28218,7 @@ t("Golden Age of Necromancy", "死灵法术的黄金时代", "talent name")
 t([[You recall the age long gone where necromancers had free reign over the world.
 		Increases all saves by %d, confusion and teleport resistances by %d%%.
 		At level 5 any time you cross the 1 life threshold you become invulnerable for 1 turns.]], [[你追忆起那个死灵法师曾肆意支配世界的久远年代。
-		全体豁免提高 %d ，混乱与传送抗性提高 %d%% 。
+		全体豁免提高 %d，混乱与传送抗性提高 %d%%。
 		技能等级 5 时，每当你的生命值跨过 1 点界限，便获得 1 回合无敌。]], "tformat")
 
 ------------------------------------------------
@@ -28237,7 +28237,7 @@ t([[Invokes an arc of lightning doing %0.2f to %0.2f damage (%0.2f average) and 
 t("Feather Wind", "风之羽翼", "talent name")
 t([[A gentle wind circles around the caster, increasing carrying capacity by %d, defense against projectiles by %d, pin immunity by %d%% and stun immunity by %d%%.
 		At level 4 it also makes you levitate slightly above the ground, allowing you to ignore some traps.
-		At level 5 it also grants %d%% movement speed and removes %d fatigue.]], [[一股轻柔的微风环绕施法者周身，使负重上限提高 %d ，对抛射物的闪避提高 %d ，并获得 %d%% 定身免疫与 %d%% 震慑免疫。
+		At level 5 it also grants %d%% movement speed and removes %d fatigue.]], [[一股轻柔的微风环绕施法者周身，使负重上限提高 %d，对抛射物的闪避提高 %d，并获得 %d%% 定身免疫与 %d%% 震慑免疫。
 		等级 4 时，还会使你微微浮离地面，从而无视部分陷阱。
 		等级 5 时，额外提供 %d%% 移动速度并减少 %d 点疲劳。]], "tformat")
 t("Thunderstorm", "闪电风暴", "talent name")
@@ -28270,7 +28270,7 @@ t([[Each time you or your undead minions deal damage to a creature you apply Sou
 		%s- Boss：最多每 %d 回合窃取 1 个灵魂
 		%s- 精英Boss：最多每 %d 回合窃取 1 个灵魂#WHITE#
 
-		此外，你的灵魂储量上限提高 %d 。
+		此外，你的灵魂储量上限提高 %d。
 		]], "tformat")
 t("Consume Soul", "消耗灵魂", "talent name")
 t([[Consume a soul whole to rebuild your body, healing you for %d and generating %d mana.
@@ -28480,7 +28480,7 @@ t("Keen Senses", "敏锐直觉", "talent name")
 t([[You focus your senses, getting information from moments in the future.
 		Improves your capacity to see invisible foes by +%d, to see through stealth by +%d, and to perform a critical spell cast by +%d%%.
 		The effects will improve with your Spellpower.]], [[你凝神感知，洞悉片刻之后的未来。
-		侦测隐形提高 +%d ，侦测潜行提高 +%d ，法术暴击几率提高 +%d%% 。
+		侦测隐形提高 +%d，侦测潜行提高 +%d，法术暴击几率提高 +%d%%。
 		此效果受法术强度加成。]], "tformat")
 t("Vision", "探测", "talent name")
 t("Form a map of your surroundings in your mind in a radius of %d", "通过意念探测周围地形，有效范围： %d 格。", "tformat")
@@ -28579,7 +28579,7 @@ t([[Imbues your shields with arcane power, dealing %0.2f arcane damage with each
 		Your shields radiate with eldritch forces, imbuing you back with %d spellpower and mindpower per tier of your shields (offhand counts for half). Current bonus is %d.
 		Allows counterstrikes after incomplete blocks and the cooldown of Block is reduced by %d turns.
 		The damage will increase with Spellpower.]], [[用奥术能量为盾牌充能，使你的每次近战攻击附加 %0.2f 点奥术伤害，并在受到近战攻击时反击造成 %0.2f 点奥术伤害。
-		盾牌散发出的奥术力量还会反哺自身，每级盾牌材质为你提供 %d 点法术强度和精神强度（副手盾牌减半）。当前加成为 %d 。
+		盾牌散发出的奥术力量还会反哺自身，每级盾牌材质为你提供 %d 点法术强度和精神强度（副手盾牌减半）。当前加成为 %d。
 		即使未能完全格挡也可触发反击，且格挡技能的冷却时间减少 %d 回合。
 		伤害受法术强度加成。]], "tformat")
 t("Eldritch Fury", "奥术连击", "talent name")
@@ -28654,7 +28654,7 @@ t([[Infuse your body with lightning energy, bolstering your movement speed by +%
 		Each turn, a foe within range %d will be struck by lightning and be dealt %0.1f Lightning damage.
 		In addition, damage to your health will energize you.
 		At the start of each turn in which you have lost at least %d life (20%% of your maximum life) since your last turn, you will gain %d%% of a turn.
-		The effects increase with your Spellpower.]], [[将闪电能量注入体内，使你的移动速度提高 %d%% 。
+		The effects increase with your Spellpower.]], [[将闪电能量注入体内，使你的移动速度提高 %d%%。
 		每回合，半径 %d 格内的一名敌人会被闪电击中，受到 %0.1f 点闪电伤害。
 		此外，你受到的伤害会为你充能。
 		每当你的回合开始时，若自上回合以来你损失了至少 %d 点生命（最大生命值的 20%%），你将获得相当于 %d%% 个回合的额外行动时间。
@@ -28713,7 +28713,7 @@ t([[Teleport all foes in radius %d to your boneyard, as close to its center as p
 t("Impending Doom", "灾厄降临", "talent name")
 t([[Your target's doom draws near. Its healing factor is reduced by 80%%, and it will take %d%% of its remaining life (or %0.2f, whichever is lower) over 10 turns as frostdusk damage.
 		This spell is so powerful that every 3 turns it tears a part of the target's soul, generating one soul for you.
-		The damage will increase with your Spellpower.]], [[你使目标厄运临头。10 回合内，目标的治疗加成降低 80%%，并累计受到相当于其剩余生命值 %d%% （至多 %0.2f 点）的霜暮伤害。
+		The damage will increase with your Spellpower.]], [[你使目标厄运临头。10 回合内，目标的治疗加成降低 80%%，并累计受到相当于其剩余生命值 %d%%（至多 %0.2f 点）的霜暮伤害。
 		此法术威力极其强大，每 3 回合便会撕裂目标的一部分灵魂，为你提供 1 个灵魂。
 		伤害受法术强度加成。]], "tformat")
 t("Eternal Night", "永恒之夜", "talent name")
@@ -28735,12 +28735,12 @@ t([[Imbue an alchemist gem with an explosive charge of mana and throw it.
 		伤害受宝石品质和法术强度加成。]], "tformat")
 t("Alchemist Protection", "炼金保护", "talent name")
 t([[Grants %d%% protection to you, your golem and other friendly creatures against the elemental damage of your own bombs, and against external elemental damage (fire, cold, lightning and acid) by %d%%.
-		At talent level 5 it also protects against all side effects of your bombs.]], [[使你、你的傀儡及其他友方生物对你自身炸弹获得 %d%% 防护，并使你对外界元素伤害（火焰、寒冷、闪电和酸性）的抗性提高 %d%% 。
+		At talent level 5 it also protects against all side effects of your bombs.]], [[使你、你的傀儡及其他友方生物对你自身炸弹获得 %d%% 防护，并使你对外界元素伤害（火焰、寒冷、闪电和酸性）的抗性提高 %d%%。
 		技能等级 5 时，还能使上述单位免受你自身炸弹带来的所有特殊效果影响。]], "tformat")
 t("Explosion Expert", "爆破专家", "talent name")
 t([[Your alchemist bombs now affect a radius of %d around them.
 		Explosion damage may increase by %d%% (if the explosion is not contained) to %d%% if the area of effect is confined.]], [[炼金炸弹的爆炸半径现在为 %d 格。
-		爆炸伤害可提高 %d%% （爆炸未受限制时）至 %d%% （爆炸范围受限时）。]], "tformat")
+		爆炸伤害可提高 %d%%（爆炸未受限制时）至 %d%%（爆炸范围受限时）。]], "tformat")
 t("Shockwave Bomb", "冲击波炸弹", "talent name")
 t("You need to ready at least two alchemist gems in your quiver.", "你需要在弹药栏装备至少两枚炼金宝石。", "logPlayer")
 t([[Crush together two alchemist gems, making them extremely unstable.
@@ -28829,7 +28829,7 @@ t("Ice Core", "冰霜之躯", "talent name")
 t([[Turn your body into pure ice, increasing your Cold damage affinity by %d%% and your physical resistance by %d%%.
 		You have a %d%% chance to shrug off all direct critical hits (physical, mental, spell).
 		The effects increase with your Spellpower.]], [[将你的身体化为纯粹的寒冰，使你所受寒冷伤害的 %d%% 转化为自身治疗，同时提高 %d%% 物理抗性。
-		此外，你承受直接暴击（物理、精神、法术）时，其额外伤害降低 %d%% 。
+		此外，你承受直接暴击（物理、精神、法术）时，其额外伤害降低 %d%%。
 		物理抗性提升量受法术强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -28847,7 +28847,7 @@ t([[Conjure a shield of ice around you that can absorb a total of %d damage.
 		The shield strength will increase with your Spellpower.]], [[在周身凝聚一道寒冰护盾，最多吸收 %d 点伤害。
 		每当护盾吸收伤害时，便会向攻击者发射一枚冰弹，造成 %0.2f 点寒冷伤害（每个生物每回合最多触发一次）。
 		当你生命值高于 1 点时，护盾仅吸收 66.6%% 的伤害，其余伤害穿透生效。
-		当你生命值低于 1 点时，护盾吸收 100%% 伤害，还会使直接暴击的额外伤害降低 %d%% 。
+		当你生命值低于 1 点时，护盾吸收 100%% 伤害，还会使直接暴击的额外伤害降低 %d%%。
 		脱离战斗 10 回合后，若护盾已有损耗，将再次消耗法力值与灵魂恢复至满值；若资源不足则自动解除。
 		护盾强度受法术强度加成。]], "tformat")
 t("Desolate Waste", "荒芜之地", "talent name")
@@ -28933,7 +28933,7 @@ t("Increases", "增加", "_t")
 t("Decreases", "降低", "_t")
 t([[The golem automatically reconfigures heavy mail and massive armours designed for living creatures to protect its own vital areas.
 	%s armour value by %d, armour hardiness by %d%%, and provides %d%% critical hit reduction when wearing heavy mail or massive armour.]], [[傀儡会自动将原本为生物设计的重甲和板甲加以改装，用以保护自身要害。
-	当装备重甲或板甲时，%s护甲 %d 点、护甲强度 %d%% ，并减少 %d%% 被暴击率。]], "tformat")
+	当装备重甲或板甲时，%s护甲 %d 点、护甲强度 %d%%，并减少 %d%% 被暴击率。]], "tformat")
 t("Poison Breath", "毒性吐息", "talent name")
 t("@Source@ breathes poison!", "@Source@喷吐毒雾！", "_t")
 t([[Breathe poison on your foes, doing %d damage over a few turns.
@@ -29063,8 +29063,8 @@ t([[Shatter all frozen targets in your line of sight, doing %0.2f cold damage.
 		伤害随法术强度提高。]], "tformat")
 t("Uttercold", "绝对零度", "talent name")
 t([[Surround yourself with Uttercold, increasing all your cold damage by %0.1f%% and ignoring %d%% cold resistance of your targets
-		In addition you pierce through iceblocks easily, reducing damage absorbed from your attacks by iceblocks by %d%%.]], [[极寒之力笼罩周身，使你的寒冷伤害提高 %0.1f%% ，并无视目标 %d%% 寒冷抗性。
-		同时，你能轻易穿透冰块，使冰块对你攻击的伤害吸收减少 %d%% 。]], "tformat")
+		In addition you pierce through iceblocks easily, reducing damage absorbed from your attacks by iceblocks by %d%%.]], [[极寒之力笼罩周身，使你的寒冷伤害提高 %0.1f%%，并无视目标 %d%% 寒冷抗性。
+		同时，你能轻易穿透冰块，使冰块对你攻击的伤害吸收减少 %d%%。]], "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/spells/master-necromancer.lua"
@@ -29087,8 +29087,8 @@ t([[Sends out a surge of undeath energies into your aura.
 		In addition all your minions (created after you learn this spell) have a passive health regeneration.]], [[向你的光环中注入一股汹涌的不死能量。
 		光环内所有随从获得 25%% 速度，持续 %d 回合。
 		所有非食尸鬼随从恢复 %d%% 生命。
-		若你掌握陵墓召唤技能，距下一只免费食尸鬼出现的剩余时间减少 %d 。
-		若你掌握夺命尸爆或腐烂液化技能，其效果的持续时间延长 %d 。
+		若你掌握陵墓召唤技能，距下一只免费食尸鬼出现的剩余时间减少 %d。
+		若你掌握夺命尸爆或腐烂液化技能，其效果的持续时间延长 %d。
 		光环内所有非不死敌人都会被眩晕 %d 回合。
 		此外，你在学会该法术后制造的所有随从都将获得被动生命回复。]], "tformat")
 t("Recall Minions", "召回随从", "talent name")
@@ -29138,7 +29138,7 @@ t([[Any time one of your skeleton or bone giant dies, it shatters in radius %d, 
 		If any other skeleton or bone giant minion is in the radius it will pickup some of the bones to enhance itself, increasing maximum and current life by %d, armour by %d and gain %0.2f physical melee retaliation for 20 turns.
 		This talent never works when you kill your own minions.
 		]], [[每当你的骷髅或骨巨人死去时，它都会轰然碎裂，使半径 %d 格内的敌人在 5 回合内受到 %0.2f 物理流血伤害。
-		如果范围内有其他骷髅或骨巨人，它们会拾取骸骨强化自身，使最大生命值与当前生命值提高 %d ，护甲提高 %d ，并获得 %0.2f 物理近战反击伤害，持续 20 回合。
+		如果范围内有其他骷髅或骨巨人，它们会拾取骸骨强化自身，使最大生命值与当前生命值提高 %d，护甲提高 %d，并获得 %0.2f 物理近战反击伤害，持续 20 回合。
 		即使你杀死自己的随从，这一效果也会触发。
 		]], "tformat")
 t("Assemble", "亡灵组合", "talent name")
@@ -29261,8 +29261,8 @@ t([[Removes up to %d magical effects (good effects from foes, and bad effects fr
 t("Spellcraft", "法术亲和", "talent name")
 t([[You learn to finely craft and tune your spells, reducing all their cooldowns by %d%%.
 		In doing so you can also carve a hole in spells that affect an area to avoid damaging yourself.  The chance of success is %d%%.
-		In addition, you hone your damaging spells to spellshock their targets. Whenever you deal damage with a spell you attempt to spellshock them with %d more Spellpower than normal. Spellshocked targets suffer a temporary 20%% penalty to damage resistances.]], [[你学会精细掌控并调谐法术，使所有法术的冷却时间降低 %d%% 。
-		同时，你可以在范围法术的作用区域内留出空隙，避免伤及自身，成功概率为 %d%% 。
+		In addition, you hone your damaging spells to spellshock their targets. Whenever you deal damage with a spell you attempt to spellshock them with %d more Spellpower than normal. Spellshocked targets suffer a temporary 20%% penalty to damage resistances.]], [[你学会精细掌控并调谐法术，使所有法术的冷却时间降低 %d%%。
+		同时，你可以在范围法术的作用区域内留出空隙，避免伤及自身，成功概率为 %d%%。
 		此外，你还能淬炼伤害类法术，使其更易引发法术冲击：每当你用法术造成伤害时，都会以比平时高出 %d 点的法术强度尝试对目标施加法术冲击。受到法术冲击的目标伤害抗性暂时降低 20%%。]], "tformat")
 t("Energy Alteration", "能量转化", "talent name")
 t([[Your mastery over magic is so great that you can alter the energy of all damaging spells to suit your needs.
@@ -29367,7 +29367,7 @@ t("Invisibility", "隐形", "talent name")
 t([[Weave a net of arcane disturbances around your body, removing yourself from the sight of all, granting %d bonus to invisibility for 7 turns.
 		While invisible all damage you deal against blinded or dazzled foes is increased by %d%% (additive with other damage increases).
 		The invisibility bonus will increase with your Spellpower.]], [[你在身体周围编织一个奥术能量的干扰网，让你消失在敌人的视野中，获得 %d 强度的隐形效果，持续 7 回合。
-		当隐形时，你对致盲或炫目的敌人造成的伤害增加 %d%% （与其他伤害加成效果加法叠加）
+		当隐形时，你对致盲或炫目的敌人造成的伤害增加 %d%%（与其他伤害加成效果加法叠加）
 		隐形强度随法术强度提升。]], "tformat")
 t("Mirror Image", "镜像", "talent name")
 t("You cannot summon; you are suppressed!", "你不能召唤，你被压制了！", "logPlayer")
@@ -29399,8 +29399,8 @@ t([[You summon a Rime Wraith inside of you, an intangible creature, that haunts 
 		]], [[你在体内召唤一只无形的凛霜冰魂，在敌我双方之间缠绕穿梭，持续 %d 回合。
 		每回合，冰魂都会选定一个新目标并跃向对方。
 		当冰魂进入生物体内时，该生物将被寒霜覆盖，持续 3 回合：
-		- 友方目标：获得 %d%% 寒冷伤害抗性，造成的所有伤害转化为寒冷伤害，且寒冷伤害提高 %d%% 。
-		- 敌对目标：寒冷伤害抗性降低 %d%% ，移动速度降低 %d%% 。
+		- 友方目标：获得 %d%% 寒冷伤害抗性，造成的所有伤害转化为寒冷伤害，且寒冷伤害提高 %d%%。
+		- 敌对目标：寒冷伤害抗性降低 %d%%，移动速度降低 %d%%。
 		选择目标时，冰魂会优先挑选尚未被寒霜覆盖的目标。
 		]], "tformat")
 t("Frigid Plunge", "寒流涌动", "talent name")
@@ -29600,7 +29600,7 @@ t("Imbue which armour?", "镶嵌在哪件护甲上？", "_t")
 t("imbue %s", "镶嵌 %s", "tformat")
 t("You imbue your %s with %s.", "你在 %s 上镶嵌了 %s。", "logPlayer")
 t([[Imbue %s with a gem (up to tier %d), granting it additional powers.
-		You can only imbue items once, and it is permanent.]], [[为 %s 附魔宝石（最高材质等级 %d ），使其获得额外增益。
+		You can only imbue items once, and it is permanent.]], [[为 %s 附魔宝石（最高材质等级 %d），使其获得额外增益。
 		每件装备只能附魔 1 次，且该效果永久生效。]], "tformat")
 t("body armour, a belt, or a head piece", "胸甲、腰带或头盔", "_t")
 t("a body armour", "胸甲", "_t")
@@ -29637,7 +29637,7 @@ t([[You root yourself into the earth, and transform your flesh into stone.  Whil
 		Resistances scale with your Spellpower.]], [[你将自己扎根于大地，使血肉化为岩石。
 		在此法术维持期间，你无法移动，任何强制位移都会终止此效果。
 		此法术生效时，石化形态及你与大地的亲和力会带来以下效果：
-		* 使岩石飞弹、粉碎钻击、地震和山崩地裂的冷却时间缩短 %d%% 。
+		* 使岩石飞弹、粉碎钻击、地震和山崩地裂的冷却时间缩短 %d%%。
 		* 获得 %d%% 火焰抗性、 %d%% 闪电抗性、 %d%% 酸性抗性和 %d%% 震慑抵抗。
 		抗性随法术强度提升。]], "tformat")
 t("Earthquake", "地震", "talent name")
@@ -29683,7 +29683,7 @@ t([[This intricate spell instantly erects a time shield around the caster, preve
 		Once either the maximum damage (%d) is absorbed, or the time runs out (%d turns), the stored damage will return as a temporal restoration field over time (5 turns).
 		Each turn the restoration field is active, you get healed for 10%% of the absorbed damage (Aegis Shielding talent affects the percentage).
 		The shield's max absorption will increase with your Spellpower.]], [[这项精妙的法术会立刻在你周围构筑一道时间盾，抵挡所有袭来的伤害并将其送往未来。
-		一旦达到最大伤害吸收值（ %d ）或持续时间（ %d 回合）结束，储存的伤害将以时间回复力场的形式返还，持续 5 回合。
+		一旦达到最大伤害吸收值（%d）或持续时间（%d 回合）结束，储存的伤害将以时间回复力场的形式返还，持续 5 回合。
 		时间回复力场持续期间，你每回合都会回复总吸收伤害的 10%%。
 		最大吸收值受法术强度加成。]], "tformat")
 t("Time Prison", "时光牢笼", "talent name")
@@ -29796,7 +29796,7 @@ t([[You absorb latent cold around you, turning into an ice elemental - a shivgor
 
 		#AQUAMARINE#Ice storm:#LAST#
 		%s]], [[你吸收周围潜藏的寒气，将自己转化为纯粹的冰元素——西弗格罗斯，持续 %d 回合。
-		变身期间，你无需呼吸，可使用等级 %d 的冰雪风暴，并获得 %d%% 震慑与流血抵抗及 %d%% 寒冷抗性；所有寒冷伤害都会治疗你，治疗量为伤害值的 %d%% 。
+		变身期间，你无需呼吸，可使用等级 %d 的冰雪风暴，并获得 %d%% 震慑与流血抵抗及 %d%% 寒冷抗性；所有寒冷伤害都会治疗你，治疗量为伤害值的 %d%%。
 		效果受法术强度加成。
 
 		#AQUAMARINE#冰雪风暴：#LAST#
@@ -29941,7 +29941,7 @@ t([[While this talent is sustained, you anticipate deadly attacks against you.
 		This reduces the triggering damage and all further damage in the same turn by %d%%.
 		You need %0.1f Stamina and an adjacent open tile to perform this feat (though it does not cause you to move).]], [[该技能持续期间，你能预判针对你的致命攻击。
 		每当单次攻击将使你损失超过最大生命值的 %d%% 时，你会闪身避让并摆出防御姿态。
-		这会使本次伤害及本回合后续的所有伤害降低 %d%% 。
+		这会使本次伤害及本回合后续的所有伤害降低 %d%%。
 		触发此效果需要 %0.1f 点体力及相邻的空地（尽管你不会因此移动）。]], "tformat")
 t("Superb Agility", "身轻如燕", "talent name")
 t([[You gain greater facility with your acrobatic moves, lowering the cooldowns of Vault, Tumble, and Trained Reactions by %d, and their stamina costs by %0.1f.
@@ -29978,7 +29978,7 @@ t("Rapid Shot", "速射姿态", "talent name")
 t("You cannot use Rapid Fire without a bow or sling!", "你需要装备弓或投石索才能使用速射姿态！", "logPlayer")
 t([[Enter a fluid, mobile shooting stance that excels at close combat. Your ranged attack speed is increased by %d%% and each time you shoot you gain %d%% increased movement speed for 2 turns.
 Ranged attacks against targets will also grant you up to %d%% of a turn. This is 100%% effective against targets within 3 tiles, and decreases by 20%% for each tile beyond that (to 0%% at 8 tiles). This cannot occur more than once per turn.
-Requires a sling to use.]], [[进入灵动流畅的射击姿态，擅长近距离作战。你的远程攻击速度提高 %d%% ，每次射击使你的移动速度提高 %d%% ，持续 1 回合。
+Requires a sling to use.]], [[进入灵动流畅的射击姿态，擅长近距离作战。你的远程攻击速度提高 %d%%，每次射击使你的移动速度提高 %d%%，持续 1 回合。
 命中敌人的远程攻击还会为你提供最多 %d%% 额外回合：对 3 格以内的目标发挥 100%% 效能，超出后距离每增加 1 格降低 20%%（8 格时降为 0%%）。该效果对同一目标每回合只能触发一次。
 该技能需要投石索。]], "tformat")
 
@@ -30106,7 +30106,7 @@ t([[Take a defensive stance to resist the onslaught of your foes.
 		The resist is recalculated each time you take damage.]], [[摆出防御姿态以抵御敌人的猛攻。
 		受伤时，你获得相当于已损失生命值 %d%% 的全体伤害抗性。
 		（例如：损失 70%% 生命值时，获得 %d%% 全体抗性。）
-		同时，你的全体伤害抗性上限与 100%% 的差距缩小 %0.1f%% 。
+		同时，你的全体伤害抗性上限与 100%% 的差距缩小 %0.1f%%。
 		维持越久，体力消耗越快（每回合基础消耗 %0.1f 体力，每回合增加 0.3）。
 		每次受到伤害时都会重新计算抗性。]], "tformat")
 
@@ -30130,7 +30130,7 @@ t("Bloody Butcher", "血之屠夫", "talent name")
 t([[You delight in the inflicting of wounds, providing %d physical power.
 		In addition when you make a creature bleed its physical damage resistance is reduced by %d%% (but never below 0%%).
 		Physical power depends on your Strength stat.]], [[你沉醉于撕裂伤口的兴奋中，增加 %d 物理强度。
-		同时，每次你让敌人流血时，它的物理抗性下降 %d%% （但不会小于 0%%）。
+		同时，每次你让敌人流血时，它的物理抗性下降 %d%%（但不会小于 0%%）。
 		物理强度加成受力量影响。]], "tformat")
 t("Unstoppable", "势不可挡", "talent name")
 t([[You enter a battle frenzy for %d turns. During that time, you can not use items, healing has no effect, and your health cannot drop below 1.
@@ -30199,7 +30199,7 @@ t([[You focus your strikes, reducing your attack speed by %d%% and increasing yo
 t("Perfect Strike", "完美打击", "talent name")
 t("You have learned to focus your blows to hit your target, granting +%d accuracy and allowing you to attack creatures you cannot see without penalty for the next %d turns.", "你已学会凝神锁定目标，提高 %d 点命中，且在攻击不可见目标时不再受到惩罚，持续 %d 回合。", "tformat")
 t("Blinding Speed", "急速", "talent name")
-t("Through rigorous training, you have learned to focus your actions for a short while, increasing your speed by %d%% for 5 turns.", "通过严格的训练，你学会了在短时间内爆发速度，使速度提高 %d%% ，持续 5 回合。", "tformat")
+t("Through rigorous training, you have learned to focus your actions for a short while, increasing your speed by %d%% for 5 turns.", "通过严格的训练，你学会了在短时间内爆发速度，使速度提高 %d%%，持续 5 回合。", "tformat")
 t("Quick Recovery", "快速恢复", "talent name")
 t("Your combat focus allows you to keep your hatred burning (%0.1f hate refunded after spending hate on a talent)", "你专注于战斗，使你每次使用消耗仇恨且需要行动时间的主动技能后，恢复 %0.1f 仇恨。", "tformat")
 t("Your combat focus allows you to regenerate stamina faster (+%0.1f stamina/turn).", "你专注于战斗，使得你可以更快地回复体力 （+%0.1f 体力/回合）。", "tformat")
@@ -30225,7 +30225,7 @@ t([[You become better at using your armour to deflect blows and protect your vit
 		At level 1, it allows you to wear heavy mail armour, gauntlets, helms, and heavy boots.
 		At level 2, it allows you to wear shields.
 		At level 3, it allows you to wear massive plate armour.
-		%s]], [[你更加擅长利用护甲偏转攻击、护住要害。根据当前穿戴的躯干护甲，提高 %d 点护甲值和 %d%% 护甲强度，并使近战或远程攻击对你造成暴击的几率降低 %d%% 。
+		%s]], [[你更加擅长利用护甲偏转攻击、护住要害。根据当前穿戴的躯干护甲，提高 %d 点护甲值和 %d%% 护甲强度，并使近战或远程攻击对你造成暴击的几率降低 %d%%。
 		（此技能仅对重甲或板甲提供加成。）
 		等级 1 时，可装备重甲、金属手套、头盔和重靴。
 		等级 2 时，可装备盾牌。
@@ -30335,7 +30335,7 @@ section "mod-tome/data/talents/techniques/duelist.lua"
 t("Dual Weapon Mastery", "双持掌握", "talent name")
 t([[Your offhand weapon damage penalty is reduced to %d%%.
 		Up to %0.1f times a turn, you have a %d%% chance to parry up to %d damage (based on your offhand weapon damage) from a melee or ranged attack.  The number of parries increases with your Cunning.  (A fractional parry has a reduced chance to succeed.)
-		A successful parry reduces damage like armour (before any attack multipliers) and prevents critical strikes.  It is difficult to parry attacks from unseen attackers and you cannot parry with a mindstar.]], [[你的副手武器伤害惩罚降低至 %d%% 。
+		A successful parry reduces damage like armour (before any attack multipliers) and prevents critical strikes.  It is difficult to parry attacks from unseen attackers and you cannot parry with a mindstar.]], [[你的副手武器伤害惩罚降低至 %d%%。
 		每回合至多触发 %0.1f 次：你有 %d%% 几率招架近战或远程攻击，抵消至多 %d 点伤害（基于副手武器伤害）。招架次数随灵巧提高；若次数为小数，多余那次招架的成功率会相应降低。
 		成功招架会像护甲一样在攻击倍率生效前减免伤害，并阻止本次攻击暴击。来自未察觉敌人的攻击很难招架，且无法使用灵晶招架。]], "tformat")
 t("Tempo", "节奏", "talent name")
@@ -30507,7 +30507,7 @@ t([[Raw magical damage channels through the caster's weapon, increasing raw Phys
 		If you are using a shield this will only occur 50%% of the time.
 		If you are dual wielding this will only occur 50%% of the time.
 		At level 5 the ball becomes radius 2.
-		]], [[纯粹的魔法力量经由你的武器传导，增加相当于你 %d%% 魔力属性值的基础物理强度（当前加成： %d ）。
+		]], [[纯粹的魔法力量经由你的武器传导，增加相当于你 %d%% 魔力属性值的基础物理强度（当前加成： %d）。
 		每当你近战攻击暴击时，都会释放一个半径 %d 格的奥术球，造成 %0.2f 点奥术伤害。
 		增益随法术强度与技能等级提升。
 		使用盾牌时，触发几率降为 50%%。
@@ -30560,7 +30560,7 @@ t("Tumble", "翻筋斗", "talent name")
 t("You must have an empty space to roll to.", "目标位置必须为空格才能翻筋斗过去。", "logPlayer")
 t([[In an extreme feat of agility, you move to a spot you can see within range, bounding around, over, or through any enemies in the way.
 		This talent cannot be used while wearing heavy armor, and leaves you exhausted.  The exhaustion increases the cost of your activated Mobility talents by %d%% (stacking), but fades over %d turns.]], [[你迅速地移动至范围内可见的位置，跃过路径上所有敌人。
-		该技能在身着重甲时不能使用，使用后你会进入力竭状态，增加主动移动系技能消耗 %d%% （可以叠加），并在 %d 回合内逐渐消退。]], "tformat")
+		该技能在身着重甲时不能使用，使用后你会进入力竭状态，增加主动移动系技能消耗 %d%%（可以叠加），并在 %d 回合内逐渐消退。]], "tformat")
 t("Trained Reactions", "特种训练", "talent name")
 t("#FIREBRICK##Target# reacts to %s from #Source#, mitigating the blow!#LAST#.", "#FIREBRICK##Target#对#Source#的%s迅速反应，降低了伤害！#LAST#", "logCombat")
 t("an attack", "一次攻击", "_t")
@@ -30573,7 +30573,7 @@ t([[You have trained to be very light on your feet and have conditioned your ref
 		Your reactions are too slow for this if you are wearing heavy armour.
 		The damage reduction improves with your Defense.]], [[经过训练后，你步履轻盈、反应敏锐。
 		技能开启时，你会对达到或超过你 %d%% 最大生命值的直接伤害立刻做出反应（状态效果造成的伤害除外）。
-		消耗 %0.1f 体力，使此次所受伤害减少 %d%% 。
+		消耗 %0.1f 体力，使此次所受伤害减少 %d%%。
 		身着重甲时无法使用。
 		伤害减免受闪避加成。]], "tformat")
 
@@ -30635,9 +30635,9 @@ Incendiary - Targets struck by the explosion have their armor and saves reduced 
 Venomous - Shots deal an additional %d%% weapon damage as nature in a radius %d ball, which applies numbing poison as per Exotic Munitions. This cannot occur more than once per turn.
 Piercing - Shots deal %0.2f physical damage and maim the target, bleeding them for a further %0.2f physical damage over 5 turns and reducing all damage dealt by %d%%.
 The physical damage dealt, armor penetration and save reduction will increase with your Physical Power.]], [[混合你的弹药，产生更强力的效果：
-燃烧弹- 被爆炸波及的目标护甲和豁免减少 %d 点，持续 3 回合，你的物理和火焰穿透增加 %d%% 。
+燃烧弹- 被爆炸波及的目标护甲和豁免减少 %d 点，持续 3 回合，你的物理和火焰穿透增加 %d%%。
 剧毒弹- 额外造成 %d%% 自然武器伤害，作用于半径 %d 格的球形范围，并如同异种弹药一样施加麻木毒素。每回合最多生效一次。
-穿甲弹- 造成 %0.2f 物理伤害并使目标断筋，在 5 回合内额外造成 %0.2f 流血物理伤害，并使其造成的所有伤害减少 %d%% 。
+穿甲弹- 造成 %0.2f 物理伤害并使目标断筋，在 5 回合内额外造成 %0.2f 流血物理伤害，并使其造成的所有伤害减少 %d%%。
 物理伤害、护甲和豁免削减受物理强度加成。]], "tformat")
 
 ------------------------------------------------
@@ -30677,7 +30677,7 @@ t([[Your reflexes are lightning-fast, if you spot a projectile (arrow, shot, spe
 		You can shoot down up to %d projectiles.
 		In addition, your heightened senses also reduce the speed of incoming projectiles by %d%%, and prevents your own projectiles from striking you.]], [[你的反应快如闪电，一旦发现抛射物（箭矢、弹丸、法术等），即可不消耗回合立刻将其射落。
 		最多可同时击落 %d 个抛射物。
-		此外，射向你的抛射物飞行速度下降 %d%% ，且你自己的抛射物不再会击中你。]], "tformat")
+		此外，射向你的抛射物飞行速度下降 %d%%，且你自己的抛射物不再会击中你。]], "tformat")
 t("Intuitive Shots", "直觉射击", "talent name")
 t([[Activating this talent enhances your reflexes to incredible levels.  Each time you are attacked in melee, you have a %d%% chance to fire off a defensive shot off in time to intercept the attack, evading it and dealing %d%% archery damage.
 		This cannot damage the same target more than once per turn.]], [[激活此技能后，你的反应会达到惊人的境界。每当遭到近战攻击时，你有 %d%% 几率及时射出一箭将其拦截，借此闪避该次攻击并造成 %d%% 弓箭伤害。
@@ -30689,7 +30689,7 @@ This shot is instant, cannot miss, and puts %d other talents on cooldown for %d 
 该射击为瞬发，但可能未命中；命中时会使其它 %d 个技能进入冷却 %d 回合。]], "tformat")
 t("Escape", "逃脱", "talent name")
 t([[You put all your focus into escaping combat for 4 turns. While under this effect you gain %d%% increased resistance to all damage, %0.1f increased stamina regeneration, immunity to stun, pin, daze and slowing effects and %d%% increased movement speed. 
-Any action other than movement will cancel this effect.]], [[你全神贯注于脱离战斗，持续 4 回合。在此期间，你的全体伤害抗性提高 %d%% ，体力恢复提高 %0.1f ，免疫震慑、定身、眩晕和减速效果，且移动速度提高 %d%% 。
+Any action other than movement will cancel this effect.]], [[你全神贯注于脱离战斗，持续 4 回合。在此期间，你的全体伤害抗性提高 %d%%，体力恢复提高 %0.1f，免疫震慑、定身、眩晕和减速效果，且移动速度提高 %d%%。
 除移动外的任何行动都会终止该效果。]], "tformat")
 
 ------------------------------------------------
@@ -30750,8 +30750,8 @@ The chance for the smoke bomb to affect your targets increases with your Accurac
 t("Aim", "瞄准姿态", "talent name")
 t([[Enter a calm, focused stance, increasing physical power and accuracy by %d, projectile speed by %d%% and the chance to mark targets by an additional %d%%.
 This makes your shots more effective at range, increasing all damage dealt by %0.1f%% per tile travelled beyond 3, to a maximum of %0.1f%% damage at range 8.
-The physical power and accuracy increase with your Dexterity. This requires a bow to use.]], [[进入平静而专注的姿态，增加 %d 物理强度和命中，抛射物速度提高 %d%% ，标记目标的几率额外增加 %d%% 。
-这让你的远距离射击更有效：抛射物飞行距离超过 3 格后，每多 1 格使所有伤害提高 %0.1f%% ，在 8 格距离时达到上限（ %0.1f%% ）。
+The physical power and accuracy increase with your Dexterity. This requires a bow to use.]], [[进入平静而专注的姿态，增加 %d 物理强度和命中，抛射物速度提高 %d%%，标记目标的几率额外增加 %d%%。
+这让你的远距离射击更有效：抛射物飞行距离超过 3 格后，每多 1 格使所有伤害提高 %0.1f%%，在 8 格距离时达到上限（%0.1f%%）。
 物理强度和命中受敏捷加成。该技能需要装备弓才能使用。]], "tformat")
 t("Snipe", "狙击", "talent name")
 t([[Take aim for 1 turn, preparing a deadly shot. During the next turn, this talent will be replaced with the ability to fire a lethal shot dealing %d%% damage and marking the target.
@@ -30803,7 +30803,7 @@ section "mod-tome/data/talents/techniques/superiority.lua"
 t("Juggernaut", "战场主宰", "talent name")
 t([[Concentrate on the battle, ignoring some of the damage you take.
 		Improves physical damage reduction by %d%% and provides a %d%% chance to shrug off critical damage for 20 turns.]], [[专注于战斗，无视所受的部分伤害。
-		物理伤害减免提高 %d%% ，并有 %d%% 几率免受暴击伤害，持续 20 回合。]], "tformat")
+		物理伤害减免提高 %d%%，并有 %d%% 几率免受暴击伤害，持续 20 回合。]], "tformat")
 t("Onslaught", "猛攻", "talent name")
 t([[Take an offensive stance. As you attack your foes, you knock your target and foes adjacent to them in a frontal arc back (up to %d grids).
 		This consumes stamina rapidly (-1 stamina/turn).]], [[采取猛攻姿态。攻击敌人时，会将目标以及正面弧线内与其相邻的敌人击退（最多 %d 格）。
@@ -30979,7 +30979,7 @@ t([[You smack your forehead against your enemy's head (or whatever sensitive par
 		If the attack hits, the target is confused (%d%% effect) for %d turns.
 		Damage done increases with the quality of your headgear, your Strength, and your physical damage bonuses.
 		Confusion power increases with your Dexterity, and chance increases with Accuracy.]], [[你用前额猛撞敌人头部（或任何你能找到的脆弱部位），造成 %0.1f 物理伤害。
-		如果此次攻击命中，目标将陷入混乱（ %d%% 强度），持续 %d 回合。
+		如果此次攻击命中，目标将陷入混乱（%d%% 强度），持续 %d 回合。
 		伤害受头盔品质、力量和物理伤害加成。
 		混乱强度受敏捷加成，几率受命中加成。]], "tformat")
 t("Riot-born", "暴乱之子", "talent name")
@@ -31005,7 +31005,7 @@ t([[Control your movements to increase your defenses. This allows you to shrug o
 		While this talent is activated, you are globally slowed by %0.1f%% and all damage you take is reduced by a flat %0.1f.
 		If you have a shield equipped and Block is not on cooldown, any blockable damage that is greater than 33%% of your block value (before resistances) will have a %d%% chance to instantly activate Block.
 		The flat damage reduction will increase with your defense.]], [[控制自身动作以强化防御，使你得以轻松化解轻微伤害；若装备了盾牌，还能在攻击袭来时抢先格挡。
-		开启该技能时，你的整体速度降低 %0.1f%% ，所受的所有伤害固定减少 %0.1f 。
+		开启该技能时，你的整体速度降低 %0.1f%%，所受的所有伤害固定减少 %0.1f。
 		若装备了盾牌且格挡未处于冷却中，任何高于格挡值 33%% 的可格挡伤害（计算抗性前）都有 %d%% 几率立即激活格挡。
 		固定伤害减免受闪避值加成。]], "tformat")
 t("Dauntless Challenger", "不屈底力", "talent name")
@@ -31044,7 +31044,7 @@ t("#Source# strikes at a vital spot on #target#!", "#Source#攻向#target#的要
 t([[Using your deep knowledge of anatomy, you strike a target in a vital pressure point for %d%% weapon damage, bypassing their defense and evasion.
 		This strike inflicts terrible wounds inside the target's body, causing them to take physical damage equal to 100%% of any damage dealt during the attack each turn for 4 turns, increasing by %d%% each turn (so after 4 turns, they would have taken a total of %d%% damage).
 		If the target dies while under or from this effect their body will explode in a radius %d shower of bone and gore, inflicting physical damage equal to the current tick to all enemies and granting you 4 combo points.]], [[凭借深厚的解剖学知识，你击中目标的要害穴道，造成 %d%% 武器伤害，无视闪避和躲闪效果。
-		这一击会在目标体内造成可怕的内伤，使其在之后的 4 回合内每回合受到相当于本次攻击伤害 100%% 的物理伤害，且每回合递增 %d%% （因此 4 回合后共计造成 %d%% 伤害）。
+		这一击会在目标体内造成可怕的内伤，使其在之后的 4 回合内每回合受到相当于本次攻击伤害 100%% 的物理伤害，且每回合递增 %d%%（因此 4 回合后共计造成 %d%% 伤害）。
 		若目标在该效果持续期间或因此死亡，其尸身会爆裂，令半径 %d 格内的所有敌人受到等同于当前回合点穴伤害的物理伤害，并使你获得 4 点连击点。]], "tformat")
 
 ------------------------------------------------
@@ -31064,7 +31064,7 @@ t("Heightened Reflexes", "高度反射", "talent name")
 t("When you're targeted by a projectile, your global speed is increased by %d%% for 1 turn.  Taking any action other than movement will break the effect.", [[当你被抛射物锁定时，你的整体速度提高 %d%%， 持续 1 回合。
 		除移动外的任何行动都会中断此效果。]], "tformat")
 t("Reflex Defense", "反射防御", "talent name")
-t("Your understanding of physiology allows you to apply your reflexes in new ways, increasing the flat damage reduction granted by Striking Stance by %d%% and causing direct critical hits (physical, mental, spells) against you to have a %d%% lower Critical multiplier (but always do at least normal damage).", [[你对生理结构的理解使你能以新的方式运用反射神经，使攻击姿态提供的固定伤害减免提高 %d%%， 并使针对你的直接暴击（物理、精神或法术）的暴击伤害中超出普通伤害的部分降低 %d%% （但伤害不会低于普通命中）。]], "tformat")
+t("Your understanding of physiology allows you to apply your reflexes in new ways, increasing the flat damage reduction granted by Striking Stance by %d%% and causing direct critical hits (physical, mental, spells) against you to have a %d%% lower Critical multiplier (but always do at least normal damage).", [[你对生理结构的理解使你能以新的方式运用反射神经，使攻击姿态提供的固定伤害减免提高 %d%%， 并使针对你的直接暴击（物理、精神或法术）的暴击伤害中超出普通伤害的部分降低 %d%%（但伤害不会低于普通命中）。]], "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/techniques/warcries.lua"
@@ -31122,8 +31122,8 @@ t([[Enter a protective battle stance allowing you to defend yourself more profic
 		Increases Armour by %d, Block value by %d, and reduces Block cooldown by 2.
 		Increases stun and knockback resistance by %d%%.
 		The Armor and Block bonuses increase equally with your Dexterity and Strength.]], [[进入防御战斗姿态，让你在使用盾牌时更娴熟地防护自身。
-		护甲提高 %d ，格挡值提高 %d ，格挡冷却减少 2 回合。
-		震慑和击退抗性提高 %d%% 。
+		护甲提高 %d，格挡值提高 %d，格挡冷却减少 2 回合。
+		震慑和击退抗性提高 %d%%。
 		护甲和格挡值加成同等受敏捷与力量影响。]], "tformat")
 t("Repulsion", "盾牌排斥", "talent name")
 t("You cannot use Repulsion without a shield!", "必须装备一面盾牌才能施展该技能！", "logPlayer")
@@ -31238,9 +31238,9 @@ t([[Surround yourself with a malevolent aura that stores damage you deal.
 		物理：降低 20%% 攻击、精神和施法速度。
 		#GREEN#酸性：#LAST#  每回合受到 %d 点酸性伤害，持续 5 回合（总计 %d 点）。
 		#DARK_GREEN#枯萎：#LAST#  每回合受到 %d 点枯萎伤害，力量、体质和敏捷降低 %d 点，持续 5 回合。
-		#GREY#暗影：#LAST#  造成的所有伤害降低 %d%% ，持续 5 回合。
-		#LIGHT_STEEL_BLUE#时空：#LAST#  整体速度降低 %d%% ，持续 5 回合。
-		#ORANGE#精神：#LAST#  陷入混乱（强度 %d%% ），持续 5 回合。
+		#GREY#暗影：#LAST#  造成的所有伤害降低 %d%%，持续 5 回合。
+		#LIGHT_STEEL_BLUE#时空：#LAST#  整体速度降低 %d%%，持续 5 回合。
+		#ORANGE#精神：#LAST#  陷入混乱（强度 %d%%），持续 5 回合。
 
 		同种效果每 10 个玩家回合最多触发一次，且不计入常规技能冷却。
 		伤害与效果强度受灵巧值加成，伤害阈值随等级提高，效果施加强度取你的精神强度与法术强度中的较高者。
@@ -31276,9 +31276,9 @@ t([[Surround yourself with an elemental aura that stores damage you deal.
 
 		物理：		清除 1 个物理负面状态，并获得 2 回合物理负面状态免疫。
 		#PURPLE#奥术：#LAST#		精神与施法速度提高 30%%，持续 3 回合。
-		#LIGHT_RED#火焰：#LAST#		你造成的所有伤害提高 %d%% ，持续 3 回合。
+		#LIGHT_RED#火焰：#LAST#		你造成的所有伤害提高 %d%%，持续 3 回合。
 		#1133F3#寒冷：#LAST#		皮肤化为寒冰，护甲提高 %d 点，并对近战命中你的攻击者造成 %d 点寒冰伤害，持续 3 回合。
-		#ROYAL_BLUE#闪电：#LAST#	移动速度提高 %d%% ，持续 2 回合。
+		#ROYAL_BLUE#闪电：#LAST#	移动速度提高 %d%%，持续 2 回合。
 		#YELLOW#光系：#LAST#		所有技能冷却时间缩短 20%%，持续 3 回合。
 		#LIGHT_GREEN#自然：#LAST#		清除 1 个魔法负面状态，并获得 2 回合魔法负面状态免疫。
 
@@ -31821,7 +31821,7 @@ t("Frightening Presence", "恐怖存在", "talent name")
 t([[Your mere presence is terrying to any foes that dare stand against you.
 		Every turn all foes in radius %d must make a mental save against your spellpower/physical power (whichever is highest) or become frightened (bypassing fear immunity), reducing all their saves by %d, all damage by %d%% and movement speed by %d%%.
 		If they successfully resist, they are immune for %d turns.]], [[光是你的存在，就足以令任何胆敢与你为敌者心生畏惧。
-		每回合，半径 %d 格内的所有敌人必须进行精神豁免检定，对抗你的法术强度或物理强度（取较高者），否则会陷入惊吓（无视恐惧免疫），所有豁免降低 %d 、所有伤害降低 %d%% 、移动速度降低 %d%% 。
+		每回合，半径 %d 格内的所有敌人必须进行精神豁免检定，对抗你的法术强度或物理强度（取较高者），否则会陷入惊吓（无视恐惧免疫），所有豁免降低 %d、所有伤害降低 %d%%、移动速度降低 %d%%。
 		若其成功抵抗，则会在 %d 回合内免疫此效果。]], "tformat")
 t("Shadow Invoke Darkness", "阴影黑夜降临", "talent name")
 t([[Blast the target with darkness doing %0.2f damage
