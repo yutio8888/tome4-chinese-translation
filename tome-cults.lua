@@ -263,8 +263,8 @@ t("%s resists the confusion!", "%s抵抗了混乱！", "logSeen")
 t("decaying ground", "腐朽之地", "damage type")
 t("defiled blood", "污血", "damage type")
 t("antropy energies", "反熵能量", "damage type")
-t("#PURPLE#The %s fully awakens as you absorb antropic forces!", "#PURPLE#在你汲取反熵能量的时候，%s完全觉醒了！", "logSeen")
-t("#PURPLE#The %s seems to shudder as you absorb some antropic forces.", "#PURPLE#在你汲取反熵能量的时候，%s似乎隐约颤抖。", "logSeen")
+t("#PURPLE#The %s fully awakens as you absorb antropic forces!", "#PURPLE#随着你汲取反熵能量，%s完全觉醒了！", "logSeen")
+t("#PURPLE#The %s seems to shudder as you absorb some antropic forces.", "#PURPLE#随着你汲取反熵能量，%s似乎隐约颤抖。", "logSeen")
 
 ------------------------------------------------
 section "tome-cults/data/factions.lua"
@@ -381,11 +381,11 @@ t("Do you want to touch it?", "你想要触碰它吗？", "_t")
 t("No", "否", "_t")
 t("Yes", "是", "_t")
 t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种既定的结局没有任何作用。", "_t")
-t("#PURPLE#The %s glows as you touch it. Your knowledge grows (+1 prodigy point).", "#PURPLE#当你触摸%s的时候，它闪烁了一下。你的知识增长了（+1 觉醒点）。", "log")
-t("#VIOLET#The %s glows as you touch it. Your knowledge grows (+1 category point).", "#VIOLET#当你触摸%s的时候，它闪烁了一下。你的知识增长了（+1 技能树解锁点）。", "log")
-t("#YELLOW#The %s glows as you touch it. Your knowledge grows (+1 class talent point).", "#YELLOW#当你触摸%s的时候，它闪烁了一下。你的知识增长了（+1 职业技能点）。", "log")
-t("#ORANGE#The %s glows as you touch it. Your knowledge grows (+1 generic talent point).", "#ORANGE#当你触摸%s的时候，它闪烁了一下。你的知识增长了（+1 通用技能点）。", "log")
-t("#AQUAMARINE#The %s glows as you touch it. Your knowledge grows (+3 stat points).", "#AQUAMARINE#当你触摸%s的时候，它闪烁了一下。你的知识增长了（+3 属性点）。", "log")
+t("#PURPLE#The %s glows as you touch it. Your knowledge grows (+1 prodigy point).", "#PURPLE#当你触摸%s时，它闪烁了一下。你的知识增长了（+1 觉醒点）。", "log")
+t("#VIOLET#The %s glows as you touch it. Your knowledge grows (+1 category point).", "#VIOLET#当你触摸%s时，它闪烁了一下。你的知识增长了（+1 技能树解锁点）。", "log")
+t("#YELLOW#The %s glows as you touch it. Your knowledge grows (+1 class talent point).", "#YELLOW#当你触摸%s时，它闪烁了一下。你的知识增长了（+1 职业技能点）。", "log")
+t("#ORANGE#The %s glows as you touch it. Your knowledge grows (+1 generic talent point).", "#ORANGE#当你触摸%s时，它闪烁了一下。你的知识增长了（+1 通用技能点）。", "log")
+t("#AQUAMARINE#The %s glows as you touch it. Your knowledge grows (+3 stat points).", "#AQUAMARINE#当你触摸%s时，它闪烁了一下。你的知识增长了（+3 属性点）。", "log")
 t("cave", "山洞", "entity subtype")
 t("font of sacrifice", "牺牲之泉", "entity name")
 
@@ -630,7 +630,7 @@ t("A lost tome of knowledge.", "一本记录失落知识的书。", "_t")
 t("read the book", "读这本书", "_t")
 t("The book story is done already.", "这本书的故事已经读完了。", "_t")
 t("You can not enter a book while already inside one.", "你不能在一本书里进入另一本书。", "_t")
-t("You can not enter a book while the timeline is split.", "你不能在时间线分裂的时候进入书中。", "_t")
+t("You can not enter a book while the timeline is split.", "时间线分裂期间无法进入书中。", "_t")
 t("You can not enter this book while in combat.", "你不能在战斗中进入这本书。", "_t")
 
 ------------------------------------------------
@@ -3051,7 +3051,7 @@ t("Carrion Feet", "腐肉之足", "talent name")
 t([[Your feet start to continuously produce carrion worms that are constantly crushed as you walk, passively increasing movement speed by %d%%.
 		You can also activate this talent to instantly destroy more worms, letting you jump in range %d to visible terrain.
 		Upon landing you crush more worms, creating a radius 2 cone of gore; any creatures caught inside deals 70%% less damage for one turn.
-		If at least 1 enemy is effected by the cone you gain an additional 20 insanity.]], [[蠕虫在你脚下不断产生，它们在你行走的时候不断爆裂，被动增加你 %d%% 移动速度。
+		If at least 1 enemy is effected by the cone you gain an additional 20 insanity.]], [[蠕虫在你脚下不断产生，在你行走时不断爆裂，被动增加你 %d%% 移动速度。
 		你也可以激活这个技能来引爆更多的蠕虫，让你跳跃到 %d 格内的可见地形。
 		着陆时会有更多的蠕虫爆裂，形成半径 2 格的锥形血肉喷溅；范围内的生物下回合造成的伤害降低 70%%。
 		如果有敌人受到血肉喷溅的影响，你会得到额外 20 点疯狂值。]], "tformat")
@@ -3129,7 +3129,7 @@ section "tome-cults/data/talents/demented/scourge-drake.lua"
 t("Tentacled Wings", "触手之翼", "talent name")
 t([[You project tentacles in a cone of radius %d in front of you.
 		Any foes caught inside are grappled by the tentacles and suffer %d%% weapon damage as blight, if the attack hits the creatures are also pulled towards you.]], [[你向前方半径 %d 的锥形区域内发射触手。
-		任何在范围内的敌人将会被触手缠绕并受到 %d%% 枯萎武器伤害，如果攻击命中，该生物还会被拉向你。]], "tformat")
+		任何在范围内的敌人都会被触手缠绕并受到 %d%% 枯萎武器伤害；若攻击命中，还会被拉向你。]], "tformat")
 t("Decaying Grounds", "腐朽之地", "talent name")
 t([[You blight a zone as a decaying ground for %d turns. All creatures inside take %0.2f blight damage per turn and have all their cooldowns increased by %d%% for 3 turns.
 		The damage will scale with the highest of your spell or mind power.]], [[你使一片区域枯萎，化为腐朽之地，持续 %d 回合。区域内所有生物每回合受到 %0.2f 点枯萎伤害，且所有技能冷却时间增加 %d%% ，持续 3 回合。
@@ -3229,7 +3229,7 @@ t([[You plant your tentacle hand in the ground where it splits up and extends to
 
 		如果有敌人被触手击中，你获得 %d 疯狂值。
 
-		#YELLOW_GREEN#当触手处于缠绕状态:#WHITE#触手对缠绕对象连续突击，造成 %d%% 触手伤害。如果你与被缠绕对象相邻，则进行一次额外的主手打击。技能冷却时间缩短为 10 回合。]], "tformat")
+		#YELLOW_GREEN#当触手处于缠绕状态：#WHITE#触手对缠绕对象连续突击，造成 %d%% 触手伤害。如果你与被缠绕对象相邻，则进行一次额外的主手打击。技能冷却时间缩短为 10 回合。]], "tformat")
 t("Constrict", "缠绕", "talent name")
 t("You require a mutated hand!", "你需要异变之手！", "logPlayer")
 t("%s's tentacle fails to move %s!", "%s的触手无法移动%s！", "tformat")

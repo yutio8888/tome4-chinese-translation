@@ -1038,7 +1038,7 @@ Note: This value will automatically revert after ten seconds if not confirmed by
 
 默认原点：(0,0)。
 
-注意：如果用户在十秒内未确认，这一数值将会自动恢复原值。#WHITE#]], "_t")
+注意：若用户在十秒内未确认，该数值将自动恢复原值。#WHITE#]], "_t")
 t("#GOLD##{bold}#Requested Window Position#WHITE##{normal}#", "#GOLD##{bold}#设置窗口位置#WHITE##{normal}#", "_t")
 t("Window Origin: X-Coordinate", "窗口原点：X坐标", "_t")
 t("Enter the x-coordinate", "输入X坐标", "_t")
@@ -1835,7 +1835,7 @@ t([[#{bold}##GOLD#Forgotten Cults - Expansion#LAST##{normal}#
 ]], [[#{bold}##GOLD#禁忌邪教 - 游戏扩展包#LAST##{normal}#
 #{italic}##ANTIQUE_WHITE#并非所有冒险者都在追逐财富，也并非所有守护世界之人都心存善念。近来，恐魔在大陆上的目击事件急剧增多。不断有人偏离常径而去，数年后才被人寻回——如果还能被找到的话——却早已身遭可怖异变，神智亦半陷癫狂。很明显，在马基·埃亚尔的大地深处，某种存在正蠢蠢欲动。而那，正是你。#{normal}##LAST#
 
-#{bold}#扩展包特性#{normal}#:
+#{bold}#扩展包特性#{normal}#：
 #LIGHT_UMBER#新职业：#WHITE# 苦痛者。屈服于腐化之力，让自己逐渐化身为恐魔。你可以召唤恐魔为你效命，蜕下皮囊、融化面庞来袭击敌人。当你的手臂都已化作触手，还有什么生灵能阻挡你？
 #LIGHT_UMBER#新职业：#WHITE# 熵教徒。这一施法者职业凭借自身癫狂与对熵之力的掌控，瓦解常规物理法则；他们能将治疗化作攻势，并呼唤虚空之力将敌人碾为齑粉。
 #LIGHT_UMBER#新种族：#WHITE# 德瑞姆。矮人的腐化亚种，却不知何故保留了一丝理智，没有彻底退化为毫无心智的恐魔。他们可以进入狂热状态，甚至学会召唤恐魔。
