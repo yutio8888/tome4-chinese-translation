@@ -23651,7 +23651,7 @@ t("A noisy lure.", "一个吵闹的诱饵。", "_t")
 t([[Deploy a noisy lure that attracts all creatures within radius %d to it for %d turns.
 		It has %d life (based on your Cunning) and is very durable, with %d armor and %d%% resistance to non-physical damage.
 		At level 5, when the lure is destroyed, it will trigger some traps in a radius of 2 around it (check individual trap descriptions to see if they are triggered).
-		Use of this talent will not break stealth.]], [[抛出一个诱饵来吸引半径 %d 格内的所有生物，持续 %d 回合。
+		Use of this talent will not break stealth.]], [[抛出一个诱饵，吸引半径 %d 格内的所有敌人，持续 %d 回合。
 		诱饵有 %d 生命（基于灵巧），且非常坚韧，拥有 %d 护甲和 %d%% 非物理伤害抗性。
 		等级 5 时，诱饵被摧毁时会触发其周围 2 格范围内的部分陷阱（请查看各陷阱自身的说明，以确认其是否会被触发）。
 		此技能不会打断潜行状态。]], "tformat")
@@ -25138,7 +25138,7 @@ t([[Smash your psiblades into the ground, creating a tide of crystallized leaves
 		All allies hit will be covered in leaves, granting them %d%% chance to completely avoid any damaging attack.
 		Damage and avoidance will increase with your Mindpower and Mindstar power (requires two mindstars, multiplier %0.2f).]], [[将你的心灵利刃砸入地面，在你周围半径 3 格范围内形成一圈盘旋的结晶树叶，持续 7 回合。
 		被树叶击中的敌人会开始流血，每回合受到 %0.2f 点伤害（可叠加）。
-		被树叶击中的同伴会被树叶覆盖，每次受到伤害时有 %d%% 概率完全免疫该次伤害。
+		你和被树叶击中的友方单位会受到树叶保护，每次受到伤害时有 %d%% 概率完全免疫该次伤害。
 		伤害和免疫几率受精神强度和灵晶强度加成（需要 2 枚灵晶，加成比例 %0.2f）。]], "tformat")
 t("Nature's Equilibrium", "自然均衡", "talent name")
 t([[You hit a foe with your mainhand psiblade doing %d%% weapon damage, channeling all the damage done through your offhand psiblade with which you touch a friendly creature to heal it.
@@ -35944,7 +35944,7 @@ t("+Terrified", "+惊恐", "_t")
 t("#Target# is no longer terrified", "#Target#摆脱了惊恐。", "_t")
 t("-Terrified", "-惊恐", "_t")
 t("Haunted", "纠缠", "_t")
-t("The target is haunted by a feeling of dread, causing each detrimental mental effect to inflict %d mind and darkness damage every turn.", "目标被恐惧感纠缠，每个精神负面效果都会使其每回合受到 %d 点精神和暗影伤害。", "tformat")
+t("The target is haunted by a feeling of dread, causing each detrimental mental effect to inflict %d mind and darkness damage every turn.", "目标被恐惧感纠缠，每个精神负面效果都会使其每回合受到精神和暗影伤害各 %d 点。", "tformat")
 t("#F53CBE##Target# becomes haunted!", "#F53CBE##Target#被恐惧纠缠！", "_t")
 t("+Haunted", "+纠缠", "_t")
 t("#Target# is no longer haunted", "#Target#摆脱了纠缠。", "_t")

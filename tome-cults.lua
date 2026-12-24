@@ -190,7 +190,7 @@ t("[Offer her nothing.]", "[什么也不给她。]", "_t")
 t("Oh this will sure come in handy! Thanks!", "哦，这个技能很有用！谢谢！", "_t")
 t("Take care!", "保重！", "_t")
 t("I always did want to learn how to do these kind of things!", "我一直都想学会怎么做这种事！", "_t")
-t("Oh, I suddenly feel like I have potential to grow.", "哦，我觉得我的潜能增长了。", "_t")
+t("Oh, I suddenly feel like I have potential to grow.", "哦，我突然觉得自己还有成长的潜力。", "_t")
 t("...Fine, be that way. Good luck out there, though.", "…好吧，就这样吧。祝你一路顺风。", "_t")
 t("You too!", "你也是！", "_t")
 
@@ -2253,11 +2253,11 @@ t([[Murtas the Unfathomable came from a famous line of Sher'tul warriors, dating
 
 When the Godhunt was under way, she was the one who supplied the finest smiths she could in order to produce the weapons necessary to deliver a killing blow to a God. She too was provided with a Godslayer, the blade Hyturac. Without her smiths and her expertise in the forging of arms, the weapons could not have possibly been made.
 
-From there, she outwitted the Gods numerous times, springing ambushes and herding them to the exact locations she wanted them. The Gods, for all of their power, lacked the cunning to match Murtas' tactics, leading to them being cornered and slaughtered like helpless animals.]], [[“莫测者”穆尔塔斯出身于夏·图尔人的一个著名战士家族，这个家族的历史可以追溯到夏·图尔人刚刚脱离野蛮之时。因此，她是一位杰出的军事领袖，积累了数十年的经验和威望。她精湛的战术曾多次为夏·图尔人发挥不可替代的作用。她通常被形容为一个心思缜密而难以捉摸的人，从不展露出自己的真实想法。
+From there, she outwitted the Gods numerous times, springing ambushes and herding them to the exact locations she wanted them. The Gods, for all of their power, lacked the cunning to match Murtas' tactics, leading to them being cornered and slaughtered like helpless animals.]], [[“莫测者”穆尔塔斯出身于夏·图尔人的一个著名战士家族，这个家族的历史可以追溯到夏·图尔人刚刚脱离野蛮之时。因此，她是一位杰出的军事领袖，积累了数十年的经验和威望。她精湛的战术曾多次对夏·图尔人起到不可替代的作用。她通常被形容为一个心思缜密而难以捉摸的人，从不展露出自己的真实想法。
 
-弑神之战进行期间，她召集了能找到的最优秀的铁匠，铸造能够给予神明致命一击的武器。她自己也获得了一把弑神武器，利刃希图拉克。如果没有她的铁匠和她自己锻造武器的高超技术，这些武器根本不可能完成。
+弑神之战进行期间，她召集了能找到的最优秀的铁匠，铸造能够给予神明致命一击的武器。她自己也获得了一把弑神武器——利刃希图拉克。如果没有她的铁匠和她自己锻造武器的高超技术，这些武器根本不可能完成。
 
-之后，她数次计败诸神，准确地把它们引诱到伏击之中将其围剿。诸神虽然有着强大的力量，但缺少能够与穆尔塔斯匹敌的智谋，使得它们一次次地被逼入绝境，然后像被困的野兽一样被杀死。]], "_t")
+之后，她数次智胜诸神，准确地把它们引诱进伏击圈加以围剿。诸神虽然有着强大的力量，但缺少能够与穆尔塔斯匹敌的智谋，最终被逼入绝境，像无助的野兽一样遭到屠杀。]], "_t")
 t("Mightier than Gods: Harqel", "比诸神更加强大：哈奎尔", "_t")
 t([[Harqel, according to myths, lead a life of hardship and misery. He was quiet, steadfast and forgiving in these stories, an entirely placid demeanor that seemed unfitting for a would-be Godslayer. This lead to him being mistreated numerous times by his peers, whom he always forgave no matter what they did to him. Regardless of what blows rained on him or what terrible wounds he suffered, he always survived. When the Godhunt occurred, he was approached and offered a chance to stand with the Godslayers. He thought at first that the gods could be reasoned with, but he saw the devastation wrought by their meaningless in-fighting. Without a second thought, he pledged himself to the cause.
 
