@@ -674,7 +674,7 @@ t("tinkers", "配件", "_t")
 t("arcane and psi", "奥术和灵能", "_t")
 t("runes and infusions", "符文和纹身", "_t")
 t("tools", "工具", "_t")
-t("Ancient Automated Archive (%s)", "远古自动宝库 (%s)", "tformat")
+t("Ancient Automated Archive (%s)", "远古自动宝库（%s）", "tformat")
 t("An ancient archive of knowledge! You've heard tales of those triangular store devices, holding items and restoring them. For a price.", "一座古老的知识宝库！你听说过关于这种三角形存储装置的传说：它们可以保存物品，也可以让人付费取回。", "_t")
 
 ------------------------------------------------
@@ -4812,7 +4812,7 @@ t([[You repurpose your steam engine to emit a cloud of toxic, corrosive chemical
 		Miasma duration does not increase on re-apply.
 		When a creature survives the miasma it becomes immune to it for 9 turns.]], [[你改造了蒸汽机，使其在你周围释放有毒且具腐蚀性的化学云雾。
 		每当你使用非瞬发蒸汽科技技能时，都会在周围生成一片半径 3 格的瘴气云，持续 3 回合（重复触发时刷新）；云中的敌人会受到持续 5 回合的瘴气效果，治疗效果降低 %d%%，且有 %d%% 几率使用技能失败。
-		瘴气效果叠加时，敌人使用技能失败的几率会随之提高，最多叠加 5 次，达到 %d%%。
+		重复触发瘴气云可叠加层数（最多 5 层），使敌人使用技能失败的几率随之提高，最高达到 %d%%。
 		受瘴气影响的目标每回合首次遭到近战或远程攻击命中时，瘴气会渗入其伤口，额外造成 %0.2f 酸性伤害。
 		重复施加瘴气不会延长持续时间。
 		生物熬过瘴气效果后，将在 9 回合内免疫瘴气。]], "tformat")

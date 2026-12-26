@@ -9333,7 +9333,7 @@ t("dark rod", "黑暗的魔杖", "_t")
 t("You can feel magic draining out around this rod. Even nature itself seems affected.", "你可以感受到这根魔杖周围的魔力流失，甚至自然本身也似乎受到了影响。", "_t")
 t("put up to 3 of the target's runes, infusions or talents on cooldown for 3-5 turns (range %d)", "使目标至多3个符文、纹身或技能进入3-5回合的冷却（范围 %d）。", "tformat")
 t("#Source# aims %s %s at #target#!", "#Source#用%s%s瞄准了#target#！", "logCombat")
-t("%s's %s is disrupted!", "%s的%s被打断了！", "logSeen")
+t("%s's %s is disrupted!", "%s的%s被干扰了！", "logSeen")
 t("Skullcleaver", "碎颅战斧", "entity name")
 t("crimson waraxe", "深红色的战斧", "_t")
 t("A small but sharp axe, with a handle made of polished bone.  The blade has chopped through the skulls of many, and has been stained a deep crimson.", "一把小巧而锋利的斧头，斧柄由打磨过的骨头制成。这把斧头劈开过无数头骨，已被染成了深红色。", "_t")
@@ -17584,7 +17584,7 @@ t("personal note (Slasul)", "萨拉苏尔的个人笔记", "_t")
 t([[At long last, the temple finally reveals its secrets to me, and my plans can be set in motion. Lithe in form, faultless in combat, unmatched in speed both above the waves and beneath... nature couldn't have hoped to create such a race as nagas. With the Temple of Creation now open to me however, we may become so much more. With my guidance, my careful shaping of the Sher'Tul's magicks, under my expert hand our great race shall soon reach its zenith. A new tract shall soon be written: The Tract of the Devourer.
 ]], "苦候多时，神庙终于向我揭示了它的秘密，我的计划也得以付诸实施。身姿柔韧矫健，战技无懈可击，无论在波涛之上还是水面之下，速度皆无可匹敌……大自然根本无法奢望创造出像娜迦这样的种族。然而，如今造物者神庙已向我敞开，我们还将变得远不止于此。在我的指引下，凭我对夏·图尔魔法的精心重塑，经我娴熟之手，我们伟大的种族不久便将登临巅峰。新的篇章即将写就：《吞噬者之卷》。\n", "_t")
 t("adventures", "冒险故事", "newLore category")
-t("letter to Rolf (1)", "写给罗尔夫的信 (1)", "_t")
+t("letter to Rolf (1)", "写给罗尔夫的信（1）", "_t")
 t([[Dear Rolf,
 
 I hope this letter finds you well. I must apologise for this recent dry spell in our communication; my adventures across Maj'Eyal have taken many exciting and perilous turns as of late. What turns do I speak of, you ask? I know how you delight in reading the accounts of my exploits, so I shall waste no further time on this pre-amble.
@@ -17604,7 +17604,7 @@ Weisman]], [[亲爱的罗尔夫，
 
 热切期待你的回信，
 威斯曼]], "_t")
-t("letter to Weisman (1)", "写给威斯曼的信 (1)", "_t")
+t("letter to Weisman (1)", "写给威斯曼的信（1）", "_t")
 t([[Dear Weisman,
 
 Ah! What feelings your last letters inspired within me... primarily mirth, with a good amount of scorn! Must you continuously assail me with tale after tale of your waving of wooden swords and pestering of toothless mongrels? Allow me to recount your "legends" in a much more succinct manner: One day, I failed to kill a dog. Such bravery! Such pluck and derring-do!
@@ -17622,7 +17622,7 @@ Rolf]], [[亲爱的威斯曼，
 而我依然活着。威斯曼，我真心希望这封信已让你看清自己的愚蠢。只有面对过真正的危险，你才可以自称冒险家。别再用你的故事烦我了。
 
 罗尔夫]], "_t")
-t("letter to Rolf (2)", "写给罗尔夫的信 (2)", "_t")
+t("letter to Rolf (2)", "写给罗尔夫的信（2）", "_t")
 t([[Dear Rolf the Antslayer,
 
 Ha! Such trials you have overcome! Forget dragons and demons, here we have a hero who has survived against ants! I shall deliver this joyous news to Last Hope with all haste - perhaps there shall be a parade in your honour!
@@ -17642,7 +17642,7 @@ Weisman]], [[亲爱的弑蚁者罗尔夫，
 
 希望你能从我的经历中学到些什么，
 威斯曼]], "_t")
-t("letter to Weisman (2)", "写给威斯曼的信 (2)", "_t")
+t("letter to Weisman (2)", "写给威斯曼的信（2）", "_t")
 t([[Dearest Weisman,
 
 Sorry to cut your birdwatching session short, but I must bring this badinage to an end. I have tolerated your ridiculous pomposity and false heroics long enough. At first, I took your over-inflated tales of bothering local wildlife with good humour but now I realise, with dread, that you are sincere; you believe your pathetic wanderings to be the stuff of legend.
@@ -17658,7 +17658,7 @@ Rolf]], [[最亲爱的威斯曼，
 
 开始准备吧，如果你够胆的话。
 罗尔夫]], "_t")
-t("letter to Weisman (3)", "写给威斯曼的信 (3)", "_t")
+t("letter to Weisman (3)", "写给威斯曼的信（3）", "_t")
 t([[Weisman,
 
 The tentacles. I still remember them. They have lashed into my mind as they lashed into my flesh. How can nature abide such a... a... being in her realm? What dark plane of existence could it have been born from? How can creation itself tolerate such an aberration?!
@@ -17678,7 +17678,7 @@ Rolf]], [[威斯曼，
 
 你下一封信上的字一定要写得大大的，
 罗尔夫]], "_t")
-t("letter to Rolf (3)", "写给罗尔夫的信 (3)", "_t")
+t("letter to Rolf (3)", "写给罗尔夫的信（3）", "_t")
 t([[Rolf,
 
 I can't remember anything from the fight save the sheer terror at being near something so horrid and powerful. There is no shame in running from a foe you cannot possibly hope to defeat, is there? Maybe ale from the tavern is a good idea, but maybe it is better to conquer your fear once and for all... I hope you can forgive me, but I must defeat this monster, if it takes me the rest of my life.
@@ -17692,7 +17692,7 @@ Weisman.]], [[罗尔夫，
 衷心祝你和你的麦酒一切安好，就此别过，
 
 威斯曼。]], "_t")
-t("letter to Weisman (4)", "写给威斯曼的信 (4)", "_t")
+t("letter to Weisman (4)", "写给威斯曼的信（4）", "_t")
 t([[Weisman,
 
 By my ancestors' profits I hope you receive this message in good health and spirits. Please, old friend - there is no need to impress upon me your valour, I know full well how courageous you are. Please, do not go after that... that thing! If I must drag you away physically, that is what I shall do, but I beg of you, please, consider another foe to fight!
@@ -21712,7 +21712,7 @@ t("a summoned wall of stone", "召唤的岩石墙壁", "_t")
 t("Entombs a single target in a wall of stone.", "用岩石墙将单个目标围住。", "tformat")
 t("Anomaly Entropy", "异常：熵", "talent name")
 t("@Source@ increases local entropy.", "@Source@增加了局部的熵。", "_t")
-t("%s's %s is disrupted!", "%s的%s被打断了！", "logSeen")
+t("%s's %s is disrupted!", "%s的%s被干扰了！", "logSeen")
 t("Places between three and six talents of up to 5 targets in a radius %d ball on cooldown for up to %d turns.", "让半径 %d 范围内最多五个单位的三到六个技能进入最多 %d 回合的冷却。", "tformat")
 t("Anomaly Gravity Well", "异常：重力井", "talent name")
 t("Creates a gravity well in a radius %d ball, pinning up to five targets.", "在半径 %d 范围内制造重力井，定身最多五个单位。", "tformat")
@@ -27325,7 +27325,7 @@ t([[Increases your maximum Feedback by %d, and increases your base Feedback gain
 		The Feedback gain will scale with your Mindpower.]], [[增加 %d 最大反馈值，同时反馈值的基础获得比率增加到 %d%%。
 		反馈值增加率受精神强度加成。]], "tformat")
 t([[Increases your maximum Feedback by %d, and increases the Feedback you gain from damage by %0.1f%% (to %0.1f%% of damage received).
-		The Feedback gain will scale with your Mindpower.]], [[增加 %d 最大反馈值，同时反馈值的基础获得比率增加 %0.1f%%（达到所受伤害的 %0.1f%%）。
+		The Feedback gain will scale with your Mindpower.]], [[增加 %d 最大反馈值，并使受伤害获得的反馈值提高 %0.1f%%（达到所受伤害的 %0.1f%%）。
 		反馈值增加率受精神强度加成。]], "tformat")
 t("Conversion", "反馈充能", "talent name")
 t([[Use Feedback to replenish yourself.  This heals you for %d life, and restores %d stamina, %d mana, %d equilibrium, %d vim, %d positive and negative energies, %d psi energy, and %d hate.
@@ -27584,12 +27584,12 @@ t([[The telekinetically-wielded ranged weapon uses Willpower in place of Strengt
 			Crit: %0.1f%%
 			Speed: %0.1f%%]], [[念动远程武器使用意志和灵巧来分别代替力量和敏捷：命中由灵巧决定，伤害由意志和灵巧决定。
 			战斗属性：
-			范围： %d
-			命中： %d
-			伤害： %d
-			护甲穿透： %d
-			暴击率： %0.1f%%
-			攻击速度： %0.1f%%]], "tformat")
+			范围：%d
+			命中：%d
+			伤害：%d
+			护甲穿透：%d
+			暴击率：%0.1f%%
+			攻击速度：%0.1f%%]], "tformat")
 t([[The telekinetically-wielded weapon uses Willpower in place of Strength, and Cunning in place of Dexterity, to determine damage and Accuracy respectively.
 			Combat stats:
 			Accuracy: %d
@@ -27598,11 +27598,11 @@ t([[The telekinetically-wielded weapon uses Willpower in place of Strength, and 
 			Crit: %0.2f
 			Speed: %0.2f]], [[念动武器使用意志和灵巧来分别代替力量和敏捷，以决定伤害和命中。
 			战斗属性：
-			命中： %d
-			伤害： %d
-			护甲穿透： %d
-			暴击率： %0.2f
-			速度： %0.2f]], "tformat")
+			命中：%d
+			伤害：%d
+			护甲穿透：%d
+			暴击率：%0.2f
+			速度：%0.2f]], "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/psionic/projection.lua"
@@ -31392,7 +31392,7 @@ t([[You gain 25%% absolute damage resistance and 25%% all damage penetration.  E
 			Additionally, you gain 70%% of the highest of your Magic or Dexterity stat as defense (%d)]], [[你获得 25%% 绝对伤害抗性和 25%% 全体伤害抗性穿透。每当你被武器命中时，这两项加成各降低 5%%，8 回合后完全恢复。
 			此外，你获得相当于魔力与敏捷中较高一项 70%% 的闪避值 (%d)]], "tformat")
 t("Aether Permeation", "以太渗透", "talent name")
-t("Have been exposed to the void of space", "曾去过无尽虚空", "_t")
+t("Have been exposed to the void of space", "曾暴露于宇宙虚空中", "_t")
 t("#ORCHID#Aether Permeation protects %s from a dispel!", "#ORCHID#以太渗透保护 %s 免遭驱散！", "logSeen")
 t([[You manifest a thin layer of aether all around you. 
 		Any time you are the target of a dispel effect the aether strengthens around you, protecting you from the dispel and any further ones for 6 turns and unsustaining this spell.
@@ -38155,8 +38155,8 @@ section "mod-tome/data/zones/deep-bellow/objects.lua"
 
 t("Deep Bellow excavation report %d", "深渊咆哮挖掘报告 %d", "tformat")
 t("A paper scrap.", "一张碎纸片。", "_t")
-t("letter to Rolf (3)", "写给罗尔夫的信 (3)", "entity name")
-t("letter to Weisman (4)", "写给威斯曼的信 (4)", "entity name")
+t("letter to Rolf (3)", "写给罗尔夫的信（3）", "entity name")
+t("letter to Weisman (4)", "写给威斯曼的信（4）", "entity name")
 t("Last Will of Rolf", "罗尔夫的遗嘱", "entity name")
 
 ------------------------------------------------
