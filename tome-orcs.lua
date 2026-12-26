@@ -5657,7 +5657,7 @@ t([[You fire a special toxic shot with your steamgun(s) at a target for 100%% we
 		The shot will release heavy metals into the target, inflicting %0.2f blight damage per turn and reducing their global speed by %d%% for %d turns.
 		This talent does not use ammo as it is the ammo.
 		Toxin strength scales with Steampower.]], [[你使用蒸汽枪发射特殊剧毒弹药，以枯萎属性对目标造成 100%% 武器伤害。
-		弹药会向目标体内释放重金属，使其每回合受到 %0.2f 枯萎伤害，并使其整体速度降低 %d%%， 持续 %d 回合。
+		弹药会向目标体内释放重金属，使其每回合受到 %0.2f 枯萎伤害，并使其整体速度降低 %d%%，持续 %d 回合。
 		这个技能不消耗弹药，因为它本身就是弹药。
 		毒素强度受蒸汽强度加成。]], "tformat")
 t("Moss Tread", "苔藓之踏", "talent name")

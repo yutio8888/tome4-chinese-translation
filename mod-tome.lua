@@ -21245,7 +21245,7 @@ t([[Each time one of your spells criticals, you project a bolt of light or shado
 		伤害受法术强度加成。
 		该法术造成的伤害不能暴击。]], "tformat", {2,1,3,4})
 t("Darkest Light", "至暗之光", "talent name")
-t("Shroud foes within radius %d in darkest light, dealing %0.2f light and %0.2f darkness damage per turn and converting %d%% of the damage they deal between light and darkness for %d turns.", "用至暗之光笼罩半径 %d 范围内的所有敌人，每回合对其造成 %0.2f 光系和 %0.2f 暗影伤害，并使它们所造成伤害的 %d%% 在光系与暗影之间转换，持续 %d 回合。", "tformat")
+t("Shroud foes within radius %d in darkest light, dealing %0.2f light and %0.2f darkness damage per turn and converting %d%% of the damage they deal between light and darkness for %d turns.", "用至暗之光笼罩半径 %d 范围内的所有敌人，每回合对其造成 %0.2f 光系和 %0.2f 暗影伤害，并将其所造成伤害的 %d%% 平分转化为光系与暗影伤害，持续 %d 回合。", "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/talents/celestial/glyphs.lua"
@@ -21255,7 +21255,7 @@ t("glyph of sunlight", "日光圣印", "_t")
 t("trap", "陷阱", "_t")
 t("Deals %d light damage and heals the summoner for %d", "造成 %d 光系伤害，并恢复召唤者 %d 生命值。", "tformat")
 t("glyph of moonlight", "月光圣印", "_t")
-t("Deals %d darkness damage and saps the foes energy, reducing all damage dealt by %d%% for %d turns.", "造成 %d 暗影伤害，并吸收敌人的能量，使其造成的所有伤害降低 %d%%， 持续 %d 回合。", "tformat")
+t("Deals %d darkness damage and saps the foes energy, reducing all damage dealt by %d%% for %d turns.", "造成 %d 暗影伤害，并削弱敌人的精力，使其造成的所有伤害降低 %d%%，持续 %d 回合。", "tformat")
 t("glyph of twilight", "暮光圣印", "_t")
 t("Explodes knocking the enemy 1 space in a random direction and dealing %d light and %d darkness damage.", "爆炸将敌人朝其来时的方向击退1格，造成 %d 光系和 %d 暗影伤害。", "tformat")
 t([[When one of your spells goes critical, you bind glyphs in radius 1 centered on a random target in range %d at the cost of 5 positive and 5 negative energy.
@@ -23658,7 +23658,7 @@ t([[Deploy a noisy lure that attracts all creatures within radius %d to it for %
 t("Advanced Trap Deployment", "高级陷阱放置", "talent name")
 t([[You learn new techniques for setting traps.
 		Deploying one of your traps is possible up to %d grids from you, takes %d%% less time than normal, and has %d%% less chance to break stealth.]], [[你学会放置陷阱的新技巧。
-		你可以在距你至多 %d 格的位置放置陷阱，放置耗时减少 %d%%， 打破潜行的几率降低 %d%%。]], "tformat")
+		你可以在距你至多 %d 格的位置放置陷阱，放置耗时减少 %d%%，打破潜行的几率降低 %d%%。]], "tformat")
 t("Trap Priming", "即爆陷阱", "talent name")
 t("#LIGHT_BLUE#Cancelled Trap Priming.", "#LIGHT_BLUE#取消即爆陷阱。", "logPlayer")
 t("#YELLOW_GREEN#Dismantling %s (instant trigger)", "#YELLOW_GREEN#正在拆除%s（立即触发）", "logPlayer")
@@ -25625,7 +25625,7 @@ t([[Summon a Ritch Flamespitter for %d turns to burn your foes to death. Flamesp
 		It will get %d Willpower, %d Cunning and %d Constitution.
 		Your summons inherit some of your stats: increased damage%%, resistance penetration %%, stun/pin/confusion/blindness resistance, armour penetration.
 		Their Willpower and Cunning will increase with your Mindpower.]], [[召唤一只喷火里奇来焚烧敌人，持续 %d 回合。喷火里奇近战薄弱且容易阵亡，但能从远处灼烧敌人。
-		它拥有 %d 点意志、 %d 点灵巧和 %d 点体质。
+		它拥有 %d 点意志、%d 点灵巧和 %d 点体质。
 		你的召唤物继承你部分属性：百分比伤害加成、抗性穿透、震慑/定身/混乱/致盲抵抗和护甲穿透。
 		喷火里奇的意志和灵巧受精神强度加成。]], "tformat")
 t("Hydra", "召唤：三头蛇", "talent name")
@@ -25645,7 +25645,7 @@ t([[Summon a Rimebark for %d turns to harass your foes. Rimebarks cannot move, b
 		It will get %d Willpower, %d Cunning and %d Constitution.
 		Your summons inherit some of your stats: increased damage%%, resistance penetration %%, stun/pin/confusion/blindness resistance, armour penetration.
 		Their Willpower and Cunning will increase with your Mindpower.]], [[召唤一棵雾凇骚扰敌人，持续 %d 回合。雾凇无法移动，但周身常驻寒冰风暴，会伤害并冰冻进入半径 3 格内的所有目标。
-		它拥有 %d 点意志、 %d 点灵巧和 %d 点体质。
+		它拥有 %d 点意志、%d 点灵巧和 %d 点体质。
 		你的召唤物继承你部分属性：百分比伤害加成、抗性穿透、震慑/定身/混乱/致盲抵抗和护甲穿透。
 		雾凇的意志和灵巧受精神强度加成。]], "tformat")
 t("Fire Drake", "召唤：火龙", "talent name")
@@ -32501,7 +32501,7 @@ When this tutorial started you were tasked to kill the Lone Wolf, you are nearin
 ]], [[在游戏过程中你会接到各种任务。
 任务可能来自执行某个动作、找到一件物品、与某人交谈等等。
 
-你可以按下 'j'键或右键点击你自己来查看当前获得的任务。
+你可以按下“j”键或右键点击你自己来查看当前获得的任务。
 
 当任务完成或者失败，会从任务列表消失。ToME4中大多数任务是可选的。假如你觉得自己无法活着完成某个任务，就不要去做。
 
@@ -36421,7 +36421,7 @@ t("#LIGHT_BLUE#You enter a zero gravity zone, beware!", "#LIGHT_BLUE#注意！�
 t("curse", "诅咒", "effect subtype")
 t("Curse of Corpses", "尸体诅咒", "_t")
 t("Corpses", "尸体", "_t")
-t("Curse of Corpses (power %0.1f)", "尸体诅咒 (强度 %0.1f)", "tformat")
+t("Curse of Corpses (power %0.1f)", "尸体诅咒（强度 %0.1f）", "tformat")
 t([[An aura of death surrounds you.
 #CRIMSON#Penalty : #WHITE#Fear of Death: %+d%% resistance against damage from the undead.
 #CRIMSON#Power 1+: %sPower over Death: %+d%% damage against the undead.
@@ -36439,7 +36439,7 @@ t("Summon", "召唤", "_t")
 t("#F53CBE#The corpse of the %s pulls itself up to fight for you.", "#F53CBE#%s的尸体又站了起来，协助你战斗。", "logSeen")
 t("Curse of Madness", "疯狂诅咒", "_t")
 t("Madness", "疯狂", "_t")
-t("Curse of Madness (power %0.1f)", "疯狂诅咒 (强度 %0.1f)", "tformat")
+t("Curse of Madness (power %0.1f)", "疯狂诅咒（强度 %0.1f）", "tformat")
 t([[You feel your grip on reality slipping.
 #CRIMSON#Penalty : #WHITE#Fractured Sanity: %+d%% Mind Resistance, %+d%% Confusion Immunity
 #CRIMSON#Power 1+: %sUnleashed: %+d%% critical damage, %+d%% off-hand weapon damage
@@ -36455,7 +36455,7 @@ t("#F53CBE#%s's mania hastens cooldowns.", "#F53CBE#%s的狂热缩短了冷却�
 t("#F53CBE##Source# spreads the madness to #Target#.", "#F53CBE##Source#将疯狂传染给了#Target#。", "logCombat")
 t("Curse of Shrouds", "帷幕诅咒", "_t")
 t("Shrouds", "帷幕", "_t")
-t("Curse of Shrouds (power %0.1f)", "帷幕诅咒 (强度 %0.1f)", "tformat")
+t("Curse of Shrouds (power %0.1f)", "帷幕诅咒（强度 %0.1f）", "tformat")
 t([[A shroud of darkness seems to fall across your path.
 #CRIMSON#Penalty : #WHITE#Shroud of Weakness: Small chance of becoming enveloped in a Shroud of Weakness (reduces damage dealt by %d%%) for 4 turns.
 #CRIMSON#Power 1+: %sNightwalker: %+d Darkness Resistance, %+d%% Max Darkness Resistance, %+d See Invisible
@@ -36474,8 +36474,8 @@ t("The target is enveloped in a shroud that seems to not only obscure it but als
 t("Shroud of Death", "死亡帷幕", "_t")
 t("Curse of Nightmares", "噩梦诅咒", "_t")
 t("Nightmares", "噩梦", "_t")
-t("Curse of Nightmares (power %0.1f): %d%%", "噩梦诅咒 (强度 %0.1f)：%d%%", "tformat")
-t("Curse of Nightmares (power %0.1f)", "噩梦诅咒 (强度 %0.1f)", "tformat")
+t("Curse of Nightmares (power %0.1f): %d%%", "噩梦诅咒（强度 %0.1f）：%d%%", "tformat")
+t("Curse of Nightmares (power %0.1f)", "噩梦诅咒（强度 %0.1f）", "tformat")
 t([[Horrible visions fill your mind.
 #CRIMSON#Penalty : #WHITE#Plagued by Visions: Your mental save has a 20%% chance to be reduced by %d%% when tested.
 #CRIMSON#Power 1+: %sRemoved from Reality: %+d Physical Resistance, %+d Maximum Physical Resistance
@@ -36493,7 +36493,7 @@ t("Nightmare", "梦魇", "_t")
 t("#F53CBE#The air around %s grows cold and terrifying shapes begin to coalesce. A nightmare has begun.", "#F53CBE#%s周围的空气变得冰冷，可怖的形体开始凝聚。噩梦开始了。", "logSeen")
 t("Curse of Misfortune", "厄运诅咒", "_t")
 t("Misfortune", "厄运", "_t")
-t("Curse of Misfortune (power %0.1f)", "厄运诅咒 (强度 %0.1f)", "tformat")
+t("Curse of Misfortune (power %0.1f)", "厄运诅咒（强度 %0.1f）", "tformat")
 t([[Mayhem and destruction seem to follow you.
 #CRIMSON#Penalty : #WHITE#Lost Fortune: You seem to find less gold in your journeys.
 #CRIMSON#Power 1+: %sMissplaced Endeavours: The endeavours of those around you begin to fail (+%d%% chance to avoid traps).

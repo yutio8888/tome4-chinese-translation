@@ -1759,11 +1759,11 @@ t([[As the %s falls dead, bubbles start forming beneath you, then frothing as th
 #AQUAMARINE#"Thank you...  interloper..."#WHITE# a low voice rumbles.
 #AQUAMARINE#"Two obstacles to my rule of the sea...  too cowardly to fight themselves for me to finish off the victor..."#WHITE#
 A few meters away, you see the bubbles combining and congregating around a transparent form, invisible before and now visible only by the water boiling around it.
-#AQUAMARINE#"How convenient...  so much Sher'Tul magic for my taking...  magic to turn against its creators...  but now... one new obstacle...  one last great warrior under the waves..."#WHITE#]], [[当那只%s倒下死去时，你身下开始冒出气泡；水温升高，热得让你感到不适，气泡也随之翻滚沸腾。
-#AQUAMARINE#"多谢了……闯入者……"#WHITE# 一个低沉的声音轰鸣道。
-#AQUAMARINE#"我统治海洋的两个障碍……却懦弱得不敢相互厮杀好让我收拾胜者……"#WHITE#
+#AQUAMARINE#"How convenient...  so much Sher'Tul magic for my taking...  magic to turn against its creators...  but now... one new obstacle...  one last great warrior under the waves..."#WHITE#]], [[当%s倒下死去时，你身下开始冒出气泡；水温升高，热得让你感到不适，气泡也随之翻滚沸腾。
+#AQUAMARINE#“多谢了……闯入者……”#WHITE#一个低沉的声音轰鸣道。
+#AQUAMARINE#“我统治海洋的两个障碍……却懦弱得不敢相互厮杀好让我收拾胜者……”#WHITE#
 几米开外，你看见气泡相互融合，聚集在一个透明的身形周围；它此前隐形，如今也只能借由周围沸腾的水流辨认。
-#AQUAMARINE#"真是方便……如此多的夏·图尔魔法任我取用……反过来对付其创造者的魔法……但是现在……出现了一个新的障碍……波涛之下最后一位伟大的战士……"#WHITE#]], "tformat")
+#AQUAMARINE#“真是方便……如此多的夏·图尔魔法任我取用……反过来对付其创造者的魔法……但是现在……出现了一个新的障碍……波涛之下最后一位伟大的战士……”#WHITE#]], "tformat")
 t("The oceans are yours.  The people of Eyal gave up sea travel ages ago!", "海洋是你的了！埃亚尔人早就放弃航海了！", "_t")
 t("You're the new Lord of the Seas?  What would you have me do?", "你就是海洋新的霸主？你想要我干什么？", "_t")
 t("The seas of Eyal shall know no lord, foul demon!  The chaos and death ends now!", "污秽的恶魔，埃亚尔的海洋绝不臣服于任何领主！混沌与死亡就此终结！", "_t")
@@ -1772,18 +1772,18 @@ t([[The frothing form frowns.
 #AQUAMARINE#"Will come to the surface eventually...  you may be stronger then..."#WHITE#
 The bubbles flare up, as a wave of heat emanates from the demon.
 #AQUAMARINE#"No reason to wait..."#WHITE#]], [[沸腾的身形仿佛皱起了眉头。
-#AQUAMARINE#"迟早还是要浮上水面……那时你或许会变得更强……"#WHITE#
+#AQUAMARINE#“迟早还是要浮上水面……那时你或许会变得更强……”#WHITE#
 气泡骤然翻涌，一股热浪从恶魔周身席卷而出。
-#AQUAMARINE#"没必要再等了……"#WHITE#]], "_t")
+#AQUAMARINE#“没必要再等了……”#WHITE#]], "_t")
 t("#LIGHT_GREEN#[fight]#WHITE#", "#LIGHT_GREEN#[战斗]#WHITE#", "_t")
 t([[You did not think it possible for an amorphous mass of bubbles to scowl.
 #AQUAMARINE#"%s to the Naloren...  traitor to Ukllmswwik...  I am no fool... "#WHITE#
 A jet of boiling water barely misses you, dissipating into bubbles above your head.
 #AQUAMARINE#"Your 'loyalty...' would give me their fate..."#WHITE#
 The frothing and bubbling around him grows to new heights as he charges you!]], [[你原以为一团无定形的气泡不可能露出怒容。
-#AQUAMARINE#"%s纳鲁精灵……背叛乌克勒姆斯维奇……我可不是傻瓜…… "#WHITE#
+#AQUAMARINE#“%s纳鲁精灵……背叛乌克勒姆斯维奇……我可不是傻瓜…… ”#WHITE#
 一束沸水擦身而过，在你头顶化为气泡消散。
-#AQUAMARINE#"信任你的‘忠诚’……只会让我落得他们的下场……"#WHITE#
+#AQUAMARINE#“信任你的‘忠诚’……只会让我落得他们的下场……”#WHITE#
 他周围翻腾的泡沫越涌越高，他随即向你冲来！]], "tformat")
 t("Traitor", "背叛", "_t")
 t("Murderer", "屠戮", "_t")

@@ -419,7 +419,7 @@ t("Test", "测试", "_t")
 ------------------------------------------------
 section "engine/engine/Module.lua"
 
-t("Beta Addons Disabled", "Beta版插件已禁用", "_t")
+t("Beta Addons Disabled", "Beta 版本已禁用插件", "_t")
 t([[This beta version is meant to be tested without addons, as such the following ones are currently disabled:
 #GREY#]], [[本 Beta 版本旨在无插件环境下进行测试，因此以下插件目前已禁用：
 #GREY#]], "_t")
@@ -1239,7 +1239,7 @@ t("not enough stat: %s", "属性不足：%s", "tformat")
 t("not enough levels", "等级不足", "_t")
 t("missing dependency", "未满足前置条件", "_t")
 t("is not %s", "不是%s", "tformat")
-t("unknown talent type", "未知的技能类型", "_t")
+t("unknown talent type", "未学会该技能树", "_t")
 t("not enough talents of this type known", "技能树中已学习技能不足", "_t")
 t("- Talent category known", "- 技能树已学会", "_t")
 t("- Lower talents of the same category: %d", "- 同系低阶技能数：%d", "tformat")

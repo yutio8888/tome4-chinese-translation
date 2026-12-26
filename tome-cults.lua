@@ -4155,7 +4155,7 @@ t("Clarity found in safety.\nClarity found in comfort.\nThoughts and idle dreams
 珍视思绪。
 独处的思绪尤为珍贵。
 
-#RED#阅读此书会在5回合内将你慢慢拉入其中。]], "_t")
+#RED#阅读此书会在3回合后将你慢慢拉入其中。]], "_t")
 -- untranslated text
 --[==[
 t("..", "..", "entity name")
