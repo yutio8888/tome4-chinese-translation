@@ -241,7 +241,7 @@ t("Version", "版本", "_t")
 t("Addon", "插件", "_t")
 t("Active", "激活", "_t")
 t("#GREY#Developer tool", "#GREY#开发者工具", "_t")
-t("#LIGHT_RED#Donator Status: Disabled", "#LIGHT_RED#捐赠者状态：禁用", "_t")
+t("#LIGHT_RED#Donator Status: Disabled", "#LIGHT_RED#需捐赠者资格：禁用", "_t")
 t("#LIGHT_GREEN#Manual: Active", "#LIGHT_GREEN#手动：启用", "_t")
 t("#LIGHT_RED#Manual: Disabled", "#LIGHT_RED#手动：禁用", "_t")
 t("#LIGHT_GREEN#Auto: Active", "#LIGHT_GREEN#自动：启用", "_t")
@@ -460,7 +460,7 @@ t("New Game", "新游戏", "_t")
 t("Show all versions", "显示所有版本", "_t")
 t("Show incompatible", "显示不兼容版本", "_t")
 t([[You can get new games at
-#LIGHT_BLUE##{underline}#https://te4.org/games#{normal}#]], [[你可以在这里下载到最新游戏
+#LIGHT_BLUE##{underline}#https://te4.org/games#{normal}#]], [[你可以在这里获取其他新游戏
 #LIGHT_BLUE##{underline}#https://te4.org/games#{normal}#]], "_t")
 t("Game Module", "游戏模组", "_t")
 t("Version", "版本", "_t")

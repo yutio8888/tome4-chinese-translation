@@ -24130,7 +24130,7 @@ t([[When you focus your attacks on a single foe and strike them in melee for two
 		3 层增益： +%d 命中， +%d%% 近战伤害，命中猎物的回合 +%0.2f 仇恨值。
 		命中受意志加成，近战伤害受力量加成。]], "tformat")
 t("Harass Prey", "袭扰猎物", "talent name")
-t("#F53CBE#%s's %s is disrupted!", "#F53CBE#%s的%s中断了！", "logSeen")
+t("#F53CBE#%s's %s is disrupted!", "#F53CBE#%s的%s被干扰了！", "logSeen")
 t([[Harass your stalked victim with two quick attacks for %d%% (at 0 Hate) to %d%% (at 100+ Hate) damage each. Each attack that scores a hit disrupts one talent, rune or infusion for %d turns. Your opponent will be unnerved by the attacks, reducing the damage they deal by %d%% for %d turns.
 
 		This talent will also attack with your shield, if you have one equipped.]], [[以两次迅疾的攻击折磨你追踪的目标，每次造成 %d%%（0 仇恨）～ %d%%（100+ 仇恨）伤害。每次命中都会干扰目标的一项技能、纹身或符文，持续 %d 回合。目标会因你的攻势而心神动摇，造成的伤害降低 %d%%，持续 %d 回合。
@@ -26368,7 +26368,7 @@ t([[Summons a small raging volcano for %d turns. Every turn, it will fire a molt
 		伤害受法术强度加成。]], "tformat")
 t("Speed Sap", "速度汲取", "talent name")
 t([[Saps 30%% of the target's speed (increasing yours by the same amount) and inflicts %0.2f temporal damage for three turns.
-		]], [[降低目标 30%% 速度并使你获得等量速度，同时在 3 回合内造成 %0.2f 时空伤害。
+		]], [[降低目标 30%% 速度并使你获得等量速度（持续 3 回合），同时在 3 回合内造成 %0.2f 时空伤害。
 		]], "tformat")
 t("Dredge Frenzy", "挖掘魔狂乱", "talent name")
 t([[Sends Dredges in a radius of %d into a frenzy for %d turns.
@@ -35955,7 +35955,7 @@ t("#F53CBE##Target# becomes panicked!", "#F53CBE##Target#陷入恐慌！", "_t")
 t("+Panicked", "+恐慌", "_t")
 t("#Target# is no longer panicked", "#Target#摆脱了恐慌。", "_t")
 t("-Panicked", "-恐慌", "_t")
-t("#F53CBE#%s struggles against the panic.", "#F53CBE#%s挣扎着摆脱恐慌。", "logSeen")
+t("#F53CBE#%s struggles against the panic.", "#F53CBE#%s挣扎着抵抗恐慌。", "logSeen")
 t("#F53CBE#You panic and flee from %s.", "#F53CBE#你因为恐惧而逃离%s。", "logPlayer")
 t("#F53CBE##Source# panics but fails to flee from #Target#.", "#F53CBE##Source#因恐惧而试图逃离#Target#，但是失败了。", "logCombat")
 t("telekinesis", "念力", "effect subtype")
