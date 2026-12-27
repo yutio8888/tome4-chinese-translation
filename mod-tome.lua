@@ -6308,7 +6308,7 @@ t("[Hand him the orb]", "[把多元水晶球交给他]", "_t")
 t("Thank you. Give me a few minutes. #LIGHT_GREEN#*He begins to pace back and forth absently, staring at the Orb.*#WHITE#", "谢谢，给我几分钟。#LIGHT_GREEN#*他盯着多元水晶球，出神地来回踱起步来。*#WHITE#", "_t")
 t("[Wait]", "[等待]", "_t")
 t("#LIGHT_GREEN#*He stops pacing and returns the Orb to you.*#WHITE# I believe I know most of what I need to. But I need a few details cleared up. You'll have to return to this Elven Chronomancer and ask him whether he meant an inverted probabilistic field or a reverted probabilistic field. I dare not guess, as the result could be quite unpleasant for you.", "#LIGHT_GREEN#*他停下脚步，把多元水晶球交还给你。*#WHITE# 该了解的内容我想我已掌握得差不多了，但还有几个细节需要弄清楚。你得回去找那位精灵时空法师，问问他指的究竟是反转概率场还是复原概率场。我可不敢贸然猜测，否则后果对你来说可能会相当糟糕。", "_t")
-t("I'll return with the answer.", "我会回去寻找答案的。", "_t")
+t("I'll return with the answer.", "我会带着答案回来的。", "_t")
 t("Fear not. Return in a few days, and I'll have everything prepared. Oh, take this. #LIGHT_GREEN#*He hands you a key*#WHITE# It opens the ruins of Telmur, which the men of Sholtar sealed many years ago. If you happen to find a text in the ruins entitled \"Inverted and Reverted Probabilistic Fields\", return with it and your odds of surviving our portal attempt will go up drastically.", "放心吧，几天后再来，到时候我会把一切都准备好。哦，带上这个。#LIGHT_GREEN#*他交给你一把钥匙。*#WHITE#它可以打开泰尔玛废墟，那是多年前肖尔塔人封印的地方。要是你在废墟中找到一份题为《反转与复原概率场》的文献，请帮我带回来，这能大大提高你通过传送门时存活的几率。", "_t")
 t([[I think not, fool. Look down.
 #LIGHT_GREEN#*You notice you're standing on an etched portal.*#WHITE#]], [[我可不这么想，蠢货。低头看看。
@@ -9370,7 +9370,7 @@ It has been kept somewhat intact with layers of salt and clay, but in spite of t
 t([[Detects traps.
 Removes (25%% chance) up to three stuns, pins, or dazes each turn%s]], [[侦查陷阱。
 每回合有 25%%几率解除至多3个震慑、定身或眩晕效果。%s]], "tformat")
-t(" (cooling down: %d turns)", " (冷却时间：%d 回合)", "tformat")
+t(" (cooling down: %d turns)", "（冷却中：%d 回合）", "tformat")
 t("#CRIMSON#%s twitches, alerting %s that a hidden trap is nearby.", "#CRIMSON#%s扭动着，警告%s旁边有隐藏的陷阱。", "logSeen")
 t("%s shrugs off some effects!", "%s摆脱了某些负面效果！", "logSeen")
 t("#LIGHT_RED#You feel uneasy carrying %s.", "#LIGHT_RED#携带%s让你感到不安。", "logPlayer")
@@ -13152,7 +13152,7 @@ t("Butcher", "屠夫", "entity name")
 t("blood drenched shortsword", "血迹斑斑的短刃", "_t")
 t("Be it corruption, madness or eccentric boredom, the halfling butcher by the name of Caleb once took to eating his kin instead of cattle. His spree was never ended and nobody knows where he disappeared to. Only the blade remained, stuck fast in a bloodied block. Beneath, a carving said \"This was fun, let's do it again some time.\"", "不知是出于堕落、疯狂，还是怪诞的无聊，名为凯莱布的半身人屠夫曾不再宰食牲畜，转而吃起了自己的亲族。他的杀戮狂欢从未终结，无人知晓他究竟去了何处，只留下这把利刃深嵌在血迹斑斑的肉墩上。下方刻着一行字：“真有趣，改天再来一次吧。”", "_t")
 t("Enter Rampage if health falls below 20%%%s", "当生命值低于20%%时，进入暴走%s。", "tformat")
-t(" (cooling down: %d turns)", " (冷却时间：%d 回合)", "tformat")
+t(" (cooling down: %d turns)", "（冷却中：%d 回合）", "tformat")
 t("Attempt to devour a low HP enemy, striking again and possibly killing it instantly.", "试图吞噬一个低生命的敌人，再次攻击并有几率秒杀目标。", "_t")
 t("Enter a Rampage (Shared cooldown).", "进入暴走（共享冷却时间）。", "_t")
 t("Ethereal Embrace", "以太之拥", "entity name")
@@ -35927,7 +35927,7 @@ t("#F53CBE##Target# becomes paranoid!", "#F53CBE##Target#陷入了妄想！", "_
 t("+Paranoid", "+妄想", "_t")
 t("#Target# is no longer paranoid", "#Target#摆脱了妄想。", "_t")
 t("-Paranoid", "-妄想", "_t")
-t("#F53CBE#%s struggles against the paranoia.", "#F53CBE#%s挣扎着摆脱妄想。", "logSeen")
+t("#F53CBE#%s struggles against the paranoia.", "#F53CBE#%s挣扎着抵抗妄想。", "logSeen")
 t("#F53CBE##Source# attacks #Target# in a fit of paranoia.", "#F53CBE##Source#妄想发作攻击了#Target#。", "logCombat")
 t("#F53CBE#%s ignores the fear!", "#F53CBE#%s无视了恐惧！", "logSeen")
 t("%s resists the fear!", "%s抵抗了恐惧！", "logSeen")
@@ -36446,11 +36446,11 @@ t([[You feel your grip on reality slipping.
 #CRIMSON#Power 2+: %s%+d Luck, %+d Dexterity
 #CRIMSON#Power 3+: %sConspirator: Your madness is contagious. Every time you critically damage a foe there is a %d%% chance to spread one of your current detrimental mental effect to them.
 #CRIMSON#Power 4+: %sMania: Once per turn, when an attack does more than %0.1f%% of your life, the remaining cooldown of all your talents is reduced by 1.]], [[你感到自己对现实的掌控正在松动。
-#CRIMSON# 惩罚：#WHITE# 扰乱心智：%+d%% 精神抗性，%+d%% 混乱免疫
-#CRIMSON# 强度 1+：%s 解除束缚：%+d%% 暴击伤害，%+d%% 副手武器伤害。
-#CRIMSON# 强度 2+：%s%+d 幸运，%+d 敏捷
-#CRIMSON# 强度 3+：%s 阴谋：你的疯狂是会传染的。每次你对敌人造成暴击伤害时，都有 %d%% 的几率将你当前的一种负面精神效果传播给对方。
-#CRIMSON# 强度 4+：%s 狂热：每回合一次，当一次攻击造成的伤害达到或超过你最大生命值的 %0.1f%% 时，你所有技能的剩余冷却时间减少 1。]], "tformat")
+#CRIMSON#惩罚：#WHITE#扰乱心智：%+d%% 精神抗性，%+d%% 混乱免疫
+#CRIMSON#强度 1+：%s解除束缚：%+d%% 暴击伤害，%+d%% 副手武器伤害
+#CRIMSON#强度 2+：%s%+d 幸运，%+d 敏捷
+#CRIMSON#强度 3+：%s阴谋：你的疯狂是会传染的。每次你对敌人造成暴击伤害时，都有 %d%% 的几率将你当前的一种负面精神效果传播给对方。
+#CRIMSON#强度 4+：%s狂热：每回合一次，当一次攻击造成的伤害达到或超过你最大生命值的 %0.1f%% 时，你所有技能的剩余冷却时间减少 1。]], "tformat")
 t("#F53CBE#%s's mania hastens cooldowns.", "#F53CBE#%s的狂热缩短了冷却时间。", "logSeen")
 t("#F53CBE##Source# spreads the madness to #Target#.", "#F53CBE##Source#将疯狂传染给了#Target#。", "logCombat")
 t("Curse of Shrouds", "帷幕诅咒", "_t")
@@ -42414,7 +42414,7 @@ section "mod-tome/dialogs/debug/AdvanceZones.lua"
 
 t("Advance Through Zones", "自动清图", "_t")
 t("Enter a comma delimited list of zones or zone tiers to clear", "输入逗号分隔的地图或地图层级列表，进行自动清图", "_t")
-t("%s:  Level %0.2f to %0.2f (#LIGHT_STEEL_BLUE#+%0.2f#LAST#)", "%s:  等级 %0.2f 到 %0.2f (#LIGHT_STEEL_BLUE#+%0.2f#LAST#)", "tformat")
+t("%s:  Level %0.2f to %0.2f (#LIGHT_STEEL_BLUE#+%0.2f#LAST#)", "%s：等级 %0.2f 到 %0.2f（#LIGHT_STEEL_BLUE#+%0.2f#LAST#）", "tformat")
 t("#RED#Low value items have been dropped on the ground.#LAST#", "#RED#低价值物品已被丢弃在地上。#LAST#", "log")
 t("Unable to level change to floor 1 of %s", "无法切换到%s的第 1 层", "log")
 t("%s is not valid for autoclear", "%s无法自动清图", "log")
