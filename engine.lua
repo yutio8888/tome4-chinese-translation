@@ -1162,7 +1162,7 @@ t("#{bold}##GOLD#Non Immediate#WHITE##{normal}#: This events adds new content th
 t("#{bold}##GOLD#Once per Character#WHITE##{normal}#: This event can only be received #{bold}#once per character#{normal}#. Usualy because it adds a new zone or effect to the game that would not make sense to duplicate.", "#{bold}##GOLD#每角色限一次#WHITE##{normal}#：这个事件 #{bold}#每名角色只能接收一次#{normal}#。通常是因为它添加了新地城或者其他游戏内不能重复添加的效果。", "_t")
 t([[#{bold}##GOLD#Shimmer Pack#WHITE##{normal}#: Once purchased the game will automatically install the shimmer pack to your game and enable it for your current character too (you will still need to use the Mirror of Reflection to switch them on).
 #LIGHT_GREEN#Bonus perk:#LAST# purchasing any shimmer pack will also give your characters a portable Mirror of Reflection to be able to change your appearance anywhere, anytime!]], [[#{bold}##GOLD#时装包#WHITE##{normal}#：购买后游戏会自动安装时装包，同时为当前角色自动开启。仍然需要使用反射之镜来切换。
-#LIGHT_GREEN#额外福利：#LAST# 购买任何时装包后，你的角色自动获得便携式反射之镜，可以随时随地切换时装！]], "_t")
+#LIGHT_GREEN#额外福利：#LAST#购买任何时装包后，你的角色自动获得便携式反射之镜，可以随时随地切换时装！]], "_t")
 t("#{bold}##GOLD#UI Pack#WHITE##{normal}#: Once purchased the game will automatically install the UI pack to your game.", "#{bold}##GOLD#UI 组合包#WHITE##{normal}#：购买后游戏会自动安装UI组合包。", "_t")
 t("#{bold}##GOLD#Vault Space#WHITE##{normal}#: Once purchased your vault space is permanently increased.", "#{bold}##GOLD#仓库空间#WHITE##{normal}#：购买后，你的共享仓库大小会永久增加。", "_t")
 
@@ -1788,9 +1788,9 @@ t([[#{bold}##GOLD#Ashes of Urh'Rok - Expansion#LAST##{normal}#
 #{italic}##ANTIQUE_WHITE#许多马基·埃亚尔的居民都曾听闻“恶魔”之名——这群残暴的生物仿佛凭空现身，所到之处只余痛苦与毁灭。#{normal}##LAST#
 
 #{bold}#扩展包特性#{normal}#：
-#LIGHT_UMBER#新职业：#WHITE# 毁灭使者。这些恶魔毁灭之力的化身挥舞着巨型双手武器冲锋陷阵，在敌群中劈开一片烈焰焦土。他们手握火焰魔法与恶魔之力，最乐于在以寡敌众的激战中纵情厮杀。
-#LIGHT_UMBER#新职业：#WHITE# 恶魔使者。这些近战施法者手持盾牌，驾驭魔法大爆炸本身的魔力，能从倒下的敌人身上培育恶魔种子。将种子附魔到装备上，即可获得丰富的新技能与被动加成，并召唤其中的恶魔为你而战！
-#LIGHT_UMBER#新种族：#WHITE# 魔化精灵。格外适应恶魔改造的永恒精灵，其原本的种族能力已腐化为更加黑暗的形态。
+#LIGHT_UMBER#新职业：#WHITE#毁灭使者。这些恶魔毁灭之力的化身挥舞着巨型双手武器冲锋陷阵，在敌群中劈开一片烈焰焦土。他们手握火焰魔法与恶魔之力，最乐于在以寡敌众的激战中纵情厮杀。
+#LIGHT_UMBER#新职业：#WHITE#恶魔使者。这些近战施法者手持盾牌，驾驭魔法大爆炸本身的魔力，能从倒下的敌人身上培育恶魔种子。将种子附魔到装备上，即可获得丰富的新技能与被动加成，并召唤其中的恶魔为你而战！
+#LIGHT_UMBER#新种族：#WHITE#魔化精灵。格外适应恶魔改造的永恒精灵，其原本的种族能力已腐化为更加黑暗的形态。
 #LIGHT_UMBER#更多新神器、新手札、新地图、新事件……#WHITE# 尽情享受恶魔的狂欢吧！
 
 ]], "_t")
@@ -1811,12 +1811,12 @@ t([[#{bold}##GOLD#Embers of Rage - Expansion#LAST##{normal}#
 #{italic}##ANTIQUE_WHITE#自从被兽人称为“西方天灾”的那个人孤身粉碎了格鲁希纳克、沃尔、加伯特和拉克·肖四大部落之后，已经过去了一年。联合王国通过远行传送门与远方失联已久的盟友太阳堡垒重新建立了联系，并帮助他们征服了瓦·埃亚尔大陆的大部分地区。四大部落仅存的族人如今已被联军关押在牢笼中……但还有一个部落存续了下来。#{normal}##LAST#
 
 #{bold}#扩展包特性#{normal}#：
-#LIGHT_UMBER#全新战役：#WHITE# 故事发生在主游戏事件的一年之后，兽人部落的最终命运由你决定。去探索远东大陆鲜为人知的一面吧！
-#LIGHT_UMBER#全新职业：#WHITE# 链锯屠夫、枪手、灵能射手、歼灭者和科技法师。驾驭蒸汽之力，驱动致命机械装置，将一切胆敢反抗部落的敌人尽数碾碎！
-#LIGHT_UMBER#全新种族：#WHITE# 兽人、雪人、白蹄。结识兽人及其出人意料的“盟友”，在被你们称为“西方天灾”之人酿成的劫难中，竭力拯救你的部落。
-#LIGHT_UMBER#配件系统：#WHITE# 制作强力配件来强化你的装备，例如在靴子上加装火箭、为手套装配抓取装置等等。
-#LIGHT_UMBER#药剂系统：#WHITE# 依托配件系统制作强效医疗药剂并注入皮肤，以此取代原有的纹身与符文系统。
-#LIGHT_UMBER#大量#WHITE# 全新神器、手札、地图和事件！
+#LIGHT_UMBER#全新战役：#WHITE#故事发生在主游戏事件的一年之后，兽人部落的最终命运由你决定。去探索远东大陆鲜为人知的一面吧！
+#LIGHT_UMBER#全新职业：#WHITE#链锯屠夫、枪手、灵能射手、歼灭者和科技法师。驾驭蒸汽之力，驱动致命机械装置，将一切胆敢反抗部落的敌人尽数碾碎！
+#LIGHT_UMBER#全新种族：#WHITE#兽人、雪人、白蹄。结识兽人及其出人意料的“盟友”，在被你们称为“西方天灾”之人酿成的劫难中，竭力拯救你的部落。
+#LIGHT_UMBER#配件系统：#WHITE#制作强力配件来强化你的装备，例如在靴子上加装火箭、为手套装配抓取装置等等。
+#LIGHT_UMBER#药剂系统：#WHITE#依托配件系统制作强效医疗药剂并注入皮肤，以此取代原有的纹身与符文系统。
+#LIGHT_UMBER#大量#WHITE#全新神器、手札、地图和事件！
 
 ]], "_t")
 t([[#{bold}##GOLD#Forgotten Cults - Expansion#LAST##{normal}#
@@ -1836,14 +1836,14 @@ t([[#{bold}##GOLD#Forgotten Cults - Expansion#LAST##{normal}#
 #{italic}##ANTIQUE_WHITE#并非所有冒险者都在追逐财富，也并非所有守护世界之人都心存善念。近来，恐魔在大陆上的目击事件急剧增多。不断有人偏离常径而去，数年后才被人寻回——如果还能被找到的话——却早已身遭可怖异变，神智亦半陷癫狂。很明显，在马基·埃亚尔的大地深处，某种存在正蠢蠢欲动。而那，正是你。#{normal}##LAST#
 
 #{bold}#扩展包特性#{normal}#：
-#LIGHT_UMBER#新职业：#WHITE# 苦痛者。屈服于腐化之力，让自己逐渐化身为恐魔。你可以召唤恐魔为你效命，蜕下皮囊、融化面庞来袭击敌人。当你的手臂都已化作触手，还有什么生灵能阻挡你？
-#LIGHT_UMBER#新职业：#WHITE# 熵教徒。这一施法者职业凭借自身癫狂与对熵之力的掌控，瓦解常规物理法则；他们能将治疗化作攻势，并呼唤虚空之力将敌人碾为齑粉。
-#LIGHT_UMBER#新种族：#WHITE# 德瑞姆。矮人的腐化亚种，却不知何故保留了一丝理智，没有彻底退化为毫无心智的恐魔。他们可以进入狂热状态，甚至学会召唤恐魔。
-#LIGHT_UMBER#新种族：#WHITE# 克罗格。本应夺去他们性命的力量，反倒将这群食人魔重塑新生。他们攻势凌厉，足以震慑敌人，且天生神力，能双持任意单手武器。
-#LIGHT_UMBER#大量全新地图：#WHITE# 探索天灾之穴，在巨型蠕虫的腹中杀出一条血路（别问你是怎么*进去*的），见识神秘的出口中的种种奇观，以及更多光怪陆离、布满触手的地图！
-#LIGHT_UMBER#新的恐魔：#WHITE# 你喜欢光芒恐魔？那你一定会爱上灼光恐魔！还有彼世之门、熵之碎片，以及……更多怪物！
-#LIGHT_UMBER#厌倦了自己的脑袋？#WHITE#  把它换成一个温馨舒适的恐魔吧！
-#LIGHT_UMBER#大量#WHITE# 全新神器、手札、事件……
+#LIGHT_UMBER#新职业：#WHITE#苦痛者。屈服于腐化之力，让自己逐渐化身为恐魔。你可以召唤恐魔为你效命，蜕下皮囊、融化面庞来袭击敌人。当你的手臂都已化作触手，还有什么生灵能阻挡你？
+#LIGHT_UMBER#新职业：#WHITE#熵教徒。这一施法者职业凭借自身癫狂与对熵之力的掌控，瓦解常规物理法则；他们能将治疗化作攻势，并呼唤虚空之力将敌人碾为齑粉。
+#LIGHT_UMBER#新种族：#WHITE#德瑞姆。矮人的腐化亚种，却不知何故保留了一丝理智，没有彻底退化为毫无心智的恐魔。他们可以进入狂热状态，甚至学会召唤恐魔。
+#LIGHT_UMBER#新种族：#WHITE#克罗格。本应夺去他们性命的力量，反倒将这群食人魔重塑新生。他们攻势凌厉，足以震慑敌人，且天生神力，能双持任意单手武器。
+#LIGHT_UMBER#大量全新地图：#WHITE#探索天灾之穴，在巨型蠕虫的腹中杀出一条血路（别问你是怎么*进去*的），见识神秘的出口中的种种奇观，以及更多光怪陆离、布满触手的地图！
+#LIGHT_UMBER#新的恐魔：#WHITE#你喜欢光芒恐魔？那你一定会爱上灼光恐魔！还有彼世之门、熵之碎片，以及……更多怪物！
+#LIGHT_UMBER#厌倦了自己的脑袋？#WHITE#把它换成一个温馨舒适的恐魔吧！
+#LIGHT_UMBER#大量#WHITE#全新神器、手札、事件……
 
 ]], "_t")
 t("#GOLD#Online Profile", "#GOLD#在线账户", "_t")

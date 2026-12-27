@@ -1790,7 +1790,7 @@ t("Murderer", "屠戮", "_t")
 t([[He chuckles, bubbles bursting from his mouth with every laugh.
 #AQUAMARINE#"So now you feign altruism...  were their deaths just indecision?...  I'll fix that...  scalding or drowning...  your choice..."#WHITE#
 The sound of laughter fades under the roaring of water boiling around him as he charges you!]], [[他咯咯低笑，每笑一声，嘴里便有气泡迸出。
-#AQUAMARINE#"所以你现在装起无私来了……难道他们的死只因你犹豫不决？……我来帮你改掉……烫死还是溺死……由你选……"#WHITE#
+#AQUAMARINE#“所以你现在装起无私来了……难道他们的死只因你犹豫不决？……我来帮你改掉……烫死还是溺死……由你选……”#WHITE#
 他周身沸水咆哮，笑声渐渐被淹没，他向你猛冲而来！]], "_t")
 
 ------------------------------------------------

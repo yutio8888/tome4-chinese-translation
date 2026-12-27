@@ -3003,9 +3003,9 @@ t([[Each time you cast a non-instant Demented spell, a nether spark begins orbit
 #PURPLE#Rift Cutter:#LAST# Those in the rift will be pinned for %d turns, take %0.2f temporal damage each turn, and the rift explosion has %d increased radius.
 #PURPLE#Spatial Distortion:#LAST# An Entropic Maw will be summoned at the rift's exit for %d turns, pulling in and taunting nearby targets with it's tendrils.
 The damage will increase with your Spellpower.  Entropic Maw stats will increase with level and your Magic stat.]], [[在战斗中，每次你施放非瞬发的疯狂法术时（每回合至多一次），一朵彼世火花将环绕在你周围 10 回合，上限为 5 朵。每个火花增加你 %d%% 法术暴击率。当你拥有 5 个火花时，你的下一次彼世法术将消耗所有火花来获得强化效果。
-#PURPLE#彼世冲击：#LAST# 化为一道致命的虚空能量长枪，穿透敌人，并在 5 回合内造成额外 %d%% 伤害。
-#PURPLE#裂缝切割：#LAST# 裂缝内的敌人将定身 %d 回合，每回合受到 %0.2f 时空伤害。裂缝的爆炸半径增加 %d。
-#PURPLE#空间扭曲：#LAST# 裂缝出口处产生一个持续 %d 回合的熵之巨口，能用触须拉近并嘲讽附近的目标。
+#PURPLE#彼世冲击：#LAST#化为一道致命的虚空能量长枪，穿透敌人，并在 5 回合内造成额外 %d%% 伤害。
+#PURPLE#裂缝切割：#LAST#裂缝内的敌人将定身 %d 回合，每回合受到 %0.2f 时空伤害。裂缝的爆炸半径增加 %d。
+#PURPLE#空间扭曲：#LAST#裂缝出口处产生一个持续 %d 回合的熵之巨口，能用触须拉近并嘲讽附近的目标。
 伤害受法术强度加成。熵之巨口的属性受等级和魔力属性加成。]], "tformat")
 t("Grasping Tendrils", "触须抓取", "talent name")
 t("Grab a target and drag it to your side, dealing %d%% weapon damage and taunting it.", "抓住目标，将其拉到身边，造成 %d%% 武器伤害并嘲讽之。", "tformat")
@@ -3105,9 +3105,9 @@ t([[Pouring more energy into your rifts, you have a %d%% chance for each one to 
 #PURPLE#Temporal Vortex:#LAST# Inflicts %0.2f temporal damage each turn to enemies in radius 4 and reduces their global speed by 30%%.
 #PURPLE#Dimensional Gate:#LAST# Has a 50%% chance each turn to summon a voidling lasting %d turns; a fast melee attacker that can teleport.
 The stats of your Void Skitterers will scale with your Magic stat and level.]], [[向你的裂隙注入能量，每个裂隙在生成时都有 %d%% 概率成为更强大的类型。
-#PURPLE#彼世裂隙：#LAST# 向半径 10 内随机敌人发射光束，造成 %0.2f 暗影伤害。
-#PURPLE#时空漩涡：#LAST# 每回合对半径 4 内的敌人造成 %0.2f 时空伤害，并使其整体速度降低 30%%。
-#PURPLE#维度之门：#LAST# 每回合有 50%% 概率召唤一个持续 %d 回合的虚空疾行者，它是能传送的高速近战攻击者。
+#PURPLE#彼世裂隙：#LAST#向半径 10 内随机敌人发射光束，造成 %0.2f 暗影伤害。
+#PURPLE#时空漩涡：#LAST#每回合对半径 4 内的敌人造成 %0.2f 时空伤害，并使其整体速度降低 30%%。
+#PURPLE#维度之门：#LAST#每回合有 50%% 概率召唤一个持续 %d 回合的虚空疾行者，它是能传送的高速近战攻击者。
 你的虚空疾行者属性随你的等级和魔力属性提升。]], "tformat")
 t("Dimensional Skitter", "维度迅击", "talent name")
 t("%s's Dimensional Skitter fizzles!", "%s的维度迅击失败了！", "logSeen")
@@ -3118,10 +3118,10 @@ t([[You draw power from the depths of the void causing your Reality Fracture to 
 #PURPLE#Nether Breach:#LAST# Deals %d%% increased damage and chains to 3 targets.
 #PURPLE#Temporal Vortex:#LAST# Deals %d%% increased damage, radius increased by 1, and slow increased to 50%%.
 #PURPLE#Dimensional Gate:#LAST# Voidling Skitterers will be frenzied, increasing their global speed by %d%%.]], [[你从虚空深处汲取能量，每当你激活实境撕裂时，会自动强化你已有的裂隙。
-#GREY#虚空裂隙：#LAST# 造成 %d%% 额外伤害，并且投射物在半径 1 范围内爆炸。
-#PURPLE#彼世裂隙：#LAST# 造成 %d%% 额外伤害，并且连锁至 3 个额外目标。
-#PURPLE#时空漩涡：#LAST# 造成 %d%% 额外伤害，效果半径增加 1，并且减速效果提高至 50%%。
-#PURPLE#维度之门：#LAST# 虚空疾行者将会变得狂暴，增加他们 %d%% 的整体速度。]], "tformat")
+#GREY#虚空裂隙：#LAST#造成 %d%% 额外伤害，并且投射物在半径 1 范围内爆炸。
+#PURPLE#彼世裂隙：#LAST#造成 %d%% 额外伤害，并且连锁至 3 个额外目标。
+#PURPLE#时空漩涡：#LAST#造成 %d%% 额外伤害，效果半径增加 1，并且减速效果提高至 50%%。
+#PURPLE#维度之门：#LAST#虚空疾行者将会变得狂暴，增加他们 %d%% 的整体速度。]], "tformat")
 
 ------------------------------------------------
 section "tome-cults/data/talents/demented/scourge-drake.lua"
@@ -3394,9 +3394,9 @@ t([[Evolve %d allies within radius 10 in random ways for 5 turns.
 		#ORCHID#Speed:#LAST# Increases global speed by %d%%.
 		#ORCHID#Form:#LAST# Increases all stats by %d.
 		#ORCHID#Power:#LAST# Increases all damage by %d%%.]], [[以随机方式进化 10 格范围内至多 %d 名友方单位，持续 5 回合。
-		#ORCHID#速度：#LAST# 增加 %d%% 整体速度。
-		#ORCHID#形态：#LAST# 增加 %d 全属性。
-		#ORCHID#力量：#LAST# 增加 %d%% 伤害。]], "tformat")
+		#ORCHID#速度：#LAST#增加 %d%% 整体速度。
+		#ORCHID#形态：#LAST#增加 %d 全属性。
+		#ORCHID#力量：#LAST#增加 %d%% 伤害。]], "tformat")
 t("golem", "傀儡", "talent category")
 t("glass", "玻璃", "talent type")
 t("Glass Golem basic capacity.", "玻璃傀儡的基础能力。", "_t")
@@ -4592,7 +4592,7 @@ t([[#GREY##{italic}#The staff vibrates with great intensity.#{normal}##LAST# POW
 ALL SHALL BOW BEFORE MY MIGH... your might.]], [[#GREY##{italic}#法杖剧烈地颤动着#{normal}##LAST# 力量！是的！
 所有人都将屈服于我的…啊不，你的力量。]], "_t")
 t("Great!", "太棒了！", "_t")
-t("#GREY##{italic}#The staff stays calm.#{normal}##LAST# Stupid useless pathetic excuse of a #{italic}#\"necromancer\"#{normal}#! Why refuse to use true power?!", "#GREY##{italic}#法杖依然平静。#{normal}##LAST#愚蠢、无用、可悲的冒牌#{italic}#\"死灵法师\"#{normal}#！为什么拒绝使用真正的力量？！", "_t")
+t("#GREY##{italic}#The staff stays calm.#{normal}##LAST# Stupid useless pathetic excuse of a #{italic}#\"necromancer\"#{normal}#! Why refuse to use true power?!", "#GREY##{italic}#法杖依然平静。#{normal}##LAST#愚蠢、无用、可悲的冒牌#{italic}#“死灵法师”#{normal}#！为什么拒绝使用真正的力量？！", "_t")
 t("I have my reasons!", "我有我的理由！", "_t")
 
 ------------------------------------------------

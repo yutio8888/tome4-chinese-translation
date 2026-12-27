@@ -304,7 +304,7 @@ t([[The machine gives you a small metallic box labelled as #{italic}#"Automated 
 It seems to be used to break down metallic items into lumps of metal and infusions into herbs which are used to craft tinkers.
 
 #{bold}#You will have to choose to use it or the Transmogrification Chest when you destroy items. You can choose the default one by using it with no items to destroy.#{normal}#
-]], [[机械交给你一个小金属盒，上面写着 #{italic}#"便携式自动材料提取仪"#{normal}#。
+]], [[机械交给你一个小金属盒，上面写着 #{italic}#“便携式自动材料提取仪”#{normal}#。
 它似乎能将金属物品拆解成金属块，将纹身拆解成用于制作配件的草药。
 
 #{bold}#摧毁物品时，你必须选择使用它或转化之盒。没有可摧毁的物品时使用它，可以将其设为默认选项。#{normal}#
@@ -336,13 +336,13 @@ The beaded panel is suddenly awash with colors, showing the colossal interior of
  
 This airship appears to be evacuating what's left of the Atmos Tribe.  With the press of a single button, you could eradicate the Steam Giant species forever.
  
-You press a button labelled #{italic}#"SELECT NEXT TARGET"#{normal}#, and the panel shifts to show a very lost and very confused Fire Imp, flying in the air near nothing of importance.  Firing on it would have little effect whatsoever, aside from showing off DESTRUCTICUS's power in the most harmless way possible.*#WHITE#]], [[#LIGHT_GREEN#*#{italic}#"正在建立侦测锁定……已锁定。"#{normal}#
+You press a button labelled #{italic}#"SELECT NEXT TARGET"#{normal}#, and the panel shifts to show a very lost and very confused Fire Imp, flying in the air near nothing of importance.  Firing on it would have little effect whatsoever, aside from showing off DESTRUCTICUS's power in the most harmless way possible.*#WHITE#]], [[#LIGHT_GREEN#*#{italic}#“正在建立侦测锁定……已锁定。”#{normal}#
 
 针阵面板突然浮现出绚丽的色彩，映出飞船内部广阔的船舱。蒸汽巨人一家家挤在一起哭泣，整理着逃离时仅能带走的少量财物；一名守卫双手抱头，坐在一堆行李和储物箱上。视角在船舱内移动，你看见几名船员在船长室和引擎室之间匆忙往返，偶尔停下来，忧虑地瞥向窗外——看向你。
 
 这艘飞船似乎正在疏散气之部族的残余成员。只要按下一个按钮，你就能将蒸汽巨人一族永远抹除。
 
-你按下标着 #{italic}#"选择下个目标"#{normal}# 的按钮，面板切换显示出一只彻底迷路、满脸困惑的火焰小鬼，正在空中飞行，附近没有任何重要目标。向它开火，除了以最无害的方式炫耀毁灭号的威力，几乎不会造成任何影响。*#WHITE#]], "_t")
+你按下标着 #{italic}#“选择下个目标”#{normal}# 的按钮，面板切换显示出一只彻底迷路、满脸困惑的火焰小鬼，正在空中飞行，附近没有任何重要目标。向它开火，除了以最无害的方式炫耀毁灭号的威力，几乎不会造成任何影响。*#WHITE#]], "_t")
 t("[shoot down the airship]", "[击落飞船]", "_t")
 t("[shoot down the imp]", "[击落小鬼]", "_t")
 t("#LIGHT_GREEN#*Are you SURE you want to ERADICATE THE STEAM GIANTS?*#WHITE#", "#LIGHT_GREEN#*你确认要消灭蒸汽巨人么？*#WHITE#", "_t")
@@ -356,7 +356,7 @@ The Steam Giants are no more.
  
 The secondary charges from the warhead detonate, as burning debris falls into the sea, and the ongoing display serves as a signal to all the Orcs of Var'Eyal, and anyone else who may be watching: This is the fate of all who would try to eradicate the Orcs.  The previous millennia of oppression, genocide, and bullying are over: your people will never be pushed around like this again.
  
-A nagging thought in the back of your head insists that you now know how the Sun Paladins felt, how King Toknor felt, how the halflings felt, how everyone that has always committed such atrocities against the Orcs felt.  It can keep whining all it wants - your people are finally safe.*#WHITE#]], [[#LIGHT_GREEN#*蒸汽巨人们的威胁太大，绝不能让他们逃走——你不能任由他们离开，将来某日再卷土重来，完成他们的图谋、消灭你的部落。你按下#{italic}#"上一个目标"#{normal}# 按钮，朝飞船开火。伴随着巨大的轰鸣和一道强烈的火光，你透过窗户看见导弹呼啸远去，同时在占卜面板上看见它迎面朝那些惊恐的乘客疾驰而来。
+A nagging thought in the back of your head insists that you now know how the Sun Paladins felt, how King Toknor felt, how the halflings felt, how everyone that has always committed such atrocities against the Orcs felt.  It can keep whining all it wants - your people are finally safe.*#WHITE#]], [[#LIGHT_GREEN#*蒸汽巨人们的威胁太大，绝不能让他们逃走——你不能任由他们离开，将来某日再卷土重来，完成他们的图谋、消灭你的部落。你按下#{italic}#“上一个目标”#{normal}# 按钮，朝飞船开火。伴随着巨大的轰鸣和一道强烈的火光，你透过窗户看见导弹呼啸远去，同时在占卜面板上看见它迎面朝那些惊恐的乘客疾驰而来。
 
 导弹命中目标，面板随之陷入黑暗，窗外一场巨大的五彩爆炸充满了你的视野。
 
@@ -461,7 +461,7 @@ t([[Welcome back, @playername@!  You see this, customers?  This fearsome, savage
 #LIGHT_GREEN#*He points to a new poster on the wall next to him, showing your face and the caption #{bold}#"KALTOR: THE CHOICE OF DESTROYERS!"#{normal}#*#WHITE#
 
 So, what'll it be?]], [[欢迎回来，@playername@！顾客们，看见了吗？这位可怕而野蛮的战斗大师也对我的产品印象深刻，现在他又回来买东西了！
-#LIGHT_GREEN#*他指向墙上贴着的新海报，上面是你的脸和一行大字 #{bold}#"卡托尔：破坏者的选择！"#{normal}#*#WHITE#
+#LIGHT_GREEN#*他指向墙上贴着的新海报，上面是你的脸和一行大字 #{bold}#“卡托尔：破坏者的选择！”#{normal}#*#WHITE#
 
 那么，这次想买点什么？]], "_t")
 t([[#LIGHT_GREEN#*Kaltor is busy packing some of his goods away in crates; he hands one to a worker, carrying it out the back door, before turning to you.*#WHITE#
@@ -1311,7 +1311,7 @@ t("steamsaw", "蒸汽链锯", "entity subtype")
 t("Stormcutter", "风暴切割者", "entity name")
 t("steamsaw", "蒸汽链锯", "entity combat talented")
 t("electrified steamsaw", "电力强化的链锯", "_t")
-t("\"Great for combat, cooking, and shaving! We accept no responsibility for ruined follicles.\"", "\"适合战斗、烹饪和刮胡子！毛囊受损概不负责。\"", "_t")
+t("\"Great for combat, cooking, and shaving! We accept no responsibility for ruined follicles.\"", "“适合战斗、烹饪和刮胡子！毛囊受损概不负责。”", "_t")
 t("deal lightning damage to the target based on cunning with a 25% chance to daze, and arc to up to 3 targets.", "对目标造成基于灵巧的闪电伤害，并有25%几率使其眩晕，闪电最多在3个目标间跳跃。", "_t")
 t("%s voltaic sentry", "%s伏特守卫", "tformat")
 t("HEAD", "头部", "entity on slot")

@@ -2770,7 +2770,7 @@ t("Won ToME by sacrificing yourself to forcefully spread the Way to every other 
 t("No Way!", "我拒绝！", "achievement name")
 t("Won ToME by closing the Void portal and letting yourself be killed by Aeryn to prevent the Way to enslave every sentient being on Eyal.", "关闭虚空传送门并甘愿死于艾琳之手，防止维网奴役埃亚尔上所有智慧生命，通关ToME。", "_t")
 t("This is how the world ends: swallowed in fire, but not in darkness.", "这就是世界终结的方式：并非被黑暗，而是被火焰吞噬。", "achievement name")
-t("\"Won\" ToME by sacrificing yourself for your patron Distant Sun, opening a portal for it to burn and consume the world.", "牺牲自己，为你的主上遥远的太阳打开传送门，任其焚烧并吞噬整个世界，以此\"通关\"ToME。", "_t")
+t("\"Won\" ToME by sacrificing yourself for your patron Distant Sun, opening a portal for it to burn and consume the world.", "牺牲自己，为你的主上遥远的太阳打开传送门，任其焚烧并吞噬整个世界，以此“通关”ToME。", "_t")
 t("Last Instant of Sanity", "理智，在最后一刻", "achievement name")
 t("Won ToME by closing the Void portal and letting yourself be killed by Aeryn to prevent your mad patron sun from burning the world in a searing flash.", "关闭虚空传送门并甘愿死于艾琳之手，阻止那疯狂的太阳主上在灼目闪光中焚毁世界，通关ToME。", "_t")
 t("They Came Back For Eyal", "他们为埃亚尔而归", "achievement name")
@@ -3481,7 +3481,7 @@ section "mod-tome/data/birth/races/giant.lua"
 
 t("Giant", "巨人", "birth descriptor name")
 t("Powerful beings that tower over all, but the bigger they are, the harder they fall...", "庞然的巨物傲视着渺小的生灵。然而须知，个头越大，摔得越狠……", "_t")
-t("#{italic}#\"Giant\"#{normal}# is a catch-all term for humanoids which are typically over eight feet in height.  Their origins, cultures, and relationships to other races differ wildly, but they tend to live as refugees and outcasts, shunned by smaller sentient races who usually see them as a threat.", "#{italic}#\"巨人\"#{normal}# 是对身高通常超过八英尺的人形生物的统称。巨人各族的起源、文化及与其他种族的关系千差万别，但他们往往沦为难民与被排斥者，被体型较小的智慧种族视为威胁、避之不及。", "_t")
+t("#{italic}#\"Giant\"#{normal}# is a catch-all term for humanoids which are typically over eight feet in height.  Their origins, cultures, and relationships to other races differ wildly, but they tend to live as refugees and outcasts, shunned by smaller sentient races who usually see them as a threat.", "#{italic}#“巨人”#{normal}# 是对身高通常超过八英尺的人形生物的统称。巨人各族的起源、文化及与其他种族的关系千差万别，但他们往往沦为难民与被排斥者，被体型较小的智慧种族视为威胁、避之不及。", "_t")
 t("Skin", "皮肤", "birth facial category")
 t("Hairs", "发型", "birth facial category")
 t("Facial features", "脸部特征", "birth facial category")
@@ -4465,9 +4465,9 @@ t([[#LIGHT_GREEN#*With your final blow, Fryjia falls, unable to continue*
 #LIGHT_GREEN#towards the gate. As it closes, you realize her eyes are wet with tears.
 ]], [[#LIGHT_GREEN#*你的最后一击落下，弗里嘉倒地，再也无力继续战斗*
 #LIGHT_GREEN#*她有些狼狈地站起身来，但似乎并未受致命伤*
-#WHITE# 我……我认输。
+#WHITE#我……我认输。
 #LIGHT_GREEN#*观众惊叹着发出“噢——”声。弗里嘉背过身去*
-#WHITE# @playerdescriptor.race@。你不是我要找的人……
+#WHITE#@playerdescriptor.race@。你不是我要找的人……
 #LIGHT_GREEN#*少女走向大门，留下你独自揣摩她话里的意思。
 #LIGHT_GREEN#大门关上时，你才发现她眼中含着泪水。
 ]], "_t")
@@ -4482,7 +4482,7 @@ So! I am Riala, the Crimson. I came directly from Angolwen. Despite, you know, t
 Fryjia told me about you, the poor thing, so I will not underestimate such a promising aspirant #LIGHT_GREEN#*She smiles warmly* #WHITE#So, let's make haste my dear!
 There is a battle to fight here!]], [[#LIGHT_GREEN#*大门开启，一名身着深红长袍的成熟女子出现在门后。
 #LIGHT_GREEN#她灿烂地微笑着看向你*
-#WHITE# 哎呀，哎呀，多出色的一位 @playerdescriptor.race@ 啊。你叫什么来着，@playername@？今天能成为你的对手，我可真是太高兴了。
+#WHITE#哎呀，哎呀，多出色的一位 @playerdescriptor.race@ 啊。你叫什么来着，@playername@？今天能成为你的对手，我可真是太高兴了。
 #LIGHT_GREEN#*她压低声音，仿佛在说一个秘密* #WHITE#你知道吗，最近能闯过那个小家伙那一关的人实在太少了，真是无聊透顶。#LIGHT_GREEN#*她咯咯轻笑*#WHITE#
 那么！我就是绯红里娅拉，刚从安格利文赶来。虽说嘛，魔法大爆炸闹出了那些事，但人们还是喜欢看点魔法把戏！
 #LIGHT_GREEN#*她打了个响指，火焰随即在她周围起舞！*#WHITE#
@@ -4648,7 +4648,7 @@ section "mod-tome/data/chats/artifice-mastery.lua"
 
 t("Cancel", "取消", "_t")
 t("#CADET_BLUE#%s already mastered.", "#CADET_BLUE#%s已经强化过了。", "log")
-t("#LIGHT_BLUE# You enhance your preparation of %s.", "#LIGHT_BLUE# 你强化了已准备的 %s。", "log")
+t("#LIGHT_BLUE# You enhance your preparation of %s.", "#LIGHT_BLUE#你强化了已准备的 %s。", "log")
 t("%s[%s -- mastery: %s]#LAST#", "%s[%s -- 强化：%s]#LAST#", "tformat")
 t("Master which tool?", "强化哪件工具？", "_t")
 -- untranslated text
@@ -6022,7 +6022,7 @@ t([[*#LIGHT_GREEN#This orb seems to represent the world of Eyal as a whole. It i
 t([[You do not understand the inscriptions there.#WHITE#*
 #{italic}#"Rokzan krilt copru."#{normal}#]], [[你看不懂那里的铭文。#WHITE#*
 #{italic}#"Rokzan krilt copru."#{normal}#]], "_t")
-t("#WHITE#*#{italic}#\"Insert control rod.\"#{normal}#", "#WHITE#*#{italic}#\"插入控制棒。\"#{normal}#", "_t")
+t("#WHITE#*#{italic}#\"Insert control rod.\"#{normal}#", "#WHITE#*#{italic}#“插入控制棒。”#{normal}#", "_t")
 t("[Examine the orb]", "[检查水晶球]", "_t")
 t("[Fly the fortress -- #LIGHT_RED#FOR TESTING ONLY#LAST#]", "[让堡垒起飞——#LIGHT_RED#仅供测试#LAST#]", "_t")
 t("[Begin the Lichform ceremory]", "[开始巫妖转生仪式]", "_t")
@@ -7283,7 +7283,7 @@ t("ladder back to %s", "返回%s的梯子", "_t")
 section "mod-tome/data/general/events/fearscape-portal.lua"
 
 t("portal back to %s", "返回%s的传送门", "tformat")
-t("#VIOLET# You escape the Fearscape!", "#VIOLET# 你逃离了恶魔空间！", "log")
+t("#VIOLET# You escape the Fearscape!", "#VIOLET#你逃离了恶魔空间！", "log")
 t("orbital fearscape platform", "恶魔空间轨道平台", "_t")
 t("#rng# the Invader", "入侵者#rng#", "_t")
 t("fearscape invasion portal", "恶魔空间入侵传送门", "_t")
@@ -7369,7 +7369,7 @@ t("You feel a tremor in the ground for a few seconds and it disappears...", "你
 section "mod-tome/data/general/events/old-battle-field.lua"
 
 t("ramp up to %s", "通往%s的上行坡道", "tformat")
-t("#VIOLET# The ramp crumbles as you climb it, followed by the collapse of the cavern.", "#VIOLET# 你沿着坡道往上爬时，脚下突然崩裂，洞穴也随之坍塌。", "log")
+t("#VIOLET# The ramp crumbles as you climb it, followed by the collapse of the cavern.", "#VIOLET#你沿着坡道往上爬时，脚下突然崩裂，洞穴也随之坍塌。", "log")
 t("Cavern beneath tombstones", "墓碑下的洞穴", "_t")
 t("Undead are rising from the ground! You must hold on!", "亡灵正破土而出！你必须坚持住！", "_t")
 t("Onslaught", "猛攻", "_t")
@@ -7391,7 +7391,7 @@ t("%s (protective aura)", "%s（防御光环）", "tformat")
 section "mod-tome/data/general/events/rat-lich.lua"
 
 t("way up to %s", "向上到%s的路", "tformat")
-t("#VIOLET# As you leave the crypt, the stairway collapses in upon itself.", "#VIOLET# 离开地宫时，楼梯崩塌了。", "log")
+t("#VIOLET# As you leave the crypt, the stairway collapses in upon itself.", "#VIOLET#离开地宫时，楼梯崩塌了。", "log")
 t("dusty rat skull", "落满灰尘的鼠头骨", "_t")
 t("Skull of the Rat Lich", "鼠巫妖头骨", "_t")
 t("This ancient skull is all that remains of the Rat Lich. Some fragments of its power remain and a faint red light still glows within its eye sockets.", "这枚古老的头骨是鼠巫妖仅存于世的遗骸，上面仍残留着它些许力量，眼窝中也闪烁着微弱的红光。", "_t")
@@ -7435,8 +7435,8 @@ t("%s (spellblaze aura)", "%s（魔法大爆炸光环）", "tformat")
 section "mod-tome/data/general/events/sub-vault.lua"
 
 t("way up (%s)", "向上的路（到%s）", "tformat")
-t("#VIOLET# The stairway collapses completely as you ascend!", "#VIOLET# 你沿着楼梯往上爬时，它彻底坍塌了！", "log")
-t("#VIOLET# The decrepit stairs crumble some more as you climb them.", "#VIOLET# 你爬上这段破旧的楼梯时，它又崩塌了一些。", "log")
+t("#VIOLET# The stairway collapses completely as you ascend!", "#VIOLET#你沿着楼梯往上爬时，它彻底坍塌了！", "log")
+t("#VIOLET# The decrepit stairs crumble some more as you climb them.", "#VIOLET#你爬上这段破旧的楼梯时，它又崩塌了一些。", "log")
 t("Hidden Vault - %s", "隐藏宝库 - %s", "tformat")
 t("hidden vault", "隐藏的宝库", "_t")
 t("Crumbling stairs lead down to something.", "摇摇欲坠的楼梯向下通往某处。", "_t")
@@ -18787,7 +18787,7 @@ Garkul turned to the amazed Verikor and bowed. "You have bested me - I had to us
 
 Verikor kept Garkul as his guest for many months, and though Garkul had no inkling for the Art he learnt many things about how to resist and avoid the effects of magic. Verikor never ceased to be impressed by the young orc's talents, and it became clear to him that here was one who was destined to lead their race to great things.]], [[#{bold}#第一章：年轻的战士#{normal}#
 
-#{italic}#"没有艰难困苦，便不会拥有力量。唯有历经痛苦，我们才能真正领悟。我族历经战争、烈火与瘟疫的淬炼，每一次磨难都让我们更加强大。我们克服的每一次考验，都赋予我们更强大的力量。"
+#{italic}#“没有艰难困苦，便不会拥有力量。唯有历经痛苦，我们才能真正领悟。我族历经战争、烈火与瘟疫的淬炼，每一次磨难都让我们更加强大。我们克服的每一次考验，都赋予我们更强大的力量。”
 - 吞噬者加库尔语录#{normal}#
 
 加库尔是有史以来最伟大的兽人，他一生的故事便是我族最伟大时代的篇章。他统一了我们的部族，击退了敌对种族，征服了西方与东方，死时脚下横陈着上万具敌尸。
@@ -18834,7 +18834,7 @@ He dropped the twitching body on the ground, bent over it and pummelled his fist
 
 So ended the name Garkul One-Eye, for a new name was born: Garkul the Devourer. The teeth of Wargon he collected and made into a necklace, and he added more teeth to it as he dealt with dissent amongst the tribes, until all followed him without question.]], [[#{bold}#第二章：吞噬者的崛起#{normal}#
 
-#{italic}#"世上本无障碍，亦无不可逾越之事。当难题摆在面前，便用你的头脑与拳头去消灭难题。挥不了拳就用脚踢，踢不了就用牙咬；若不将难题彻底咬碎根除，便决不松口。"
+#{italic}#“世上本无障碍，亦无不可逾越之事。当难题摆在面前，便用你的头脑与拳头去消灭难题。挥不了拳就用脚踢，踢不了就用牙咬；若不将难题彻底咬碎根除，便决不松口。”
 - 吞噬者加库尔语录#{normal}#
 
 次年春天，威瑞克带着加库尔参加了各部族首领齐聚的部族议会。长老沃根主持了会议，听取来自各个部族的情况汇报。
@@ -18879,7 +18879,7 @@ These early victories came easy, but as they advanced they met more resistance, 
 
 Within three months the Eldoral kingdom was broken, and refugees flooded south to the halfling kingdom of Nargol, desperate to escape the deadly pyres. Garkul then consolidated his forces, building new bases in the conquered lands, before advancing out against the other races. None would escape the wrath of the people that had suffered so long from the attacks of the other races. Centuries of oppression had hardened us, and now the flames of vengeance that rose in our hearts could not be quenched.]], [[#{bold}#第三章：烈火降临者#{normal}#
 
-#{italic}#"烈火是所有种族皆能理解的象征。焚烧即是彻底的毁灭。凡我征服之地，皆尽化为焦土——每一座房屋、每一片田野、每一具尸骸，尽数化为灰烬。这是我们统治威严的昭示，这一消息在敌人之间传扬。在他们眼中，我已化身一团永不熄灭的烈焰，而一见到我的军队，他们便深陷化为飞灰的恐惧。"
+#{italic}#“烈火是所有种族皆能理解的象征。焚烧即是彻底的毁灭。凡我征服之地，皆尽化为焦土——每一座房屋、每一片田野、每一具尸骸，尽数化为灰烬。这是我们统治威严的昭示，这一消息在敌人之间传扬。在他们眼中，我已化身一团永不熄灭的烈焰，而一见到我的军队，他们便深陷化为飞灰的恐惧。”
 - 吞噬者加库尔语录#{normal}#
 
 加库尔迅速而高效地统一了各个部族。他重整军伍，将所有战士与龙战士整编进各自的战团，鼓励他们相互竞争以激发勇武。见识到魔法的力量后，他又将法师分为两支军团——一支修习元素秘法，一支研习堕落与死亡秘术，同样鼓励他们彼此竞逐。他说唯有兽人才能与兽人一较高下，因为其他种族根本无法与我们相提并论；唯有通过同族之间的竞逐，我们才能激发真正的力量。
@@ -18912,7 +18912,7 @@ But while Garkul was busy establishing the Prides the Nargol king was planning a
 
 When Garkul next returned from the east he heard from his spies of great operations afoot in the Nargol kingdom, and he knew that he must face down the halflings. He did not know that it would be his last battle.]], [[#{bold}#第四章：东西方的征服者#{normal}#
 
-#{italic}#"我们的力量必须源于自豪，而我们的自豪也必须源于力量。我们的力量与本领多不胜数，而为之自豪让我们团结一心。为我们伟大的种族感到自豪吧，尽情沉醉于我们携手铸就的辉煌之中。"
+#{italic}#“我们的力量必须源于自豪，而我们的自豪也必须源于力量。我们的力量与本领多不胜数，而为之自豪让我们团结一心。为我们伟大的种族感到自豪吧，尽情沉醉于我们携手铸就的辉煌之中。”
 - 吞噬者加库尔语录#{normal}#
 
 多年来，伟大的征伐势不可挡。加库尔率军踏遍大地，绝不容忍任何抵抗。艾德瑞尔人被击溃，逃往南方投奔他们的半身人同族纳格尔人。人类分裂成许多王国，加库尔开始将他们逐一歼灭，只在西方和南方留下少数孤立的残部。自然精灵躲入黑暗的森林之中，被强大的兽人大军团团困住。永恒精灵试图抵抗，凭借强大的魔法顽强阻击兽人部队，但依然节节败退，被迫退守西南方的首都。矮人在东方死守殿堂，加库尔无法攻破他们的石城，但他已制定计划，准备从下方的洞穴杀入。
@@ -18955,7 +18955,7 @@ But the fight could not carry on forever. A stab from a sword crippled his leg, 
 
 Our forces never full recovered from the loss of our great leader. The wars continued, but without his strategies failure became more frequent. Eventually the other races began to fight back, and we were driven from our homeland. But the spirit of Garkul remains with us all, and his lessons stay in our hearts and minds. One day we will return to the place of his birth, and the glory he began shall be completed - Maj'Eyal will be ours.]], [[#{bold}#第五章：强者的陨落#{normal}#
 
-#{italic}#"真正的战士永不消亡。他或许会倒在沙场之上，但他的陨落将激励所有追随他的人。他活在追随者的每一次刺击、每一次招架、每一次横扫之中。只要仍有鲜血以他之名流淌，战士便永生不灭。"
+#{italic}#“真正的战士永不消亡。他或许会倒在沙场之上，但他的陨落将激励所有追随他的人。他活在追随者的每一次刺击、每一次招架、每一次横扫之中。只要仍有鲜血以他之名流淌，战士便永生不灭。”
 - 吞噬者加库尔语录#{normal}#
 
 加库尔集结了一支大军向纳格尔王国进发，直插他们位于南方的权力中枢。这支部队并没有他所期盼的那样庞大，因为许多兵力已被派往远东建立各个兽人部落；但他明白必须趁为时未晚，扑灭半身人的一切抵抗。
@@ -19417,21 +19417,21 @@ t([[#{italic}#Touching the conch makes it emit a sound. As you put it to your ea
 
 "I, uh, well, I suppose... I should stop this recording."]], [[#{italic}#轻触这只海螺，它便发出声响。你将它贴近耳边，听见一道悦耳如歌的声音从中传出：#{normal}#
 
-"潮汐守卫艾斯蒙向潮汐使者佐西拉报告。艾露西亚和我已经，嗯，开始侦察外围了。这里，呃，这里的地形很难通行，不过我相信我们会，呃，很快取得进展。我们，呃，我们现在继续……以救世主之名！
+“潮汐守卫艾斯蒙向潮汐使者佐西拉报告。艾露西亚和我已经，嗯，开始侦察外围了。这里，呃，这里的地形很难通行，不过我相信我们会，呃，很快取得进展。我们，呃，我们现在继续……以救世主之名！”
 
-"……嗯，你觉得这样行吗？"
+“……嗯，你觉得这样行吗？”
 
-#{italic}#另一个更轻柔的声音也响了起来。#{normal}# "嗯，很好，艾斯蒙。你迟早能当上侍从！"
+#{italic}#另一个更轻柔的声音也响了起来。#{normal}# “嗯，很好，艾斯蒙。你迟早能当上侍从！”
 
-"嘿，我可不敢肯定……我想还是关掉这个，然后出发吧。"
+“嘿，我可不敢肯定……我想还是关掉这个，然后出发吧。”
 
-"哎，急什么？这可是整整一周以来，我们第一次避开其他人独处。也许我们可以……"
+“哎，急什么？这可是整整一周以来，我们第一次避开其他人独处。也许我们可以……”
 
-"什么？你不会是想——？要是有人过来怎么办？"
+“什么？你不会是想——？要是有人过来怎么办？”
 
-"哦，在这种地方谁会撞见我们？来嘛！"
+“哦，在这种地方谁会撞见我们？来嘛！”
 
-"我，呃，好吧，我想……我该关掉录音了。"]], "_t")
+“我，呃，好吧，我想……我该关掉录音了。”]], "_t")
 t("conch (2)", "海螺 (2)", "_t")
 t([[#{italic}#Touching the conch makes it emit a sound. As you put it to your ear you hear a deep voice emanating from within:#{normal}#
 
@@ -19439,9 +19439,9 @@ t([[#{italic}#Touching the conch makes it emit a sound. As you put it to your ea
 
 "I fear that some of the team are not taking our mission seriously. Do they not know the responsibility the Saviour has laid on us? We are his arms and tails in this far land, and it is our duty to protect the farportal which will help bring us to greater strengths. We are his first line of attack against the blood relatives of those who doomed our race so long ago. And with our efforts we shall push forward our race to new boundaries, laying the path for the bright future our great Saviour has planned for us. Long live Slasul! Long live the legend of the Devourer!"]], [[#{italic}#轻触这只海螺，它便发出声响。你将它贴近耳边，听见一道低沉的声音从中传出：#{normal}#
 
-"踏浪者塔米尔报告。据点周边已确保安全，不过我已派出几名队员侦察附近地带。等我们绘制好这片陆地的地图，并做好维持更大规模队伍的准备，我才会更加安心。只要陆地居民尚未察觉我们的存在，我们应该就绝对安全。即便他们胆敢前来，佐西拉的魔法也会让他们那微不足道的星辰崇拜相形见绌。
+“踏浪者塔米尔报告。据点周边已确保安全，不过我已派出几名队员侦察附近地带。等我们绘制好这片陆地的地图，并做好维持更大规模队伍的准备，我才会更加安心。只要陆地居民尚未察觉我们的存在，我们应该就绝对安全。即便他们胆敢前来，佐西拉的魔法也会让他们那微不足道的星辰崇拜相形见绌。”
 
-"我担心队里有些人并未认真对待我们的使命。难道他们不知道救世主赋予我们的重任吗？在这片遥远的土地上，我们就是他的手臂和尾巴；我们有责任守护那座远行传送门，它将为我们送来更强大的兵力。我们是他的进攻先锋，矛头直指当年毁掉我族之人的血亲。凭着我们的努力，必将带领种族开拓新的疆界，为我们伟大救世主所筹划的光明未来铺平道路。萨拉苏尔万岁！吞噬者的传说万岁！"]], "_t")
+“我担心队里有些人并未认真对待我们的使命。难道他们不知道救世主赋予我们的重任吗？在这片遥远的土地上，我们就是他的手臂和尾巴；我们有责任守护那座远行传送门，它将为我们送来更强大的兵力。我们是他的进攻先锋，矛头直指当年毁掉我族之人的血亲。凭着我们的努力，必将带领种族开拓新的疆界，为我们伟大救世主所筹划的光明未来铺平道路。萨拉苏尔万岁！吞噬者的传说万岁！”]], "_t")
 t("conch (3)", "海螺 (3)", "_t")
 t([[#{italic}#Touching the conch makes it emit a sound. As you put it to your ear you hear a charismatic and commanding voice emanating from within:#{normal}#
 
@@ -19453,11 +19453,11 @@ t([[#{italic}#Touching the conch makes it emit a sound. As you put it to your ea
 
 ]], [[#{italic}#触摸这只海螺会让它发出声音。当你将它贴近耳边时，一道富有魅力而又威严的声音从中传出：#{normal}#
 
-"我的娜迦同胞们！我知道，这趟远离我们伟大神庙的旅程绝非美差。但你们获选执行一项光荣的使命：建立一座新的前哨站，以此作为入侵陆行者的据点。他们正是那些抛弃我们、任我们种族自生自灭之人的同族与后裔。我们在海浪下隐匿了数个世纪，他们却在岸上招摇地崇拜太阳！哼，他们的黑夜很快就要降临，而新的黎明将见证我们统治陆地与海洋。
+“我的娜迦同胞们！我知道，这趟远离我们伟大神庙的旅程绝非美差。但你们获选执行一项光荣的使命：建立一座新的前哨站，以此作为入侵陆行者的据点。他们正是那些抛弃我们、任我们种族自生自灭之人的同族与后裔。我们在海浪下隐匿了数个世纪，他们却在岸上招摇地崇拜太阳！哼，他们的黑夜很快就要降临，而新的黎明将见证我们统治陆地与海洋。”
 
-"不要因为我们攻击的是这座前哨站而不是兽人就感到失望。我的谋略经过了周密筹划，太阳堡垒对我的大计威胁太大，绝不能再让它继续存在。兽人……短期内还有他们的用处。但请放心，等我们的时代来临，世上将再无人能与我们平起平坐。我们的伟业不会被压制，也不会被淹没！我们漫长的苦难史终将换来救赎！
+“不要因为我们攻击的是这座前哨站而不是兽人就感到失望。我的谋略经过了周密筹划，太阳堡垒对我的大计威胁太大，绝不能再让它继续存在。兽人……短期内还有他们的用处。但请放心，等我们的时代来临，世上将再无人能与我们平起平坐。我们的伟业不会被压制，也不会被淹没！我们漫长的苦难史终将换来救赎！”
 
-"朋友们，你们眼下的任务很明确。确保远行传送门正确架设并得到保护，但务必小心，所用的夏·图尔魔法仍处于试验阶段。然后侦察这一地区，着手巩固周边防御，同时必须秘密行事。等你们出色完成任务后，我——你们谦逊的领袖萨拉苏尔——将荣幸地前往前线与你们会合。在那之前，兄弟姐妹们，愿你们一路游得平安，也别忘记我们的荣耀。"
+“朋友们，你们眼下的任务很明确。确保远行传送门正确架设并得到保护，但务必小心，所用的夏·图尔魔法仍处于试验阶段。然后侦察这一地区，着手巩固周边防御，同时必须秘密行事。等你们出色完成任务后，我——你们谦逊的领袖萨拉苏尔——将荣幸地前往前线与你们会合。在那之前，兄弟姐妹们，愿你们一路游得平安，也别忘记我们的荣耀。”
 
 ]], "_t")
 
@@ -20070,9 +20070,9 @@ t("Crumbling stairs lead down to something.", "摇摇欲坠的楼梯向下通往
 t("collapsing hidden vault", "快要坍塌的隐藏宝库", "_t")
 t("collapsed hidden vault", "坍塌的隐藏宝库", "_t")
 t("It is fully collapsed, no way down.", "楼梯彻底倒塌了，再也没法下去了。", "_t")
-t("#VIOLET# The stairway is about to collapses completely, you may still go back but it will be the last time!", "#VIOLET# 楼梯很快就要彻底坍塌了，你现在还能回去，但这是最后一次机会了！", "log")
+t("#VIOLET# The stairway is about to collapses completely, you may still go back but it will be the last time!", "#VIOLET#楼梯很快就要彻底坍塌了，你现在还能回去，但这是最后一次机会了！", "log")
 t("nearly collapsed hidden vault", "近乎坍塌的隐藏宝库", "_t")
-t("#VIOLET# The decrepit stairs crumble some more as you climb them.", "#VIOLET# 你爬上这段破旧的楼梯时，它又崩塌了一些。", "log")
+t("#VIOLET# The decrepit stairs crumble some more as you climb them.", "#VIOLET#你爬上这段破旧的楼梯时，它又崩塌了一些。", "log")
 
 ------------------------------------------------
 section "mod-tome/data/quests/anti-antimagic.lua"
@@ -24169,10 +24169,10 @@ t([[Instill fear in your foes within %d radius of a target location dealing %0.2
 		恐惧效果受精神强度加成。
 
 		可能的恐惧效果如下：
-		#ORANGE#妄想症：#LAST# 目标有 %d%% 几率对附近生物发动物理攻击，无论敌友。如果攻击命中，被攻击者也会陷入妄想症。
-		#ORANGE#绝望：#LAST# 精神伤害抗性、精神豁免、护甲值和闪避各降低 %d。
-		#ORANGE#惊惧：#LAST# 每回合受到 %0.2f 精神和 %0.2f 暗影伤害，技能冷却时间增加 %d%%。
-		#ORANGE#恶灵缠身：#LAST# 目标每有一个负面精神效果，每回合便受到 %0.2f 精神和 %0.2f 暗影伤害。
+		#ORANGE#妄想症：#LAST#目标有 %d%% 几率对附近生物发动物理攻击，无论敌友。如果攻击命中，被攻击者也会陷入妄想症。
+		#ORANGE#绝望：#LAST#精神伤害抗性、精神豁免、护甲值和闪避各降低 %d。
+		#ORANGE#惊惧：#LAST#每回合受到 %0.2f 精神和 %0.2f 暗影伤害，技能冷却时间增加 %d%%。
+		#ORANGE#恶灵缠身：#LAST#目标每有一个负面精神效果，每回合便受到 %0.2f 精神和 %0.2f 暗影伤害。
 		]], "tformat")
 t("Heighten Fear", "恐惧加深", "talent name")
 t([[Heighten the fears of those near to you. Any foe you attempt to inflict a fear upon and who remains in a radius of %d and in sight of you for %d (non-consecutive) turns, will take %0.2f mind and %0.2f darkness damage and gain a new fear that lasts for %d turns.
@@ -34086,10 +34086,10 @@ Talents:
 你掌握了冰系魔法，现在你可以创建新的元素法师和死灵法师角色，让他们学习 #LIGHT_GREEN#冰系技能#WHITE#。
 
 技能：
-- #YELLOW# 冻结：#WHITE# 凝聚目标周围的水，对其造成伤害并使其冻结。
-- #YELLOW# 冻结大地：#WHITE# 在地上施放一个冰冻新星，使其中的生物无法移动。
-- #YELLOW# 寒冰破碎：#WHITE# 击碎视线内的冰冻目标，造成寒冷伤害，甚至直接击杀弱小生物。
-- #YELLOW# 绝对零度：#WHITE# 掌握绝对零度，甚至能穿透寒冷免疫。
+- #YELLOW#冻结：#WHITE#凝聚目标周围的水，对其造成伤害并使其冻结。
+- #YELLOW#冻结大地：#WHITE#在地上施放一个冰冻新星，使其中的生物无法移动。
+- #YELLOW#寒冰破碎：#WHITE#击碎视线内的冰冻目标，造成寒冷伤害，甚至直接击杀弱小生物。
+- #YELLOW#绝对零度：#WHITE#掌握绝对零度，甚至能穿透寒冷免疫。
 ]], "_t")
 
 ------------------------------------------------
@@ -34114,10 +34114,10 @@ Talents:
 你掌握了石系魔法，现在你可以创建新的元素法师和奥术之刃角色，让他们学习 #LIGHT_GREEN#石系技能#WHITE#。
 
 技能：
-- #YELLOW# 岩石飞弹：#WHITE# 分别向目标发射数枚岩石飞弹。
-- #YELLOW# 岩石身躯：#WHITE# 进入岩石形态，降低许多石系/大地系技能的冷却时间。
-- #YELLOW# 地震：#WHITE# 引发局部地震，有可能震慑区域内的生物。
-- #YELLOW# 水晶力场：#WHITE# 掌握石系魔法，甚至能穿透物理免疫。
+- #YELLOW#岩石飞弹：#WHITE#分别向目标发射数枚岩石飞弹。
+- #YELLOW#岩石身躯：#WHITE#进入岩石形态，降低许多石系/大地系技能的冷却时间。
+- #YELLOW#地震：#WHITE#引发局部地震，有可能震慑区域内的生物。
+- #YELLOW#水晶力场：#WHITE#掌握石系魔法，甚至能穿透物理免疫。
 ]], "_t")
 
 ------------------------------------------------
@@ -34186,10 +34186,10 @@ Talents:
 你已掌握焱系魔法，现在可以创建新的元素法师角色，学习 #LIGHT_GREEN#焱系技能#WHITE#。
 
 技能：
-- #YELLOW# 火焰新星：#WHITE# 向四周施放火焰新星，造成伤害并击退范围内的目标。
-- #YELLOW# 无尽之焰：#WHITE# 部分火焰法术会在地面留下燃烧的火焰，灼烧其中的生物。
-- #YELLOW# 净化之焰：#WHITE# 站在燃烧地面上点燃自身，受这些火焰伤害的生物有概率被清除状态效果。
-- #YELLOW# 野火燎原：#WHITE# 掌握野火燎原，甚至能穿透目标的火焰免疫。
+- #YELLOW#火焰新星：#WHITE#向四周施放火焰新星，造成伤害并击退范围内的目标。
+- #YELLOW#无尽之焰：#WHITE#部分火焰法术会在地面留下燃烧的火焰，灼烧其中的生物。
+- #YELLOW#净化之焰：#WHITE#站在燃烧地面上点燃自身，受这些火焰伤害的生物有概率被清除状态效果。
+- #YELLOW#野火燎原：#WHITE#掌握野火燎原，甚至能穿透目标的火焰免疫。
 ]], "_t")
 
 ------------------------------------------------
@@ -34214,10 +34214,10 @@ Talents:
 你已掌握风暴系魔法，现在可以创建新的元素法师角色，学习 #LIGHT_GREEN#风暴系技能#WHITE#。
 
 技能：
-- #YELLOW# 闪电新星：#WHITE# 向四周施放闪电新星，对周围生物造成闪电伤害并有概率使其眩晕。
-- #YELLOW# 闪电之击：#WHITE# 发射一道迅疾的闪电箭，使目标眩晕。
-- #YELLOW# 飓风：#WHITE# 你的闪电法术使目标眩晕时，有概率在其周围形成闪电风暴。
-- #YELLOW# 无尽风暴：#WHITE# 掌握无尽风暴，甚至能穿透目标的闪电免疫。
+- #YELLOW#闪电新星：#WHITE#向四周施放闪电新星，对周围生物造成闪电伤害并有概率使其眩晕。
+- #YELLOW#闪电之击：#WHITE#发射一道迅疾的闪电箭，使目标眩晕。
+- #YELLOW#飓风：#WHITE#你的闪电法术使目标眩晕时，有概率在其周围形成闪电风暴。
+- #YELLOW#无尽风暴：#WHITE#掌握无尽风暴，甚至能穿透目标的闪电免疫。
 ]], "_t")
 
 ------------------------------------------------
@@ -34478,10 +34478,10 @@ Talents:
 你与这样的人做了交易，现在可以创建能学习 #LIGHT_GREEN#毒素系技能#WHITE# 的盗贼或弓箭手角色。
 
 技能：
-- #YELLOW# 邪恶毒素：#WHITE# 学会调制新的危险而可怕的毒素，将其涂在武器或弹药上，使敌人中毒。
-- #YELLOW# 剧毒打击：#WHITE# 发动一次可怕的攻击，目标身上的中毒效果越多，造成的自然伤害越高。
-- #YELLOW# 强化毒素：#WHITE# 让你的毒素变得更加致命、起效更快。
-- #YELLOW# 剧毒之死：#WHITE# 将有毒的“快乐”分享给敌人的朋友们！
+- #YELLOW#邪恶毒素：#WHITE#学会调制新的危险而可怕的毒素，将其涂在武器或弹药上，使敌人中毒。
+- #YELLOW#剧毒打击：#WHITE#发动一次可怕的攻击，目标身上的中毒效果越多，造成的自然伤害越高。
+- #YELLOW#强化毒素：#WHITE#让你的毒素变得更加致命、起效更快。
+- #YELLOW#剧毒之死：#WHITE#将有毒的“快乐”分享给敌人的朋友们！
 ]], "_t")
 
 ------------------------------------------------
@@ -36428,11 +36428,11 @@ t([[An aura of death surrounds you.
 #CRIMSON#Power 2+: %s%+d Luck, %+d Strength, %+d Magic
 #CRIMSON#Power 3+: %sLiving Death: Ghoulish retch heals you. Once every %d turns, retch (level %d) when you fall below %d%% health
 #CRIMSON#Power 4+: %sReprieve from Death: Humanoids you slay have a %d%% chance to rise to fight beside you as ghouls for 6 turns.]], [[一个死亡的光环笼罩着你。
-#CRIMSON# 惩罚：#WHITE# 死亡恐惧：%+d%% 对亡灵的伤害抗性。
-#CRIMSON# 强度 1+：%s 死亡力量：%+d%% 对亡灵的伤害加成。
-#CRIMSON# 强度 2+：%s%+d 幸运，%+d 力量，%+d 魔力
-#CRIMSON# 强度 3+：%s 活死人之躯：腐秽喷吐能治疗你。每 %d 回合一次，当你生命值降至 %d%% 以下时，释放一次等级 %d 的腐秽喷吐。
-#CRIMSON# 强度 4+：%s 死缓：你杀死的人形生物有 %d%% 几率变成食尸鬼并替你作战 6 回合。]], "tformat", {1,2,3,4,5,6,7,8,9,11,10,12,13})
+#CRIMSON#惩罚：#WHITE#死亡恐惧：%+d%% 对亡灵的伤害抗性。
+#CRIMSON#强度 1+：%s死亡力量：%+d%% 对亡灵的伤害加成。
+#CRIMSON#强度 2+：%s%+d 幸运，%+d 力量，%+d 魔力
+#CRIMSON#强度 3+：%s活死人之躯：腐秽喷吐能治疗你。每 %d 回合一次，当你生命值降至 %d%% 以下时，释放一次等级 %d 的腐秽喷吐。
+#CRIMSON#强度 4+：%s死缓：你杀死的人形生物有 %d%% 几率变成食尸鬼并替你作战 6 回合。]], "tformat", {1,2,3,4,5,6,7,8,9,11,10,12,13})
 t("walking corpse", "行尸", "_t")
 t("This corpse was recently alive but moves as though it is just learning to use its body.", "这具尸体不久前还活着，它活动起来就像刚刚学会使用自己的身体一样。", "_t")
 t("Summon", "召唤", "_t")
@@ -36462,11 +36462,11 @@ t([[A shroud of darkness seems to fall across your path.
 #CRIMSON#Power 2+: %s%+d Luck, %+d Constitution
 #CRIMSON#Power 3+: %sShroud of Passing: Your form seems to fade as you move, reducing all damage taken by %d%% for 1 turn after movement.
 #CRIMSON#Power 4+: %sShroud of Death: The power of every kill seems to envelop you like a shroud, reducing all damage taken by %d%% for 3 turns.]], [[一道黑暗帷幕笼罩在你的前路上。
-#CRIMSON# 惩罚：#WHITE# 虚弱帷幕：有较小几率被虚弱帷幕笼罩（使你造成的伤害降低 %d%%），持续 4 回合。
-#CRIMSON# 强度 1+：%s 暗夜行者：%+d 暗影抗性，%+d%% 最大暗影抗性，%+d 侦测隐形
-#CRIMSON# 强度 2+：%s%+d 幸运，%+d 体质
-#CRIMSON# 强度 3+：%s 消逝帷幕：你的身形在移动时变得模糊，移动后 1 回合内所受伤害减少 %d%%。
-#CRIMSON# 强度 4+：%s 死亡帷幕：每次击杀目标都会让你笼罩在帷幕中，所受伤害减少 %d%%，持续 3 回合。]], "tformat")
+#CRIMSON#惩罚：#WHITE#虚弱帷幕：有较小几率被虚弱帷幕笼罩（使你造成的伤害降低 %d%%），持续 4 回合。
+#CRIMSON#强度 1+：%s暗夜行者：%+d 暗影抗性，%+d%% 最大暗影抗性，%+d 侦测隐形
+#CRIMSON#强度 2+：%s%+d 幸运，%+d 体质
+#CRIMSON#强度 3+：%s消逝帷幕：你的身形在移动时变得模糊，移动后 1 回合内所受伤害减少 %d%%。
+#CRIMSON#强度 4+：%s死亡帷幕：每次击杀目标都会让你笼罩在帷幕中，所受伤害减少 %d%%，持续 3 回合。]], "tformat")
 t("Shroud of Weakness", "虚弱帷幕", "_t")
 t("The target is enveloped in a shroud that seems to hang upon it like a heavy burden. (Reduces damage dealt by %d%%).", "目标笼罩在虚弱帷幕中，仿佛背负着沉重的负担（造成的伤害降低 %d%%）。", "tformat")
 t("Shroud of Passing", "消逝帷幕", "_t")
@@ -36482,11 +36482,11 @@ t([[Horrible visions fill your mind.
 #CRIMSON#Power 2+: %s%+d Luck, %+d Willpower
 #CRIMSON#Power 3+: %sHarrow: When a foe attempts to inflict a detrimental effect upon you, your harrowing aura retaliates against a random foe in range 10, dealing %d mind and %d darkness damage.
 #CRIMSON#Power 4+: %sNightmare: Each time you are damaged by a foe there is a chance (currently %d%%) of triggering a radius %d nightmare (summon Terrors and chances to slow, deal %d Mind damage, and deal %d Darkness damage) for 8 turns. The chance grows each time you are struck but fades over time.]], [[你的脑海中充斥着恐怖景象。
-#CRIMSON# 惩罚：#WHITE# 幻象缠身：进行检定时，你的精神豁免有 20%% 几率降低 %d%%。
-#CRIMSON# 强度 1+：%s 从现实消失：%+d 物理抗性，%+d 物理抗性上限
-#CRIMSON# 强度 2+：%s%+d 幸运，%+d 意志
-#CRIMSON# 强度 3+：%s 折磨：当敌人试图对你施加负面效果时，你的折磨光环会反击半径 10 格内的一名随机敌人，造成 %d 点精神和 %d 点暗影伤害。
-#CRIMSON# 强度 4+：%s 噩梦：每次受到敌人伤害时，有几率（当前 %d%%）触发半径 %d 格的噩梦（召唤恐魔，并有几率减速、造成 %d 点精神伤害和 %d 点暗影伤害），持续 8 回合。每次受击都会提高触发几率，但该几率会随时间逐渐下降。]], "tformat")
+#CRIMSON#惩罚：#WHITE#幻象缠身：进行检定时，你的精神豁免有 20%% 几率降低 %d%%。
+#CRIMSON#强度 1+：%s从现实消失：%+d 物理抗性，%+d 物理抗性上限
+#CRIMSON#强度 2+：%s%+d 幸运，%+d 意志
+#CRIMSON#强度 3+：%s折磨：当敌人试图对你施加负面效果时，你的折磨光环会反击半径 10 格内的一名随机敌人，造成 %d 点精神和 %d 点暗影伤害。
+#CRIMSON#强度 4+：%s噩梦：每次受到敌人伤害时，有几率（当前 %d%%）触发半径 %d 格的噩梦（召唤恐魔，并有几率减速、造成 %d 点精神伤害和 %d 点暗影伤害），持续 8 回合。每次受击都会提高触发几率，但该几率会随时间逐渐下降。]], "tformat")
 t("#F53CBE#%s harrows %s!", "#F53CBE#%s折磨%s！", "logSeen")
 t("A formless terror that seems to cut through the air, and its victims, like a knife.", "这只形态模糊的恐魔仿佛利刃，划破空气，也划开它的猎物。", "_t")
 t("Nightmare", "梦魇", "_t")
@@ -36500,11 +36500,11 @@ t([[Mayhem and destruction seem to follow you.
 #CRIMSON#Power 2+: %s%+d Luck, %+d Cunning
 #CRIMSON#Power 3+: %sMissed Opportunities: Opportunities are fleeting, and those close to you begin to miss them (+%d%% evasion).
 #CRIMSON#Power 4+: %sUnfortunate End: The damage you deal will increase by %d%% if the increase would be enough to kill your opponent.]], [[混乱与毁灭似乎与你如影随形。
-#CRIMSON# 惩罚：#WHITE# 霉运：你在旅途中找到的金币变少了。
-#CRIMSON# 强度 1+：%s 失败的努力：你周围的人做事开始屡屡失手（+%d%% 避开陷阱的几率）。
-#CRIMSON# 强度 2+：%s%+d 幸运，%+d 灵巧
-#CRIMSON# 强度 3+：%s 错失良机：机会转瞬即逝，你周围的人开始频频错失（+%d%% 躲闪概率）。
-#CRIMSON# 强度 4+：%s 厄运终结：若提高后的伤害足以击杀对手，你造成的伤害将提高 %d%%。]], "tformat")
+#CRIMSON#惩罚：#WHITE#霉运：你在旅途中找到的金币变少了。
+#CRIMSON#强度 1+：%s失败的努力：你周围的人做事开始屡屡失手（+%d%% 避开陷阱的几率）。
+#CRIMSON#强度 2+：%s%+d 幸运，%+d 灵巧
+#CRIMSON#强度 3+：%s错失良机：机会转瞬即逝，你周围的人开始频频错失（+%d%% 躲闪概率）。
+#CRIMSON#强度 4+：%s厄运终结：若提高后的伤害足以击杀对手，你造成的伤害将提高 %d%%。]], "tformat")
 t("#F53CBE#%s suffers an unfortunate end.", "#F53CBE#%s遭遇了厄运终结。", "logSeen")
 t("#F53CBE#%s suffers an unfortunate blow.", "#F53CBE#%s遭受了一记厄运之击。", "logSeen")
 t("space", "空间", "effect subtype")
@@ -37601,12 +37601,12 @@ t("The target's critical strike damage bonus is increased by %d%%.", "目标的�
 t("resist", "抵抗", "effect subtype")
 t("Chromatic Resonance", "多彩共振", "_t")
 t("Preemptively reacts to %s damage, increasing the appropriate resistance by %d for 5 turns.", "预先对 %s 伤害作出反应，相应抗性提高 %d，持续 5 回合。", "tformat")
-t("#Target##OLIVE_DRAB# shimmers in multiple hues.", "#Target##OLIVE_DRAB# 发出多彩的闪光。", "_t")
-t("#Target#'s#OLIVE_DRAB# multi-hued shimmer fades.", "#Target##OLIVE_DRAB# 的多彩闪光消退了。", "_t")
+t("#Target##OLIVE_DRAB# shimmers in multiple hues.", "#Target##OLIVE_DRAB#发出多彩的闪光。", "_t")
+t("#Target#'s#OLIVE_DRAB# multi-hued shimmer fades.", "#Target##OLIVE_DRAB#的多彩闪光消退了。", "_t")
 t("Chromatic Resistance", "多彩抗性", "_t")
 t("%sresistance increased by %d%%.", "%s抗性增加 %d%%。", "tformat")
 t("#Target##OLIVE_DRAB# resonates with %s%s#LAST# damage!", "#Target##OLIVE_DRAB#和%s%s#LAST#伤害共鸣！", "tformat")
-t("#Target##OLIVE_DRAB# no longer resonates with %s%s#LAST# damage!", "#Target##OLIVE_DRAB# 不再和%s%s#LAST#伤害共鸣！", "tformat")
+t("#Target##OLIVE_DRAB# no longer resonates with %s%s#LAST# damage!", "#Target##OLIVE_DRAB#不再和%s%s#LAST#伤害共鸣！", "tformat")
 t("Swift Shot", "快速射击", "_t")
 t("Crooked", "扭曲", "_t")
 t("The target becomes more and more primitive, reducing accuracy and powers by %d", "目标愈发退化至原始状态，命中和强度减少 %d", "tformat")
@@ -42443,7 +42443,7 @@ section "mod-tome/dialogs/debug/CreateItem.lua"
 t("DEBUG -- Create Object", "调试 -- 创建物品", "_t")
 t("Load from other zones ", "从其他地图读取 ", "_t")
 t([[#ORANGE# Create Object: Unable to load all objects from file %s:#GREY#
- %s]], [[#ORANGE# 创建物品：无法读取文件%s的所有物品：#GREY#
+ %s]], [[#ORANGE#创建物品：无法读取文件%s的所有物品：#GREY#
  %s]], "log")
 t("Generate examples (right-click refreshes) ", "创建样品（右键刷新） ", "_t")
 t("#CRIMSON#==Resolved Example==#LAST#", "#CRIMSON#==解析样品==#LAST#", "_t")
@@ -42469,7 +42469,7 @@ t("#LIGHT_BLUE#OBJECT:#LAST# %s%s: #LIGHT_BLUE#[%s] %s {%s, slot %s} at (%s, %s)
 t("Number of items to make", "制作的物品数量", "_t")
 t("Enter 1-100%s", "输入 1-100%s", "tformat")
 t(", or 0 for the example item", "，或输入 0 生成样品", "_t")
-t("#LIGHT_BLUE# Creating %d items:", "#LIGHT_BLUE# 正在创建 %d 件物品：", "log")
+t("#LIGHT_BLUE# Creating %d items:", "#LIGHT_BLUE#正在创建 %d 件物品：", "log")
 t("Ego", "词缀", "_t")
 t("Add an ego enhancement if possible?", "如果可以，要添加词缀增强吗？", "_t")
 t("#LIGHT_BLUE#Created %s", "#LIGHT_BLUE#已制造 %s", "log")
@@ -42539,7 +42539,7 @@ t("Automatically Clear Zones", "自动清图", "_t")
 section "mod-tome/dialogs/debug/Endgamify.lua"
 
 t([[#ORANGE# Create Object: Unable to load all objects from file %s:#GREY#
- %s]], [[#ORANGE# 创建物品：无法读取文件%s的所有物品：#GREY#
+ %s]], [[#ORANGE#创建物品：无法读取文件%s的所有物品：#GREY#
  %s]], "log")
 t("Failed to generate %s", "创建%s失败", "log")
 
@@ -42579,17 +42579,17 @@ The #LIGHT_BLUE#Base Filter#LAST# is used to filter the actor randomly generated
 t("#GREY#None#LAST#", "#GREY#无#LAST#", "_t")
 t("Current Base Actor: %s", "目前基础角色：%s", "tformat")
 t("Generate", "生成", "_t")
-t("#LIGHT_BLUE# Current base actor: %s", "#LIGHT_BLUE# 目前基础角色：%s", "log")
+t("#LIGHT_BLUE# Current base actor: %s", "#LIGHT_BLUE#目前基础角色：%s", "log")
 t("Place", "放置", "_t")
 t("Default Filter", "默认筛选器", "_t")
-t("#LIGHT_BLUE# Reset base filter", "#LIGHT_BLUE# 重设基础筛选器", "log")
+t("#LIGHT_BLUE# Reset base filter", "#LIGHT_BLUE#重设基础筛选器", "log")
 t("Clear", "清除", "_t")
-t("#LIGHT_BLUE# Clear base actor: %s", "#LIGHT_BLUE# 清除基础角色：%s", "log")
+t("#LIGHT_BLUE# Clear base actor: %s", "#LIGHT_BLUE#清除基础角色：%s", "log")
 t("#LIGHT_BLUE#Base Filter:#LAST# ", "#LIGHT_BLUE#基础筛选器：#LAST# ", "_t")
 t("The #ORANGE#Boss Data#LAST# is used to transform the base actor into a random boss (which will use a random actor if needed).", "#ORANGE#Boss 数据#LAST#用于将基础角色转化为随机Boss（必要时会自动选用随机角色）。", "_t")
 t("Current Boss Actor: %s", "目前Boss角色：%s", "tformat")
 t("Default Data", "默认数据", "_t")
-t("#LIGHT_BLUE# Reset Randboss Data", "#LIGHT_BLUE# 重置Boss数据", "log")
+t("#LIGHT_BLUE# Reset Randboss Data", "#LIGHT_BLUE#重置Boss数据", "log")
 t("#ORANGE#Boss Data:#LAST# ", "#ORANGE#Boss数据：#LAST# ", "_t")
 t("Filter and Data Help", "筛选器和数据帮助", "_t")
 t("#GREY#No Actor to Display#LAST#", "#GREY#没有待显示的角色#LAST#", "_t")
@@ -42682,8 +42682,8 @@ t("#LIGHT_BLUE#Lua Inspect [%s] %s", "#LIGHT_BLUE#Lua 检查 [%s] %s", "log")
 t("#LIGHT_BLUE#Nothing to Lua inspect", "#LIGHT_BLUE#没有用于Lua检查的物品", "log")
 t("#LIGHT_BLUE#Bad %s: %s", "#LIGHT_BLUE#错误的%s: %s", "log")
 t("table definition", "表定义", "_t")
-t("#LIGHT_BLUE# Generate Random object using resolver: %s", "#LIGHT_BLUE# 使用解析器生成随机物品：%s", "log")
-t("#LIGHT_BLUE# New random%s object: %s", "#LIGHT_BLUE# 生成随机%s物品：%s", "log")
+t("#LIGHT_BLUE# Generate Random object using resolver: %s", "#LIGHT_BLUE#使用解析器生成随机物品：%s", "log")
+t("#LIGHT_BLUE# New random%s object: %s", "#LIGHT_BLUE#生成随机%s物品：%s", "log")
 t(" (resolver: %s)", " (解析器：%s)", "tformat")
 t("#LIGHT_BLUE#Could not generate a random object with filter: %s", "#LIGHT_BLUE#无法使用以下筛选器生成随机物品：%s", "log")
 t([[#LIGHT_BLUE#ERROR generating random object with filter [%s].
