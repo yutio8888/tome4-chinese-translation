@@ -733,7 +733,7 @@ t([[Send out a claw of fire, striking in a line doing %0.2f damage leading to a 
 		从技能等级 4 级起，目标还会被沉默。
 		射线伤害和持续伤害受法术强度加成。]], "tformat")
 t("Reckless Strike", "舍身一击", "talent name")
-t("#CRIMSON#(%d reckless backlash)#LAST#", "#CRIMSON#(%d 舍身一击反噬)#LAST#", "tformat")
+t("#CRIMSON#(%d reckless backlash)#LAST#", "#CRIMSON#（%d 舍身一击反噬）#LAST#", "tformat")
 t("Hits the target doing %d%% weapon damage. This attack cannot miss, and ignores all armor and resistances on the target. However, you take damage equal to %d%% of the damage dealt, or 30%% of your current HP, whichever is lower.", [[攻击目标，造成 %d%% 武器伤害。本次攻击必中，且无视目标的所有护甲与抗性。但你自己也会受到反噬伤害，数值等同于本次造成伤害的 %d%% 或自身当前生命值的 30%%，取较低者。]], "tformat")
 t("Share the Pain", "以眼还眼", "talent name")
 t([[You revel in the heat of battle. Whenever an enemy damages you within melee range, you have a %d%% chance to counter with an attack for %d%% weapon damage.
@@ -967,11 +967,11 @@ section "tome-ashes-urhrok/data/talents/corruptions/demonic-pact.lua"
 t("13%% chance to trigger a Blood Spray cast of level %d", "13%%几率触发等级 %d 的鲜血喷射", "tformat")
 t("Reduces duration of detrimental effects by 40%", "使负面效果的持续时间缩短 40%", "_t")
 t("+2 to all Demon Seeds, Spellblaze and Demonic Pact talents", "恶魔之种、魔法大爆炸和恶魔契约三系的所有技能等级 +2", "_t")
-t("%s (%d/%d life, level %d)", "%s (%d/%d 生命值，等级 %d)", "tformat")
+t("%s (%d/%d life, level %d)", "%s（%d/%d 生命值，等级 %d）", "tformat")
 t("demon seed", "恶魔种子", "_t")
 t("The seed of a demon.", "恶魔的种子。", "_t")
 t("Demon status: %s.", "恶魔状态：%s。", "tformat")
-t("alive (%d%% life)", "存活 (%d%% 生命值)", "tformat")
+t("alive (%d%% life)", "存活（%d%% 生命值）", "tformat")
 t("dead (can not be summoned)", "死亡（无法召唤）", "_t")
 t("#CRIMSON#You extract a %s and add it to your inventory.", "#CRIMSON#你提取了一个%s并将其收入物品栏。", "logPlayer")
 t("#CRIMSON#You extract a %s and bind it to your %s.", "#CRIMSON#你提取了一个%s并将其附着于你的%s。", "logPlayer")
@@ -1116,7 +1116,7 @@ section "tome-ashes-urhrok/data/talents/corruptions/doom-shield.lua"
 
 t("Osmosis Shield", "渗透护盾", "talent name")
 t("You require a weapon and a shield to use this talent.", "使用此技能需要同时装备武器和盾牌。", "logPlayer")
-t("#SLATE#(%d turned into osmosis)#LAST#", "#SLATE#(%d 转化为渗透)#LAST#", "tformat")
+t("#SLATE#(%d turned into osmosis)#LAST#", "#SLATE#（%d 转化为渗透）#LAST#", "tformat")
 t([[You infuse your shield with the energies of Urh'Rok, bringing about a magical shield that heals you for the first points of all damage you receive (based on your shield's block value) over 3 turns. This effect stacks.
 		Amount is 5 + %d%% of your shield block value (currently %d).
 		At level 3 if a damage dealt is at least twice as high you have %d%% chance to also remove a physical detrimental effect. This effect can only happen once per turn.
@@ -1404,7 +1404,7 @@ t([[Your original invisibility talent was corrupted and twisted.
 		]], [[你原本的隐身技能被腐化扭曲了。
 		当你受到一次至少为你总生命值 10%% 的伤害时，有 %d%% 几率转变成多瑟顿形态 5 回合。
 		在多瑟顿形态下：
-		- 你获得永久潜行 (强度 %d)
+		- 你获得永久潜行（强度 %d）
 		- 你的暗影伤害增加 %d%%
 		- 每当你造成超过 %d 点的非物理非精神伤害时，在半径 1 的范围内产生一次暗影爆炸，造成额外 50%% 伤害（每回合至多 1 次）。
 		- 变形时重置“末日加速”与“无情”的冷却时间
@@ -1496,7 +1496,7 @@ t("A shield forms around #target#.", "#target#的周围产生了一道护盾。"
 t("+Shield", "+护盾", "_t")
 t("The shield around #target# crumbles.", "#target#周围的护盾消失了。", "_t")
 t("-Shield", "-护盾", "_t")
-t("#SLATE#(%d absorbed)#LAST#", "#SLATE#(%d 护盾吸收)#LAST#", "tformat")
+t("#SLATE#(%d absorbed)#LAST#", "#SLATE#（%d 护盾吸收）#LAST#", "tformat")
 t("Your shield crumbles under the damage!", "你的护盾在攻击下被打破！", "logPlayer")
 t("Surge of Power", "力量之潮", "_t")
 t("This unit will not die until it has less than -%d HP.", "目标生命值低于 -%d 时才会死亡。", "tformat")
@@ -1569,7 +1569,7 @@ t("+Link of Pain", "+苦痛链接", "_t")
 t("#Target# link of pain disappears.", "#Target#的苦痛链接解除了。", "_t")
 t("-Link of Pain", "-苦痛链接", "_t")
 t("#ORANGE##Source# shares some pain with #target#!#LAST#", "#ORANGE##Source#与#target#共享痛苦！#LAST#", "delayedLogMessage")
-t("#CRIMSON#(%d linked)#LAST#", "#CRIMSON#(%d 伤害链接)#LAST#", "tformat")
+t("#CRIMSON#(%d linked)#LAST#", "#CRIMSON#（%d 伤害链接）#LAST#", "tformat")
 t("Only Ashes Left", "唯余灰烬", "_t")
 t("The target burns with darkness, taking %0.2f damage each turn until it dies or runs away.", "目标被黑暗灼烧，每回合受到 %0.2f 伤害直到死亡或离开。", "tformat")
 t("#Target# burns with dark flames.", "#Target#被黑暗火焰灼烧。", "_t")

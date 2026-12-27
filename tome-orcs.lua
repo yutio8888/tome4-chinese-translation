@@ -1540,7 +1540,7 @@ t("On hitting with a mindstar, deal physical damage equal to your steampower in 
 t("Spider's Fangs", "蜘蛛毒牙", "entity name")
 t("pouch of envenomed shots", "一袋有毒的弹丸", "_t")
 t("A dedicated technician seems to have built pockets of spider venom into these rounds. It's not clear how happy the spiders were about this.", "看来有位执着的技师在这些子弹里嵌入了蜘蛛毒囊。至于蜘蛛们乐不乐意，就不得而知了。", "_t")
-t("(cooling down: %d turns)", "(冷却时间：%d 回合)", "tformat")
+t("(cooling down: %d turns)", "（冷却时间：%d 回合）", "tformat")
 t("Ready to trigger!", "可以触发！", "_t")
 t("bursts into an cloud of spydric poison, pinning those inside (with a 10 turn cooldown)", "爆发出一团蜘蛛毒云，定身其中的目标（10 回合冷却）", "_t")
 t("Scattermind", "破碎意志", "entity name")
@@ -2126,7 +2126,7 @@ I'm sure you have your doubts as to the efficacy of my lovingly-made armaments; 
 ------------------------------------------------
 section "tome-orcs/data/lore/gem.lua"
 
-t("strange black disk (1)", "奇怪的黑色碟片 (1)", "_t")
+t("strange black disk (1)", "奇怪的黑色碟片（1）", "_t")
 t([["...thing on? Okay, good. This is Haze Commander Parmor of the Geothermal Exploratory Mole, on a mission to..."  She sighs. " 'Find the Loyalist and arrange for our safe transport to his refuge, offering him his previous terms of agreement.' Which is Council-speak for 'flee in terror to the only thing that could bail us out of this mess, and bring the Eye with us.' Personally, I'm not keen on putting our fates in the hands of some nutter who lives underground and..." Indistinct grumbling. "...not even my damn job, I didn't sign up to be some politician's valet--"
 
 #{italic}#(You hear a door opening, and another voice speaks.)#{normal}#
@@ -2144,7 +2144,7 @@ t([["...thing on? Okay, good. This is Haze Commander Parmor of the Geothermal Ex
 #{italic}#（关门声。）#{normal}#
 
 “……是啊，坦塔洛斯议员捅出这么大个马蜂窝害我们落到这般田地，等他什么时候收拾干净了，什么时候再喝茶吧。言归正传……我们准时出发，正按计划从宫殿正下方一路掘进，前往忠诚者最后现身的位置。除沏茶机外，所有系统运转正常——至于沏茶机，我可懒得管。日志结束。”]], "_t")
-t("strange black disk (2)", "奇怪的黑色碟片 (2)", "_t")
+t("strange black disk (2)", "奇怪的黑色碟片（2）", "_t")
 t([["...for posterity!  Let's make sure future generations can hear the moments of history being made!" You hear the voice of Councillor Tantalos again... and then you hear a very strange voice, one that's all too clear. Even with the device playing it, it sounds like it's coming from inside your own head.#{normal}#
 
 "Yes, yes, good idea. This is an important day, for both of us - no, for Eyal...  You've brought what I asked for so long ago, then?"
@@ -2180,7 +2180,7 @@ t([["...for posterity!  Let's make sure future generations can hear the moments 
 
 #{italic}#（你再次听到了帕默的声音。）#{normal}#  “该死，快跑！带上所有东西，然后——”（录音结束。）
 ]], "_t")
-t("strange black disk (3)", "奇怪的黑色碟片 (3)", "_t")
+t("strange black disk (3)", "奇怪的黑色碟片（3）", "_t")
 t([[#{italic}#(You hear loud, mechanical rumbling; in the distance, you hear sounds of struggling and bludgeoning, swords slicing through flesh, steamguns being fired, and shouts of pain from giant and horror alike.  Parmor sounds panicked.)#{normal}#
 
 "Mayday, mayday, we are bailing out!  Tantalos is gone, and we are NOT going back for him!  Scrap the tunnel to the Palace of Fumes, scrap the entire damn council, we're getting as far away from here as we can--"  Loud hissing.  "MOTHER OF--!"  Grunts, squishing, slashing.  "Flooring it all the way to the damn Sunwall, we're taking the first farportal off this continent whether those tinies like it or not!  Guess this technically counts as treason, mutiny, whatever, but if the Council's hearing this, BLOW IT OUT YOUR STEAM-HOLES, WE'D RATHER LIVE!  Altitude rising, surface approaching, this is H.C. Parmor signing off--"]], [[#{italic}#（你听到了巨大的机械轰鸣声。远处传来搏斗与重击声、利刃划破血肉声、蒸汽枪的枪声，以及巨人和恐魔发出的痛苦怒吼。帕默听起来惊慌失措。）#{normal}#
@@ -2203,7 +2203,7 @@ t("G.E.M", "G.E.M", "newLore category")
 section "tome-orcs/data/lore/internment-camp.lua"
 
 t("internment camp", "兽人拘留营", "newLore category")
-t("internment camp correspondence (1)", "拘留营信件 (1)", "_t")
+t("internment camp correspondence (1)", "拘留营信件（1）", "_t")
 t([[#{italic}#To: Guard Captain Galsamae
 From: Administrator Quellop#{normal}#
 
@@ -2259,7 +2259,7 @@ Administrator Quellop]], [[#{italic}#致：卫队队长加尔萨迈
 
 深表歉意，
 管理员夸洛普]], "_t")
-t("internment camp correspondence (2)", "拘留营信件 (2)", "_t")
+t("internment camp correspondence (2)", "拘留营信件（2）", "_t")
 t([[#{italic}#To: Guard Captain Galsamae
 From: Administrator Quellop#{normal}#
 
@@ -2311,7 +2311,7 @@ Administrator Quellop]], [[#{italic}#致：卫队队长加尔萨迈
 
 我越来越没耐心了，
 管理员夸洛普]], "_t")
-t("internment camp correspondence (3)", "拘留营信件 (3)", "_t")
+t("internment camp correspondence (3)", "拘留营信件（3）", "_t")
 t([[#{italic}#To: Condescending Little Cretin
 From: Guard Captain Galsamae#{normal}#
 
@@ -2347,7 +2347,7 @@ PS: If any mention of this is made to your superiors, I'll make sure they also k
 ——加尔萨迈
 
 另：如果你向上级提起此事，哪怕只说一个字，我保准让他们也知道你上周走私进来的气之部族苦艾酒。]], "_t")
-t("internment camp correspondence (4)", "拘留营信件 (4)", "_t")
+t("internment camp correspondence (4)", "拘留营信件（4）", "_t")
 t([[#{italic}#To: Guard Captain Galsamae
 From: Administrator Quellop#{normal}#
 
@@ -2507,7 +2507,7 @@ t([[If you think I'd just leave my plans lying around for anyone to find them, y
 
 [i](The bottom half of the paper is illegibly smudged, on account of water dripping onto it from a stalactite above, but has the approximate shape of an explosive-rune trap.  You drop the note, wary of any lingering power it might still have.)[/i] ]], [[如果你以为我会把计划随手乱放，让谁都能找到，那你就是比拉克·肖的追随者还要可笑的小丑。不过你和他们不一样，你对我毫无用处。[b]去死吧！[/b]
 
-[i](这张纸的下半部分被上方钟乳石滴落的水浸得字迹模糊、难以辨认，但依稀能看出一个爆炸符文陷阱的轮廓。你赶紧把纸条丢在地上，生怕上面还残留着什么力量。)[/i] ]], "_t")
+[i]（这张纸的下半部分被上方钟乳石滴落的水浸得字迹模糊、难以辨认，但依稀能看出一个爆炸符文陷阱的轮廓。你赶紧把纸条丢在地上，生怕上面还残留着什么力量。）[/i] ]], "_t")
 t("var'eyal", "瓦·埃亚尔", "newLore category")
 t("dropped demonic orders", "掉在地上的恶魔指令", "_t")
 t([[I'm not going to lie to you: things aren't going great.  Between the Doomelf escape incidents, the deaths of Khulmanar and a great deal of our more expensive combatants at the hands of the Anomaly, and the disappearance of the First Duathedlen, we've been set back pretty far this year.  As such, your orders are simple: lay low.  Stay out of sight, and conduct passive observation until we can get a foothold and a new plan.
@@ -2755,7 +2755,7 @@ I intend to trust the only advice our ancestors gave us in the Official Historie
 或许这几年，政治讨论变得有些……浑浊不清了。今日的辩论中到处都是争吵和中伤，让人很难相信过去的议员们除了自己的仕途，还会考虑其他事情，也很难相信激烈的情感表达会出于政治作秀以外的原因。不过，即使那些议员们像我们一样器量狭小而自私，他们也未曾让这些私心影响正史的记录，一次也没有。
 
 我打算信任祖先们在正史中给出的唯一建议。我恳请你们也都信任这条建议。]], "_t")
-t("excerpts from a Council meeting transcript (1)", "议会会议记录节选 (1)", "_t")
+t("excerpts from a Council meeting transcript (1)", "议会会议记录节选（1）", "_t")
 t([[The Steam Council has been called to order, with Chief Councilor Tantalos presiding.  
 
 TANTALOS: "Greetings, my fellow- heh, now [i]lesser[/i] Councilors!  It is my pleasure to finally lead the proceedings.  The agenda for today..." Ruffles through papers. "Is irrelevant, for I have a solution to every malady mentioned therein.  The first order--"
@@ -2805,7 +2805,7 @@ TANTALOS: "Such undignified conduct!  All because you can't accept that the publ
 坦塔洛斯：“真是不成体统的发言啊！这一切只因为你不能接受群众想要回他们的蒸汽。他们对蒸汽的渴望，胜过留着那些肮脏的小绿皮，胜过害怕弄脏双手，也胜过按[i]你[/i]的法子行事。所以！兹认定我们能从中获益良多，认定我们拥有或能够取得实施这一计划的手段，也认定这正是选民之所愿。我看不需要进一步讨论了。纳沙尔，之后我想跟你谈谈一根魔杖的事。散会。”
 
 [此时，卡西罗斯议员在正式辞去议会职务前发表了一篇长篇演讲。演讲另有文件记录。] ]], "_t")
-t("excerpts from a Council meeting transcript (2)", "议会会议记录节选 (2)", "_t")
+t("excerpts from a Council meeting transcript (2)", "议会会议记录节选（2）", "_t")
 t([[(Ink has been spilled on this transcript - you can only read certain passages.)
 
 ???: "[...]ame me for this!  YOUR mechanics examined that airship, YOUR equipment was used to repair it, and it's YOUR fault it went down!"
@@ -2871,7 +2871,7 @@ TANTALOS: "The meeting has been adjourned.  You should be training our necropsyc
 帕拉奎：“其他方案？”
 
 坦塔洛斯：“已经休会了。你现在应该去训练我们的通灵师，议员。”]], "_t")
-t("excerpts from a Council meeting transcript (3)", "议会会议记录节选 (3)", "_t")
+t("excerpts from a Council meeting transcript (3)", "议会会议记录节选（3）", "_t")
 t([[TANTALOS: "Tell the others of the unfortunate developments, Palaquie."
 
 PALAQUIE: "The Kruk Orcs, under %s, appear to have pushed to the last bastion of the Sunwall forces...  none of my visions predict this ending favorably for anyone of non-Orcish descent.  With the Sunwall gone, there will be no further distractions for the Kruk.  In short, the Sunwall are doomed - and we are next."
@@ -3188,13 +3188,13 @@ In the meantime, paying off Stone Warden trainers and buying enough mindstars an
 section "tome-orcs/data/lore/quarry.lua"
 
 t("steam quarry", "蒸汽采石场", "newLore category")
-t("a very old journal (1)", "非常古老的日志 (1)", "_t")
+t("a very old journal (1)", "非常古老的日志（1）", "_t")
 t([[This is a matter most vexing.  Our digging was going well (if not particularly productively), and those fellows over in Geothermal Surveying told us they'd found a possible heat source, quite near an existing tunnel - but the miners started refusing to go there.  Copious complaints about assorted lesser maladies - nosebleeds, tremors, and general feelings of fear and unease.  On the other hand, a couple claim the vapors down there have done wonders for their clogged pores.
 
 Firing one as an example didn't work, and I have neither the time nor the inclination to get a bunch of layabouts to do their jobs.  I'm bringing in a yeti handler and excavating the whole area.]], [[眼下这事真是令人头疼至极。我们的挖掘工作原本进展顺利，尽管算不上特别有成效；地热勘测组那帮家伙告诉我们，他们在一条现有隧道附近发现了一处潜在的热源——可矿工们却拒绝去那儿了。他们纷纷抱怨自己闹了各种小毛病——流鼻血、发抖，还有莫名的恐惧和不安。不过，倒有两个人声称底下的蒸汽对疏通堵塞的毛孔大有奇效。
 
 解雇一个人杀鸡儆猴根本不管用，我既没时间也没兴致去逼着这群懒鬼干好本职工作。我准备叫个雪人操纵师过来，把整片区域挖开。]], "_t")
-t("a very old journal (2)", "非常古老的日志 (2)", "_t")
+t("a very old journal (2)", "非常古老的日志（2）", "_t")
 t([[Now I've had to fire a yeti handler as well.  The other workers tell me that the yetis would clutch their heads and hurl themselves into the chasm after no more than a few minutes of work in the promising area; we tried replacing the yetis, but then the handler developed a nosebleed as well, and then refused to do more work.
 
 And this incompetent fool was using a psychic controller!  I would expect this performance from a child attempting it free-hand, but a trained and properly equipped professional should be able to command an entire team of yetis!
@@ -3204,7 +3204,7 @@ I've filed a request for a special order, along with one for the handler's licen
 这个无能的傻瓜居然还带着一个精神控制仪！若是一个小孩徒手尝试操控雪人，有这样糟糕的表现倒不奇怪；可一个训练有素、装备精良的专业人士，理应有能力操控一整队的雪人！
 
 我已经提交了一份特别订购申请，还要申请把那个操纵师的执照撕个粉碎，扔到深渊里面。现在是采取严厉措施的时候了。]], "_t")
-t("a very old journal (3)", "非常古老的日志 (3)", "_t")
+t("a very old journal (3)", "非常古老的日志（3）", "_t")
 t([[I don't like automatons.  Machines that operate by themselves, with no personal input...  why, they don't require any skill or ability to operate!  You need only rely on what someone else has done by inventing it!  Mark my words, our dependence on these things will be the death of us, making us weak in body and mind...  but I must admit, they have gotten the job done.  Only a few days after we brought in these arachnoid contraptions, they excavated enough of the offending cavern (and presumably purged enough of whatever pollutant was down there) that living workers are once again willing to work in the nearby areas.  I don't care if it was superstition or what, because we're going to make quota for this month - those caves had a lot of vents to work with!
 
 Still not sure why the Council confiscated the cargo from the third machine we sent down there, but whatever.  Those uppity do-nothings can keep the gold or jewels or whatever was in there.
@@ -3217,9 +3217,9 @@ Still not sure why the Council confiscated the cargo from the third machine we s
 section "tome-orcs/data/lore/slumbering-caves.lua"
 
 t("slumbering caves", "沉睡洞穴", "newLore category")
-t("a journal (1)", "一份日志 (1)", "_t")
+t("a journal (1)", "一份日志（1）", "_t")
 t("O #CRIMSON#AMAKTHEL#LAST#!  Rightful ruler of all touched by the sun's light or the core's warmth!  In the era of gods, You innovated when others remained stagnant.  The others were content to work with the same mold - a head, thin skin, a jointed endoskeleton - but You, You had scores of ideas, and even the common threads between them were testaments to flexibility, invention, and adaptability!  The others struggled with stiff, fragile limbs, an easily obstructed windpipe, and one huge mass of vulnerabilities above their torso; You found this form wanting, and proved Your place as the supreme deity by continuing to improve on it.  You gave us arms and legs we could twist into any useful shape we could dream of, and instead of dreadfully fragile eyes and throats, we can see, eat, and breathe through our skin, skin laden with neurons rather than one centralized brain.  Even today, even when unconscious and dismembered, You continue to invent, Your Magic of Creativity tweaking the other gods' creations to see what results.  You are not merely a god of light - You are a god of enlightenment, and all who create owe it to You.", "啊，#CRIMSON#阿马克泰尔#LAST#！凡受阳光照耀或地核温暖的一切，您皆是其正统主宰！在诸神的纪元中，当其他诸神停滞不前之时，唯有您锐意革新。其他诸神满足于沿用同一套模板——一颗头颅、一层薄皮、一副带关节的内骨骼——唯独您胸怀无穷构想，即便这些构想之间的共通之处，也无不彰显着灵变、巧思与适应之力！当其他诸神还在为僵硬脆弱的四肢、容易堵塞的气管，以及躯干上方那一大团要害部位苦苦挣扎时，您看出了这种形体的不足，并以持续的改良证明了自己至高神明的地位。您赐予我们四肢，让我们能将其随心扭转成所能想象的任何实用形态；我们不必依赖极其脆弱的双眼与喉咙，而是凭借皮肤视物、进食与呼吸，神经元遍布周身肌肤，而非集中在一颗大脑之中。即便到了今天，即便您已被肢解、失去意识，您依然未曾停止创造——您的创造魔法仍在微调其他神祇的造物，探寻将会结出何种成果。您不仅是光明之神——您更是启蒙之神，世间一切创造者皆受惠于您。", "_t")
-t("a journal (2)", "一份日志 (2)", "_t")
+t("a journal (2)", "一份日志（2）", "_t")
 t([[Great #CRIMSON#AMAKTHEL#LAST#, forgive me, for I could not prevent the actions of my brethren.  I tried.  We tried.  When they spoke of committing the Great Sin, we argued ferociously, until Caldizar and his apostates did it before we could react in time.  We did our best to avenge this foul deed, and used the Magic of Creativity on as many as we could, blessing them with new forms, and blessing ourselves such that we could do battle with their fortresses; alas, it was nonetheless a war we eventually lost, for what chance did we have against weaponry, power, and mercilessness to which even You fell?  Please, Your Brilliance, understand that we did everything we could.  
 
 Our planet lay in ruins, with even the apostates abandoning Eyal for other worlds.  Every one of Your followers fought to our deaths...  except me, coward that I was in those days.  Now, I am all that remains, along with the apostates we blessed with Your magic.  I will not beg for Your forgiveness; as an inventor You are concerned with results over words, and I will prove to You that my moment of weakness will soon have a wondrous result.  With the sinful apostates gone, You will have the time to secure this world for Yourself, purging the creations of the lesser gods...  and preparing to exact justice on the sinners when they return.  
@@ -3227,7 +3227,7 @@ Our planet lay in ruins, with even the apostates abandoning Eyal for other world
 
 我们的星球沦为废墟，就连背教者们也抛弃了埃亚尔，前往其他世界。您的每一位追随者都战至身死……除了我，那时的我是个懦夫。如今，只剩下我，以及那些曾被我们用您的魔法祝福过的背教者。我不会乞求您的宽恕；作为一名发明家，您看重的是结果而非言辞，而我将向您证明，我一时的软弱很快就会带来奇妙的结果。随着罪恶的背教者离去，您将有时间把这个世界稳稳掌控在自己手中，肃清那些次等神明的造物……并做好准备，在那些罪人归来时向他们降下正义的制裁。
 ]], "_t")
-t("a journal (3)", "一份日志 (3)", "_t")
+t("a journal (3)", "一份日志（3）", "_t")
 t([[The work continues, and soon all shall know the name of their new god.  Even handling the one Hand that I have makes me weep for the sins of my brothers, and yet eager to see their work undone...  The bowels of Eyal shall be the forge in which You will be remade, the newly-drained magma channels above shall be its fire.
 
 I can barely bring myself to tell You the indignity I suffer through in service to You...  Unfit savages, ones not of Your creation and thus undeserving of Your mercy, are in possession of one of the last two pieces of Your body.  I met with the "Atmos," and offered them a tiny fraction of Your approval and power in return for it, far more than enough to make up for the geothermal vents emptied to fuel Your rebirth; they fear Your blessings, and rejected my offer.  They are a proud tribe, one that has been proud for so long that they never noticed that they no longer had anything to be proud of.  I have seen such pride before only once, and it is even more misplaced by the Atmos.  They will remain blind and defiant until the moment they fall, and I shall simply wait to sift through the fragments of their dead civilization.
@@ -3237,19 +3237,19 @@ I am sorry, my god - were I in a better position, Your rebirth would not be cont
 我几乎羞于告诉你，为侍奉你，我忍受了何等屈辱……一群卑劣的野蛮人——并非你的造物，因而不配得到你的怜悯——竟掌握着你躯体最后两块碎片之一。我与“气之部族”会面，提出以你的一丝认可与微末力量换取它；这份回报早已绰绰有余，足以补偿为你重生而耗尽的地热喷口。他们却畏惧你的赐福，拒绝了我的提议。他们是个骄傲的部族，骄傲了太久，久到没有察觉自己早已一无可傲。如此傲慢我只见过一次，而放在气之部族身上甚至更加不合时宜。他们会一直盲目而顽抗，直到覆灭的那一刻；我只需等待，届时从他们文明的尸骸中筛出那块碎片。
 
 抱歉，我的神——若我的处境好些，你的重生本不必仰赖与这些擅闯你世界的卑贱灵魂#{italic}#谈判#{normal}#……但我承担不起动用武力的风险。或许稍可宽慰的是，如今你将能亲自向他们展现你的怒火。]], "_t")
-t("a journal (4)", "一份日志 (4)", "_t")
+t("a journal (4)", "一份日志（4）", "_t")
 t([[The foolish creations of the lesser gods have simply handed me Your mouth, in return for a few of the apostates' trinkets!  Unearthed by Dwarves, brought from a distant land by Humans, offered to me by Trolls...  None were aware of how they were helping You, so do not spare these humanoids Your wrath.  They deserve cleansing as much as the Giants, Elves, and other creatures from the lesser gods, creatures that still refuse Your blessing.
 
 The Giants are beginning to falter, as the creations of the pettier gods inevitably do.  As amusing as it would have been to watch them demonstrate their inferiority by tearing at each others' throats, the Orcs have brought them ruin and pushed them to desperation even sooner.  They will reconsider my offer, and then...  ]], [[那些劣等神祇的愚蠢造物，就这样把你的嘴交到了我手上，而他们想要的仅仅是几件背教者的小玩意儿！被矮人发现，被人类从遥远的土地上带来，被巨魔交到了我的手中……他们中间没有人知道自己是在帮助你，所以也不要吝于向这些家伙释放你的愤怒。他们与那些仍然拒绝你的祝福的巨人、精灵及其他劣等神祇的造物一样，都该被彻底清除。
 
 那些巨人开始动摇了，这就是弱小神祇的造物不可避免的命运。虽然看着他们撕开彼此的喉咙、暴露自己的卑劣与渺小会很有趣，但兽人却更早给他们带来了毁灭，将他们逼入绝境。他们一定会重新考虑我的提议，然后……]], "_t")
-t("a journal (5)", "一份日志 (5)", "_t")
+t("a journal (5)", "一份日志（5）", "_t")
 t([[This is a time of celebration...  The Atmos have brought us a gift.  I no longer require their cooperation as a people; a handful of Blessed guards (including, in poetic irony, some of the former heretics) will suffice to keep the degenerates from disturbing Your return.  It will only be mere days until You are whole again...  You are an artist, and this world shall be Your canvas.  The degenerates will weep first at Your beauty when they behold You, then for the fate of their world, and then when they realize their sins and the fate they deserve.
 
 I will not beg You for redemption or forgiveness.  My species has already proven itself to be a treacherous, prideful mistake.  All I beg for is to live long enough to see Your masterpiece.]], [[这是一个值得庆祝的时刻……气之部族的人给我们带来了一份大礼。我不再需要他们全族的合作；几名被祝福的守卫（讽刺的是，其中还有一些曾经的异端）就足以阻止那些腐朽者干扰你的回归。再过短短几天，你就会恢复完整……你是一位艺术家，而这个世界将成为你的画布。当那些腐朽者亲眼目睹你的真容时，他们首先会为你的至美而泣，接着会为自己世界的命运而泣，最后，则会因认清自身的罪孽与应得的下场而泣。
 
 我不会乞求你的救赎与宽恕。我的种族已经证明，自己不过是一个背信、傲慢的错误。我唯一的恳求，便是能活着亲眼见证你的杰作。]], "_t")
-t("a journal (6)", "一份日志 (6)", "_t")
+t("a journal (6)", "一份日志（6）", "_t")
 t([[the fragments reform
 the visage of genius and beauty is once more
 the glory of #CRIMSON#AMAKTHEL#LAST# is nigh
@@ -3484,7 +3484,7 @@ Then, and only then, will you fully understand what you did to me.]], [[沉沦�
 section "tome-orcs/data/lore/weissi.lua"
 
 t("lost city", "失落之城", "newLore category")
-t("telepathic message (1)", "心灵传讯 (1)", "_t")
+t("telepathic message (1)", "心灵传讯（1）", "_t")
 t([[As you descend the stairway down, you find yourself faced with what appears to be a solid wall of stone, a natural dead-end in a cave.  You start to turn around and walk back up, when you hear a crescendo of cracking and rumbling behind you; you turn back and see the stone falling away, revealing a smooth, white door, which promptly slides into the floor.  The doorway leads to a white hallway of indeterminate construction; rather than having fixed lighting, every square inch of the walls, floors, and ceiling slowly illuminates to a comfortable (if slightly teal-tinged) glow.  It should be beautiful, clean, peaceful, and serene...  and yet your instincts are screaming at you to get out as soon as you can and forget what you've seen here.  A few open panels on the walls reveal an assortment of inscrutable machinery, incorporating a variety of unidentifiable magical and psionic artifacts, yet one appears to be a sort of crushing device made with steam-tech, an invention that is surely newer than these ruins...  the crushing device abruptly activates when you ponder it, pressing minerals into a freshly-formed mindstar-like crystal.  A voice, one that should be soothing but disturbs you on a deeper level than you can translate into conscious thought, enters your mind as the crystal flickers:
 
 "Welcome, %s.  We've been expecting you.  Unfortunately, we can't join you, but we can assure you that what lies ahead can only help you in your quests.  The door will seal behind you to ensure your safety, and reopen the moment you want to leave.  Come.  Learn, discover, and realize how our plans are advantageous to both of us."
@@ -3504,7 +3504,7 @@ Nonetheless, you feel you shouldn't be here.  The fact that this place exists at
 
 尽管如此，你觉得自己不该在这里。你总觉得，这个地方的存在本身就……不对劲。
 ]], "tformat")
-t("telepathic message (2)", "心灵传讯 (2)", "_t")
+t("telepathic message (2)", "心灵传讯（2）", "_t")
 t([[Did you know the Sher'Tul had brothers?  Long before their creation, when the gods were still young and gleeful, Quekjora convinced them they could work together to bring life to Eyal. Perhaps they could have, were they more mature at the time...  Eager cooperation withered under exposure to personal tastes and creative differences, the friendships of our creators turned to animosity, and yet we were still made.
  
 We had no overt flaws.  The gods were mercilessly vigilant, eager to use any imperfections as an excuse to berate their perpetrator and claim superiority, and thus we were only allowed to live when they were out of ammunition to use.  We seemed perfect, even to a deep inspection...
@@ -3520,7 +3520,7 @@ Or maybe we just angered someone powerful enough to put a retroactive temporal c
 
 又或许，我们只是激怒了某个强大到足以给我们施加追溯性时空诅咒的存在；也可能是阿马克泰尔本人要确保他的得意之作无可匹敌。我们或许永远无法确定。我们只知道，某种事物——无论是概率、宇宙的共同意志，还是单纯属于我们自己的厄运——都不会容忍我们或任何与我们相似的事物存在。
 ]], "_t")
-t("telepathic message (3)", "心灵传讯 (3)", "_t")
+t("telepathic message (3)", "心灵传讯（3）", "_t")
 t([[Did you know you killed us? You did, in one potential future, ordering our genocide from atop a steel drake.  In others, it was the Dominion, the Allied Kingdoms, Flamewright Industries, the Zigur-Thaloren Pact, or countless other transient mortal city-states.  We've been torn apart by Gerlyk, and dissected by Angolwen at the direction of Headmistress Argoniel or Chief Genius Tannen (yes, the smug git actually called himself that).  We've been devoured (literally and metaphorically) by the New Conclave under Mother Astelrid, wiped out by a plague engineered by the Grand Corruptor, drowned as the world was flooded by the Naloren, and reduced to ash by the reborn Crimson Dragonbrood.  We've been captured as torture-toys by the Demons and The Master's undead servitors, hunted for magical reagents by the Reknor Confederacy, and kept as adding machines by the Greater Republic of Steam.
 
 You know, you should thank the Scourge from the West.  We certainly do.
@@ -3534,7 +3534,7 @@ We don't advise learning psychic prognostication with such commitment as we did.
 在大多数未来里，是夏·图尔人为了消灭最接近的竞争对手，或是玛·洛克人为了独占埃亚尔而毁灭我们。在少数我们赢下每场战争的未来里，毁灭埃亚尔的则是一颗陨石——如今，那颗陨石已被你们所谓魔法大爆炸留下的碎片拦截。不用谢——我们的一群族人把玛·洛克人压制了足够长的时间，才让这件事得以发生。若想看看这个世界有多么执意要抹除我们，只管去问他们对“尘埃法师”知道些什么。
 
 我们不建议任何人像我们一样全身心钻研心灵预言。要看到如此多的可能性，要如此细致地凝视无限而不被无限回望……你就必须亲身去感受。每一支贯穿我们心脏的长矛，每一条被烧毁的肢体……而且我们所有人都将心灵相连，共同完成了这一切，因此我们每个人都承受过这一切。即便如此，我们仍无法百分之百确定预言准确，尽管 99.9% 之后的 9 已多到我们根本数不过来。]], "_t")
-t("telepathic message (4)", "心灵传讯 (4)", "_t")
+t("telepathic message (4)", "心灵传讯（4）", "_t")
 t([[Do you know what would've happened if you hadn't stepped up to defend Kruk Pride?  The Allied Kingdoms could've gone on to keep the entire world under its thumb.  One unified army, marching under one banner, ready to eliminate us when we're reborn...  and that's assuming that a certain greater threat didn't step in first.  We don't want that, and neither do you.
 
 Deception is beneath us; if there's one thing our creation taught us, it's that respect and alliance are unnecessary for cooperation, if there's an immediate common need to be fulfilled.  We've prepared some of this machinery to enhance your abilities, and grant you new knowledge...  it will serve you well in preserving Eyal's immediate existence, and granting the Orcs a land of their own.  A land that'll have to fight to survive, fending off the Dominion, the Allied Kingdoms, the warped Mal'Rokka calling themselves demons, the Naloren remnants...  and I wouldn't want to spoil the fun by saying what other sorts of special guests are arriving.  Don't worry, we won't be giving anyone an unfair advantage; you, and they, would just stab us in the back anyway.
@@ -3550,7 +3550,7 @@ You could always give up.  Stop fighting.  Let the Allied Kingdoms have Eyal, an
 
 你随时可以放弃，停止战斗。把埃亚尔让给联合王国，成为漫长历史上又一个合谋阻止我们重生的因素。牺牲你的人民，不让我们踏足此世，以此来“拯救埃亚尔”。但你不会，因为你拥有我们永远不会有的东西：希望。希望你们能击退我们，希望我们的回归不会发生在你有生之年。反正我们的预测也并非百分之百准确；我们又有什么资格夺走你的希望呢？
 ]], "_t")
-t("telepathic message (5)", "心灵传讯 (5)", "_t")
+t("telepathic message (5)", "心灵传讯（5）", "_t")
 t([[Did you wonder what happened to us?  We wouldn't give fate the satisfaction of killing us through some unlikely coincidence.  We killed ourselves - but not before planting our seeds.
 
 We accomplished a lot before we did, and we wouldn't want to have to accomplish that all over again.  Of course, if we kept that all in one place, our curse would notice it and eradicate it - so we split ourselves and our accomplishments into pieces, and obfuscated them through millenia of evolution and subtle manipulation.  You've probably met one piece of these - the body.  Strong.  Resilient.  Capable of living in any environment.  Rapidly healing.  Eternally youthful.  And very, very easy to assume control of, via psychic transfer, once we decide the time is right...  You're probably considering ordering your Pride to exterminate all the yetis you can.  Go ahead, eliminate all that free labor and see how you fare when the Dominion's using slaves and the Allied Kingdoms have ogres and dwarves.  Once again, it doesn't matter whether or not it's helping us, because it's something you need to survive.
@@ -3578,7 +3578,7 @@ Would you expect anything less from the physical incarnations of spiteful determ
 
 我们可是恶意与决绝的实体化身，你还能期待什么？
 ]], "_t")
-t("telepathic message (6)", "心灵传讯 (6)", "_t")
+t("telepathic message (6)", "心灵传讯（6）", "_t")
 t([[If you would indulge us...  Next to you is a tablet that was just carved by our machines, moments before you arrived.  If our curse holds, it will be completely illegible, but if it has been lifted, it will bear our name.  A blatant, distinct word that is an undeniable mark of our existence, a sign that no matter how it may have wanted to, the universe could not forget us.  Look to your right, and learn the name of those who have far more right to exist than you do, who have fought far harder for it, and will sink their hooks so deep into reality that it must either lift them up or be dragged into the depths with them.  Learn the name feared by existence itself!
 
 #{italic}#(You look to your right, and see a tablet which has been broken into fragments.  The fragments are still arranged roughly in the right shape, and you can read a single word; another, larger fragment bears a sentence.)#{normal}#
@@ -3603,11 +3603,11 @@ DO YOU KNOW OUR NAME?#{normal}#]], [[#{italic}#（不知为何，这个名字从
 section "tome-orcs/data/lore/yeti.lua"
 
 t("yeti's cave", "雪人洞穴", "newLore category")
-t("crude cave painting (1)", "粗糙的壁画 (1)", "_t")
+t("crude cave painting (1)", "粗糙的壁画（1）", "_t")
 t("You see here a crude cave painting, depicting a drake attacking a group of yetis, as an indistinct figure watches over them.  To the right, you see a drawing of the figure attacking the drake, and the yetis cheering.", "你看到一幅粗糙的洞穴壁画，上面描绘着一条龙攻击一群雪人，一个模糊的身影在一旁注视。右侧画着那个身影攻击巨龙，雪人们则在欢呼。", "_t")
-t("crude cave painting (2)", "粗糙的壁画 (2)", "_t")
+t("crude cave painting (2)", "粗糙的壁画（2）", "_t")
 t("You see here a cave painting, depicting a giant attempting to lead some yetis away in chains, but being pulled down and mauled by other yetis.", "你看到一幅壁画，上面画着一个巨人正试图用锁链把一些雪人带走，却被其他雪人拉倒并撕咬。", "_t")
-t("crude cave painting (3)", "粗糙的壁画 (3)", "_t")
+t("crude cave painting (3)", "粗糙的壁画（3）", "_t")
 t("You see here a cave painting, depicting a giant holding an object, which is projecting some sort of beam at a yeti.  The affected yeti is walking toward the giant, while other yetis are looking on in horror.", "你看到一幅壁画，上面画着一个巨人，他手中拿着的东西朝着雪人发出一道亮光。被亮光照射的雪人朝着巨人走去，其他的雪人惊恐地看着这一切。", "_t")
 
 ------------------------------------------------
@@ -3937,7 +3937,7 @@ t([[Fire an orb of negative energy towards a spot within range %d.
 		When the orb reaches its destination, it will teleport you to its location.
 		The speed of the projectile (%d%%) increases with your movement speed]], [[朝 %d 格内的目标位置发射一颗负能量球。
 		负能量球抵达目的地时，会将你传送至该处。
-		其飞行速度 (%d%%) 受你的移动速度加成。]], "tformat")
+		其飞行速度（%d%%）受你的移动速度加成。]], "tformat")
 t("Galactic Pulse", "银河脉冲", "talent name")
 t([[Sends out a slow-moving spiral of cosmic energy towards a target location within range 8.
 		As the cosmic energy moves, it pulls in targets adjacent to it, dealing %0.2f darkness damage and granting you 1 negative energy per hit.]], [[向 8 格内的目标位置释放一道缓慢移动的螺旋宇宙能量。
@@ -3984,7 +3984,7 @@ t("Creates a wall %d units long for %d turns, reflecting all projectiles that hi
 t("Spatial Prism", "空间棱镜", "talent name")
 t("Target a projectile in mid-flight to clone it and target that projectile independently. You gain ownership over the new projectile.", "选定一个飞行中的抛射物并将其复制，你可以为新抛射物独立指定目标。新抛射物归你所有。", "_t")
 t("Mirror Self", "自我镜像", "talent name")
-t("Mirror Image (%s)", "镜像 (%s)", "tformat")
+t("Mirror Image (%s)", "镜像（%s）", "tformat")
 t("A cloned image of you.", "你的克隆影像。", "_t")
 t("Mirror Self", "自我镜像", "_t")
 t("Summons a clone for %d turns which casts all the spells you cast, dealing %d%% damage and having %d%% health. Additionally, all light damage the clone deals becomes darkness damage and all darkness damage becomes light damage.", "召唤一个镜像，持续 %d 回合。镜像会同步施放你使用的所有法术，造成 %d%% 伤害，并拥有 %d%% 生命值。此外，镜像造成的所有光系伤害会转化为暗影伤害，所有暗影伤害会转化为光系伤害。", "tformat")
@@ -3994,7 +3994,7 @@ section "tome-orcs/data/talents/celestial/sol.lua"
 
 t("Solar Orb", "日光球", "talent name")
 t("Solar Orb", "日光球", "_t")
-t("Fire out an orb of light that deals %0.2f light damage and then returns, dealing the same amount of damage again and reducing the cooldown by half (%d) when it reaches you. The damage will increase with your spellpower. The ball will travel at most %d distance to return to you.", "发射一个光球造成 %0.2f 的光系伤害然后折返，再次造成相同的伤害，并在回到你身边时使冷却时间减少一半 (%d)。伤害受法术强度加成。球体返回你身边时最多飞行 %d 格。", "tformat")
+t("Fire out an orb of light that deals %0.2f light damage and then returns, dealing the same amount of damage again and reducing the cooldown by half (%d) when it reaches you. The damage will increase with your spellpower. The ball will travel at most %d distance to return to you.", "发射一个光球造成 %0.2f 的光系伤害然后折返，再次造成相同的伤害，并在回到你身边时使冷却时间减少一半（%d）。伤害受法术强度加成。球体返回你身边时最多飞行 %d 格。", "tformat")
 t("Solar Wind", "太阳风", "talent name")
 t("While sustained, this ability speeds up outgoing projectiles by %d%% while slowing incoming projectiles by %d%%. The increase and decrease improve with your spellpower", "开启时，使你发射的抛射物速度提高 %d%%，使射向你的抛射物速度降低 %d%%。加速与减速效果均受法术强度加成。", "tformat")
 t("Lucent Wrath", "光之愤怒", "talent name")
@@ -4286,7 +4286,7 @@ t([[Using the steam of your generators you shape it into a psionic fog that last
 		The damage will increase with your Mindpower.]], [[你利用发生器产生的蒸汽，将其塑成持续 %d 回合的灵能之雾。任何陷入其中的敌人每回合都会受到 %0.2f 的伤害，并被烧焦，降低他们 %d%% 火焰抗性和 %d 精神豁免。
 		伤害受精神强度加成。]], "tformat")
 t("Uncertainty Principle", "测不准原理", "talent name")
-t("#STEEL_BLUE#(%d quantum shifted)#LAST#", "#STEEL_BLUE#(%d 量子转移)#LAST#", "tformat")
+t("#STEEL_BLUE#(%d quantum shifted)#LAST#", "#STEEL_BLUE#（%d 量子转移）#LAST#", "tformat")
 t([[While inside a psionic fog the quantum state of space is warped by your powerful tech-augmented psionic powers.
 		When you would get hit you instead find yourself in an adjacent location.
 		This effect has a cooldown.]], [[身处灵能之雾中时，经科技强化的强大灵能会扭曲空间的量子态。
@@ -5035,7 +5035,7 @@ t([[You link your weapons and shield to your steam generators, using them to loa
 		使用蒸汽枪或重装武器时，还会使武器伤害提高 %d%%，物理强度提高 30。
 		此外，你的蒸汽枪和重装武器射击将无害地穿过友方目标。]], "tformat")
 t("Exoskeleton", "机械外骨骼", "talent name")
-t("#STEEL_BLUE#(%d exoskeleton)#LAST#", "#STEEL_BLUE#(%d 外骨骼)#LAST#", "tformat")
+t("#STEEL_BLUE#(%d exoskeleton)#LAST#", "#STEEL_BLUE#（%d 外骨骼）#LAST#", "tformat")
 t([[Current exoskeleton life: %d/%d
 		You craft a set of steam powered armor that fits over your regular armor, enhancing your defense. The armor has %d life, and 50%% of all damage taken is redirected to it.
 		Your powered armour repairs 5%% of it’s maximum life each turn, and each time you spend steam it will be repaired for %d%% of the steam cost.
@@ -5286,8 +5286,8 @@ t("A heavily armored mechachnical spider, armed to the teeth with advanced weapo
 t("Your mecharachnid is out of sight; you cannot establish direct control.", "你的机械蜘蛛在视野外，你无法建立直接控制。", "logPlayer")
 t("Mecharachnid", "机械蜘蛛", "talent name")
 t("mecharachnid", "机械蜘蛛", "_t")
-t("%s (servant of %s)", "%s (%s的仆人)", "tformat")
-t("mecharachnid (servant of %s)", "机械蜘蛛 (%s的仆人)", "tformat")
+t("%s (servant of %s)", "%s（%s的仆人）", "tformat")
+t("mecharachnid (servant of %s)", "机械蜘蛛（%s的仆人）", "tformat")
 t("Not enough space to invoke!", "没有足够的空间召唤！", "logPlayer")
 t("Your mecharachnid is not dead.", "你的机械蜘蛛没有死。", "logPlayer")
 t([[You build a mighty mechanical arachnid to assist you in combat. You can equip the mecharachnid with 2 steamguns, ammunition, and armor of your choice.
@@ -6248,7 +6248,7 @@ t("This turret has been greatly enhanced.", "这个炮台被大幅强化了。",
 t("steamtech", "蒸汽科技", "effect subtype")
 t("Guardian Shield", "守卫护盾", "_t")
 t("%d%% of all incoming damage is redirected to the adjacent Guardian Turret.", "所受全部伤害的 %d%% 会转移到邻近的守卫炮台上。", "tformat")
-t("#STEEL_BLUE#(%d shared)#LAST#", "#STEEL_BLUE#(%d 伤害共享)#LAST#", "tformat")
+t("#STEEL_BLUE#(%d shared)#LAST#", "#STEEL_BLUE#（%d 伤害共享）#LAST#", "tformat")
 t("Countdown", "倒计时", "_t")
 t("At the end of this effect, your missile will explode!", "该效果结束时，你的导弹将会爆炸！", "tformat")
 t("Locked On", "目标锁定", "_t")
@@ -6294,10 +6294,10 @@ t([[Rods available:
 ]], [[可用放电柱：
 ]], "_t")
 t([[#LIGHT_GREEN#- Rod (%d): available
-]], [[#LIGHT_GREEN#- 放电柱 (%d): 可用
+]], [[#LIGHT_GREEN#- 放电柱（%d）：可用
 ]], "tformat")
 t([[#LIGHT_RED#- Rod (%d): %d turns
-]], [[#LIGHT_RED#- 放电柱 (%d): %d 回合
+]], [[#LIGHT_RED#- 放电柱（%d）：%d 回合
 ]], "tformat")
 t("cunning", "灵巧", "effect subtype")
 t("Incoming Disasters", "灾祸临近", "_t")
@@ -6524,7 +6524,7 @@ t("The static shield around #target# crumbles.", "#target#周围的静电力场�
 t("-Static Shield", "-静电力场", "_t")
 t("Lightning Web", "闪电之网", "_t")
 t("The target is surrounded by a crackling web of lightning, reducing all damage taken by %d.", "目标被闪电之网笼罩，受到的所有伤害减少 %d。", "tformat")
-t("#LIGHT_BLUE#(%d lightning web)#LAST#", "#LIGHT_BLUE#(%d闪电之网)#LAST#", "tformat")
+t("#LIGHT_BLUE#(%d lightning web)#LAST#", "#LIGHT_BLUE#（%d 闪电之网）#LAST#", "tformat")
 t("Incendiary Grenade", "燃烧榴弹", "_t")
 t("The target is burning for %d fire damage each turn and taking %d%% increased damage from all sources.", "目标被点燃，每回合受到 %d 火焰伤害，全部抗性降低 %d%%。", "tformat")
 t("Healing Mist", "治愈之雾", "_t")
@@ -6537,7 +6537,7 @@ t("#target# surges with power!", "#target#力量涌动！", "_t")
 t("+Overclock", "+炮台超载", "_t")
 t("#target# looks less powerful.", "#target#力量消退了。", "_t")
 t("-Overclock", "-炮台超载", "_t")
-t("#SLATE#(%d absorbed)#LAST#", "#SLATE#(%d 护盾吸收)#LAST#", "tformat")
+t("#SLATE#(%d absorbed)#LAST#", "#SLATE#（%d 护盾吸收）#LAST#", "tformat")
 t("Your shield crumbles under the damage!", "你的护盾在攻击下被打破！", "logPlayer")
 t("sense", "感知", "effect subtype")
 t("Hypervision Goggles", "强化视觉护目镜", "_t")
@@ -6568,7 +6568,7 @@ t("-Pincer Strike", "-钢爪钳制", "_t")
 t("#Source# #LIGHT_RED#strikes down at#LAST# #Target#!", "#Source# #LIGHT_RED#猛击#LAST# #Target#！", "logCombat")
 t("Reactive Armor", "反应式装甲", "_t")
 t("Next melee or ranged attack that deals more than 8%% of maximum life is reduced by %d%% and triggers a radius %d conal explosion dealing %d%% steamgun damage. %d stacks remaining.", "下一次受到的近战或远程攻击若造成超过最大生命值 8%% 的伤害，其伤害降低 %d%%，并触发一次半径为 %d 的扇形爆炸，造成 %d%% 蒸汽枪伤害。剩余 %d 层。", "tformat")
-t("#LIGHT_BLUE#(%d reactive armor)#LAST#", "#LIGHT_BLUE#(%d 反应式装甲)#LAST#", "tformat")
+t("#LIGHT_BLUE#(%d reactive armor)#LAST#", "#LIGHT_BLUE#（%d 反应式装甲）#LAST#", "tformat")
 t("Grenade Barrage", "榴弹轰炸", "_t")
 t("Attack speed increased by %d%%. Next %d shot(s) trigger a grenade.", "攻击速度增加 %d%%。接下来 %d 次射击会触发榴弹。", "tformat")
 t("#Target# loads a magazine of grenades.", "#Target#装入一组榴弹。", "_t")
@@ -7470,7 +7470,7 @@ t("#GOLD#The light of the Amulet envelops you, then subsides. You feel stronger.
 section "tome-orcs/data/zones/slumbering-caves/zone.lua"
 
 t("The Slumbering Caves", "沉睡之穴", "_t")
-t("The Slumbering Caves (%d)", "沉睡之穴 (%d)", "tformat")
+t("The Slumbering Caves (%d)", "沉睡之穴（%d）", "tformat")
 t("Amakthel's Prison", "阿马克泰尔封印处", "_t")
 t("Fall", "坠落", "_t")
 t("The end of the staircase was trapped, you fell for a long time, luckily not breaking anything. But you have no way back now...", "楼梯尽头设有陷阱，你坠落了很久，幸好没摔断骨头。但你现在已经无路可回了……", "_t")

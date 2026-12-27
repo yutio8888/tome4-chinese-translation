@@ -314,10 +314,10 @@ t("Run diagonally left and down", "向左下方奔跑", "_t")
 t("Run diagonally right and down", "向右下方奔跑", "_t")
 t("Auto-explore", "自动探索", "_t")
 t("movement", "移动", "_t")
-t("Move left (WASD directions)", "向左移动 (WASD 方向键)", "_t")
-t("Move right (WASD directions)", "向右移动 (WASD 方向键)", "_t")
-t("Move up (WASD directions)", "向上移动 (WASD 方向键)", "_t")
-t("Move down (WASD directions)", "向下移动 (WASD 方向键)", "_t")
+t("Move left (WASD directions)", "向左移动（WASD 方向键）", "_t")
+t("Move right (WASD directions)", "向右移动（WASD 方向键）", "_t")
+t("Move up (WASD directions)", "向上移动（WASD 方向键）", "_t")
+t("Move down (WASD directions)", "向下移动（WASD 方向键）", "_t")
 
 ------------------------------------------------
 section "engine/data/keybinds/mtxn.lua"
@@ -446,9 +446,9 @@ t("#LIGHT_RED#Mouse input temporarily disabled.", "#LIGHT_RED#暂时禁用鼠标
 section "engine/engine/Object.lua"
 
 t("Requires:", "需求：", "_t")
-t("%s (level %d)", "%s (等级 %d)", "tformat")
+t("%s (level %d)", "%s（等级 %d）", "tformat")
 t("Level %d", "等级 %d", "tformat")
-t("Talent %s (level %d)", "技能 %s (等级 %d)", "tformat")
+t("Talent %s (level %d)", "技能 %s（等级 %d）", "tformat")
 t("Talent %s", "技能 %s", "tformat")
 
 ------------------------------------------------
@@ -722,7 +722,7 @@ t("Language Selection", "语言选择", "_t")
 ------------------------------------------------
 section "engine/engine/dialogs/ShowAchievements.lua"
 
-t("Achievements(%s/%s)", "成就(%s/%s)", "tformat")
+t("Achievements(%s/%s)", "成就（%s/%s）", "tformat")
 t("Yours only", "只列出当前角色的", "_t")
 t("All achieved", "所有已经获得的", "_t")
 t("Everything", "所有", "_t")
@@ -1123,7 +1123,7 @@ t("Let's go! (Opens in your browser)", "立即前往！（在浏览器中打开�
 t("%0.2f %s", "%0.2f%s", "tformat")
 t("%d coins", "%d币", "tformat")
 t("#{bold}#TOTAL#{normal}#", "#{bold}#总计#{normal}#", "_t")
-t("  (%d items in cart, %s)", "  (购物车中有%d件物品，%s)", "tformat")
+t("  (%d items in cart, %s)", "  （购物车中有%d件物品，%s）", "tformat")
 t("Cart", "购物车", "_t")
 t("Cart is empty!", "购物车是空的！", "_t")
 t([[In-game browser is inoperant or disabled, impossible to auto-install shimmer pack.
@@ -1202,7 +1202,7 @@ t("There is nothing to drop.", "没东西可以丢弃。", "logSeen")
 t("%s drops on the floor: %s.", "%s把%s丢在了地上。", "logSeen")
 t("wrong equipment slot", "装备栏位不符", "_t")
 t("not enough stat", "属性值不足", "_t")
-t("missing %s (level %s )", "缺少%s(等级%s )", "tformat")
+t("missing %s (level %s )", "缺少%s（等级 %s）", "tformat")
 t("missing %s", "缺少%s", "tformat")
 t("not enough levels", "等级不足", "_t")
 t("missing dependency", "未满足前置条件", "_t")

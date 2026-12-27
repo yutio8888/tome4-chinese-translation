@@ -888,7 +888,7 @@ t("#YELLOW#A pair of ... brains in jar appear on the Egress! You quickly put the
 section "tome-cults/data/lore/dremwarves.lua"
 
 t("Forbidden Cults", "禁忌邪教", "newLore category")
-t("our origins (1)", "我们的起源 (1)", "_t")
+t("our origins (1)", "我们的起源（1）", "_t")
 t("I do not remember anything from before. My earliest memories are of these ruins. My people are known as the Drem to the surface dwellers of this world. We are seen as monsters, and perhaps that is not an unfair presumption. We were once mindless creatures roaming the underground, capable only of violence and acting on instinct. \n\nIt is only after these ruins were found that thought finally manifested in our bodies. I am fortunate in that the ruins have gifted me with sublime intelligence. For some, it did not help at all. For others, it barely raised them above mindlessness. Whatever grants us intelligence in these ruins seems to work on a case-by-case basis. Since our self awareness is only a recent thing, we have much we need to learn about the world around us and about ourselves as well.\n\nThere is one question which keeps coming back to me. Why do we exist? Where did we come from? There are many strange things which dwell below the surface, but we are somehow different. The dwarven race bears similarities to us, but they possess a face where we do not. Are we cast from the same mold, but the process went awry somehow?\n\nI strongly believe that Drem and Dwarf do share a common origin. But, what is that origin? Could this simply have been the result of our different environments over the years? I could speculate all day about this, but that would not produce any concrete evidence. I intend to explore these caverns until I can find some clue or fragment of knowledge which will point me in the right direction. I need to know the truth.", [[我不记得以前的事了。我最早的记忆都与这些废墟有关。地表居民称我的族人为德瑞姆。我们被视为怪物，也许这种看法并非不公——我们曾经只是在地下游荡、毫无心智的生物，只会施暴并凭本能行事。
 
 直到发现这些废墟，我们体内才终于萌生了思想。我很幸运，废墟赋予了我非凡的智慧；有些人则毫无变化，另一些人也只是勉强摆脱了浑浑噩噩的状态。无论这废墟中赐予我们智慧的究竟是什么，它的效果似乎因人而异。由于我们刚刚获得自我意识，无论对周遭的世界还是对我们自己，都还有太多需要了解的东西。
@@ -896,7 +896,7 @@ t("I do not remember anything from before. My earliest memories are of these rui
 有一个问题始终萦绕在我心头：我们为何存在？我们从何而来？地表之下栖息着许多奇异的生物，但我们却与它们截然不同。矮人一族与我们颇有几分相似，只是他们有面孔，而我们没有。莫非我们本是同一个模子铸造出来的，只是过程中不知何故出了差错？
 
 我坚信德瑞姆与矮人同源。可那源头究竟是什么？我们之间的差异，难道仅仅是漫长岁月中所处环境不同所致？就算我整日揣测，也得不出任何确凿的证据。我打算探索这些洞穴，直到找到能指明方向的线索或只言片语。我必须知道真相。]], "_t")
-t("our origins (2)", "我们的起源 (2)", "_t")
+t("our origins (2)", "我们的起源（2）", "_t")
 t([[There were some cave-ins recently around the ruins. After it was safe to investigate, said cave-ins have revealed previously unexplored tunnels. Since I had not made much headway with my research, it was a welcome distraction.
 
 To my delight, the tunnels showed signs of habitation! There were a number of primitive tools and weapons which showed little signs of decay. Mindless Drem are not known for making tools, so I came to the conclusion that this must have been a series of old dwarven tunnels. There were also some cave paintings of stout, bearded humanoids fighting off what appeared to be crude depictions of tentacled beasts.
@@ -914,7 +914,7 @@ It is a vague hope, but I hope in my heart of hearts that this place will finall
 我们派出了多支侦察队深入隧道，很快便发现所有隧道都源自同一个起点，通向地底一座巨大的洞窟。洞窟尚未完全探明，但侦察队报告称在其中见到了许多奇特的废墟。据他们描述，这些废墟的外观与我们记载过的任何文明都不相符……
 
 虽然希望渺茫，但我内心深处仍期盼这里能最终给出我苦苦追寻的答案，揭开矮人与德瑞姆共同的起源之谜。]], "_t")
-t("our origins (3)", "我们的起源 (3)", "_t")
+t("our origins (3)", "我们的起源（3）", "_t")
 t("The exploration of the cavity has been interesting, to say the least. At its very centre, we discovered a strange, egg-shaped structure. It's made out of some sort of metal which I have not seen before. Despite being covered in layers of ancient dust, the metal was untarnished and showed no noticeable signs of decay. It was highly resistant to damage, as our attempts to cut through it were met with failure, even when we employed magical means. There was a notable dent in its side, something which could have only been caused by a tremendous amount of force.\n\nThere was a passage way leading into the egg, which I volunteered to step through first. The inside of the egg was stranger still. There were dozens of metal tubes which covered the ceiling. Even as I stood there, I could hear the sound of some liquid pouring through them. The walls were covered in blinking lights and yet more metallic objects which I could not make sense of. It is obvious that the egg was some sort of massive machine. I cannot understand how it works or how it was made, though. There is no magic that I can sense, so this machine must rely entirely on mechanical means to function. No race that I know of has the knowledge to build such a thing. I could only imagine what sort of genius could design such a thing, let alone build it. \n\nMost interesting of all is that the egg has a thin layer of void energy over its entire surface. Us Drem are familiar with such energies, as we have dedicated much of our study to the otherworldly. The even spread of these energies suggests that this egg was completely bathed in them at some point. I do not know what circumstances could have lead to this, for such a concentration of these energies simply couldn't exist on Eyal. Not without causing a violent explosion, at least. We have done such experiments before.\n\nGoing deeper inside it, I began to notice that there were a number of glass pipes, wide enough for one of our party to fit in with room to spare. The metallic tubes above me fed into these pipes and pumped some sort of greenish liquid. I had planned to take a closer look, but it was then that we were set upon.\n\nA number of things came crawling out from the dark. Us Drem are rather accustomed to sudden violence, so we tore into them before we could get a clear view of them. We sustained a few minor injuries, but the real shock came after we got a closer look at our attackers. They appeared to be some strange cross between dwarf, drem and something else, yet possessing a strangely child-like body. I imagine the jagged, razor sharp teeth aren't entirely natural either. We were not to be deterred, however. Surface folk may be shocked by such a creature, but we have seen far more sinister things down here.\n\nWe had to cut through dozens of them, maybe hundreds of them, in our journey through the egg. There was obviously a source of these things, and their vague resemblance to us spurned me to keep fighting. We eventually came to a chamber which I guessed was the centre of the egg. We found the source of our tormentors. Some great machine, which connected with dozens of glass tubes, appeared to have a malignant growth attached to it. The creatures were being spat out of broken tubes, rapidly growing to their full size and rushing toward us. Each creature varied from looking like a half formed dwarf, drem or some sort of bizarre, tentacled horror.\n\nIn the end, we eventually broke the pipes leading into the glass tubes and the creatures stopped coming out. That liquid must have been some sort of substance to nourish those creatures. Without that liquid, only feeble and half formed fetuses crawled out.\n\nBut that was only one machine that was making them. We ended up sealing off the chamber as best as we could, but we can hear more of them coming. One of the creatures latched onto my arm during the fight as well. It has infected me with some virulent disease, making my flesh wither away and turned into dried leather.\n\nThere is no misunderstanding our fate. We lost many Drem in the fight, and I am not the only one who has been infected with this disease. We are going to die in this room. But, I am content with this fate. I have worked out the truth of our origins.\n\nWe wandered into the back of the room where there were yet more tubes. To my surprise, these tubes contained fully formed bodies. A dwarf, complete with a long beard, floated inside the tube. He seemed to twitch like he was in the middle of a dream. As we went further and further down, we found yet more dwarves sleeping inside tubes. But, what we noticed was how with each dwarf, they continued to become more and more malformed. Eventually, we reached the final tube and we found a faceless dwarf inside. In other words, a Drem.\n\nThis egg has to be where we came from. This machine was built to create dwarves. I do not understand the process, but I have seen the outcome for myself. It is us Drem that are the anomaly, the dysfunctional byproduct of this machine's disrepair. Feral Drem must have emerged from this egg and ventured into the underground, where they then multiplied independently of the egg. These mutant fetuses must be the result of further disrepair and corruption, judging by the black growth which engulfs the machine in this room.\n\nSo, I know now. Even if this discovery never leaves this room, I can die content. Even if I am the product of a broken piece of machinery, I am happy that I had a chance to witness this moment. If you find these notes, please bring them back to my fellow Drem. I am sure they would be happy to know the truth too.", [[可以说，对洞窟的探索很有意思。在它的中心，我们发现了一个奇怪的蛋形结构。它是由某种我以前没有见过的金属制成的。尽管覆盖着层层积存已久的尘土，金属却仍有光泽，也没有明显的腐蚀迹象。它异常坚固，即便动用魔法手段，也无法切开分毫。它的侧面有明显的凹痕，这个凹痕只有可能是由巨大的力量造成的。
 
 有一条通道通往蛋形结构内部，我自愿第一个进去。蛋形结构的内部更加奇怪。天花板上布满了几十根金属管道，我站在那里时，能听到某种液体从管道中流过的声音。墙上布满了闪烁的光点，还有更多我无法理解的金属物体。很明显，这个巨蛋是一种巨大的机器。不过，我既不知道它是如何工作的，也不知道它是怎么被制造出来的。我没有感觉到任何魔法的气息，所以这台机器一定是完全依靠机械手段来运作的。据我所知，没有哪个种族掌握了建造这种东西所需的知识。我不知道到底是什么样的天才可以设计出这样的东西，更不知道谁有能力建造这样的庞然大物。
@@ -2419,7 +2419,7 @@ As they have only recently come out of their previously mindless states, the Dre
 section "tome-cults/data/lore/zones.lua"
 
 t("Forbidden Cults", "禁忌邪教", "newLore category")
-t("page from a logbook (1)", "日志上的一页 (1)", "_t")
+t("page from a logbook (1)", "日志上的一页（1）", "_t")
 t([[There have often been reports among our brethren about the presence of a magical aberration near the foot of the dwarven mountains. Until today, we have not been able to trace its source. I had suspected that we would come across the foul abode of a necromancer or maybe some other form of arcane wielder... But what we found was an abomination unlike any I have seen before.
 
 As we approached the crag, you could practically smell the blight in the air. What little sunlight entered the crag illuminated... something. All I could see was a vast lump of tentacles, writhing and squirming over each other. What I saw next both filled me with disgust and melancholy. The proud form of a drake stood among the mass, but where its head should have been only appeared a mass of tendrils. Its very skin seemed to contain the wriggling mass of some monstrosity. One of nature's proudest creatures, transformed into something which perverted all that is natural and good in this world.
@@ -2429,7 +2429,7 @@ My first instinct was to lead a charge into the crag and cleanse this terrible p
 当我们走近岩谷时，立刻就能闻到空气中枯萎的气息。微弱的阳光射入了岩谷，照亮了……某种东西。我眼前看到的是一大团触须，不断扭动，互相缠卷。接下来在我眼前展现出的一切，让我的心中既充满厌恶，又满怀悲凉。一头巨龙傲然挺立在那团触须之中，但它本该是头部的地方却只有一团卷须。它的皮肤之下仿佛裹着某种怪物蠕动的肉团。这头巨龙本是大自然最骄傲的生灵之一，却被扭曲成了亵渎世间一切自然与美好的怪物。
 
 我的第一反应是率众冲进岩谷，净化这个可怕的地方，但我知道那样做是个错误。此刻按兵不动会让我们所有人深感痛心，但白白送命毫无意义。现在，我们必须建立营地，观察这一威胁。]], "_t")
-t("page from a logbook (2)", "日志上的一页 (2)", "_t")
+t("page from a logbook (2)", "日志上的一页（2）", "_t")
 t("In my dreams, I saw the inside of the pits. How the hatchlings devoured each other in a cannibalistic frenzy, how the weak and frail ones were dragged underneath the surface of that mass of tentacles... All I could do is gape in horror. But there was one fiendish shape which towered above them all, a nightmarish fusion between dragon and tentacle... I could not bear to look at it, yet I could not look away. It whispered to me, speaking words that a mortal's tongue could never hope to mimic.\n\nI am not the only one who has been dreaming about the pits. One of my men was hysterical today, whispering about the black gulfs of space and how it has chosen its vessel to conquer this world. He had to be forcefully sedated. \n\nWhatever is here is touching our minds. Any fool could guess that. I woke up to find that I had been writing notes in my sleep. I do not wish to guess what unspeakable blasphemies these symbols represent. It wants me to keep writing. It wants me to do its bidding. I can feel its whispers gnawing at the back of my head. We must act while we can still think for ourselves. I dread what will become of us if we succumb to the whispers... The whispers. They won't stop.\n\n[i](He appears to have attached those notes he mentioned to this letter. What you see is a series of incomprehensible scribbles and symbols which don't resemble any language you have seen before. Such an bizarre script could have only been produced by a madman or something that thinks in ways completely alien to your own.)[/i] ", [[在梦中，我看到了深坑之内。那些幼龙疯狂地自相残杀、彼此吞噬，弱小的个体被拖入那团触手之下……我只能惊骇得目瞪口呆。而在这群怪物之上，矗立着一个魔鬼般的身影——龙与触手噩梦般的融合体……我不忍直视，却又挪不开目光。它向我发出低语，吐出凡人唇舌永远无法模仿的词句。
 
 并非只有我一个人梦见了那些深坑。今天，我手下的一名士兵突然歇斯底里地呢喃起来，说着虚空中的黑暗深渊，说着它如何选定容器来征服这个世界。我们不得不强行让他镇静下来。
@@ -2437,7 +2437,7 @@ t("In my dreams, I saw the inside of the pits. How the hatchlings devoured each 
 这里的某种东西正在侵蚀我们的心智，傻瓜都能看出来。我醒来时，发现自己竟在睡梦中写下了笔记。我不敢去猜这些符号究竟代表了何等难以言喻的亵渎。它要我继续写下去，要我替它效力。我能感到它的低语在脑后不停啃噬……趁我们还能独立思考，必须立刻行动。我不敢想象一旦屈服于这些低语，我们会落得什么下场……那些低语，永无止息。
 
 [i]（他似乎把信中提到的笔记一并附上了。映入眼帘的是一连串晦涩难解的涂鸦与符号，与你此前见过的任何文字都毫无相似之处。如此怪诞的笔迹，要么出自疯子之手，要么便出自某种思维方式与你截然异类的存在。）[/i] ]], "_t")
-t("page from a logbook (3)", "日志上的一页 (3)", "_t")
+t("page from a logbook (3)", "日志上的一页（3）", "_t")
 t([[The whispers... Even as I'm running away, the whispers don't stop. It echoes over and over again. I can feel the walls of my mind crumbling down. It wants me to go back. I won't go back, not after what happened. All of them died, melted and devoured, broken and torn asunder... The writhing mass, the endless aberrant things... One drake towered above them all. It whispered to me, just like in my dreams... It had no eyes, but it looked right through me. All of my mortal emotions, thoughts and dreams were laid bare before its hideous visage... And it laughed. It laughed with a horrid, psychic shriek.
 
 It wants me to go back. It wants me to return so it can finish what it started. No, no, no. I must write this report. Tell the Ziguranth. I must send this away, I... I... I must go back it wants me to go back I-I-I [i](Nothing but a series of erratic and completely incoherent scribblings follow. Judging by where you found this letter, he did not make it back to Zigur.)[/i] ]], [[那些低语……就算我拼命逃跑，低语依然没有停歇，在脑海中一遍遍回响。我能感觉到心智的防线正在崩塌。它要我回去。经历了那些事，我绝不会回去。他们全死了，被融化吞噬，被折断撕碎……那团蠕动的血肉，无穷无尽的畸变怪物……还有凌驾于一切之上的那头巨龙。它向我低语，就像在梦里一样……它没有眼睛，却仿佛一眼看穿了我。我身为凡人的一切情感、思绪与梦境，全都在它丑恶的面容前无所遁形……接着它笑了，发出一阵骇人的灵能尖啸。
@@ -2451,19 +2451,19 @@ As you get your bearings, you can sense that there is something in here with you
 当你稳住心神、辨明方位时，你察觉到这里并非只有你一人。某种存在正笼罩着整片虚空，令你心底涌起一股原始的恐惧。即将在此打响的战斗，将不同于你以往经历的任何一战——或许，这也是你的最后一战。]], "_t")
 t("hypostasis of entropy", "熵之源质", "_t")
 t("A towering manifestation of entropy stands before you. You feel tiny.", "一个高耸的熵之化身矗立在你面前。你感到自己无比渺小。", "_t")
-t("a new threat (1)", "新的威胁 (1)", "_t")
+t("a new threat (1)", "新的威胁（1）", "_t")
 t([[Long have we dwelt in the earth, the light of the surface never touching our sanctuary. We have sought power which few can even guess at and learned to wield the power of the dark ones squirming in the void. But, after our long seclusion, a creature from the depths has come to destroy our fortress. This 'maggot' is a creature which consumes anything in front of it, sliding through the earth and carving a path of destruction. This shall be where it stops. With the power we have gathered, we shall slay this intruder.
 
 While the hide of the creature has proven too tough to break through, we have devised a clever method to rid ourselves of it. By feeding it a special artifact, we shall be able to open a portal directly into its soft, vulnerable insides. May it taste the results of our research.]], [[我们长久栖居于不见天日的地下避难所，追寻世人难以揣测的秘力，学会了驾驭虚空中蠕动的黑暗存在之力。然而，历经漫长隐居之后，一头来自深渊的怪物竟前来摧毁我们的堡垒。这条“蛆虫”会吞噬前方的一切，在大地深处穿行，所过之处尽成废墟。它的肆虐将止步于此——凭借我们积聚的力量，必将斩杀这名入侵者。
 
 虽然这头怪物的外皮过于坚韧、难以穿透，但我们已经想出妙计将其除掉。只要喂它吞下一件特制的神器，便能开启一道直通它柔软脆弱腹腔的传送门。就让它好好尝尝我们研究的成果吧。]], "_t")
-t("a new threat (2)", "新的威胁 (2)", "_t")
+t("a new threat (2)", "新的威胁（2）", "_t")
 t([[We have managed to enter the beast. Alas, we were not prepared for the creature itself to have natural defences. Pieces of its own flesh came to destroy us. We called upon the dark beyond and it answered, withering the Maggot's flesh right in front of our eyes! But, for all of our power, the flesh kept coming. A lot of researchers were lost.
 
 It seems that it falls to me alone to deal with this creature. Only my entropic power could hope to put an end to it. The density of its fleshling defenders grows and grows as we push our way to the creature's brain. If we destroy that, then this will be over in an instant.]], [[我们成功进入了怪物的身体。可惜，我们没料到这个生物自身也有天然的防御机制。它身体里的肉块和组织活动起来，前来消灭我们。我们呼唤彼方的黑暗，它回应了我们，让蛆虫的肉块在我们眼前枯萎！然而，任凭我们施展力量，肉块仍不断袭来，许多研究员就此丧命。
 
 看来，现在只有我能亲自对付这个怪物了，只有我掌握的熵能力量有战胜它的希望。在我们向怪物大脑的方向前进的时候，那些肉块防御者的数量也越来越多。如果我们能够摧毁怪物的大脑，这一切都会瞬间结束。]], "_t")
-t("a new threat (3)", "新的威胁 (3)", "_t")
+t("a new threat (3)", "新的威胁（3）", "_t")
 t([[We have been trapped inside the maggot for a few days now. I'm the only one who seems to be still set on destroying this creature. Those that remain here conspire against me. I hear them whisper among themselves. They intend to abandon me and make their way back to the portal, which is surely swarming with defenders by now. Tomorrow, I will goad them into following me for one last charge. We would have a better chance at going for the brain than we would getting back to the portal.
 
 When we return to the Sanctuary triumphant, we shall be hailed as saviours and they shall see their error in doubting the power we have obtained.]], [[我们已经在蛆虫的肚子里困了好几天了。看来，我现在是唯一一个还在努力战胜这个怪物的人。其他留在这里的人正在密谋反对我，我能听到他们的窃窃私语。他们打算抛下我，退回传送门，但那里现在肯定挤满了防御者。明天，我要用激将法让他们跟着我再冲锋一次。比起退回传送门，冲向大脑反倒更有胜算。
@@ -2487,7 +2487,7 @@ With that in mind, my only option is to kill it from the inside. Dunno how I'm g
 这么看来，我唯一的出路就是从里面干掉它。只是我现在还没想好该怎么下手。]], "_t")
 t("godflesh", "神之肉", "_t")
 t("This strange, rubbery substance appears to be the flesh of some unknown creature. Small sparks of antropic power surge from it at times, filling you with incredible vitality. You suspect that it was part of the Maggot's last meal before it transformed into the monstrosity that swallowed you.", "这团奇异的橡胶状物质看上去像是某种未知生物的血肉。点点反熵能量不时从中迸发，令你充满难以置信的生机。你怀疑，在那条蛆虫异变成吞噬你的庞然怪物之前，这曾是它最后一餐的残留。", "_t")
-t("the egress (1)", "出口 (1)", "_t")
+t("the egress (1)", "出口（1）", "_t")
 t([[Being an adventurer is supposed to be fun. You know, get out there, kill a couple monsters, grab some loot, spend all the loot money you made and repeat. There's always something new out there to plunder, if you get in there before everyone else. But sometimes, people like to lock their loot behind dumb puzzles. Like this one. I've been sitting here just trying different combinations in this thing. All day, all night, different combinations. The way this stupid thing works doesn't make any sense at all! Most people who make puzzles like these usually leave some hints, but I've got nothing to work with!
 
 So, my approach has been to just keep trying different combinations until something eventually works. I'll record the combination down in this journal and then give it a tick or a cross. That way I can keep track of what works and what doesn't. There had better be an amazing reward for all this work...
@@ -2499,27 +2499,27 @@ So, my approach has been to just keep trying different combinations until someth
 
 #{italic}#（清单上所有组合旁似乎都只打着叉，唯独最底下那一个既没打钩也没打叉，令人颇为奇怪。或许他还没来得及测试这一个？）#{normal}#
 %s]], "tformat")
-t("the egress (2)", "出口 (2)", "_t")
+t("the egress (2)", "出口（2）", "_t")
 t("Some puzzle this is! I finally enter the right combination and it dumps me in some forsaken corner of the world! I don't even know what to make of my surroundings, they're utterly bizarre! Why did this have to happen to me? I was supposed to be the one who got in first and got the treasure... Now look at me! I've wandered all over this place, but I can't find any exit! It's like this entire place is conspiring to keep me trapped here!", "这是什么鬼谜题！我好不容易输入了正确的组合，结果它竟把我扔到一个被世界遗忘的角落！我甚至搞不清周围是什么地方，这里的环境实在太怪异了！为什么我要倒这种霉！我本该是第一个闯进去、拿到宝藏的人…现在呢？我在这里到处游荡，结果连出口都找不到！这个地方简直就是为了困死我而设计出来的！", "_t")
-t("the truth beyond the veil (1)", "穿透纱幕的真相 (1)", "_t")
+t("the truth beyond the veil (1)", "穿透纱幕的真相（1）", "_t")
 t([[Thought is treasure. Treasure thoughts. Spin fates, tell tales, words of gods, smith into fables. All that is can be rewritten and all writing is defined by what is. Cascades upon cascades which blend into reality, ever altering, ever changing, ever being, ever ceasing.
 
 Words are power. My power is words. I am infinity and its end. Everything is possible.]], [[思想即是财富。珍惜思想。编织命运，讲述故事，将诸神之言锻造成寓言。一切实存皆可重写，一切书写皆由实存界定。层层涌流，汇入现实，永在更迭，永在变幻，永在存续，永在消逝。
 
 言语即是力量。我的力量即是言语。我是无限，亦是其终结。一切皆有可能。]], "_t")
-t("the truth beyond the veil (2)", "穿透纱幕的真相 (2)", "_t")
+t("the truth beyond the veil (2)", "穿透纱幕的真相（2）", "_t")
 t([[It spins. It all spins. Around and around. Fleshlings write tripe. Meaningless. Waste of existence. No life in their words. No understanding. Breathe the story, they shall. Understand the story. I shall show them. They shall see. See, they shall. Again and again. Until they understand.
 
 The unworthy will not understand.]], [[它在旋转，一切都在旋转。周而复始。血肉凡人尽书糟粕。毫无意义。枉费存在。他们的言语毫无生气。毫无领悟。他们必将呼吸故事。理解故事。我将向他们展现。他们必将见证。他们，必将见证。一遍又一遍。直至他们理解。
 
 不配之人永远不会理解。]], "_t")
-t("the truth beyond the veil (3)", "穿透纱幕的真相 (3)", "_t")
+t("the truth beyond the veil (3)", "穿透纱幕的真相（3）", "_t")
 t([[Meaningless to show. Still do not understand. They scream. They scream and scream. They do not see. Fleshling eyes see not beyond the veil. They see not the truth beyond the veil. They do not understand words. Not true words. Fleshling tongues never pronounce the true words. Worthless. Useless. Thoughtless.
 
 Thoughts are treasure. Treasure thoughts. Thoughtlessness is useless. Thoughtlessness is unworthy. Thoughtlessness will never see the truth beyond the veil.]], [[展示也毫无意义。他们仍不明白。他们尖叫，不停地尖叫。他们看不见。凡俗之眼望不穿纱幕，看不见纱幕之外的真相。他们不懂言语，不懂真正的言语。凡人的唇舌永远念不出真正的言语。一文不值。毫无用处。毫无思想。
 
 思想即是财富。珍惜思想。无思便是无用。无思便是不配。无思永远看不见纱幕之外的真相。]], "_t")
-t("an escape from reality (1)", "逃避现实 (1)", "_t")
+t("an escape from reality (1)", "逃避现实（1）", "_t")
 t("So, what does an adventurer do when they get bored with it all? For me, I wanted to find a nice castle somewhere out in the countryside and spend the rest of my days in idle contentment. The issue there is that I made a lot of enemies who would have loved for me to settle down in one spot, so I needed to think of a solution.\n\nThat's when I found this place. Everyone else avoided it because people never left once they went inside it. Being used to the adventuring life, I saw such a thing as a challenge. Turns out that this cursed castle, as people referred to it, constantly changes its inside layout. No one really knows how or why it does it, but I'm not really one to question such things. If I could just work out the logic behind how it shifted itself, I could have an unassailable fortress. \n\nHowever, I also found that this still didn't deter people from coming to kill me. They all swarmed in and although a lot of them got lost in the hallways, a few actually managed to reach me. I had grown rather attached to the place at this point, but neither could I stay there. My solution came with a bizarre tome I had found in my adventures. When I opened the cover and pointed it in the right direction, it could suck things into its very pages.\n\nSo, being the savvy adventurer I am, I opened the tome and sucked the entire castle inside of it. It seems like the tome could only suck so much inside its covers, so it could no longer hold anything else in it. Although I had to sacrifice a great treasure, I now had a sanctuary away from the real world which I could escape to whenever I needed shelter.", [[那么，当一个冒险者厌倦了冒险的一切时，会做些什么呢？对我而言，我想在乡间找一座漂亮的城堡，清闲惬意地度过余生。问题在于，我有不少仇人，他们可是很乐意见到我呆在一个地方束手就擒，因此我得想出一个解决方案。
 
 就在那时，我发现了这个地方。其他人都对它避之不及，因为据说进入这里的人从来没有回来过。不过，在习惯了冒险生活的我看来，这样的事情无疑是一种挑战。原来，这座被人们称作“诅咒城堡”的建筑，一直在不断改变内部布局。没有人真正知道，它是如何做到这一切，以及为什么要这样做的，但我也不是一个非得刨根问底的人。只要我能弄清它改变自身布局背后的逻辑，我就拥有了一个无懈可击的堡垒。
@@ -2527,7 +2527,7 @@ t("So, what does an adventurer do when they get bored with it all? For me, I wan
 然而我也发现，这仍然没能阻止那些想取我性命的人前来。他们还在蜂拥而入，虽然大部分人都在走廊里迷了路，但还是有几个真的摸到了我面前。在那时候，我已经相当喜欢这个地方了，但我也不能一直呆在这里。我在冒险中找到的一本怪书给了我一个解决办法。只要我打开书的封面，朝向正确的方向，它就可以把东西吸入书中。
 
 所以，作为一个精明的冒险者，我打开这本书，把整座城堡吸了进去。这本书似乎只能吸进这么多东西，之后就再也装不下别的了。虽然我不得不牺牲这件珍贵的宝物，不过我现在有了一个远离现实世界的庇护所，每当需要藏身时都可以逃进书中。]], "_t")
-t("an escape from reality (2)", "逃避现实 (2)", "_t")
+t("an escape from reality (2)", "逃避现实（2）", "_t")
 t([[As much as I love this castle, it really does give you a headache after a while. Whenever I tried to decorate rooms or organise anything in its interior, I would inevitably find the room in a completely different area. While I can navigate through the place without too much trouble now, it's still pretty annoying when I have to find a specific room.
 
 I sometimes wonder if I'll ever run into the people who entered this place and never left. The shifting rooms themselves aren't that difficult to understand, once you find out the patterns behind their changes. If I could work out, then surely someone else had to as well, right? I do sometimes feel as if I'm not really alone in the castle, despite being the only person who can even reach this place, not to mention the only living thing walking these halls. I haven't seen so much as a mouse since I trapped the castle within my book.
@@ -2537,7 +2537,7 @@ I fear that I'm also starting to develop an unhealthy attachment to this place. 
 有时我会想，自己将来会不会撞见那些进来后就再也没出去的人呢？只要摸清房间变化的规律，理解这些会移动的房间其实并不算难。既然我都能摸透，那肯定也有别人办到了，对吧？有时候我甚至觉得，城堡里并非只有我一人——尽管我是唯一能到达此地的人，更不用说还是穿行于这些大厅里的唯一活物。自从我把城堡困在书里以后，我连只老鼠都没见过。
 
 我担心，自己对这个地方也开始产生了一种不健康的依赖。自从踏上冒险生涯以来，我就没过上一天安宁日子，因此这些玻璃墙所带来的安全感，对我而言正变得太过诱人。]], "_t")
-t("an escape from reality (3)", "逃避现实 (3)", "_t")
+t("an escape from reality (3)", "逃避现实（3）", "_t")
 t([[I knew it. I'm not alone in here. While I was right that I'm the only living thing, this castle does have its own guardians and servitors. Animated golems made of glass wander the halls now, searching for me. My fortress is no longer mine and there is no safety to be found within these walls. I knew that I could never truly find somewhere I could be safe, not in this book or in the outside world. I do not know where these golems came from. Perhaps the castle itself is trying to expel me from it or maybe I triggered some defence by wandering into the wrong room.
 
 My treasure is stored somewhere in this castle, but I just don't care anymore. Escaping with my life will be treasure enough. When I reach the outside world again, maybe I'll drop the tome in a river and hope that no one else tries their luck with this place. I'm sure the spirits that haunt this place will rest easier knowing that there won't be any more victims.]], [[我就知道，这里不止我一个。虽然我确实是这里唯一的活物，但这座城堡有自己的守卫与仆从。玻璃制成的傀儡如今正游荡在大厅中，四处搜寻着我的踪迹。我的堡垒不再属于我了，这高墙之内也再无安全可言。我早就知道，无论是在这本书里还是在外面的世界，我永远都找不到真正安全的地方。我不知道这些傀儡从何而来，也许是城堡本身正试图把我驱逐出去，又或许是我误入某个房间，触发了某种防御机制。
@@ -2810,7 +2810,7 @@ t([[Utter a prophecy of the impending demise of your target that lasts 6 turns.
 		一个目标只能同时被一个预言影响。
 		伤害受法术强度加成。]], "tformat")
 t("Prophecy of Treason", "背叛预言", "talent name")
-t("%s(%d treason)#LAST#", "%s(%d 背叛)#LAST#", "tformat")
+t("%s(%d treason)#LAST#", "%s（%d 背叛）#LAST#", "tformat")
 t([[Utter a prophecy of the impending treachery of your target. For the next 6 turns, they will have a %d%% each turn to waste their turn attempting to attack an adjacent creature for 10%% weapon damage, or even themself if no creature is present.
 		A target can only be affected by a single prophecy at a time.]], [[预言目标即将背叛。在接下来的 6 回合内，目标每回合最多累积 %d%% 背叛进度，进度满时会浪费该回合，以 10%% 武器伤害攻击相邻的单位；若没有相邻单位，则攻击自身。
 		同一时间，每个目标只能受到一种预言影响。]], "tformat")
@@ -2821,7 +2821,7 @@ t("You speak a chosen prophecy to the masses. When applying this prophecy, it wi
 
 		当前预言：%s]], "tformat")
 t("Twofold Curse", "双重诅咒", "talent name")
-t("Weave your chosen prophecy into your speech, dooming your foe twice over. The chosen prophecy will apply instantly to your primary target whenever you cast any other prophecy at talent level %d.\n\t\tA prophecy can only be affected by one of Grand Oration, Twofold Curse or Revelation.\n\t\t\n\t\tCurrent prophecy: %s", [[将你选择的预言融入言辞，令敌人双重受咒。每当你施加其他预言时，你选择的预言将同时施加给主要目标 (技能等级 %d)。
+t("Weave your chosen prophecy into your speech, dooming your foe twice over. The chosen prophecy will apply instantly to your primary target whenever you cast any other prophecy at talent level %d.\n\t\tA prophecy can only be affected by one of Grand Oration, Twofold Curse or Revelation.\n\t\t\n\t\tCurrent prophecy: %s", [[将你选择的预言融入言辞，令敌人双重受咒。每当你施加其他预言时，你选择的预言将同时施加给主要目标（技能等级 %d）。
 		同一种预言只能被隆重演说、双重诅咒或天启中的一种强化。
 
 		当前预言：%s]], "tformat")
@@ -2873,8 +2873,8 @@ Each swing drips pustulant fluid before it, and each droplet writhes and wriggle
 t("Your worm that walks is out of sight; you cannot establish direct control.", "你的蠕虫合体在视野外。你无法建立直接控制。", "logPlayer")
 t("Worm that Walks", "蠕虫合体", "talent name")
 t("wtw", "蠕虫合体", "_t")
-t("%s (servant of %s)", "%s (%s的仆人)", "tformat")
-t("worm that walks (servant of %s)", "蠕虫合体 (%s的仆人)", "tformat")
+t("%s (servant of %s)", "%s（%s的仆人）", "tformat")
+t("worm that walks (servant of %s)", "蠕虫合体（%s的仆人）", "tformat")
 t("Not enough space to invoke!", "没有足够的空间召唤！", "logPlayer")
 t("Robe of the Worm (Improved)", "蠕虫长袍（强化版）", "_t")
 t("Your friendly horror is not dead.", "你的恐魔伙伴没死。", "logPlayer")
@@ -3721,7 +3721,7 @@ t("+Mark of Treason", "+背叛印记", "_t")
 t("#Target# prophetic link disappears.", "#Target#的预言联结消失了。", "_t")
 t("-Mark of Treason", "-背叛印记", "_t")
 t("#ORANGE#The wounds of #Source# appear on #target#!#LAST#", "#ORANGE##Source#身上的创伤出现在#target#身上！#LAST#", "delayedLogMessage")
-t("#CRIMSON#(%d linked)#LAST#", "#CRIMSON#(%d 伤害链接)#LAST#", "tformat")
+t("#CRIMSON#(%d linked)#LAST#", "#CRIMSON#（%d 伤害链接）#LAST#", "tformat")
 t("Nihil", "空无", "_t")
 t([[The target is engulfed in entropy, reducing the duration of new beneficial effects and increasing the duration of new negative effects by %d%%.
 This effect will fade in 2 turns if the source is not in line of sight.]], [[目标被熵笼罩，新施加的有益效果持续时间缩短，负面效果持续时间延长，幅度均为 %d%%。
@@ -4584,8 +4584,8 @@ Do you wish to imbue me with a class talent point to finally become a real necro
 
 #ANTIQUE_WHITE#骨灵恐魔是强大的不死白骨生物，拥有多种骨系攻击技能，并且具有骨盾。它死亡时会分裂出3个骷髅随从。
 ]], "_t")
-t("I do. (#YELLOW#spend 1 class point#LAST#)", "好的。(#YELLOW#消耗1点职业技能点。#LAST#)", "_t")
-t("I can't. (#LIGHT_RED#you need one class point#LAST#)", "我做不到。(#LIGHT_RED#你需要1点职业技能点#LAST#)", "_t")
+t("I do. (#YELLOW#spend 1 class point#LAST#)", "好的。（#YELLOW#消耗1点职业技能点。#LAST#）", "_t")
+t("I can't. (#LIGHT_RED#you need one class point#LAST#)", "我做不到。（#LIGHT_RED#你需要1点职业技能点#LAST#）", "_t")
 t("Not now.", "以后再说。", "_t")
 t("#GREY##{italic}#The staff shudders.#{normal}##LAST# Pathetic.", "#GREY##{italic}#法杖抖动了一下。#{normal}##LAST# 可悲。", "_t")
 t([[#GREY##{italic}#The staff vibrates with great intensity.#{normal}##LAST# POWER! YES!
