@@ -1,4 +1,4 @@
-# ToME4 汉化维护态交接快照（2026-12-24）
+# ToME4 汉化维护态交接快照（2026-12-27）
 
 本项目已进入 **ToME4 1.7.6 稳定维护与体验打磨期**。规则与路由见 [`AGENTS.md`](AGENTS.md)，日常闭环与发版见 [`docs/maintenance-workflow.md`](docs/maintenance-workflow.md)，文档索引见 [`docs/README.md`](docs/README.md)。
 
@@ -11,8 +11,8 @@
 | 目标版本与核心源码 | `tome-1.7.6` / `t-engine4 @ 624a67329`（完整 commit 见 [`i18n/versions/tome-1.7.6.json`](i18n/versions/tome-1.7.6.json)） |
 | 译文与审核规模 | 规范译文 30,317 条（11 组件）；release-required 29,554 条基础审核已完成 |
 | 术语库 | 11 领域 TSV，931 条数据行（含表头 942 行），9 列（含 S2.4 `reject` 阻断列） |
-| 最新发布版本 | `tome4-chn-mod` **`v0.3.22`**（2026-12-24，`master @ e1e11f9`，源提交 `edc4fdf1a`，14,828 条 + 443 条 `null_translation`，首次含 Possessors 208 条） |
-| 发布凭据 | [`evidence/releases/addon-0.3.22.json`](evidence/releases/addon-0.3.22.json) · [发布说明](evidence/releases/addon-0.3.22-release-notes.md) |
+| 最新发布版本 | `tome4-chn-mod` **`v0.3.23`**（2026-12-27，`master @ d645864`，源提交 `39c4ae679`，14,921 条 + 443 条 `null_translation`，含 Possessors 208 条） |
+| 发布凭据 | [`evidence/releases/addon-0.3.23.json`](evidence/releases/addon-0.3.23.json) · [发布说明](evidence/releases/addon-0.3.23-release-notes.md) |
 | 清理前快照标签 | `archive/evidence-pre-cleanup-20261120`（`evidence/` 已精简，活跃账本为 `evidence/lite-review/state-snapshot.json` + `ledger.jsonl`） |
 
 ## 二、近期已合入进展（`v0.3.21` 之后）
@@ -31,7 +31,11 @@
   - `0aec59373` / `f40c6807e`：Gemini Helium 94 条核心与三大 DLC 审阅修订 + GPT-6.3 Astra 源码抽检闭环（见 [`evidence/quality/gemini-review-20261223.md`](evidence/quality/gemini-review-20261223.md)）。
   - `90be7f729`：中文全角标点纳入 `_SPACING_SEPARATORS` 并清理全库 214 条译文 / 318 处多余空格；正式结案保留 `暴击摆脱`。
   - `742511b31` / `edc4fdf1a`：两轮共 120 条不重叠分层随机盲审（P1 仅 0.83%）全部 13 项修复落地（见 [`random-sample-20261224.md`](evidence/quality/random-sample-20261224.md)、[`random-sample-20261224-r2.md`](evidence/quality/random-sample-20261224-r2.md)）。
-  - **`v0.3.22` 已发布**：`tome4-chn-mod @ e1e11f9`（14,828 条，首次含 Possessors 208 条与随机神器材质前缀修复），`tome-chn-mod.teaa` 下载校验与 GitHub Release 完成。
+  - **`v0.3.22` 已发布**：`tome4-chn-mod @ e1e11f9`（14,828 条，首次含 Possessors 208 条与随机神器材质前缀修复）。
+- **2026-12-26 ~ 12-27 三批 Carbon 抽查 + 四大主题全仓收口与 `v0.3.23` 发布**：
+  - `b839108b2` / `95cddbf9d` / `342b48543`：三批共 720 条 4 路 Carbon 分层随机盲审全部 22 条 P1/P2 修复落地（后 480 条连续 0 P1；见 `evidence/quality/carbon-sample-*.md`）。
+  - `cc790bc32` / `819d76d31` / `996e54d8f` / `39c4ae679`：四大全仓主题专项扫查 503 条集中收口（T4 机制/引擎 6 条含跨组件 8 处、T3 全角标点后 349 处多余空格、T1 61 条直引号与颜色间距、T2 186 条中文半角括号统一，见 [`thematic-sweep-20261227.md`](evidence/quality/thematic-sweep-20261227.md)）。
+  - **`v0.3.23` 已发布**：`tome4-chn-mod @ d645864`（14,921 条 + 2 条随机 Boss 排除词条同步），`tome-chn-mod.teaa` 下载校验与 GitHub Release 完成。
 
 ## 三、当前状态
 
