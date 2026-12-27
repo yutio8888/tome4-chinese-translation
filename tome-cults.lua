@@ -2625,13 +2625,13 @@ section "tome-cults/data/talents/demented/calamity.lua"
 
 t("Jinxed Touch", "厄运之触", "talent name")
 t([[Your touch carries an entropic curse, marking your victims for a terrible fate. Each time you deal damage to a target, they are Jinxed for 5 turns. This stacks up to 10 times, reducing saves and defense by %0.2f and critical strike chance by %0.2f%%.
-			This can only be applied once per target per turn and will fade entirely if you break line of sight with your target for more than 2 turns.]], [[你的触碰伴随着熵之诅咒，为目标带来悲惨的命运。每当你对目标造成伤害时，目标将被厄运诅咒 5 回合。厄运可以叠加 10 层，每层减少 %0.2f 豁免和闪避， %0.2f%% 暴击率。
+			This can only be applied once per target per turn and will fade entirely if you break line of sight with your target for more than 2 turns.]], [[你的触碰伴随着熵之诅咒，为目标带来悲惨的命运。每当你对目标造成伤害时，目标将被厄运诅咒 5 回合。厄运可以叠加 10 层，每层减少 %0.2f 豁免和闪避，%0.2f%% 暴击率。
 			每个目标每回合只能受到一层诅咒。若你与目标连续 2 回合脱离视线，所有诅咒都会消退。]], "tformat")
 t("Preordain", "命中注定", "talent name")
 t("You subtly alter the course of events to cause your foes further misfortune. Each stack of Jinx beyond 6 will cause enemies to also suffer a %d%% chance to fail talent usage.", "你微妙地拨弄因果，让敌人更加不幸。厄运诅咒超过 6 层时，超出的每层还会使敌人使用技能时有 %d%% 几率失败。", "tformat")
 t("Luckdrinker", "幸运汲取", "talent name")
 t([[Each time you apply Jinx to an enemy, you have a %d%% chance to siphon some of their luck for yourself for 5 turns. This stacks up to 10 times, increasing saves and defense by %0.2f and critical strike chance by %0.2f%%.
-		If you know Preordain, stacks beyond 6 also grant a %d%% chance for you to entirely avoid damage taken.]], [[每当你向敌人施加厄运诅咒，有 %d%% 几率吸取敌人的运气为你所用，持续 5 回合。这个效果最多叠加 10 层，每层使豁免和闪避提高 %0.2f， 暴击率提高 %0.2f%%。
+		If you know Preordain, stacks beyond 6 also grant a %d%% chance for you to entirely avoid damage taken.]], [[每当你向敌人施加厄运诅咒，有 %d%% 几率吸取敌人的运气为你所用，持续 5 回合。这个效果最多叠加 10 层，每层使豁免和闪避提高 %0.2f，暴击率提高 %0.2f%%。
 		如果你同时学会了命中注定，从第 7 层起，每层幸运使你获得 %d%% 几率完全避免受到的伤害。]], "tformat")
 t("Fatebreaker", "打破宿命", "talent name")
 t([[You form a link between yourself and the chosen target for %d turns, tying your fates together. If during this time you receive fatal damage, you reflexively warp reality, ending the effect and attempting to force them to die in your place.
@@ -2673,7 +2673,7 @@ The decaying horrors cannot move and will attack all hostile creatures around th
 All its primary stats will be set to %d (based on your Magic stat), life rating increased by %d, and all talent levels set to %d.  Many other stats will scale with level.
 Your increased damage, damage penetration, critical strike chance, and critical strike multiplier stats will all be inherited.]], [[你利用和恐魔的联系召唤三个腐败的吞噬者，持续 %d 回合。
 腐败的吞噬者不能移动，能攻击周围所有敌对生物。它们拥有浴血奋战、咬牙切齿和狂乱撕咬技能。
-它们的所有主属性将设为 %d（基于你的魔力属性），生命成长增加 %d， 所有技能等级设为 %d。 许多其他属性随等级成长。
+它们的所有主属性将设为 %d（基于你的魔力属性），生命成长增加 %d，所有技能等级设为 %d。许多其他属性随等级成长。
 它们将继承你的伤害加成、伤害抗性穿透、暴击几率和暴击伤害系数。]], "tformat")
 t("Decayed Bloated Horror", "腐败的浮肿恐魔", "talent name")
 t("bloated horror", "浮肿恐魔", "_t")
@@ -2693,7 +2693,7 @@ t([[You forcefully try to turn a creature into an horror.
 If the target fails a magical save against your Spellpower, its appearance turns into that of a horror for %d turns, making all other creatures hostile to it.
 Enemies near the target will have their target cleared on application.
 This spell does not work on horrors.]], [[你强行让一个生物变化为恐魔。
-如果目标生物未能通过对抗你法术强度的法术豁免， %d 回合内它的相貌将转变为恐魔，令其他所有生物与之敌对。
+如果目标生物未能通过对抗你法术强度的法术豁免，%d 回合内它的相貌将转变为恐魔，令其他所有生物与之敌对。
 目标生物周围的敌人将重新考虑其攻击目标。
 该法术对恐魔无效。]], "tformat")
 t("Call of Amakthel", "阿马克泰尔的呼唤", "talent name")
@@ -2912,7 +2912,7 @@ t([[You establish a powerful mental link with your Worm that Walks.
 		As long as you remain within radius 3 of your worm that walks each of you gains %d%% all resistance for 5 turns.
 		Additionally, your Worm that Walks permanently gains an inscription slot every 2 raw talent levels (%d).]], [[你和蠕虫合体建立强大的精神链接。
 		只要你和它的距离不超过 3 格，你们均获得持续 5 回合的 %d%% 全体抗性。
-		该技能每增加两级原始等级，你的蠕虫合体永久获得一个刻印位（当前： %d）。]], "tformat")
+		该技能每增加两级原始等级，你的蠕虫合体永久获得一个刻印位（当前：%d）。]], "tformat")
 t("Terrible Sight", "恐怖景象", "talent name")
 t("You require your worm that walk to be alive and closeby.", "你的蠕虫合体必须存活且在你附近。", "logPlayer")
 t([[While within range 3 of your Worm that Walks you can project an aura of terror.
@@ -3030,7 +3030,7 @@ t([[Your Nihil unravels the existence of the target, tearing them apart with ent
 		破灭之兆会继承你的伤害加成、伤害穿透、暴击几率和暴击伤害加成。]], "tformat")
 t("Erase", "抹除", "talent name")
 t([[Those affected by your Nihil find themselves increasingly removed from reality, reducing all damage they deal by %d%% and causing them to take %0.2f temporal damage each turn for each negative magical effect they have.
-		The damage will scale with your Spellpower.]], [[受到你空无影响的生物逐渐从现实中被抹除：每具有一个负面魔法效果，其造成的伤害降低 %d%%， 并每回合受到 %0.2f 时空伤害。
+		The damage will scale with your Spellpower.]], [[受到你空无影响的生物逐渐从现实中被抹除：每具有一个负面魔法效果，其造成的伤害降低 %d%%，并每回合受到 %0.2f 时空伤害。
 		伤害受到法术强度加成。]], "tformat")
 t("All is Dust", "尽归尘土", "talent name")
 t("%s's entropic storm", "%s的湮灭风暴", "tformat")
@@ -3070,7 +3070,7 @@ t([[You trigger a cascade of rapidly mutating cells in your body for %d turns.
 t("Writhing One", "苦痛者", "talent name")
 t([[At last you unlock the true power of your mutated body!
 		You gain %d%% stun immunity, %d%% chances to ignore critical strikes and your darkness and blight damage are increased by %d%%.]], [[你终于解锁了这具变异身体的真正力量！
-		你获得 %d%% 震慑免疫， %d%% 几率无视受到的暴击，并且增加 %d%% 暗影及枯萎伤害。]], "tformat")
+		你获得 %d%% 震慑免疫，%d%% 几率无视受到的暴击，并且增加 %d%% 暗影及枯萎伤害。]], "tformat")
 
 ------------------------------------------------
 section "tome-cults/data/talents/demented/rift.lua"
@@ -3199,7 +3199,7 @@ t([[Your left hand mutates into a disgusting mass of tentacles.
 		Your tentacle hand currently has these stats%s:
 		%s]], [[你的左手异变成为一坨恶心的触手。
 		副手空闲时，使用普通攻击会让触手自动攻击目标及攻击方向两侧的相邻敌人。
-		物理强度提高 %d， 触手武器伤害提高 %d%%。
+		物理强度提高 %d，触手武器伤害提高 %d%%。
 		触手攻击时获得 %d 疯狂值，每回合至多一次。
 		附近有#{italic}#“文明人”#{normal}#时会自动生成微弱的灵能力场，避免被他们发现你的恐魔形态。
 
@@ -3251,8 +3251,8 @@ section "tome-cults/data/talents/demented/timethief.lua"
 t("Accelerate", "窃速", "talent name")
 t([[Distorting spacetime around yourself, you reduce the movement speed of all enemies in radius %d by 50%% for %d turns.
 You use the siphoned speed to grant yourself incredible quickness for 1 turn, increasing movement speed by %d%%, increased by a further %d%% for each enemy slowed, to a maximum of 4.
-Any actions other than movement will cancel the effect.]], [[扭曲周围时空，使 %d 格内所有其他生物（包括友方）的移动速度降低 50%%， 持续 %d 回合。
-		你使用偷取的速度强化自身，使自己获得一回合神速状态，移动速度提高 %d%%， 每减速一个目标额外提高 %d%%， 最多计 4 个目标。
+Any actions other than movement will cancel the effect.]], [[扭曲周围时空，使 %d 格内所有其他生物（包括友方）的移动速度降低 50%%，持续 %d 回合。
+		你使用偷取的速度强化自身，使自己获得一回合神速状态，移动速度提高 %d%%，每减速一个目标额外提高 %d%%，最多计 4 个目标。
 		移动外的任何行动将终止加速效果。]], "tformat")
 t("Switch", "偷换", "talent name")
 t("Release a surge of entropy, cleansing yourself of afflictions while draining the energy from others. All enemies in range 10 will have the duration of %d beneficial effects reduced by %d turns, while you will have an equal number of detrimental effects reduced by the same duration.", "释放熵的浪潮，清除自己的灾祸，同时吸取他人的能量。10 格内所有敌人的 %d 项有益效果持续时间缩短 %d 回合。自身同等数量的有害效果持续时间缩短同等回合。", "tformat")
@@ -3281,7 +3281,7 @@ t("#FIREBRICK##Target#'s void star absorbs the damage from #Source#, converting 
 t("%s(%d to entropy)", "%s（%d 熵）", "tformat")
 t([[Conjure void stars that orbit you, defending you from incoming attacks. Each time an attack deals more than 10%% of your maximum life, a star will be consumed to reduce the damage taken by %d%%, of which 40%% will be dealt to you as entropic backlash.
 		You regenerate 1 star every %d turns, stacking up to 4 times.
-		This talent will only function in light armor.]], [[形成围绕你旋转、为你抵御攻击的虚空之星。每当一次攻击造成超过你最大生命值 10%% 的伤害时，消耗一颗虚空之星，使受到的伤害减少 %d%%， 其中 40%% 会以熵能反冲的形式作用于你。
+		This talent will only function in light armor.]], [[形成围绕你旋转、为你抵御攻击的虚空之星。每当一次攻击造成超过你最大生命值 10%% 的伤害时，消耗一颗虚空之星，使受到的伤害减少 %d%%，其中 40%% 会以熵能反冲的形式作用于你。
 		虚空之星每经过 %d 回合自动恢复一颗，最多叠加 4 颗。
 		此技能只有装备轻甲时生效。]], "tformat")
 t("Nullmail", "虚空装甲", "talent name")
@@ -3319,7 +3319,7 @@ t([[Infects the target with a very contagious disease, doing %0.2f damage per tu
 		The damage will increase with your Spellpower, and the spread chance increases with the amount of blight damage dealt.]], [[使目标感染一种传染性极强的疾病，每回合造成 %0.2f 伤害，持续 6 回合。
 		如果目标受到非疾病来源的枯萎伤害，可能触发传染，将一种随机疾病传播给半径 2 格内的附近目标。
 		传播几率随造成的枯萎伤害提高；当该伤害至少达到目标最大生命值的 %d%% 时，传播几率为 100%%。
-		感染该疾病的生物，其治疗效果还会降低 %d%%， 疾病免疫降低 %d%%。
+		感染该疾病的生物，其治疗效果还会降低 %d%%，疾病免疫降低 %d%%。
 		传染病威力极强，会完全无视目标的疾病免疫。
 		伤害随法术强度提高，传播几率随本次枯萎伤害量提高。]], "tformat")
 t("Mutated Hereragegand", "异变之手", "talent name")
@@ -3448,7 +3448,7 @@ t([[Your skin grows small spikes coated in dark blight.
 t("Faceless", "无面", "talent name")
 t([[Your faceless visage is puzzling and emotionless, allowing you to more easily resist mind tricks.
 		You gain %d mental save, %d%% confusion immunity.]], [[你那张没有五官的脸毫无表情，令人困惑。这让你更容易抵抗精神冲击。
-		你获得 %d 精神豁免， %d%% 混乱免疫。]], "tformat")
+		你获得 %d 精神豁免，%d%% 混乱免疫。]], "tformat")
 t("From Below It Devours", "自深渊吞噬万物", "talent name")
 t("Not enough space to summon!", "没有足够的空间召唤！", "logPlayer")
 t("hungering mouth", "饥饿巨口", "_t")

@@ -126,7 +126,7 @@ t([[Your physical form is but a mere extension of your mind, you can bend it at 
 		While under the effect you gain %d%% all resistances and have %d%% chance to ignore all critical hits.
 		On activation you also remove up to %d physical or mental effects.
 		]], [[肉身不过是你心智的延伸，你可以随心扭曲自身形态，持续 %d 回合。
-		生效期间，你的全部抗性提高 %d%%， 受到的直接暴击额外伤害降低 %d%%。
+		生效期间，你的全部抗性提高 %d%%，受到的直接暴击额外伤害降低 %d%%。
 		激活时，最多可移除 %d 个物理负面效果。
 		]], "tformat")
 t("Ominous Form", "不祥躯体", "talent name")
@@ -151,7 +151,7 @@ t([[When you assume a form, this talent will be replaced with one of the body's 
 t("none", "没有", "_t")
 t("\
 %s%s%d)%s#LAST# (#LIGHT_BLUE#lv %d#LAST#, #LIGHT_RED#HP:%d/%d#LAST#)", "\
-%s%s%d)%s#LAST#（#LIGHT_BLUE#等级 %d#LAST#，#LIGHT_RED#生命值： %d/ %d#LAST#）", "tformat")
+%s%s%d)%s#LAST#（#LIGHT_BLUE#等级 %d#LAST#，#LIGHT_RED#生命值：%d/ %d#LAST#）", "tformat")
 t("Destroy Body", "摧毁身体", "talent name")
 t("You have no stored bodies to delete.", "储备库中没有可摧毁的躯体。", "logPlayer")
 t([[Discard a body from your psionic reserve.
@@ -316,7 +316,7 @@ t([[Using both your mind and your arms you propel your two handed weapon to deal
 t("Force Shield", "力场盾", "talent name")
 t([[You create a psionic shield from your weapon that prevents you from ever taking blows that deal more than %d%% of your maximum life and gives you %d%% evasion.
 		In addition, each time you take a melee hit the attacker automatically takes revenge strike that deals %d%% weapon damage as mind damage. (This effect can only happen once per turn)
-		If you do not have a two handed weapon equiped, but have it in your off set, you instantly automatically switch.]], [[借由武器凝成灵能力场盾，使单次受到的伤害不超过最大生命值的 %d%%， 并获得 %d%% 躲闪率。
+		If you do not have a two handed weapon equiped, but have it in your off set, you instantly automatically switch.]], [[借由武器凝成灵能力场盾，使单次受到的伤害不超过最大生命值的 %d%%，并获得 %d%% 躲闪率。
 		此外，每次受到近战命中时，攻击者会自动遭到反击，承受 %d%% 武器伤害（精神属性）（每回合最多触发一次）。
 		若你未装备双手武器，但备用武器组中有双手武器，将立刻自动切换。]], "tformat")
 t("Unleashed Mind", "心灵释放", "talent name")
