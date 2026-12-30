@@ -6934,7 +6934,7 @@ t("#Source# drains life from #Target#!", "#Source#从#Target#吸取了生命！"
 t("shadowflame", "暗影烈焰", "damage type")
 t("stunning darkness", "震慑暗影", "damage type")
 t("%s resists the darkness!", "%s抵抗了黑暗！", "logSeen")
-t("flameshock", "烈焰冲击", "damage type")
+t("flameshock", "火焰冲击", "damage type")
 t("%s resists the searing flame!", "%s抵抗了灼热火焰！", "logSeen")
 t("ice", "寒冰", "damage type")
 t("slowing ice", "冰系减速", "damage type")
@@ -8127,8 +8127,8 @@ t("elven cultist", "精灵邪教徒", "entity name")
 t("An elven cultist, dressed in sickening green robes.", "一位精灵邪教徒，身着令人作呕的绿色长袍。", "_t")
 t("elven blood mage", "精灵血法师", "entity name")
 t("An elven blood mage, dressing in dark, bloodied robes.", "一位精灵血法师，身着血迹斑斑的深色长袍。", "_t")
-t("elven corruptor", "精灵堕落者", "entity name")
-t("An elven corruptor, drawn to these blighted lands.", "一位精灵堕落者，受这片枯萎之地吸引而来。", "_t")
+t("elven corruptor", "精灵腐化者", "entity name")
+t("An elven corruptor, drawn to these blighted lands.", "一位精灵腐化者，被这片枯萎之地所吸引。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/general/npcs/elven-warrior.lua"
@@ -13374,14 +13374,14 @@ t("heavy armour smith", "重甲商店", "entity name")
 t("tanner", "皮革商", "entity name")
 t("tailor", "裁缝", "entity name")
 t("sword smith", "铸剑师", "entity name")
-t("axe smith", "铸斧师", "entity name")
+t("axe smith", "制斧铁匠铺", "entity name")
 t("mindstar collector", "灵晶商店", "entity name")
-t("mace smith", "铸锤师", "entity name")
+t("mace smith", "制锤铁匠铺", "entity name")
 t("two handed weapons", "双手武器", "entity name")
 t("one handed weapons", "单手武器", "entity name")
 t("archery", "弓箭", "entity name")
 t("knife smith", "匕首店", "entity name")
-t("staff carver", "制杖师", "entity name")
+t("staff carver", "法杖雕刻者", "entity name")
 t("infusion store", "纹身店", "entity name")
 t("rune store", "符文店", "entity name")
 t("gem store", "宝石商店", "entity name")
@@ -13392,8 +13392,8 @@ t("rune store and library", "符文店和图书馆", "entity name")
 t("rare goods", "稀有商品", "entity name")
 t("library", "图书馆", "entity name")
 t("armour smith", "护甲店", "entity name")
-t("shady library", "鬼祟的图书馆", "entity name")
-t("gladiator's wares", "角斗士专卖店", "entity name")
+t("shady library", "幽暗图书馆", "entity name")
+t("gladiator's wares", "角斗士商店", "entity name")
 t("staves", "法杖", "entity name")
 
 ------------------------------------------------
@@ -13933,7 +13933,7 @@ The military are annoying me to no end. I told them to find me more test subject
 
 军方真是把我烦透了。我让他们立即给我找来更多试验品，他们却用附近有敌方巡逻队这种借口推脱。他们以为我会在乎这种琐事吗？！现在我又听见他们在走廊里练习战斗。他们甚至像蠢孩子一样哼哼哈哈，故意发出战斗时的吼叫声。他们难道不知道这座设施有多重要吗？他们难道不明白，这有多打扰我这位天才——
 ]], "_t")
-t("order for director Hompalan", "给主管红帕兰的命令", "_t")
+t("order for director Hompalan", "致红帕兰主管的命令", "_t")
 t([[#{italic}#To: Research Director Hompalan - #{bold}#TOP PRIORITY#{normal}#
 
 Thanks to one of our scouting parties catching a Conclave lieutenant's squad off-guard, we have found directions to a noteworthy laboratory hidden underground, in what's newly Nargol territory.  Unfortunately, the long-legs scuttled the entrances before we could arrive, and it'd take us years to dig ourselves in, even if we could afford recalling our geomancers from the front lines to work on it - which we can't.  
@@ -16121,8 +16121,8 @@ Forgive me, Eyal.]], [[今晨我早早醒来，看见挚爱正在改动我们共
 ------------------------------------------------
 section "mod-tome/data/lore/infinite-dungeon.lua"
 
-t("ruined dungeon", "地城废墟", "newLore category")
-t("clue (ruined dungeon)", "线索（地城废墟）", "_t")
+t("ruined dungeon", "废弃地城", "newLore category")
+t("clue (ruined dungeon)", "线索（废弃地城）", "_t")
 t([[There is an inscription here:
 #{italic}#The river flows in its bed of stone...#{normal}#]], [[这里有一段铭文：
 #{italic}#河水流淌于石床之上……#{normal}#]], "_t")
@@ -16149,7 +16149,7 @@ t([[There is an inscription here:
 Upon this blighted land!#{normal}#]], [[这里有一段铭文：
 #{italic}#……释放黑暗意念，
 笼罩这片枯萎之地！#{normal}#]], "_t")
-t("infinite dungeon (ruined dungeon)", "无尽地下城（地城废墟）", "_t")
+t("infinite dungeon (ruined dungeon)", "无尽地下城（废弃地城）", "_t")
 t([[There is an inscription here:
 The deceptive god Ralkur fled before the wrath of the godslayer Branzir and his dark blade Madrath. But though he fled to the depths of the dungeon he came to an end. Seeing himself cornered he used his power to delve deeper into the ground, laying traps and summoning enemies to confound his enemy. But Branzir would not be lost. He pursued his prey ever on, hunting him ever deeper. And Ralkur fled further, and faster, delving to fathoms beyond knowledge, with the godslayer always behind him, hunting relentlessly.
 
@@ -17860,7 +17860,7 @@ Aye, and Gerlyk did walk abroad that night, into Darkness beyond, and has ne'er 
 因为这便是平衡之日，此时黑暗涌起得最为深沉，一切生灵皆身处险境。
 是啊，盖里克确曾说道：“今夜切莫有人外出，免得黑暗抓住他，将他永远带走。”
 是啊，盖里克却在那夜外出了，步入了彼方的黑暗之中，从此再未现身。]], "_t")
-t("ancient elven ruins", "古代精灵废墟", "newLore category")
+t("ancient elven ruins", "远古精灵遗迹", "newLore category")
 t("ancient papyrus scroll", "古老的莎草卷轴", "_t")
 t([[Death is nearing. I can feel her chilling breath down the back of my neck. So many of us firstborn have passed on already. I cannot allow it... I will not let myself rot into dirt like the others. I am the mightiest of the Shaloren - I have a right to life!
 ]], "死亡正在逼近。我能感到她冰冷的气息拂过我的后颈。我们这些首生者中已有许多人逝去。我不能容忍……我不会让自己像其他人一样化为尘土。我是最强大的永恒精灵——我有权活下去！\n", "_t")
@@ -19190,7 +19190,7 @@ Your dearest love]], [[我最亲爱的，
 section "mod-tome/data/lore/sandworm.lua"
 
 t("sandworm lair", "沙虫巢穴", "newLore category")
-t("song of the sands", "沙之歌", "_t")
+t("song of the sands", "流沙之歌", "_t")
 t([[I have stared in the mouths of crimson wyrms
 And felt the claws of drakes so sleek
 But through deserts dry and sandy storms
@@ -23174,7 +23174,7 @@ Mastering a new tool places it (and its special effects, as appropriate) on cool
 t("Hidden Blades", "隐匿刀锋", "talent name")
 t("#Source# strikes #target# with hidden blades!", "#Source#用隐匿刀锋击中了#target#！", "logCombat")
 t("Melee criticals trigger an extra unarmed attack, inflicting %d%% damage. 4 turn cooldown.", "物理暴击时触发一次额外的徒手攻击，造成 %d%% 伤害，4 回合冷却。", "tformat")
-t("not prepared", "未装备", "_t")
+t("not prepared", "未准备", "_t")
 t([[You conceal spring loaded blades within your equipment. On scoring a critical strike, you follow up with your blades for %d%% damage (as an unarmed attack).
 This talent has a cooldown.
 #YELLOW#Prepared with: %s#LAST#]], [[你将刀片隐藏在装备中，当你造成暴击时，刀片自动弹出，造成 %d%% 徒手武器伤害。
@@ -36880,12 +36880,12 @@ t("+Poison", "+毒素", "_t")
 t("#Target# stops being poisoned.", "#Target#中毒效果消失。", "_t")
 t("-Poison", "-毒素", "_t")
 t("pin", "定身", "effect subtype")
-t("Spydric Poison", "蜘蛛之毒", "_t")
+t("Spydric Poison", "蜘蛛毒素", "_t")
 t("The target is poisoned, taking %0.2f nature damage per turn and unable to move (but can otherwise act freely).", "目标中毒，每回合受到 %0.2f 自然伤害，且无法移动（但其他行动不受影响）。", "tformat")
 t("#Target# is poisoned and cannot move!", "#Target#中毒并且无法移动！", "_t")
-t("+Spydric Poison", "+蜘蛛之毒", "_t")
+t("+Spydric Poison", "+蜘蛛毒素", "_t")
 t("#Target# is no longer poisoned.", "#Target#中毒效果消失。", "_t")
-t("-Spydric Poison", "-蜘蛛之毒", "_t")
+t("-Spydric Poison", "-蜘蛛毒素", "_t")
 t("Insidious Poison", "阴险毒素", "_t")
 t("The target is poisoned, taking %0.2f nature damage per turn and decreasing all heals received by %d%%.", "目标中毒，每回合受到 %0.2f 自然伤害，受到的所有治疗效果降低 %d%%。", "tformat")
 t("+Insidious Poison", "+阴险毒素", "_t")
@@ -38509,7 +38509,7 @@ t("Gorbat Pride", "加伯特部落", "_t")
 section "mod-tome/data/zones/grushnak-pride/grids.lua"
 
 t("entrance to a slimy pit", "黏液坑入口", "entity name")
-t("training dummy", "训练傀儡", "entity name")
+t("training dummy", "训练假人", "entity name")
 t("training", "训练", "entity type")
 t("dummy", "傀儡", "entity subtype")
 
@@ -38932,7 +38932,7 @@ Carefully weaving magic around it to keep it beating.]], [[当你挥出最后一
 ------------------------------------------------
 section "mod-tome/data/zones/last-hope-graveyard/objects.lua"
 
-t("creased letter", "弄皱的信", "entity name")
+t("creased letter", "皱巴巴的信", "entity name")
 t("A letter.", "一封信。", "_t")
 t("misc", "杂项", "entity type")
 t("heart", "心脏", "entity subtype")
@@ -38981,7 +38981,7 @@ t("An Elven corruptor, drawn to these blighted lands.", "一位精灵腐化者�
 ------------------------------------------------
 section "mod-tome/data/zones/mark-spellblaze/objects.lua"
 
-t("draft letter", "草稿信", "entity name")
+t("draft letter", "信件草稿", "entity name")
 t("A letter.", "一封信。", "_t")
 t("corpse", "尸体", "entity type")
 t("heart", "心脏", "entity subtype")
@@ -39351,7 +39351,7 @@ section "mod-tome/data/zones/rhaloren-camp/objects.lua"
 
 t("letter", "信", "entity name")
 t("A letter.", "一封信。", "_t")
-t("a carefully preserved letter", "一份小心保存的信", "entity name")
+t("a carefully preserved letter", "珍藏的信件", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/rhaloren-camp/zone.lua"
@@ -39573,7 +39573,7 @@ section "mod-tome/data/zones/scintillating-caves/objects.lua"
 
 t("research log", "研究笔记", "entity name")
 t("A paper scrap, left by an adventurer.", "由冒险者留下的碎纸片。", "_t")
-t("exploration log", "探险日记", "entity name")
+t("exploration log", "探索日志", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/scintillating-caves/zone.lua"
@@ -40076,7 +40076,7 @@ t("Assassin Lord", "刺客领主", "entity name")
 t("He is the leader of a gang of bandits; watch out for his men.", "他是一帮盗贼的头头，小心他的手下。", "_t")
 t("#DARK_GREY#The assassin lord throws a smoke bomb and disappears!", "#DARK_GREY#刺客领主扔下了一个烟雾弹，消失了！", "logPlayer")
 t("As the assassin dies the magical veil protecting the stairs out vanishes.", "刺客死后，笼罩出口楼梯的魔法封印消失了。", "logSeen")
-t("Lost Merchant", "迷路商人", "entity name")
+t("Lost Merchant", "迷路的商人", "entity name")
 
 ------------------------------------------------
 section "mod-tome/data/zones/thieves-tunnels/zone.lua"

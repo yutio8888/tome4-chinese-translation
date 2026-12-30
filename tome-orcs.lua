@@ -609,7 +609,7 @@ t("fiery vapour", "火焰蒸汽", "damage type")
 t("repairing", "修复", "damage type")
 t("mind drone", "精神无人机", "damage type")
 t("20% chance of physical repulsion", "20% 几率物理排斥", "damage type")
-t("temporal ripples", "时空波纹", "damage type")
+t("temporal ripples", "时空涟漪", "damage type")
 t("curse of amakthel", "阿马克泰尔的诅咒", "damage type")
 t("psionic searing", "灵能焦灼", "damage type")
 t("resource shock", "资源冲击", "damage type")
@@ -1540,7 +1540,7 @@ t("On hitting with a mindstar, deal physical damage equal to your steampower in 
 t("Spider's Fangs", "蜘蛛毒牙", "entity name")
 t("pouch of envenomed shots", "一袋有毒的弹丸", "_t")
 t("A dedicated technician seems to have built pockets of spider venom into these rounds. It's not clear how happy the spiders were about this.", "看来有位执着的技师在这些子弹里嵌入了蜘蛛毒囊。至于蜘蛛们乐不乐意，就不得而知了。", "_t")
-t("(cooling down: %d turns)", "（冷却时间：%d 回合）", "tformat")
+t("(cooling down: %d turns)", "（冷却中：%d 回合）", "tformat")
 t("Ready to trigger!", "可以触发！", "_t")
 t("bursts into an cloud of spydric poison, pinning those inside (with a 10 turn cooldown)", "爆发出一团蜘蛛毒云，定身其中的目标（10 回合冷却）", "_t")
 t("Scattermind", "破碎意志", "entity name")
@@ -1863,7 +1863,7 @@ t("The core wood of a great tree.", "巨树的心材。", "_t")
 ------------------------------------------------
 section "tome-orcs/data/lore/destructicus.lua"
 
-t("kaltor's shop", "卡托尔商店", "newLore category")
+t("kaltor's shop", "卡托尔的商店", "newLore category")
 t("DESTRUCTICUS!", "“毁灭号！”", "_t")
 t([[INTRODUCING!
 
@@ -2202,7 +2202,7 @@ t("G.E.M", "G.E.M", "newLore category")
 ------------------------------------------------
 section "tome-orcs/data/lore/internment-camp.lua"
 
-t("internment camp", "兽人拘留营", "newLore category")
+t("internment camp", "拘留营", "newLore category")
 t("internment camp correspondence (1)", "拘留营信件（1）", "_t")
 t([[#{italic}#To: Guard Captain Galsamae
 From: Administrator Quellop#{normal}#

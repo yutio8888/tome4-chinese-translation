@@ -2,7 +2,7 @@ source	target	category	domain	source_tag	status	scope	notes	reject
 The Arena	竞技场	T.NARRATIVE.ACHIEVEMENT	narrative	achievement name	existing	core		
 Back and there again	归而复往	T.NARRATIVE.ACHIEVEMENT	narrative	achievement name	preferred	core	在马基·埃亚尔打开重返远东的传送门时解锁；与任务及五处弹窗同译，并与 There and back again 区分	""
 Forbidden Cults	禁忌邪教	T.NARRATIVE.LORE	narrative	newLore category	existing	global		
-ancient elven ruins	古代精灵废墟	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
+ancient elven ruins	远古精灵遗迹	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 ardhungol	阿尔德胡格	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 daikara	岱卡拉	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 derth	德斯镇	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
@@ -12,14 +12,14 @@ dreamscape	梦境空间	T.NARRATIVE.LORE	narrative	newLore category	existing	cor
 fearscape	恶魔空间	T.NARRATIVE.LORE	narrative	newLore category	existing	dlc		
 high peak	巅峰	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 infinite dungeon	无尽地下城	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
-internment camp	兽人拘留营	T.NARRATIVE.LORE	narrative	newLore category	existing	dlc		
+internment camp	拘留营	T.NARRATIVE.LORE	narrative	newLore category	existing	dlc		
 iron throne	钢铁王座	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 lake of nur	纳尔湖	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 last hope graveyard	最后的希望墓地	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 lost city	失落之城	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 old forest	古老森林	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 primal forest	原始森林	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
-ruined dungeon	地城废墟	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
+ruined dungeon	废弃地城	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 sandworm lair	沙虫巢穴	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
 scintillating caves	闪光洞穴	T.NARRATIVE.LORE	narrative	newLore category	preferred	core	与地点名 Scintillating Caves 统一	
 slazish fens	斯拉伊什沼泽	T.NARRATIVE.LORE	narrative	newLore category	existing	core		
@@ -44,7 +44,7 @@ petty gods	伪神	T.NARRATIVE.LORE	narrative	_t	preferred	core	阿马克泰尔�
 age of allure	厄流纪	T.NARRATIVE.LORE	narrative	newLore category	preferred	core	既有时代专名，全仓相关叙事统一使用；不按普通词 allure 逐字翻译	
 age of pyre	烈火纪	T.NARRATIVE.LORE	narrative	newLore category	preferred	global	1.8beta 的统一译法；替换“派尔纪”	
 Ashes of Urh'Rok	乌鲁洛克之烬	T.NARRATIVE.LORE	narrative	newLore category	existing	dlc	Ashes of Urh'Rok 战役名称	
-kaltor's shop	卡托尔商店	T.NARRATIVE.LORE	narrative	newLore category	existing	dlc	Embers of Rage 地点手札类别	
+kaltor's shop	卡托尔的商店	T.NARRATIVE.LORE	narrative	newLore category	existing	dlc	Embers of Rage 地点手札类别	
 krimbul clan	克里布尔部族	T.NARRATIVE.LORE	narrative	newLore category	existing	dlc	Embers of Rage 地点手札类别	
 palace of fumes	烟雾宫殿	T.NARRATIVE.LORE	narrative	newLore category	existing	dlc	Embers of Rage 地点手札类别	
 pocket of distorted time	扭曲时间之隙	T.NARRATIVE.LORE	narrative	newLore category	existing	dlc	Embers of Rage 地点手札类别	

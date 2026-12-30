@@ -101,7 +101,7 @@ t("#CRIMSON#The power of the Fearscape touches %s and fades away, leaving a stra
 ------------------------------------------------
 section "tome-ashes-urhrok/data/general/events/fire-haven.lua"
 
-t("fire haven", "火焰避难所", "_t")
+t("fire haven", "火焰庇护", "_t")
 
 ------------------------------------------------
 section "tome-ashes-urhrok/data/general/grids/demon_statues.lua"
