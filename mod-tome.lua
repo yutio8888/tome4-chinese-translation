@@ -11445,7 +11445,7 @@ t("trollish poem", "巨魔诗歌", "entity name")
 t("A poem written by a... troll?", "一首……巨魔写的诗？", "_t")
 t("necromancer poem", "死灵法师颂", "entity name")
 t("A poem written by a... Necromancer?", "一首……死灵法师写的诗？", "_t")
-t("rogues do it from behind", "盗贼从背后下手", "entity name")
+t("rogues do it from behind", "盗贼从背后来", "entity name")
 t("A poem written for a rogue?", "写给盗贼的一首诗？", "_t")
 t("how to become a necromancer, part %d", "如何成为死灵法师，第%d章", "tformat")
 t("How to become a powerful Necromancer!", "如何成为强大的死灵法师！", "_t")
@@ -15792,7 +15792,7 @@ And lo, 'tis little mystery why halflings do look upon humans and say "The Big F
 可女人们却看着男人们，直斥他们愚蠢：“半身人的脚怎么可能象征幸运？瞧他们那双难看的大脚，根本穿不了工艺精湛、用料华美的鞋履。尤其倒霉的是，他们个头矮小，明明最需要一双像样的高跟鞋……”
 
 所以，半身人为何会看着人类说“这些大个子真蠢”，也就不难理解了。]], "_t")
-t("Rogues do it from behind", "盗贼总爱从背后来", "_t")
+t("Rogues do it from behind", "盗贼从背后来", "_t")
 t([[An archer from the northern lands
 Claimed of his great renown
 With peerless skill and countless trials
