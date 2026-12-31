@@ -4916,7 +4916,7 @@ t("", "", "_t")
 section "tome-cults/overload/mod/dialogs/RingOfTheHunter.lua"
 
 t("Impossible", "不可能", "_t")
-t("The Writhing Ring seems unable to learn this prodigy.", "蠕动之戒似乎无法学习这个觉醒技能。", "_t")
+t("The Writhing Ring seems unable to learn this prodigy.", "扭曲指环似乎无法学习这个觉醒技能。", "_t")
 t("#PURPLE#The Ring writhes and contracts around your finger and suddently you realize your now possess the prodigy #LIGHT_GREEN#%s%s!", "#PURPLE#戒指在你指间扭动收缩，突然间，你掌握了觉醒技#LIGHT_GREEN#%s%s！", "log")
 
 ------------------------------------------------

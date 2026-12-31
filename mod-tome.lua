@@ -2736,7 +2736,7 @@ t("Survived the Fearscape!", "在恶魔空间幸存下来！", "_t")
 section "mod-tome/data/achievements/quests.lua"
 
 t("Baby steps", "启程！", "achievement name")
-t("Completed ToME4 tutorial mode.", "完成ToME4教学模式。", "_t")
+t("Completed ToME4 tutorial mode.", "完成ToME4教程模式。", "_t")
 t("Vampire crusher", "吸血鬼毁灭者", "achievement name")
 t("Destroyed the Master in its lair of the Dreadfell.", "杀死恐惧王座的领主。", "_t")
 t("A dangerous secret", "危险的秘密", "achievement name")
@@ -6682,12 +6682,12 @@ I blow myself up quite enough already without that thing in the house, thank you
 Besides, I still can't help you unless you have a Blood-Runed Athame to etch a portal.
 Err, and that portal must be etched on a piece of prepared Resonating Marble.
 The Gates of the Morning has a slab of Marble that once could have served, but a number of, um, incidents have taken their toll.
-It'll require a Resonating Diamond to get it properly prepared. Oh, and I want 100 gold.]], [[你以为我会让一个肮脏的 @playerdescriptor.race@ 带着多元水晶球进我家吗？
+It'll require a Resonating Diamond to get it properly prepared. Oh, and I want 100 gold.]], [[你以为我会让一个肮脏的@playerdescriptor.race@带着多元水晶球进我家吗？
 谢了，就算屋里没有那东西，我也已经把自己炸得够呛了。
 况且，除非你搞到一把血符仪式匕首来刻画传送门，否则我也帮不了你。
-呃……传送门必须刻在一块处理好的共鸣大理石上。
-晨曦之门原本有一块这样的共鸣大理石，不过过去发生过一些……呃……意外，让它受了损。
-要想妥善处理它，还需要一块共鸣钻石。哦，我还要 100 金币。]], "_t")
+呃……而且传送门必须刻在一块处理好的共鸣大理石上。
+晨曦之门倒是有一块原本堪用的大理石板，不过过去发生过一些……呃……意外，让它受了损。
+要想妥善处理好它，还需要一块共鸣钻石。哦，我还要 100 金币。]], "_t")
 t("Where can I find all that?", "我上哪儿去找那些东西？", "_t")
 t("Try your purse for the 100 gold. As for an Athame and a Resonating Diamond, I assume the orcs have some if they're cooking up portals to use that Orb on. Try the Vor Armory. It so happens that I know a back way in. Never mind why.", "100 金币嘛……你摸摸自己的钱袋就有了。至于仪式匕首和共鸣钻石，既然那些兽人正准备配合多元水晶球开启传送门，我猜他们手上就有。去沃尔军械库找找吧。碰巧我知道一条从后面进去的路，别问为什么。", "_t")
 t("Thank you.", "谢谢。", "_t")
@@ -35567,7 +35567,7 @@ t("#Target# glows intensely!", "#Target#发出强光！", "_t")
 t("#Target# is no longer glowing .", "#Target#不再发光。", "_t")
 t("higher", "高等人类", "effect subtype")
 t("Overseer of Nations", "远见卓识", "_t")
-t("Detects creatures of type %s/%s in radius 15.", "在15格范围内感知以下种族：%s/%s。", "tformat")
+t("Detects creatures of type %s/%s in radius 15.", "在 15 格范围内感知类型为 %s/%s 的生物。", "tformat")
 t("hex", "邪术", "effect subtype")
 t("dominate", "支配", "effect subtype")
 t("Pacification Hex", "宁神邪术", "_t")
@@ -35726,7 +35726,7 @@ t("#Target# is overflowing with energy!", "#Target#能量过载！", "_t")
 t("#Target# is no more overflowing with energy.", "#Target#不再能量过载。", "_t")
 t("regen", "回复", "effect subtype")
 t("Dirge of Famine", "饥荒挽歌", "_t")
-t("The target is regenerating health", "目标开始回复生命", "tformat")
+t("The target is regenerating health", "目标正在回复生命", "tformat")
 t("haste", "加速", "effect subtype")
 t("Dirge of Conquest", "征服挽歌", "_t")
 t("The target will gain a surge of energy on kill or crit", "目标击杀敌人或造成暴击时，会获得一股能量", "tformat")
@@ -37430,7 +37430,7 @@ t("The target stands strong, increasing all resistances by %0.1f%% and resistanc
 t("Tactical Position", "策略走位", "_t")
 t("The target has relocated to a favorable position, giving them +%d%% physical critical chance.", "目标移动到了一个有利的位置，物理暴击率提高 %d%%。", "tformat")
 t("#Target# is poised to strike!", "#Target#准备作战！", "_t")
-t("Defensive Roll", "防御滚动", "_t")
+t("Defensive Roll", "防御翻滚", "_t")
 t("#Target# assumes an extreme defensive posture, avoiding some damage!", "#Target#进入了极限防御姿态，躲避部分伤害！", "_t")
 t("The target is in an extreme defensive posture, avoiding %d%% of all incoming damage.", "目标处于极限防御姿态，受到的所有伤害减少 %d%%。", "tformat")
 t("cooldown", "冷却", "effect subtype")
@@ -42557,7 +42557,7 @@ t("TL: ", "技能等级： ", "_t")
 ------------------------------------------------
 section "mod-tome/dialogs/debug/RandomActor.lua"
 
-t("#LIGHT_GREEN#(From %s, line %s):#LAST#", "#LIGHT_GREEN#(来自 %s，第%s行):#LAST#", "tformat")
+t("#LIGHT_GREEN#(From %s, line %s):#LAST#", "#LIGHT_GREEN#（来自 %s，第%s行）：#LAST#", "tformat")
 t("DEBUG -- Create Random Actor", "调试模式 -- 创建随机角色", "_t")
 t([[Randomly generate actors subject to a filter and/or create random bosses according to a data table.
 Filters are interpreted by game.zone:checkFilter.
@@ -42611,7 +42611,7 @@ t([[#LIGHT_BLUE#ERROR: Random Boss could not be generated with data [%s].
 ------------------------------------------------
 section "mod-tome/dialogs/debug/RandomObject.lua"
 
-t("#LIGHT_GREEN#(From %-10.60s, line: %s):#LAST#", "#LIGHT_GREEN#(来自 %-10.60s，第%s行):#LAST#", "tformat")
+t("#LIGHT_GREEN#(From %-10.60s, line: %s):#LAST#", "#LIGHT_GREEN#（来自 %-10.60s，第%s行）：#LAST#", "tformat")
 t("unknown", "未知", "_t")
 t("None", "无", "_t")
 t("Don't apply a resolver", "不使用解析器", "_t")
