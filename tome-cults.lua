@@ -3643,7 +3643,7 @@ t("Target briefly saw what True Horror means, deeply scaring it. %d%% chances to
 t("#Target# saw true horror.", "#Target#看到了真正的恐怖。", "_t")
 t("#Target# is less afraid.", "#Target#不再那么恐惧了。", "_t")
 t("Empowered by the fear of its foes, darkness and blight damage penetration increased by %d%%.", "因敌人的恐惧而得到强化，获得 %d%% 暗影和枯萎抗性穿透。", "tformat")
-t("#Target# is empowered by the fear of #hisher# foes.", "#Target#因#hisher#敌人的恐惧而得到强化。", "_t")
+t("#Target# is empowered by the fear of #hisher# foes.", "#Target#因#hisher#敌人心生恐惧而得到强化。", "_t")
 t("stone", "石", "effect subtype")
 t("Writhing Hairs", "蜿蜒之发", "_t")
 t("Half turned to stone, reducing movement speed by %d%% and 35%% chances to shatter on damage, increasing damge taken by %d%%.", "半石化中，移动速度降低 %d%%，受到伤害时有 35%% 几率碎裂，使该次伤害降低至原伤害的 %d%%。", "tformat")

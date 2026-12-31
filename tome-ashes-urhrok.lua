@@ -439,15 +439,15 @@ That said, given that <?=player:he_she()?> has increased dramatically in power s
 Above all else, remember: despite <?=player:his_her()?> enthralled minions, this is a pitiful, inferior Eyalite who lucked <?=player:his_her()?> way into obtaining some of our superior power.  <?=player:he_she():capitalize()?> does not know how to use it properly, and does not have the countless years of experience with it that we do.  We have numbers, familiarity, tactics, and the blessing of Urh'Rok himself.  Treat this like a drill; if we stay calm and focused, it is unlikely we will see any casualties.
 ]], [[关于<?=player.name?>的战术简报：
 
-这个狡猾的小<?=_t(player.descriptor.subrace, "birth descriptor name")?>至今一直是我们的眼中钉。我们已经加固结界，以更好地防范那种促成<?=player:his_her()?>逃脱的偶发陨石撞击；然而，<?=player:he_she()?>在<?=player:his_her()?>逃跑途中砸碎的水晶使我们无法直接追踪<?=player:his_her()?>当前位置。不要紧——我们烙在<?=player:him_her()?>身上的印记仍让我们能够监测影响<?=player:him_her()?>的魔法能量信号；占卜师还发现，有某种特定的魔法术式正在传送<?=player:him_her()?>，可能源自夏·图尔。我们已经发出自己的信号来拦截这股力量，并把它重定向到我们的平台；在那里，<?=player:he_she()?>会被妥善关押，并因<?=player:his_her()?>抗命行为而受罚，随后再次接触启蒙石板，使<?=player:his_her()?>心智重新归顺我们。
+这个狡猾的小<?=_t(player.descriptor.subrace, "birth descriptor name")?>至今一直是我们的眼中钉。我们已经加固结界，以更好地防范那种促成<?=player:his_her()?>逃脱的偶发陨石撞击；然而，<?=player:he_she()?>在<?=player:his_her()?>逃跑途中砸碎的水晶使我们无法直接追踪<?=player:his_her()?>当前位置。不要紧——我们烙在<?=player:he_she()?>身上的印记仍让我们能够监测影响<?=player:he_she()?>的魔法能量信号；占卜师还发现，有某种特定的魔法术式正在传送<?=player:he_she()?>，可能源自夏·图尔。我们已经发出自己的信号来拦截这股力量，并把它重定向到我们的平台；在那里，<?=player:he_she()?>会被妥善关押，并因<?=player:his_her()?>抗命行为而受罚，随后再次接触启蒙石板，使<?=player:his_her()?>心智重新归顺我们。
 
-话虽如此，<?=player:he_she()?>的力量自<?=player:his_her()?>那次逃脱以来已大幅增长，因此务必牢记正确战术。我们听到了令人不安的报告：有人目击我们的部分同族与<?=player:him_her()?>并肩作战；可以推断，<?=player:he_she()?>正利用扭曲后的启蒙石板之力奴役我们的部队。<?=player:his_her()?>大部分战斗潜力来自这些奴仆，而非<?=player:his_her()?>自身能力。因此，有三点必须牢记：
+话虽如此，<?=player:he_she()?>的力量自<?=player:his_her()?>那次逃脱以来已大幅增长，因此务必牢记正确战术。我们听到了令人不安的报告：有人目击我们的部分同族与<?=player:he_she()?>并肩作战；可以推断，<?=player:he_she()?>正利用扭曲后的启蒙石板之力奴役我们的部队。<?=player:his_her()?>大部分战斗潜力来自这些奴仆，而非<?=player:his_her()?>自身能力。因此，有三点必须牢记：
 
-—优先攻击那个埃亚尔人，而非<?=player:his_her()?>麾下受奴役的恶魔。我们尚不确切了解<?=player:he_she()?>如何控制我们的同伴，但只要<?=player:he_she()?>失去行动能力，那些精神枷锁很可能就会解除；如果<?=player:he_she()?>控制了乌鲁洛克精英卫兵或同等强大的战士，我们更应集中火力攻击<?=player:him_her()?>。不过，消灭<?=player:him_her()?>比节省制造这种生物所需的时间与精力更重要；尤其不必担心交叉火力会波及几只被奴役的小恶魔。无论<?=player:he_she()?>用的是什么，我们都能造出更多。
+—优先攻击那个埃亚尔人，而非<?=player:his_her()?>麾下受奴役的恶魔。我们尚不确切了解<?=player:he_she()?>如何控制我们的同伴，但只要<?=player:he_she()?>失去行动能力，那些精神枷锁很可能就会解除；如果<?=player:he_she()?>控制了乌鲁洛克精英卫兵或同等强大的战士，我们更应集中火力攻击<?=player:he_she()?>。不过，消灭<?=player:he_she()?>比节省制造这种生物所需的时间与精力更重要；尤其不必担心交叉火力会波及几只被奴役的小恶魔。无论<?=player:he_she()?>用的是什么，我们都能造出更多。
 
-—做好应对一切的准备。我们以前从未需要考虑如何应对自己的力量，而我们种族繁多，<?=player:he_she()?>可能用各种魔法或武技来攻击我们。这听起来或许令人绝望，但请记住：你以前见过这一切——在训练和战斗中，同伴曾与你并肩施展这些能力。无论你见过同伴做什么，都要预料<?=player:him_her()?>也会使出来。
+—做好应对一切的准备。我们以前从未需要考虑如何应对自己的力量，而我们种族繁多，<?=player:he_she()?>可能用各种魔法或武技来攻击我们。这听起来或许令人绝望，但请记住：你以前见过这一切——在训练和战斗中，同伴曾与你并肩施展这些能力。无论你见过同伴做什么，都要预料<?=player:he_she()?>也会使出来。
 
-—不要以为<?=player:his_her()?>麾下受奴役的恶魔全都死去，攻势就会停止。<?=player:he_she():capitalize()?>已经把我们的一部分魔法直接灌注进<?=player:his_her_self()?>体内，并且可能会使用我们的火球、酸液爆发等法术。沉默魔法会很有用，能够吸取<?=player:his_her()?>能量的法术也一样；此外，夺走<?=player:his_her()?>护盾，会让<?=player:him_her()?>在我们的利爪与战斧面前格外脆弱。
+—不要以为<?=player:his_her()?>麾下受奴役的恶魔全都死去，攻势就会停止。<?=player:he_she():capitalize()?>已经把我们的一部分魔法直接灌注进<?=player:his_her_self()?>体内，并且可能会使用我们的火球、酸液爆发等法术。沉默魔法会很有用，能够吸取<?=player:his_her()?>能量的法术也一样；此外，夺走<?=player:his_her()?>护盾，会让<?=player:he_she()?>在我们的利爪与战斧面前格外脆弱。
 
 最重要的是，务必记住：尽管<?=player:his_her()?>麾下有受奴役的爪牙，这仍不过是一个可怜、低劣的埃亚尔人，能获得我们的一部分优越力量全凭<?=player:his_her()?>运气。<?=player:he_she():capitalize()?>不知道如何正确运用这种力量，也没有我们无数年的使用经验。我们有人数优势，熟悉这些力量，懂得战术，还有乌鲁洛克本人的祝福。把这当作一次演练；只要保持冷静与专注，就不太可能出现伤亡。
 ]], "_t")
@@ -464,11 +464,11 @@ Above all else, remember: despite <?=player:his_her()?> enhancements, this is a 
 
 ]], [[有关<?=player.name?>的战术简报：
 
-这个狡猾难缠的小精灵至今一直是我们的眼中钉。我们已经加固结界，以更好地防范那种侥幸促成<?=player:his_her()?>逃脱的陨石冲击；然而，<?=player:he_she()?>在<?=player:his_her()?>逃跑途中砸碎的水晶使我们无法直接追踪<?=player:his_her()?>位置。不要紧——我们烙在<?=player:him_her()?>身上的印记仍让我们能够监测影响<?=player:him_her()?>的魔法能量信号；占卜师还发现，某种可能源自夏·图尔的特定魔法术式一直在传送<?=player:him_her()?>。我们已发出自己的信号加以拦截，并将其引导至我们的平台；届时<?=player:he_she()?>将被妥善收押，因<?=player:his_her()?>违抗之举受到惩戒，随后再度接受启蒙石板的洗礼，好让我们重获<?=player:his_her()?>臣服。
+这个狡猾难缠的小精灵至今一直是我们的眼中钉。我们已经加固结界，以更好地防范那种侥幸促成<?=player:his_her()?>逃脱的陨石冲击；然而，<?=player:he_she()?>在<?=player:his_her()?>逃跑途中砸碎的水晶使我们无法直接追踪<?=player:his_her()?>位置。不要紧——我们烙在<?=player:he_she()?>身上的印记仍让我们能够监测影响<?=player:he_she()?>的魔法能量信号；占卜师还发现，某种可能源自夏·图尔的特定魔法术式一直在传送<?=player:he_she()?>。我们已发出自己的信号加以拦截，并将其引导至我们的平台；届时<?=player:he_she()?>将被妥善收押，因<?=player:his_her()?>违抗之举受到惩戒，随后再度接受启蒙石板的洗礼，好让我们重获<?=player:his_her()?>臣服。
 
-话虽如此，鉴于<?=player:he_she()?>自<?=player:his_her()?>逃脱以来力量已大幅增长，我们务必牢记正确的战术。我们的常规改造与这个永恒精灵天生的应激魔法相辅相成，让<?=player:him_her()?>获得了足以媲美德瑞宝的短距离传送能力，成了一个极难击中的目标。就连<?=player:his_her()?>内脏也受到了影响，会预判打向要害的攻击而自行挪开。与普通的永恒精灵相比，<?=player:he_she()?>无法直接隐身，却似乎采用了某种多瑟顿魔法，仍能藏身于视线之外；如果调集光系结界的申请获批，这种隐匿能力以及该形态赋予的暗影爆发都不足为患。最后，<?=player:his_her()?>干扰我们专注的能力会在一定程度上妨碍我们施展更高阶的战斗技巧，而我们赋予<?=player:him_her()?>的韧性改造会让<?=player:him_her()?>比平时更快地摆脱毒素、火焰之类的影响。
+话虽如此，鉴于<?=player:he_she()?>自<?=player:his_her()?>逃脱以来力量已大幅增长，我们务必牢记正确的战术。我们的常规改造与这个永恒精灵天生的应激魔法相辅相成，让<?=player:he_she()?>获得了足以媲美德瑞宝的短距离传送能力，成了一个极难击中的目标。就连<?=player:his_her()?>内脏也受到了影响，会预判打向要害的攻击而自行挪开。与普通的永恒精灵相比，<?=player:he_she()?>无法直接隐身，却似乎采用了某种多瑟顿魔法，仍能藏身于视线之外；如果调集光系结界的申请获批，这种隐匿能力以及该形态赋予的暗影爆发都不足为患。最后，<?=player:his_her()?>干扰我们专注的能力会在一定程度上妨碍我们施展更高阶的战斗技巧，而我们赋予<?=player:he_she()?>的韧性改造会让<?=player:he_she()?>比平时更快地摆脱毒素、火焰之类的影响。
 
-这一切意味着什么？只要击伤<?=player:him_her()?>，等<?=player:him_her()?>试图传送逃跑，再把<?=player:him_her()?>堵到角落里，痛揍<?=player:him_her()?>直到<?=player:he_she()?>再也动不了。就是这么简单。只需把这一步纳入我们应付<?=string.a_an(_t(player.descriptor.subclass, "birth descriptor name"):lower())?>的标准方法，并记住：如果<?=player:he_she()?>隐入暗影，切忌打乱阵型，我们很快就能收拾完这个烂摊子。
+这一切意味着什么？只要击伤<?=player:he_she()?>，等<?=player:he_she()?>试图传送逃跑，再把<?=player:he_she()?>堵到角落里，痛揍<?=player:he_she()?>直到<?=player:he_she()?>再也动不了。就是这么简单。只需把这一步纳入我们应付<?=string.a_an(_t(player.descriptor.subclass, "birth descriptor name"):lower())?>的标准方法，并记住：如果<?=player:he_she()?>隐入暗影，切忌打乱阵型，我们很快就能收拾完这个烂摊子。
 
 最重要的是，务必记住：尽管<?=player:his_her()?>身体经过了强化，也只是一个可怜、低劣的埃亚尔人，全凭<?=player:his_her()?>好运，才侥幸获得了我们一部分超凡力量。<?=player:he_she():capitalize()?>不知道如何正确运用它，也没有我们无数年的使用经验。我们有人数优势，熟悉这些力量，懂得战术，还有乌鲁洛克本人的祝福。把这当作一次演练；只要保持冷静与专注，我们就不太可能出现伤亡。
 
@@ -501,7 +501,7 @@ Operation to secure <?=player.name?> failure.  Primary defense force routed by t
 
 #{bold}#紧急：#{normal}#
 
-拘捕<?=player.name?>的行动失败。主力防卫部队被目标无可阻挡的霸气击溃，第二支小队推定全灭（报告声被炸裂到足以融化面孔的吉他独奏彻底盖过）。一切都完了。但完全值了。当前最高优先事项是隔离<?=player.name?>，在<?=player:him_her()?>周围盖一座体育场，卖票供人围观这场霸气盛宴。炸毁所有连接结构，将平台与大陆断开，备好烟火，架起聚光灯和音响系统，赶在——
+拘捕<?=player.name?>的行动失败。主力防卫部队被目标无可阻挡的霸气击溃，第二支小队推定全灭（报告声被炸裂到足以融化面孔的吉他独奏彻底盖过）。一切都完了。但完全值了。当前最高优先事项是隔离<?=player.name?>，在<?=player:he_she()?>周围盖一座体育场，卖票供人围观这场霸气盛宴。炸毁所有连接结构，将平台与大陆断开，备好烟火，架起聚光灯和音响系统，赶在——
 
 #{italic}#最后一笔拖出一道长线直抵页尾，仿佛笔被人猛地拽走；线条随后连向一幅涂鸦，画中的你手持双刃武士刀，正与一个标着“忍者阿塔玛森”的巨型构装体激战。一定是你的霸气打断了这个恶魔落笔。#{normal}#
 ]], "_t")

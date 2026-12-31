@@ -4955,7 +4955,7 @@ Are you sure?]], [[#LIGHT_GREEN#*它似乎正以古怪的目光注视着你。*#
 我……本对你另有打算，但我无法违背你的自由意志。要知道，本有一份宿命在等待着你。
 你确定吗？]], "_t")
 t("Just let me go please.", "请让我解脱吧。", "_t")
-t("asked the Eidolon to let %s die in peace", "请求艾德隆让%s安息", "tformat")
+t("asked the Eidolon to let %s die in peace", "请求艾德隆让%s灵魂安息", "tformat")
 t("her", "她的", "_t")
 t("him", "他", "_t")
 t("brought down by Eidolon", "被艾德隆杀死", "_t")
@@ -20522,7 +20522,7 @@ t([[You killed your future self. In the future, you might wish to avoid time-tra
 ]], "_t")
 t("%s the Paradox Mage", "时空法师%s", "tformat")
 t("A later (less fortunate?) version of %s, possibly going mad.", "某个未来的（并且不太走运的？）%s，恐怕已经陷入了疯狂。", "tformat")
-t("but nobody knew why #sex# suddenly became evil", "但是没有人知道为什么#sex#突然变得邪恶了", "_t")
+t("but nobody knew why #sex# suddenly became evil", "但是没有人知道#sex#心中为何突然生出恶念", "_t")
 t("#LIGHT_BLUE#Killing your own future self does feel weird, but you know that you can avoid this future. Just do not time travel.", "#LIGHT_BLUE#杀死未来的自己确实感觉很怪，但你知道自己可以避免这样的未来。只要别穿越时间。", "logSeen")
 t("Meet the guardian!", "去见守护者！", "_t")
 t("#LIGHT_BLUE#Your future self kills you! The timestreams are broken by the paradox!", "#LIGHT_BLUE#未来的你杀死了你！悖论撕裂了时间流！", "logSeen")
@@ -22044,7 +22044,7 @@ t([[Increases weapon damage by %d%% and physical power by 30 when using swords, 
 t("Guardian Unity", "守卫联合", "talent name")
 t("#STEEL_BLUE#(%d shared)#LAST#", "#STEEL_BLUE#（%d 伤害共享）#LAST#", "tformat")
 t("Guardian", "守护者", "_t")
-t("#STEEL_BLUE##Source# shares damage with %s guardian!", "#STEEL_BLUE##Source#和%s的守卫共享伤害！", "delayedLogMessage")
+t("#STEEL_BLUE##Source# shares damage with %s guardian!", "#STEEL_BLUE##Source#和%s守卫共享伤害！", "delayedLogMessage")
 t("Not enough space to summon warden!", "没有足够的空间召唤守卫！", "logPlayer")
 t([[When a single hit deals more than %d%% of your maximum life another you appears and takes %d%% of the damage as well as %d%% of all damage you take for the next %d turns.
 		The clone is out of phase with this reality and deals 50%% less damage but its arrows will pass through friendly targets.
@@ -22589,7 +22589,7 @@ t([[Your Rethread now braids the lifelines of all targets it hits for %d turns. 
 t("Cease to Exist", "存在抹杀", "talent name")
 t("The timeline is too fractured to do this now.", "时间线过于破碎，你现在无法这么做。", "logPlayer")
 t("#LIGHT_BLUE#%s never existed, this never happened!", "#LIGHT_BLUE#%s从未存在，这一切从未发生！", "logSeen")
-t("#LIGHT_STEEL_BLUE#%s tries to remove %sself from existance!", "#LIGHT_STEEL_BLUE#%s试图抹杀%s自己！", "logSeen")
+t("#LIGHT_STEEL_BLUE#%s tries to remove %sself from existance!", "#LIGHT_STEEL_BLUE#%s试图抹去%s存在！", "logSeen")
 t("%s resists!", "%s抵抗了效果！", "logSeen")
 t([[Over the next %d turns, you attempt to remove the target from the timeline, lowering its resistance to physical and temporal damage by %d%%.
 		If you manage to kill the target while the spell is in effect, you'll be returned to the point in time you cast this spell and the target will be slain.
@@ -38192,7 +38192,7 @@ t("Shifting Boots", "闪现靴", "entity name")
 t("pair of shifting boots", "一双可以闪现的靴子", "_t")
 t("Those leather boots can make anybody as annoying as their former possessor, Draebor.", "这双皮靴能让任何人都变得像它的前任主人小恶魔德瑞宝一样惹人厌烦。", "_t")
 t("blink to a nearby random location within range %d (based on Magic)", "随机传送到%d格范围内的位置（基于魔力）", "tformat")
-t("%s taps %s %s together!", "%s将%s %s相互轻叩！", "logSeen")
+t("%s taps %s %s together!", "%s将%s%s相互轻叩！", "logSeen")
 
 ------------------------------------------------
 section "mod-tome/data/zones/demon-plane/zone.lua"
