@@ -2185,7 +2185,7 @@ t([[#{italic}#(You hear loud, mechanical rumbling; in the distance, you hear sou
 
 "Mayday, mayday, we are bailing out!  Tantalos is gone, and we are NOT going back for him!  Scrap the tunnel to the Palace of Fumes, scrap the entire damn council, we're getting as far away from here as we can--"  Loud hissing.  "MOTHER OF--!"  Grunts, squishing, slashing.  "Flooring it all the way to the damn Sunwall, we're taking the first farportal off this continent whether those tinies like it or not!  Guess this technically counts as treason, mutiny, whatever, but if the Council's hearing this, BLOW IT OUT YOUR STEAM-HOLES, WE'D RATHER LIVE!  Altitude rising, surface approaching, this is H.C. Parmor signing off--"]], [[#{italic}#（你听到了巨大的机械轰鸣声。远处传来搏斗与重击声、利刃划破血肉声、蒸汽枪的枪声，以及巨人和恐魔发出的痛苦怒吼。帕默听起来惊慌失措。）#{normal}#
 
-“求救，求救，我们在撤离！坦塔洛斯完蛋了，我们绝不回去救他！通往烟雾宫殿的隧道不挖了，那整个该死的议会也不管了，我们要逃得越远越好——”巨大的嘶嘶声。“他娘的——！”闷哼声，噗嗤声，劈砍声。“全速冲向太阳堡垒！我们要走第一座能离开这片大陆的远行传送门，管那些小不点乐不乐意！严格说来，这大概算叛国、哗变，随便你们怎么叫吧，可要是议会正在听，就把你们的屁话塞回自己的蒸汽孔里去，我们宁愿活命！高度上升，即将抵达地表，这里是阴霾指挥官帕默，通话结束——”]], "_t")
+“求救，求救，我们在撤离！坦塔洛斯完蛋了，我们绝不回去救他！放弃通往烟雾宫殿的隧道，整个该死的议会也不管了，我们要逃得越远越好——”巨大的嘶嘶声。“他娘的——！”闷哼声，噗嗤声，劈砍声。“全速冲向太阳堡垒！我们要走第一座能离开这片大陆的远行传送门，管那些小不点乐不乐意！严格说来，这大概算叛国、哗变，随便你们怎么叫吧，可要是议会正在听，就把你们的屁话塞回自己的蒸汽孔里去，我们宁愿活命！高度上升，即将抵达地表，这里是阴霾指挥官帕默，通话结束——”]], "_t")
 t("erratic scribblings", "潦草的字迹", "_t")
 t("why is it down there why is it ANYWHERE", "它怎么会在下面？这东西怎么会存在啊？！", "_t")
 t("If anyone finds this, tell the Jarsovi brothers their father lov", "如果有人能找到这张纸，请告诉贾索维兄弟，他们的父亲爱…", "_t")
@@ -2696,13 +2696,13 @@ v9.8 uses the "Crumbling Divide" map, providing a barrier that eliminates the po
 
 The consumer edition of this game, v6.0, has won countless awards for its engaging and challenging play, with special attention given to the diverse array of viable strategies and skills tested by it.  Both sides agreed it was a fair game in the Marshall's election, as v1.0; v9.8 is unlikely to disappoint as a method of selecting our next leader.  Vote for [i]Automobiles and Automatons v9.8[/i] this year, and you will not be let down by its winner.]], [[游戏志愿者局的请愿：
 
-我们再一次面临着为议长竞选选定比赛项目的投票。这固然是我们政府中最具声望的职位，但切莫忘记，它恐怕也是最复杂难当、对全体国民命运肩负最重责任的职位。议长的职责不仅需要审慎、理性的远见，还需要能在短时间内控制突发局面的急智；然而，身居此位者又必须清楚此类果断行动会立下何种先例、引发哪些意料之外的后果，绝不能轻率行事或意气用事。那样的领袖驱使起我们的公民与军队来，就像醉汉挥舞玻璃瓶一般，根本不在乎手中的武器是否会在过程中摔得粉碎。议长还必须能够提出富有创造性的方案来解决问题，同时虚心听取外部建议；既要善于识人，能够从结识的人中挑选出最有价值的贤才，又要善于劝导，说服他们去承担最适合自己的工作……总而言之，这一职位对心智才能的要求极高。因此，这项比赛也应当能够全面考验这些才能。
+我们再一次面临着为议长竞选选定比赛项目的投票。这固然是我们政府中最具声望的职位，但切莫忘记，它恐怕也是事务最为繁复、对全体国民命运负有最重责任的职位。议长的职责不仅需要审慎、理性的远见，还需要能在短时间内控制突发局面的急智；然而，身居此位者又必须清楚此类果断行动会立下何种先例、引发哪些意料之外的后果，绝不能轻率行事或意气用事。那样的领袖驱使起我们的公民与军队来，就像醉汉挥舞玻璃瓶一般，根本不在乎手中的武器是否会在过程中摔得粉碎。议长还必须能够提出富有创造性的方案来解决问题，同时虚心听取外部建议；既要善于识人，能够从结识的人中挑选出最有价值的贤才，又要善于劝导，说服他们去承担最适合自己的工作……总而言之，这一职位对心智才能的要求极高。因此，这项比赛也应当能够全面考验这些才能。
 
 在本次选举中，我们正式推荐桌面游戏[i]汽车与机器人第9.8版[/i]，这是去年在城市卫兵队长角逐中首次引入的那款游戏的改良版本。它那“石油朋克”式的科学奇幻设定，虽然容易被视作脱离现实而遭人轻视，却拥有一套自洽的内部规则，迫使玩家了解并顺应全新的局势，正如我们的领袖必须善于从时局变化中学习并迅速适应一样；不仅如此，由于这款游戏已经问世一年，市面上已有许多探讨其策略的书籍，它同样能检验候选人的长期记忆——正如我们的领袖必须铭记历史，重现先辈的成功，同时避免重蹈他们的覆辙。第9.8版的规则与先前版本有所差异，但又并非完全不同，这使得那些策略书籍只有一部分内容依然准确，正如先辈的智慧只反映了他们所处的时代，而非如今这个日新月异的世界。
 
 第9.8版采用“破碎两极”地图，其中的一道屏障杜绝了激进玩家速战速决的可能，从而考验玩家长远布局的能力；然而，由于屏障两侧都存在非玩家控制的敌人，玩家仍须制定短期规划，以确保自身存活，并在屏障消散时占据有利态势。非玩家敌人遵循一套可预测的规则，排除了运气因素的干扰；同时，我们的通灵师已经找到了一种将同一个灵魂意识复制到两尊棋子人偶中的方法，这意味着双方玩家将使用完全相同的谈判者人偶组合来展现自己的外交手腕。（与往常一样，这些人偶在设计上确保至多一个月后便会释放其中的灵魂，从而尽可能人道地对待亡者。）
 
-这款游戏的消费级版本——第6.0版，已凭借其引人入胜且极具挑战性的玩法斩获了无数奖项，其中它那丰富多样的可行策略与所考验的各类技能更是备受瞩目。在城市卫兵队长的选举中，当时采用的第1.0版便被双方公认为一场公平的博弈；如今用来选拔我们的下一任领袖，第9.8版想必同样不负众望。今年请为[i]汽车与机器人第9.8版[/i]投上一票吧，最终的胜出者定不会令您失望。]], "_t")
+这款游戏的消费级版本——第6.0版，已凭借其引人入胜且极具挑战性的玩法斩获了无数奖项，尤以其丰富多样的可行策略和对各类技能的考验备受瞩目。在城市卫兵队长的选举中，当时采用的第1.0版便被双方公认为一场公平的博弈；如今用来选拔我们的下一任领袖，第9.8版想必同样不负众望。今年请为[i]汽车与机器人第9.8版[/i]投上一票吧，最终的胜出者定不会令您失望。]], "_t")
 t("a fading poster", "一张褪色的海报", "_t")
 t([[Councilor Tantalos, unlike that cowardly wimp Chief Councilor Kasyros, knows just what to do to solve the steam shortages, and isn't afraid to do it!  Even though he can't reveal his plan yet for security reasons, the Geothermal Authority and our military's highest generals have assured us that his plan would work, without requiring us to ration steam usage or regulate our appliances; let's see Tantalos show that old geezer what-for, and end this drought for good!
 

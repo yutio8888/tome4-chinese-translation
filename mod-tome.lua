@@ -14368,11 +14368,11 @@ I have slain dozens of these arachnids, each one seemingly more difficult than t
 
 Incredible, the size of that arachnid is unimaginable; there is no doubt about it, that spider is the matriarch here. I am heavily wounded, but there is no turning back now; I must finish what I started for the sake of all those awaiting my return. If I don't make it back, whoever is now reading this journal, please make High Sun Paladin Aeryn at the Gates of Morning aware of the grave situation... and tell Melnela that I'm sorry.]], [[#{bold}#第六篇#{normal}#
 
-费了些工夫，我的身体总算开始适应这些蛛形生物的独特动作并能及时应对。从它们的战斗方式来看，它们似乎具备更高层次的思维，心智远超低等蛛类……它们莫非拥有自我意识？它们是各自为战，还是受一只更高等的蛛形生物操纵？但愿这个物种并非由蜂巢意识相连，否则这场威胁恐怕比我想象的还要可怕。
+费了些工夫，我的肌肉总算开始适应这些蛛形生物的独特动作，并能及时作出反应。从它们的战斗方式来看，它们似乎具备更高层次的思维，心智远超低等蛛类……它们莫非拥有自我意识？它们是各自为战，还是受一只更高等的蛛形生物操纵？但愿这个物种并非由蜂巢意识相连，否则这场威胁恐怕比我想象的还要可怕。
 
 #{bold}#第七篇#{normal}#
 
-我已斩杀数十只这类蜘蛛，却觉得一只比一只难缠。我不确定是自己疲惫了，还是它们也在适应我的动作与战技。不过，我实在想不通这怎么可能：区区一只蜘蛛怎能看破一位身经百战的太阳骑士的战技？这根本不合常理。除此之外，这些蜘蛛的来历也令我忧心。至今我没找到通往这座洞穴的其他入口，这意味着它们是通过别的途径来到这里的。先前发现的那些奥术裂隙开始令我愈发不安；一想到裂隙彼端可能潜伏着什么，我就为所有人的安危担忧。我必须抛开这些杂念；分心只会动摇我的决心。
+我已斩杀数十只这类蜘蛛，却觉得一只比一只难缠。我不确定是自己疲惫了，还是它们也在适应我的动作与战技。不过，我实在想不通这怎么可能：区区一只蜘蛛怎能适应一位身经百战的太阳骑士的战技？这根本不合常理。除此之外，这些蜘蛛的来历也令我忧心。至今我没找到通往这座洞穴的其他入口，这意味着它们是通过别的途径来到这里的。先前发现的那些奥术裂隙开始令我愈发不安；一想到裂隙彼端可能潜伏着什么，我就为所有人的安危担忧。我必须抛开这些杂念；分心只会动摇我的决心。
 
 #{bold}#第八篇#{normal}#
 
@@ -14565,15 +14565,15 @@ Can bring disaster,
 Need more'n a plaster
 After his attackaster...
 
-Alabaster... raster... pastor? Grr, need more brains...]], [[我爱我主
-他能长存永不灭
-行动起来势如闪电
-快得法师都看不见
-带来破坏震撼九天
-如你想要与之周旋
-小命不保无人可怨……
+Alabaster... raster... pastor? Grr, need more brains...]], [[我爱领主，
+他真耐活不入土，
+他跑得真迅速，
+比法师还快几步，
+能带来灾祸无数，
+光贴膏药顶不住，
+挨了他的攻击物……
 
-旋……圈……卷？呀，需要更多脑浆……]], "_t")
+石膏壶……网格图……神父？唔，需要更多脑浆……]], "_t")
 t("A poem written in an elegant Gothic script", "高雅的哥特体诗歌", "_t")
 t([[No staff will save thee
 Against the blindness of pride
@@ -19706,9 +19706,9 @@ This egotistical human has proven to be very valuable.  We gave him only a very 
 
 Your orders are to play along.  Keep giving him what he says he wants - more components, more captured Eyalites, more assistants.  Above all, let him think he's got the upper hand - feign ineptitude, and never let on that we know the data he's giving us is false.  Compared to what we're getting in return, it's a bargain.]], [[致传送门探索队的命令：
 
-这个自负的人类已证明自己价值极高。我们只给了他极其有限的数据，他却仍以为自己占据上风，觉得交给我们错误信息便能愚弄我们。无妨——我们给他的传送门祭坛设计图，会在他每次使用祭坛时把测量结果直接送到我们手中。他每做一次实验，我们就更接近找出穿透埃亚尔护盾的方法；就连现有数据也已经足以让我们逐个穿过埃亚尔护盾，只不过每名入侵者都必须新造一颗多元水晶球，代价高昂得令人却步。
+这个自负的人类已证明自己价值极高。我们只给了他极其有限的数据，他却仍以为自己占据上风，觉得交给我们错误信息便能愚弄我们。无妨——我们给他的传送门祭坛设计图，会在他每次使用祭坛时把测量结果直接送到我们手中。他每做一次实验，我们就更接近找出穿透埃亚尔护盾的方法；就连现有数据也已经足以让我们逐个穿过护盾，只不过必须为每名入侵者另造一颗多元水晶球，代价高昂得令人却步。
 
-你们的命令是继续配合他演下去。他声称想要什么，就继续给他什么——更多部件、更多俘获的埃亚尔人、更多助手。最重要的是让他以为自己占据上风：装作无能，绝不能泄露我们已经知道他交来的数据是假的。与我们得到的回报相比，这点付出实在太划算了。]], "_t")
+现命令你们继续配合他演下去。他声称想要什么，就继续给他什么——更多部件、更多俘获的埃亚尔人、更多助手。最重要的是让他以为自己占据上风：装作无能，绝不能泄露我们已经知道他交来的数据是假的。与我们得到的回报相比，这点付出实在太划算了。]], "_t")
 
 ------------------------------------------------
 section "mod-tome/data/lore/trollmire.lua"
@@ -19740,8 +19740,8 @@ t([[You find a tattered page scrap. Perhaps this is part of a diary entry.
 t([[You find a tattered page scrap. Perhaps this is part of a diary entry.
 "...writing this in a tree and he's at the bottom of it. Waiting. His club is the size of a tall dwarf. Don't think I'm going to make it..."
 
-Alongside the note is a part of a plan of the region.]], [[你找到了一片破烂的纸页残片。也许这是某篇日记的一部分。
-“……我正在树上写这些，而他就在树下等着。他的棍棒足有一个高个矮人那么大。我恐怕活不下去了……”
+Alongside the note is a part of a plan of the region.]], [[你找到了一片破烂的残页。也许这是某篇日记的一部分。
+“……我正在树上写这些，他就在树下。等着。他的棍棒足有一个高个矮人那么大。我恐怕活不下去了……”
 
 字条旁边还有一张区域地图的残片。]], "_t")
 

@@ -2223,7 +2223,7 @@ Despite the benevolent and gentle demeanour he has been attributed in his myths,
 t("Mightier than Gods: Preface", "比诸神更加强大：序言", "_t")
 t([[As part of scholarly pursuits into the nature of Eyal's gods, the role of the Sher'tul in their demise must not be forgotten. It was nine Sher'tul who slayed the gods, figures now known as the Godslayers. Beyond that, little about these individuals can be said with any certainty. The Sher'Tul are believed to have mastered many forms of technology, magical spells and psionic techniques. There is not a single force on Eyal then or now which could hope to match their might. Using these techniques in ways that we could not even guess at, they forged the weapons which would kill Eyal's gods, nine in total for each of the nine Godslayers who would wield them.
 
-This series will analyse what little information about the Godslayers that is still available. Given the obscure nature of the Sher'tul race, there are no solid records regarding their most prominent figures.]], [[在对埃亚尔诸神本质的学术探索中，不能忘记夏·图尔人在诸神覆灭过程中所起的作用。杀死诸神的是九名夏·图尔人，他们被称作“弑神者”，而除此之外，关于他们的信息就几乎都无法确定了。夏·图尔人被认为掌握了多种技术、魔法和灵能技法。无论过去还是现在，埃亚尔都没有任何势力能够与他们匹敌。依靠这些我们根本无法想象的强大技术，他们铸造了能够杀死诸神的武器。这些武器共有九把，供九名弑神者各持一把。
+This series will analyse what little information about the Godslayers that is still available. Given the obscure nature of the Sher'tul race, there are no solid records regarding their most prominent figures.]], [[在对埃亚尔诸神本质的学术探索中，不能忘记夏·图尔人在诸神覆灭过程中所起的作用。杀死诸神的是九名夏·图尔人，他们被称作“弑神者”，而除此之外，关于他们的信息就几乎都无法确定了。夏·图尔人被认为掌握了多种技术、魔法和灵能技法。无论过去还是现在，埃亚尔都没有任何势力能够与他们匹敌。他们以我们根本无从揣测的方式运用这些技术，铸造了能够杀死埃亚尔诸神的武器。这些武器共有九把，供九名弑神者各持一把。
 
 本系列将分析留存至今的少量弑神者资料。由于我们对夏·图尔人知之甚少，关于这个种族中最杰出的人物，也没有确凿的记录。]], "_t")
 t("Mightier than Gods: Caldizar", "比诸神更加强大：凯尔帝勒", "_t")
@@ -2397,13 +2397,13 @@ Commonly when they are not in the employ of the Ziguranth, or otherwise answerin
 
 Of course no analysis of the krog would be complete without mentioning the many stories, songs, and artwork that revolve around their many pursuits. A lot of encouragement is directed at younger krogs by their peers to venture out into the world and perform heroic deeds. This course of action seems less to do with valor, glory, or riches; something one might expect of a typical 'adventurer' and more to do with the mistrust that followed them formerly being ogres. In an effort to combat their initial image they had as former ogres, the krog sought to commit themselves to gaining a new image through achievement of impressive feats. To this end they seem to have been rather successful as evidenced by the creation of the many artistic works told about them. ]], [[克罗格也许是马基·埃亚尔最年轻的智慧种族，直到最近才出现。他们声称自己原本是食人魔，身上的符文被移除后，又以天然纹身与龙血取而代之，他们竟设法存活了下来。移除他们符文的行动由伊格兰斯组织；伊格兰斯显然认为必须采取行动，以免所有食人魔因魔法狩猎而遭到可怕而残忍的杀害，由此便诞生了克罗格。伊格兰斯对此给出的官方理由是，食人魔是不幸的魔法受害者，而非施害者；伊格兰斯只是想帮助他们摆脱奥术的玷污。
 
-由于他们原本是食人魔，两个种族之间有这么多共同点也就不足为奇。克罗格和食人魔往往具有相似的发色、面部特征和其他特征。克罗格平均身高8英尺2英寸，只比食人魔稍矮，也许也稍瘦一些，但其他身体尺寸大体相同。若不是他们的眼睛和皮肤带有浓重的绿色与棕色，一般人恐怕很难区分克罗格和食人魔；这种颜色可能是伊格兰斯用自然手段剥去他们符文时产生的副作用。
+由于他们原本是食人魔，两个种族之间有这么多共同点也就不足为奇。克罗格和食人魔往往具有相似的发色、面容及其他类似特征。克罗格平均身高8英尺2英寸，只比食人魔稍矮，也许也稍瘦一些，但其他身体尺寸大体相同。若不是他们的眼睛和皮肤带有浓重的绿色与棕色，一般人恐怕很难区分克罗格和食人魔；这种颜色可能是伊格兰斯用自然手段剥去他们符文时产生的副作用。
 
-大部分克罗格往往生活在大陆中部或其周边，那里是伊格兰斯领地的核心地带；他们也会拿起武器，为反魔法事业效力。事实上，你遇到的任何一支伊格兰斯巡逻队，其成员通常大多是克罗格战士。所有克罗格似乎都与自然有所联系，并拥有对抗法师的能力；更不用说，但凡以任何方式沾染魔法之人，都会招致他们的强烈仇恨。克罗格对奥术的强烈蔑视，让人不禁怀疑，伊格兰斯对他们所做的恐怕不只是移除符文。
+大部分克罗格生活在大陆中部及其周边，那里是伊格兰斯领地的核心地带；他们也会拿起武器，为反魔法事业效力。事实上，你遇到的任何一支伊格兰斯巡逻队，其成员大多是克罗格战士。所有克罗格似乎都与自然有所联系，并拥有对抗法师的能力；更不用说，但凡以任何方式沾染魔法之人，都会招致他们的强烈仇恨。克罗格对奥术的强烈蔑视，让人不禁怀疑，伊格兰斯对他们所做的恐怕不只是移除符文。
 
 一般来说，当他们没有受雇于伊格兰斯，也没有响应号召去与不法法师作战时，克罗格常会作为劳工，接受任何人的雇佣。就像食人魔一样，克罗格也以惊人的食量闻名；人们可以看到许多克罗格农民耕种田地，为自己种植口粮。他们还以调配纹身的才华闻名，大陆各地市场上的大部分纹身都出自他们之手。
 
-当然，若不提及围绕克罗格种种追求而创作的许多故事、歌曲和艺术作品，对他们的分析便不完整。同伴们大力鼓励年轻克罗格走向世界，完成英雄壮举。这种做法与其说是出于人们通常认为“冒险家”会追求的勇气、荣耀或财富，不如说是源于他们曾为食人魔而招致的不信任。为扭转世人对他们曾为食人魔的固有印象，克罗格致力于通过完成令人惊叹的壮举来树立新的形象。从讲述他们事迹的众多艺术作品来看，他们似乎相当成功。]], "_t")
+当然，若不提及围绕克罗格种种追求而创作的许多故事、歌曲和艺术作品，对他们的分析便不完整。同伴们大力鼓励年轻克罗格走向世界，完成英雄壮举。这种做法与其说是出于人们通常认为“冒险家”会追求的勇气、荣耀或财富，不如说是源于他们曾为食人魔而招致的不信任。为了扭转出身食人魔带来的固有印象，克罗格致力于凭借令人惊叹的功绩树立新的形象。从讲述他们事迹的众多艺术作品来看，他们似乎相当成功。]], "_t")
 t("Loremaster Greynot's Analysis of the Races - Chapter 13 - Drems", "博学者格雷诺特关于种族的调查——第十三章——德瑞姆", "_t")
 t([[Eyal's underground is abundant with strange, and not particularly wholesome, creatures. Many of them are mindless monstrosities, unable to be reasoned with and best left alone. However, perhaps the most unusual of these creatures are the Drem. For the longest time, Drem were presumed to simply be another form of horror which dwelled in Eyal's underground. The recent emergence of thinking Drem, however, has forced many scholars to reassess their race as a whole.
 
@@ -2462,7 +2462,7 @@ t([[We have managed to enter the beast. Alas, we were not prepared for the creat
 
 It seems that it falls to me alone to deal with this creature. Only my entropic power could hope to put an end to it. The density of its fleshling defenders grows and grows as we push our way to the creature's brain. If we destroy that, then this will be over in an instant.]], [[我们成功进入了怪物的身体。可惜，我们没料到这个生物自身也有天然的防御机制。它身体里的肉块和组织活动起来，前来消灭我们。我们呼唤彼方的黑暗，它回应了我们，让蛆虫的肉块在我们眼前枯萎！然而，任凭我们施展力量，肉块仍不断袭来，许多研究员就此丧命。
 
-看来，现在只有我能亲自对付这个怪物了，只有我掌握的熵能力量有战胜它的希望。在我们向怪物大脑的方向前进的时候，那些肉块防御者的数量也越来越多。如果我们能够摧毁怪物的大脑，这一切都会瞬间结束。]], "_t")
+看来，现在只能由我独自对付这个怪物了，唯有我掌握的熵之力才有希望终结它。随着我们一路向怪物大脑推进，那些肉块防御者也越来越密集。只要摧毁它的大脑，这一切便会瞬间结束。]], "_t")
 t("a new threat (3)", "新的威胁（3）", "_t")
 t([[We have been trapped inside the maggot for a few days now. I'm the only one who seems to be still set on destroying this creature. Those that remain here conspire against me. I hear them whisper among themselves. They intend to abandon me and make their way back to the portal, which is surely swarming with defenders by now. Tomorrow, I will goad them into following me for one last charge. We would have a better chance at going for the brain than we would getting back to the portal.
 
