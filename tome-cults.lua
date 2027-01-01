@@ -652,7 +652,7 @@ t("tool", "工具", "entity subtype")
 t("Bizzare Contraption", "奇怪的装置", "entity name")
 t("bizzare contraption", "奇怪的装置", "_t")
 t("This strange device appears to be entirely mechanical in nature, but you cannot understand how any of the components are supposed to work. There does appear to be some sort of metallic grid in its side which sometimes emits strange noises.", "这个奇怪的装置似乎完全由机械构成，但你根本看不懂这些组件是如何运转的。它的侧面似乎有某种金属网格，有时会发出奇怪的声响。", "_t")
-t("10% chance when hit to absorb the whole blow. This effect has a 30 turn cooldown.", "被击中时有10%几率完全吸收此次攻击。该效果有30回合冷却时间。", "_t")
+t("10% chance when hit to absorb the whole blow. This effect has a 30 turn cooldown.", "被击中时有 10% 几率完全吸收此次攻击。该效果有 30 回合冷却时间。", "_t")
 t("The Bizzare Contraption fully absorbs the blow (%0.2f damage absorbed).", "奇怪的装置完全吸收了这次攻击（吸收了 %0.2f 点伤害）。", "logSeen")
 t("#{italic}##LIGHT_GREEN#Enabling protective electromagnetic barrier and real time health monitoring.#{normal}#", "#{italic}##LIGHT_GREEN#已开启保护性电磁屏障和实时健康监测。#{normal}#", "logPlayer")
 t("armor", "护甲", "entity type")
@@ -759,7 +759,7 @@ t("Monolith Armour", "巨石铠甲", "entity name")
 t("black stone armour", "黑色的石头铠甲", "_t")
 t("This 'armour' seems to mostly consist of chunks of a rune etched stone somehow fused with a highly flexible black mesh. The titanic pieces of stone would undoubtedly deflect any blow thrown at you, but you would need obscene strength just to move while wearing this. The glyphs and runes carved into the chunks sometimes light up of their own accord, letting out small bursts of magic.", "这件“护甲”似乎主要由刻满符文的石块构成，以某种未知的方式与极其柔韧的黑色网格融为一体。毫无疑问，厚重的巨石能挡下任何袭向你的打击，但光是穿着它移动就需要惊人的力量。石块上镌刻的符文有时会自行亮起，迸发出小股魔法冲击。", "_t")
 t([[15% chance when hit to shatter reality around you creating rifts to help you (free cast of a Reality Fracture talent, level 4). This effect has a 30 turns cooldown.
-#PURPLE#If your constitution drops below requirement while using it, it is so heavy you will automatically unequip it. Beware.#LAST#]], [[被击中时有15%的几率撕裂周围的现实，在身边创造时空裂隙来帮助你（免费释放一次等级4的实境撕裂）。这个效果的冷却时间为30回合。
+#PURPLE#If your constitution drops below requirement while using it, it is so heavy you will automatically unequip it. Beware.#LAST#]], [[被击中时有 15% 的几率撕裂周围的现实，在身边创造时空裂隙来帮助你（免费释放一次等级 4 的实境撕裂）。这个效果的冷却时间为 30 回合。
 #PURPLE#如果使用期间你的体质值降到装备需求以下，它会因为太重而被自动卸下。要小心。#LAST#]], "_t")
 t("#LIGHT_RED#Your %s is too heavy to carry with your punny constitution anymore. You remove it.", "#LIGHT_RED#你的体质已不足以穿戴沉重的%s，你将它卸下了。", "logPlayer")
 t("Fanged Collar", "利牙项环", "entity name")
@@ -831,7 +831,7 @@ t("%s activates %s %s!", "%s激活了%s%s！", "logSeen")
 t("Seeds of the Black Tree", "黑色树之种", "entity name")
 t("corrupt stone", "被污染的石头", "_t")
 t("This writhing mass of tentacles appears to have infested a mindstar, creating some bizarre fusion between natural and unnatural. The once clear gem now seems more like a shard of black obsidian with tentacles striking out from it like whips. You do not want to think of the implications of this horror being able to fuse with Nature itself.", "这团扭曲的触手似乎寄生在了一块灵晶上，在自然与非自然之间形成了一种奇异的融合。曾经清澈的宝石现在看起来更像一块黑曜石碎片，触手从中向外抽击，宛如鞭子一般。你不愿去细想：恐魔竟能与自然本身融合，这意味着什么。", "_t")
-t("15% chance to cast Tendrils Eruption level 3 on your target", "15%几率对目标施放等级3的触手地狱", "_t")
+t("15% chance to cast Tendrils Eruption level 3 on your target", "15% 几率对目标施放等级 3 的触手地狱", "_t")
 -- untranslated text
 --[==[
 t("%s: \"%s\"", "%s: \"%s\"", "tformat")
@@ -4223,9 +4223,9 @@ t("A large crown, part metallic part glass that radiates with psionic powers.", 
 t("It can be used without being worn.", "不必装备也可以使用。", "_t")
 t("sense the presence of unique objects", "感知神器的存在", "_t")
 t("#GREY#You sense no unique items on the floor.", "#GREY#你没有感知到地上有神器。", "log")
-t("#GOLD#You sense %d unique item(s) on the floor.", "#GOLD#你感知到地上有%d件神器。", "log")
+t("#GOLD#You sense %d unique item(s) on the floor.", "#GOLD#你感知到地上有 %d 件神器。", "log")
 t("#GREY#You sense no unique items on creatures.", "#GREY#你没有感知到生物身上有神器。", "log")
-t("#GOLD#You sense %d unique item(s) on creatures.", "#GOLD#你感知到生物身上有%d件神器。", "log")
+t("#GOLD#You sense %d unique item(s) on creatures.", "#GOLD#你感知到生物身上有 %d 件神器。", "log")
 -- untranslated text
 --[==[
 t(".", ".", "_t")
