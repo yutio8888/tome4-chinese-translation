@@ -80,8 +80,8 @@ This is all optional, you are not forced to use this feature at all, but the dev
 
 马基·埃亚尔的传说是一个#{bold}#单人游戏#{normal}#，但也提供了丰富的在线功能，可以增强你的游戏体验，并让你和游戏社区建立联系：
 * 在多台电脑上游玩，而不需要复制游戏解锁和成就。
-* 与其他玩家在游戏内聊天，寻求建议，分享难忘的时刻…
-* 记录你的击杀数量，死亡次数，以及玩得最多的职业…
+* 与其他玩家在游戏内聊天，寻求建议，分享难忘的时刻……
+* 记录你的击杀数量，死亡次数，以及玩得最多的职业……
 * 用有趣的统计数据帮你打磨自己的游戏风格
 * 在游戏里直接安装官方扩展包和第三方插件，免去手动安装的麻烦
 * 如果你购买了游戏或是在 https://te4.org/ 上进行了捐助，就可以获得购买者/捐赠者独享权益
@@ -89,14 +89,14 @@ This is all optional, you are not forced to use this feature at all, but the dev
 
 你也会获得一个 #LIGHT_BLUE#https://te4.org/#LAST# 上的用户页面，可以用来向你的朋友炫耀。
 这一切都是可选的，你可以自愿使用或者关闭这些功能。如果你愿意开启它们，开发者会感谢你的，因为这会让平衡调整变得更简单。]], "_t")
-t("Logging in...", "登录中…", "_t")
-t("Please wait...", "请等待…", "_t")
+t("Logging in...", "登录中……", "_t")
+t("Please wait...", "请稍候……", "_t")
 t("Profile logged in!", "账户登录成功！", "_t")
 t("Your online profile is now active. Have fun!", "你的在线账户已可用。玩得开心！", "_t")
 t("Login failed!", "登录失败！", "_t")
 t("Check your login and password or try again in in a few moments.", "请确认你的用户名和密码，或在几分钟后再试。", "_t")
-t("Registering...", "正在注册…", "_t")
-t("Registering on https://te4.org/, please wait...", "正在 https://te4.org/ 上注册，请稍候…", "_t")
+t("Registering...", "正在注册……", "_t")
+t("Registering on https://te4.org/, please wait...", "正在 https://te4.org/ 上注册，请稍候……", "_t")
 t("Logged in!", "登录成功！", "_t")
 t("Profile created!", "账户创建成功！", "_t")
 t("Profile creation failed!", "账户创建失败！", "_t")
@@ -233,7 +233,7 @@ t("Configure Addons", "设置插件", "_t")
 t("You can get new addons at #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", "你可以在以下页面获取新插件：#LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
 t(" and #LIGHT_BLUE##{underline}#Te4.org DLCs#{normal}#", " 和 #LIGHT_BLUE##{underline}#Te4.org DLC页面#{normal}#", "_t")
 t("You can get new addons on #LIGHT_BLUE##{underline}#Steam Workshop#{normal}#", "你可以在以下页面获取新插件：#LIGHT_BLUE##{underline}#Steam 创意工坊#{normal}#", "_t")
-t(", #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", ", #LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
+t(", #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", "、#LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
 t("Show incompatible", "显示不兼容版本", "_t")
 t("Auto-update on start", "启动时自动更新", "_t")
 t("Game Module", "游戏模组", "_t")
@@ -444,8 +444,8 @@ t("Username", "用户名", "_t")
 t("Your username is too short", "你的用户名过短", "_t")
 t("Password", "密码", "_t")
 t("Your password is too short", "你的密码过短", "_t")
-t("Login...", "登录中…", "_t")
-t("Logging in your account, please wait...", "正在登录账户，请稍候…", "_t")
+t("Login...", "登录中……", "_t")
+t("Logging in your account, please wait...", "正在登录账户，请稍候……", "_t")
 t("Steam client not found.", "找不到Steam客户端。", "_t")
 -- untranslated text
 --[==[
@@ -531,8 +531,8 @@ t("Email", "邮箱", "_t")
 t("Your email does not look right.", "你的邮件地址有问题。", "_t")
 t("Age Check", "年龄确认", "_t")
 t("You need to be 16 years old or more or to have parental authorization to play this game.", "你需要年满16岁，或获得家长许可，才可以游玩本游戏。", "_t")
-t("Registering...", "正在注册…", "_t")
-t("Registering on https://te4.org/, please wait...", "正在 https://te4.org/ 上注册，请稍候…", "_t")
+t("Registering...", "正在注册……", "_t")
+t("Registering on https://te4.org/, please wait...", "正在 https://te4.org/ 上注册，请稍候……", "_t")
 t("Steam client not found.", "找不到Steam客户端。", "_t")
 t("Error", "错误", "_t")
 t("Username or Email already taken, please select an other one.", "用户名或邮件地址已被使用，请另选一个。", "_t")

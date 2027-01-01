@@ -8230,7 +8230,7 @@ t("This parchment contains some lore.", "这张卷轴上记载着一些手札。
 t("time-warped paper scrap", "被时间扭曲的纸片", "_t")
 t("It came a long way away!", "它远道而来！", "_t")
 t("#LIGHT_BLUE#Spacetime shudders for an instant as a note falls out from a different timeline!", "#LIGHT_BLUE#时空骤然震颤了一瞬，一张纸条从另一条时间线掉落出来！", "saySimple")
-t("You gain %0.2f gold from the melting of %s.", "你回收了%s，获得了%0.2f金币。", "log", {2,1})
+t("You gain %0.2f gold from the melting of %s.", "你回收了%s，获得了 %0.2f 金币。", "log", {2,1})
 t("When you close the inventory window, all items in the APE will be melted.", "关闭物品栏时，提取仪内的所有物品都会被分解。", "_t")
 t("melt down", "融解", "_t")
 -- untranslated text

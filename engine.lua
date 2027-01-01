@@ -328,7 +328,7 @@ t("Use purchased", "使用已购买物品", "_t")
 ------------------------------------------------
 section "engine/engine/ActorsSeenDisplay.lua"
 
-t("%s (%d)#WHITE#; distance [%s]", "%s (%d)#WHITE#; 距离 [%s]", "tformat")
+t("%s (%d)#WHITE#; distance [%s]", "%s (%d)#WHITE#；距离 [%s]", "tformat")
 
 ------------------------------------------------
 section "engine/engine/Birther.lua"
@@ -363,7 +363,7 @@ t("???", "???", "_t")
 --]==]
 
 -- old translated text
-t("following chain...", "追踪链接…", "log")
+t("following chain...", "追踪链接……", "log")
 
 ------------------------------------------------
 section "engine/engine/DebugConsole.lua"
@@ -465,8 +465,8 @@ t("nothing to update", "无需更新", "_t")
 t("unknown error", "未知错误", "_t")
 t("Registering character", "正在注册角色", "_t")
 t("Character is being registered on https://te4.org/", "正在注册角色到 https://te4.org/", "_t")
-t("Retrieving data from the server", "正在从服务端拉取数据…", "_t")
-t("Retrieving...", "正在拉取…", "_t")
+t("Retrieving data from the server", "正在从服务端拉取数据……", "_t")
+t("Retrieving...", "正在拉取……", "_t")
 
 ------------------------------------------------
 section "engine/engine/Quest.lua"
@@ -480,32 +480,32 @@ t("failed", "失败", "_t")
 section "engine/engine/Savefile.lua"
 
 t("Saving world", "正在保存世界", "_t")
-t("Please wait while saving the world...", "正在保存世界，请稍候…", "_t")
+t("Please wait while saving the world...", "正在保存世界，请稍候……", "_t")
 t("Saving game", "正在保存游戏", "_t")
-t("Please wait while saving the game...", "正在保存游戏，请稍候…", "_t")
+t("Please wait while saving the game...", "正在保存游戏，请稍候……", "_t")
 t("Saving zone", "正在保存地图", "_t")
-t("Please wait while saving the zone...", "正在保存地图，请稍候…", "_t")
+t("Please wait while saving the zone...", "正在保存地图，请稍候……", "_t")
 t("Saving level", "正在保存楼层", "_t")
-t("Please wait while saving the level...", "正在保存楼层，请稍候…", "_t")
+t("Please wait while saving the level...", "正在保存楼层，请稍候……", "_t")
 t("Saving entity", "正在保存实体", "_t")
-t("Please wait while saving the entity...", "正在保存实体，请稍候…", "_t")
+t("Please wait while saving the entity...", "正在保存实体，请稍候……", "_t")
 t("Loading world", "正在读取世界", "_t")
-t("Please wait while loading the world...", "正在读取世界，请稍候…", "_t")
+t("Please wait while loading the world...", "正在读取世界，请稍候……", "_t")
 t("Loading game", "正在读取游戏", "_t")
-t("Please wait while loading the game...", "正在读取游戏，请稍候…", "_t")
+t("Please wait while loading the game...", "正在读取游戏，请稍候……", "_t")
 t("Loading zone", "正在读取地图", "_t")
-t("Please wait while loading the zone...", "正在读取地图，请稍候…", "_t")
+t("Please wait while loading the zone...", "正在读取地图，请稍候……", "_t")
 t("Loading level", "正在读取楼层", "_t")
-t("Please wait while loading the level...", "正在读取楼层，请稍候…", "_t")
+t("Please wait while loading the level...", "正在读取楼层，请稍候……", "_t")
 t("Loading entity", "正在读取实体", "_t")
-t("Please wait while loading the entity...", "正在读取实体，请稍候…", "_t")
+t("Please wait while loading the entity...", "正在读取实体，请稍候……", "_t")
 
 ------------------------------------------------
 section "engine/engine/SavefilePipe.lua"
 
 t("Saving done.", "保存完毕。", "log")
-t("Saving...", "正在保存…", "_t")
-t("Please wait while saving...", "正在保存，请稍候…", "_t")
+t("Saving...", "正在保存……", "_t")
+t("Please wait while saving...", "正在保存，请稍候……", "_t")
 
 ------------------------------------------------
 section "engine/engine/Store.lua"
@@ -554,8 +554,8 @@ t("#{italic}#Left channel#{normal}#", "#{italic}#已退出频道#{normal}#", "_t
 t("#{italic}##FIREBRICK#has joined the channel#{normal}#", "#{italic}##FIREBRICK#已加入频道#{normal}#", "_t")
 t("#{italic}##FIREBRICK#has left the channel#{normal}#", "#{italic}##FIREBRICK#已退出频道#{normal}#", "_t")
 t("#CRIMSON#You are not subscribed to any channel, you can change that in the game options.#LAST#", "#CRIMSON#你尚未订阅任何频道，可在游戏设置中更改此选项。#LAST#", "log")
-t("Requesting...", "正在请求…", "_t")
-t("Requesting user info...", "正在请求用户信息…", "_t")
+t("Requesting...", "正在请求……", "_t")
+t("Requesting user info...", "正在请求用户信息……", "_t")
 t("Error", "错误", "_t")
 t("The server does not know about this player.", "服务器里没有这个玩家。", "_t")
 
@@ -612,7 +612,7 @@ section "engine/engine/dialogs/ChatIgnores.lua"
 
 t("Chat ignore list", "聊天屏蔽列表", "_t")
 t("Stop ignoring", "停止屏蔽", "_t")
-t("Really stop ignoring: %s", "确定要取消屏蔽 %s 吗", "tformat")
+t("Really stop ignoring: %s", "确定要取消屏蔽 %s 吗？", "tformat")
 t("Click a user to stop ignoring her/his messages.", "点击用户即可取消屏蔽其消息。", "_t")
 
 ------------------------------------------------
@@ -708,10 +708,10 @@ t("", "", "_t")
 section "engine/engine/dialogs/KeyBinder.lua"
 
 t("Key bindings", "按键绑定", "_t")
-t("      Press a key (escape to cancel, backspace to remove) for: %s", "      请按键（Esc 键取消，退格键删除）以绑定 %s 的键位", "tformat")
+t("      Press a key (escape to cancel, backspace to remove) for: %s", "      请按键（Esc 键取消，退格键删除）以绑定键位：%s", "tformat")
 t("Bind key", "绑定键位", "_t")
 t("Bind alternate key", "绑定替代键位", "_t")
-t("Make gesture (using right mouse button) or type it (or escape) for: %s", "请用鼠标右键画出手势，或直接输入（按 ESC 取消），为 %s 绑定手势", "tformat")
+t("Make gesture (using right mouse button) or type it (or escape) for: %s", "请用鼠标右键画出手势，或直接输入（按 Esc 键取消）以绑定手势：%s", "tformat")
 t("Gesture", "鼠标手势", "_t")
 
 ------------------------------------------------
@@ -757,7 +757,7 @@ t("Category", "分类", "_t")
 t("Enc.", "负重", "_t")
 t("Equipment", "装备", "_t")
 t("Hotkey %s assigned", "快捷键 %s 已绑定", "tformat")
-t("%s assigned to hotkey %s", "%s 已绑定到快捷键 %s", "tformat")
+t("%s assigned to hotkey %s", "%s已绑定到快捷键 %s", "tformat")
 -- untranslated text
 --[==[
 t("", "", "_t")
@@ -910,7 +910,7 @@ Check out the keybinding screen in the game menu to bind hotkeys to a key (defau
 t("Talent", "技能", "_t")
 t("Status", "状态", "_t")
 t("Hotkey %s assigned", "快捷键 %s 已绑定", "tformat")
-t("%s assigned to hotkey %s", "%s 已绑定到快捷键 %s", "tformat")
+t("%s assigned to hotkey %s", "%s已绑定到快捷键 %s", "tformat")
 -- untranslated text
 --[==[
 t("", "", "_t")
@@ -1108,7 +1108,7 @@ t([[For every donations you've ever made you have earned voratun coins. These ca
 #GOLD##{italic}#Thanks for your support, every little bit helps the game survive for years on!#{normal}#]], [[你的每一笔捐赠都会获得沃瑞钽硬币，可用于购买扩展包或在线商店中的商品。这里显示的是你剩余的硬币数量；如果购买总额低于此数值，购买会立即生效，否则你需要先追加捐赠。
 #GOLD##{italic}#感谢你的支持，每一分助力都能让这款游戏长久延续下去！#{normal}#]], "_t")
 t("%s #GOLD#Online Store#LAST#", "%s #GOLD#在线商店#LAST#", "tformat")
-t("#YELLOW#-- connecting to server... --", "#YELLOW#-- 正在连接到服务器… --", "_t")
+t("#YELLOW#-- connecting to server... --", "#YELLOW#-- 正在连接到服务器…… --", "_t")
 t("Purchase", "购买", "_t")
 t("Name", "名称", "_t")
 t("Price", "价格", "_t")
@@ -1146,7 +1146,7 @@ t("Steam Overlay should appear, if it does not please make sure it you have not 
 t("Finalizing transaction with Steam servers...", "正在完成与 Steam 服务器的交易……", "_t")
 t("Payment refused, you have not been billed.", "付款被拒绝，你未被扣款。", "_t")
 t("Connecting to server", "正在连接到服务器", "_t")
-t("Please wait...", "请等待…", "_t")
+t("Please wait...", "请稍候……", "_t")
 t("You have enough coins to instantly purchase those options. Confirm?", "你拥有足够的硬币来完成购买。确定购买吗？", "_t")
 t("Cancel", "取消", "_t")
 t("You need %s more coins to purchase those options. Do you want to go to the donation page now?", "你还需要 %s 枚硬币才能完成购买。是否立即前往捐赠页面？", "tformat")
@@ -1170,7 +1170,7 @@ t("#{bold}##GOLD#Vault Space#WHITE##{normal}#: Once purchased your vault space i
 section "engine/engine/dialogs/microtxn/UsePurchased.lua"
 
 t("%s #GOLD#Purchased Options#LAST#", "%s #GOLD#已购买的选项#LAST#", "tformat")
-t("#YELLOW#-- connecting to server... --", "#YELLOW#-- 正在连接到服务器… --", "_t")
+t("#YELLOW#-- connecting to server... --", "#YELLOW#-- 正在连接到服务器…… --", "_t")
 t("Name", "名称", "_t")
 t("Available", "可用", "_t")
 t("Please use purchased options when not on the worldmap.", "请不要在世界地图上使用已购买的选项。", "_t")
@@ -1267,8 +1267,8 @@ t("Tactical display enabled. Press shift+'t' to disable.", "战术视图启用�
 ------------------------------------------------
 section "engine/engine/interface/ObjectActivable.lua"
 
-t("It can be used to %s, with %d charges out of %d.", "可以用于 %s，剩余 %d 次充能，共 %d 次。", "tformat")
-t("It can be used to %s, costing %d power out of %d/%d.", "可以用于 %s，消耗 %d 点能量（当前 %d/%d）。", "tformat")
+t("It can be used to %s, with %d charges out of %d.", "可以用于%s，剩余 %d 次充能，共 %d 次。", "tformat")
+t("It can be used to %s, costing %d power out of %d/%d.", "可以用于%s，消耗 %d 点能量（当前 %d/%d）。", "tformat")
 t("It can be used to activate talent: %s (level %d).", "可以用于激活技能：%s（等级 %d）。", "tformat")
 t("It can be used to activate talent: %s (level %d), costing %d power out of %d/%d.", "可以用于激活技能：%s（等级 %d），消耗 %d 点能量（当前 %d/%d）。", "tformat")
 t("%s is still recharging.", "%s还在充能。", "logPlayer")
@@ -1299,9 +1299,9 @@ section "engine/engine/interface/PlayerRest.lua"
 
 t("resting", "休息", "_t")
 t("rested", "休息了", "_t")
-t("%s...", "%s中…", "tformat")
+t("%s...", "%s……", "tformat")
 t("You are %s, press Enter to stop.", "你正在%s，请按回车键停止。", "tformat")
-t("%s starts...", "%s开始了…", "log")
+t("%s starts...", "%s开始了……", "log")
 t("%s for %d turns (stop reason: %s).", "%s%d回合（停止原因：%s）。", "log")
 t("%s for %d turns.", "%s%d回合。", "log")
 
@@ -1310,7 +1310,7 @@ section "engine/engine/interface/PlayerRun.lua"
 
 t("Running...", "跑步中……", "_t")
 t("You are running, press Enter to stop.", "你正在奔跑，请按回车键停止。", "_t")
-t("You don't see how to get there...", "你不知道怎么到达那里…", "logPlayer")
+t("You don't see how to get there...", "你不知道怎么到达那里……", "logPlayer")
 t("You are running, press any key to stop.", "你正在奔跑，请按任意键停止。", "_t")
 t("didn't move", "没有移动", "_t")
 t("trap spotted", "发现陷阱", "_t")
@@ -1494,8 +1494,8 @@ This is all optional, you are not forced to use this feature at all, but the dev
 
 马基·埃亚尔的传说是一个#{bold}#单人游戏#{normal}#，但也提供了丰富的在线功能，可以增强你的游戏体验，并让你和游戏社区建立联系：
 * 在多台电脑上游玩，而不需要复制游戏解锁和成就。
-* 与其他玩家在游戏内聊天，寻求建议，分享难忘的时刻…
-* 记录你的击杀数量，死亡次数，以及玩得最多的职业…
+* 与其他玩家在游戏内聊天，寻求建议，分享难忘的时刻……
+* 记录你的击杀数量，死亡次数，以及玩得最多的职业……
 * 用有趣的统计数据帮你打磨自己的游戏风格
 * 在游戏里直接安装官方扩展包和第三方插件，免去手动安装的麻烦
 * 如果你购买了游戏或是在 https://te4.org/ 上进行了捐助，就可以获得购买者/捐赠者独享权益
@@ -1503,14 +1503,14 @@ This is all optional, you are not forced to use this feature at all, but the dev
 
 你也会获得一个 #LIGHT_BLUE#https://te4.org/#LAST# 上的用户页面，可以用来向你的朋友炫耀。
 这一切都是可选的，你可以自愿使用或者关闭这些功能。如果你愿意开启它们，开发者会感谢你的，因为这会让平衡调整变得更简单。]], "_t")
-t("Logging in...", "登录中…", "_t")
-t("Please wait...", "请等待…", "_t")
+t("Logging in...", "登录中……", "_t")
+t("Please wait...", "请稍候……", "_t")
 t("Profile logged in!", "账户登录成功！", "_t")
 t("Your online profile is now active. Have fun!", "你的在线账户已可用。玩得开心！", "_t")
 t("Login failed!", "登录失败！", "_t")
 t("Check your login and password or try again in in a few moments.", "请确认你的用户名和密码，或在几分钟后再试。", "_t")
-t("Registering...", "正在注册…", "_t")
-t("Registering on https://te4.org/, please wait...", "正在 https://te4.org/ 上注册，请稍候…", "_t")
+t("Registering...", "正在注册……", "_t")
+t("Registering on https://te4.org/, please wait...", "正在 https://te4.org/ 上注册，请稍候……", "_t")
 t("Logged in!", "登录成功！", "_t")
 t("Profile created!", "账户创建成功！", "_t")
 t("Profile creation failed!", "账户创建失败！", "_t")
@@ -1647,7 +1647,7 @@ t("Configure Addons", "设置插件", "_t")
 t("You can get new addons at #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", "你可以在以下页面获取新插件：#LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
 t(" and #LIGHT_BLUE##{underline}#Te4.org DLCs#{normal}#", " 和 #LIGHT_BLUE##{underline}#Te4.org DLC页面#{normal}#", "_t")
 t("You can get new addons on #LIGHT_BLUE##{underline}#Steam Workshop#{normal}#", "你可以在以下页面获取新插件：#LIGHT_BLUE##{underline}#Steam 创意工坊#{normal}#", "_t")
-t(", #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", ", #LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
+t(", #LIGHT_BLUE##{underline}#Te4.org Addons#{normal}#", "、#LIGHT_BLUE##{underline}#Te4.org 插件页面#{normal}#", "_t")
 t("Show incompatible", "显示不兼容版本", "_t")
 t("Auto-update on start", "启动时自动更新", "_t")
 t("Game Module", "游戏模组", "_t")
@@ -1858,8 +1858,8 @@ t("Username", "用户名", "_t")
 t("Your username is too short", "你的用户名过短", "_t")
 t("Password", "密码", "_t")
 t("Your password is too short", "你的密码过短", "_t")
-t("Login...", "登录中…", "_t")
-t("Logging in your account, please wait...", "正在登录账户，请稍候…", "_t")
+t("Login...", "登录中……", "_t")
+t("Logging in your account, please wait...", "正在登录账户，请稍候……", "_t")
 t("Steam client not found.", "找不到Steam客户端。", "_t")
 -- untranslated text
 --[==[
@@ -1945,8 +1945,8 @@ t("Email", "邮箱", "_t")
 t("Your email does not look right.", "你的邮件地址有问题。", "_t")
 t("Age Check", "年龄确认", "_t")
 t("You need to be 16 years old or more or to have parental authorization to play this game.", "你需要年满16岁，或获得家长许可，才可以游玩本游戏。", "_t")
-t("Registering...", "正在注册…", "_t")
-t("Registering on https://te4.org/, please wait...", "正在 https://te4.org/ 上注册，请稍候…", "_t")
+t("Registering...", "正在注册……", "_t")
+t("Registering on https://te4.org/, please wait...", "正在 https://te4.org/ 上注册，请稍候……", "_t")
 t("Steam client not found.", "找不到Steam客户端。", "_t")
 t("Error", "错误", "_t")
 t("Username or Email already taken, please select an other one.", "用户名或邮件地址已被使用，请另选一个。", "_t")

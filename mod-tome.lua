@@ -106,7 +106,7 @@ t("#VIOLET#Following build order %s; learning talent %s.", "#VIOLET#遵循加点
 t("You are asleep and unable to move!", "你睡着了无法移动！", "logPlayer")
 t("You are unable to move!", "你无法移动！", "logPlayer")
 t("#F53CBE#Your movements fuel your rampage! (+1 duration)", "#F53CBE#移动助长了你的暴走！（持续时间+1）", "logPlayer")
-t("#LIGHT_RED#Your %s is immune to the teleportation and drops to the floor!", "#LIGHT_RED#你的 %s 免疫传送而掉落到了地上！", "logPlayer")
+t("#LIGHT_RED#Your %s is immune to the teleportation and drops to the floor!", "#LIGHT_RED#你的%s免疫传送而掉落到了地上！", "logPlayer")
 t("teleported", "被传送", "_t")
 t("#CADET_BLUE#You notice a trap (%s)!", "#CADET_BLUE#你发现了一个陷阱（%s）！", "logPlayer")
 t("normal", "普通", "_t")
@@ -276,7 +276,7 @@ t("You do not have enough feedback to use %s.", "你的反馈值不足，无法�
 t("You do not have enough fortress energy to use %s.", "你的堡垒能量不足，无法使用%s。", "logPlayer")
 t("You have too much %s to use %s.", "你的%s过高，无法使用%s。", "logPlayer")
 t("You do not have enough %s to use %s.", "你没有足够的%s来施展%s。", "logPlayer")
-t("You fail to use %s due to your equilibrium!", "由于你的失衡值过高，你未能使用 %s！", "logPlayer")
+t("You fail to use %s due to your equilibrium!", "由于你的失衡值过高，你未能使用%s！", "logPlayer")
 t("%s's %s has been disrupted by #ORCHID#anti-magic forces#LAST#!", "%s的%s被#ORCHID#反魔法力量#LAST#打断了！", "logSeen")
 t("%s's %s has been disrupted by #ORCHID#anti-nature forces#LAST#!", "%s的%s被#ORCHID#反自然力量#LAST#打断了！", "logSeen")
 t("%s's %s has been disrupted by #ORCHID#anti-psionic forces#LAST#!", "%s的%s被#ORCHID#反灵能力量#LAST#打断了！", "logSeen")
@@ -289,7 +289,7 @@ t("deactivates", "关闭了", "_t")
 t("activates", "启用了", "_t")
 t("%s casts #{bold}#%s%s.#{normal}##LAST#", "%s施放了#{bold}#%s%s。#{normal}##LAST#", "logSeen")
 t("%s uses #{bold}#%s%s.#{normal}##LAST#", "%s使用了#{bold}#%s%s。#{normal}##LAST#", "logSeen")
-t("%s talent '%s%s' is disrupted by the mind parasite.", "%s的技能'%s%s'被精神寄生虫干扰。", "logSeen")
+t("%s talent '%s%s' is disrupted by the mind parasite.", "%s的技能“%s%s”被精神寄生虫干扰。", "logSeen")
 t("Effective talent level: ", "有效技能等级：", "_t")
 t("Use mode: ", "使用模式：", "_t")
 t("Passive", "被动技能", "_t")
@@ -311,7 +311,7 @@ t("melee/personal", "近战/自身", "_t")
 t("%sCooldown: ", "%s冷却时间：", "tformat")
 t("Fixed ", "固定", "_t")
 t("Travel Speed: ", "飞行速度：", "_t")
-t("%d%% of base", "%d%%基础速度", "tformat")
+t("%d%% of base", "%d%% 基础速度", "tformat")
 t("instantaneous", "瞬间", "_t")
 t("Full Turn", "完整回合", "_t")
 t("Instant (#LIGHT_GREEN#0%#LAST# of a turn)", "瞬间（#LIGHT_GREEN#0%#LAST#回合）", "_t")
@@ -341,7 +341,7 @@ t([[%s:
 %s
  你确认吗？]], "tformat")
 t("Automatic use disabled", "自动使用已关闭", "_t")
-t("%s will not be automatically used.", "%s 不会被自动使用。", "tformat")
+t("%s will not be automatically used.", "%s不会被自动使用。", "tformat")
 t("%s resists the dispelling of %s!", "%s抵抗了对%s的解除！", "logSeen")
 t("#LIGHT_RED#%s starts suffocating to death!", "#LIGHT_RED#%s开始窒息！", "logSeen")
 t("Physical save", "物理豁免", "_t")
@@ -456,7 +456,7 @@ t("Welcome to #LIGHT_BLUE#Tales of Maj'Eyal", "欢迎来到#LIGHT_BLUE#马基·�
 t([[%s the level %d %s %s.
 Difficulty: %s / %s
 Campaign: %s
-Exploring level %s of %s.]], [[%s 等级%d，%s %s。
+Exploring level %s of %s.]], [[%s，等级 %d，%s %s。
 难度：%s / %s
 战役：%s
 正在探索%s第 %s 层。]], "tformat", {1,2,3,4,5,6,7,9,8})
@@ -476,10 +476,10 @@ t("Log the problem, Stay: level %s of %s", "记录问题并停留：第%s层（%
 t("Debug the problem (move to the failed zone/level)", "调试问题（进入失败的地图/楼层）", "_t")
 t("Information logged", "信息已记录。", "_t")
 t("Information on the failed zone and level dumped to the log file.", "生成失败的地图和楼层信息已输出到日志文件。", "_t")
-t("The game could not generate level %s of %s after %s attempts. What do you want to do?", "经过 %s 次尝试后，游戏仍未能生成 %s 的第 %s 层。你想怎么做？", "tformat", {3,2,1})
+t("The game could not generate level %s of %s after %s attempts. What do you want to do?", "经过 %s 次尝试后，游戏仍未能生成%s的第 %s 层。你想怎么做？", "tformat", {3,2,1})
 t("Level Generation Failure", "楼层生成失败", "_t")
 t("Loading level", "正在读取楼层", "_t")
-t("Please wait while loading the level...", "正在读取楼层，请稍候…", "_t")
+t("Please wait while loading the level...", "正在读取楼层，请稍候……", "_t")
 t("Easy!", "小菜一碟！", "_t")
 t("This zone is so easy for you that you can stroll to the last area with ease.", "这个地下城对你来说过于简单，你可以闲庭信步，直达最后一层。", "_t")
 t("Stroll", "闲庭信步", "_t")
@@ -489,8 +489,8 @@ t("You feel mildly anxious, and walk with caution.", "你感到稍微有点不�
 t("You feel very confident walking into this place.", "你充满自信地进入了这个区域。", "_t")
 t("You stride into this area without a second thought, while stifling a yawn. You feel your time might be better spent elsewhere.", "你毫不犹豫地大步走进这片区域，强忍住一个哈欠，觉得待在这里不过是浪费时间，不如去别处看看。", "_t")
 t("Chronomancy", "时空", "_t")
-t("Folding the space time structure...", "正在折叠时空的结构…", "_t")
-t("Unfolding the space time structure...", "正在恢复时空的结构…", "_t")
+t("Folding the space time structure...", "正在折叠时空的结构……", "_t")
+t("Unfolding the space time structure...", "正在恢复时空的结构……", "_t")
 t("the great unknown", "未知之地", "_t")
 t("something", "某物", "_t")
 t("unknown", "未知", "entity name")
@@ -530,15 +530,15 @@ t("Tales of Maj'Eyal Lore", "马基·埃亚尔的传说手札", "_t")
 t("Show ingredients", "显示材料", "_t")
 t("Character Sheet", "角色信息面板", "_t")
 t("Game Options", "游戏选项", "_t")
-t("Looking around... (direction keys to select interesting things, shift+direction keys to move freely)", "正在观察四周…（按方向键切换值得关注的目标，按 Shift+方向键自由移动）", "log")
+t("Looking around... (direction keys to select interesting things, shift+direction keys to move freely)", "正在观察四周……（按方向键切换值得关注的目标，按 Shift+方向键自由移动）", "log")
 t("Movement Mode: #LIGHT_GREEN#Default#LAST#.", "移动模式：#LIGHT_GREEN#默认#LAST#。", "log")
 t("Movement Mode: #LIGHT_RED#Passive#LAST#.", "移动模式：#LIGHT_RED#被动#LAST#。", "log")
-t("#GOLD#CHEAT MOVE ACTOR %s: ctrl+shift+alt+right click on an empty map spot to move it", "#GOLD#作弊移动角色 %s：Ctrl+Shift+Alt+右键点击地图上的空白位置来移动它", "log")
+t("#GOLD#CHEAT MOVE ACTOR %s: ctrl+shift+alt+right click on an empty map spot to move it", "#GOLD#作弊移动角色%s：Ctrl+Shift+Alt+右键点击地图上的空白位置来移动它", "log")
 t("quitting", "正在退出", "_t")
 t("Save and go back to main menu?", "保存并返回主菜单？", "_t")
 t("Save and exit game?", "保存并退出游戏？", "_t")
 t("saving", "正在保存", "_t")
-t("Saving game...", "保存游戏…", "log")
+t("Saving game...", "保存游戏……", "log")
 t("#ANTIQUE_WHITE#Splash screen unlocked: #GOLD#%s", "#ANTIQUE_WHITE#游戏启动画面已解锁：#GOLD#%s", "log")
 -- untranslated text
 --[==[
@@ -716,8 +716,8 @@ t("%0.2f %s", "%0.2f%s", "tformat")
 t("%s%0.2f/turn", "%s%0.2f/回合", "tformat")
 t("%s, %s apr", "%s，%s 护甲穿透", "tformat")
 t("%d/%d, %s, %s apr", "%d/%d，%s，%s 护甲穿透", "tformat")
-t("%s, %d apr, %s damage", "%s，%d 护甲穿透，%s 伤害", "tformat")
-t("%s, %d apr, %s element", "%s，%d 护甲穿透，%s 元素", "tformat")
+t("%s, %d apr, %s damage", "%s，%d 护甲穿透，%s伤害", "tformat")
+t("%s, %d apr, %s element", "%s，%d 护甲穿透，%s元素", "tformat")
 t("%s, %s block", "%s，%s 格挡", "tformat")
 t("%s block", "%s 格挡", "tformat")
 t("%s def, %s armour", "%s 闪避，%s 护甲", "tformat")
@@ -728,13 +728,13 @@ t(" [power %d]", " [强度 %d]", "tformat")
 t(" (%d/%d cooldown)", " (%d/%d 冷却)", "tformat")
 t(" (%d cooldown)", " (%d 冷却)", "tformat")
 t("object", "物品", "_t")
-t("%s, %sspecial#LAST#", "%s, %s特殊#LAST#", "tformat")
-t("%s, %sego#LAST#", "%s, %s词缀#LAST#", "tformat")
+t("%s, %sspecial#LAST#", "%s，%s特殊#LAST#", "tformat")
+t("%s, %sego#LAST#", "%s，%s词缀#LAST#", "tformat")
 t("Accuracy bonus: ", "命中加成：", "_t")
-t(" crit mult (max 40%)", " 暴击伤害（最大40%）", "_t")
-t(" crit chance (max 25%)", " 暴击率（最大25%）", "_t")
-t(" base dam (max 20%)", " 基础伤害（最大20%）", "_t")
-t(" proc dam (max 200%)", " 触发伤害（最大200%）", "_t")
+t(" crit mult (max 40%)", " 暴击伤害（最大 40%）", "_t")
+t(" crit chance (max 25%)", " 暴击率（最大 25%）", "_t")
+t(" base dam (max 20%)", " 基础伤害（最大 20%）", "_t")
+t(" proc dam (max 200%)", " 触发伤害（最大 200%）", "_t")
 t(" APR (max 50%)", " 护甲穿透（最大 50%）", "_t")
 t("%d%% %s", "%d%%%s", "tformat")
 t("Power: %3d%% (%s)  Range: %.1fx (%s)", "威力：%3d%% (%s)  浮动：%.1fx (%s)", "tformat")
@@ -988,7 +988,7 @@ t("Talent on hit(spell): %s (%d%% chance level %d).", "法术命中时释放技�
 t("Talent on hit(nature): %s (%d%% chance level %d).", "自然系技能命中时释放技能：%s（%d%% 几率，等级 %d）。", "tformat")
 t("Talent on hit(mindpower): %s (%d%% chance level %d).", "精神系技能命中时释放技能：%s（%d%% 几率，等级 %d）。", "tformat")
 t("Activating this item is instant.", "使用该物品为瞬发。", "_t")
-t("It can be used to %s, with %d charges out of %d.", "可以用于 %s，剩余 %d 次充能，共 %d 次。", "tformat")
+t("It can be used to %s, with %d charges out of %d.", "可以用于%s，剩余 %d 次充能，共 %d 次。", "tformat")
 t("all charms", "所有护符", "_t")
 t("Talent %s", "技能 %s", "tformat")
 t([[It can be used to %s
@@ -1007,7 +1007,7 @@ t("%d out of %d/%d.", "%d（当前 %d/%d）。", "tformat")
 t("It can be used to activate talent %s, placing all other charms into a %s cooldown :", "可用于触发技能%s，使所有其他护符进入%s回合冷却：", "tformat")
 t("It can be used to activate talent %s (costing %s power out of %s/%s) :", "它可以用于触发技能%s（消耗 %s 能量，当前 %s/%s）：", "tformat")
 t("When used:", "当使用时：", "_t")
-t("%s%% chance to %s", "%s%% 几率触发 %s", "tformat")
+t("%s%% chance to %s", "%s%% 几率%s", "tformat")
 t("Newly picked up", "最近拾取", "_t")
 t("This item will automatically be transmogrified when you leave the level.", "离开当前地图时，此物品将自动转化。", "_t")
 t([[Powered by #VIOLET#arcane forces#LAST#
@@ -1029,7 +1029,7 @@ t([[Powered by #CRIMSON#unknown forces#LAST#
 ]], [[力量来源：#CRIMSON#未知力量#LAST#
 ]], "_t")
 t("%0.2f Encumbrance.", "%0.2f 负重。", "tformat")
-t("This object's appearance was changed to %s", "该物品的外观已更改为 %s", "tformat")
+t("This object's appearance was changed to %s", "该物品的外观已更改为%s", "tformat")
 t("Press <control> to compare", "按住 Ctrl 键比较", "_t")
 -- untranslated text
 --[==[
@@ -1113,15 +1113,15 @@ t("You cannot pick up items from the floor while asleep!", "你不能在睡眠�
 t("Drop object", "扔下物品", "_t")
 t("Wield/wear object", "穿戴物品", "_t")
 t("Take off object", "脱下物品", "_t")
-t("Your antimagic disrupts %s.", "你的反魔法干扰了 %s。", "logPlayer")
-t("Your antimagic disrupts %s.", "你的反魔法干扰了 %s。", "tformat")
+t("Your antimagic disrupts %s.", "你的反魔法干扰了%s。", "logPlayer")
+t("Your antimagic disrupts %s.", "你的反魔法干扰了%s。", "tformat")
 t("You have no more %s.", "你已经没有%s了。", "log")
 t("You have %s.", "你拥有%s。", "log")
 t("You cannot use items on the world map.", "你不能在世界地图中使用物品。", "logPlayer")
 t("Use object", "使用物品", "_t")
 t("You can not use the Orb with foes watching (#Target# to the %s%s)", "视野内有敌人时，你不能使用水晶球（#Target#在%s%s）", "logCombat")
 t("This does not seem to have any effect.", "似乎没有任何效果。", "logPlayer")
-t("You use the %s on the pedestal. There is a distant 'clonk' sound.", "你在基座上使用了 %s。远处传来“咔嗒”一声。", "logPlayer")
+t("You use the %s on the pedestal. There is a distant 'clonk' sound.", "你在基座上使用了%s。远处传来“咔嗒”一声。", "logPlayer")
 t("#LIGHT_RED#%s briefly catches sight of you!", "#LIGHT_RED#%s短暂地瞥见了你！", "logPlayer")
 t("#LIGHT_RED#You sense that Something has taken notice of you ...", "#LIGHT_RED#你感觉到某种存在注意到了你……", "logPlayer")
 -- untranslated text
@@ -1497,7 +1497,7 @@ Death is usually permanent so beware!
 It is increased by Constitution.
 ]], [[#GOLD#生命值#LAST#
 这是你的生命力，每次受到伤害时都会减少。
-通常情况下，生命值低于0时角色会死亡，不过有些效果可以让你在生命值小于0时继续存活。
+通常情况下，生命值低于 0 时角色会死亡，不过有些效果可以让你在生命值小于 0 时继续存活。
 注意，死亡通常是永久的！
 提升体质属性可以增加你的生命值。
 ]], "_t")
@@ -1537,7 +1537,7 @@ If it reaches zero you will die. Being stuck in a wall, being in deep water, ...
 When you come back into a breathable atmosphere you will slowly regain your air level.
 ]], [[#GOLD#空气#LAST#
 只有当你处于窒息状态时，空气值才会显示。
-空气值降至0时角色会死亡。被困在墙内、身处深水等情况都会使空气值不断下降。
+空气值降至 0 时角色会死亡。被困在墙内、身处深水等情况都会使空气值不断下降。
 当你返回可以呼吸的区域后，空气值会缓慢恢复。
 ]], "_t")
 t([[#GOLD#Stamina#LAST#
@@ -1574,17 +1574,17 @@ If you can't pay for the Vim cost of a talent you may instead pay with life at a
 ]], [[#GOLD#活力#LAST#
 活力是你掌控的生命能量。施放堕落系技能需要消耗活力值。
 活力值不会自动回复，你需要从自身或目标身上吸取。
-每杀死一个生物，你可以吸收相当于意志属性30%+1的活力值，该数值还会乘以目标生物分级的一半。
-如果活力值不足以施放某个技能，你可以改为消耗相当于其活力消耗200%的生命值。
+每杀死一个生物，你可以吸收相当于意志属性 30% + 1 的活力值，该数值还会乘以目标生物分级的一半。
+如果活力值不足以施放某个技能，你可以改为消耗相当于其活力消耗 200% 的生命值。
 ]], "_t")
 t([[#GOLD#Equilibrium#LAST#
 Equilibrium reflects your standing in the grand balance of nature and how easily you can access Wild Gifts.
 The closer it is to 0 the more in-balance you are.
 Being too far out of balance may cause your Wild Gifts to fail when called upon.
 ]], [[#GOLD#失衡值#LAST#
-失衡值反映了你在自然大平衡中所处的状态，以及你使用野性系技能的难易程度。
-失衡值越接近0，你与自然的平衡状态就越稳定。
-当失衡值过高时，你使用野性系技能可能会失败。
+失衡值反映了你在自然大平衡中所处的状态，以及你使用自然系技能的难易程度。
+失衡值越接近 0，你与自然的平衡状态就越稳定。
+当失衡值过高时，你使用自然系技能可能会失败。
 ]], "_t")
 t([[#GOLD#Hate#LAST#
 Hate represents your inner rage against all that lives and dares face you.
@@ -1603,7 +1603,7 @@ Your control over chronomancy spells increases with your Willpower.
 ]], [[#GOLD#紊乱值#LAST#
 紊乱值代表当前时间线的稳定程度。
 当紊乱值增加时，你的法术强度也会提升，但当你尝试使用法术时，可能会被转移到一条更稳定的时间线。
-当修正后的紊乱值超过600时，这种转移会变得更加剧烈。
+当修正后的紊乱值超过 600 时，这种转移会变得更加剧烈。
 你对时空法术的掌控会随意志提升。
 ]], "_t")
 t([[#GOLD#Psi#LAST#
@@ -1624,7 +1624,7 @@ All damage you take from an outside source will increase your Feedback based on 
 ]], [[#GOLD#反馈值#LAST#
 反馈值代表以痛苦作为灵能的定锚，可以用于驱动反馈类技能。
 反馈值每回合按 10% 或 1 点（取较大者）衰减，具体衰减速率还受技能影响。
-你从外界受到的所有伤害都会增加你的反馈值，增加的数值取决于你损失生命值的百分比和你的等级。1级人物在损失50%生命后获得100反馈值，而50级人物损失20%生命后获得同样多的反馈值。
+你从外界受到的所有伤害都会增加你的反馈值，增加的数值取决于你损失生命值的百分比和你的等级。1 级人物在损失 50% 生命后获得 100 反馈值，而 50 级人物损失 20% 生命后获得同样多的反馈值。
 ]], "_t")
 t([[#GOLD#Necrotic Aura#LAST#
 Represents the raw materials for creating undead minions.
@@ -1643,8 +1643,8 @@ Each time you kill a creature that is over your own level - 5 you gain some expe
 When you reach enough experience you advance to the next level. There is a maximum of 50 levels you can gain.
 Each time you level you gain stat and talent points to use to improve your character.
 ]], [[#GOLD#等级和经验值#LAST#
-每次击杀等级高于“你的等级减 5”的生物，你都可以获得一些经验值。
-当你的经验值条满时，你可以提升到新的等级。你最多可以提升至50级。
+每次击杀等级不低于“你的等级减 7”的生物，你都可以获得一些经验值。
+当你的经验值条满时，你可以提升到新的等级。你最多可以提升至 50 级。
 每提升一个等级你将获得属性和技能点数奖励，利用这些点数可以提升你的角色。
 ]], "_t")
 t([[#GOLD#Encumbrance#LAST#
@@ -1669,7 +1669,7 @@ All of them require at least 50 in a core stat and many also have other, very sp
 Players can learn new prodigies at levels 30 and 42.]], [[#GOLD#觉醒技#LAST#
 觉醒技是只有最为强大的角色才能习得的特殊能力。
 每项觉醒技都需要对应核心属性至少达到 50 点，并且许多觉醒技还需要满足特定或苛刻的解锁条件才能学习。
-玩家可以在 30 级和 42 级各获得一个觉醒点。]], "_t")
+玩家可以在 25 级和 42 级各获得一个觉醒点。]], "_t")
 t([[#GOLD#Item Talents#LAST#
 Some objects bestow additional talents on the wearer or holder.
 These talents work like normal, learned talents, but are lost if the object granting them is taken off or dropped, even for a moment.]], [[#GOLD#物品技能#LAST#
@@ -1718,7 +1718,7 @@ Higher is faster, so 200% means that you move twice as fast as normal.
 Minimum:  40%
 ]], [[#GOLD#移动速度#LAST#
 表示你移动的速度有多快。
-越高越快，当你有200%移动速度时，你移动的速度是平常的两倍。
+越高越快，当你有 200% 移动速度时，你移动的速度是平常的两倍。
 最小值：40%
 ]], "_t")
 t([[#GOLD#Spell Speed#LAST#
@@ -1727,7 +1727,7 @@ Higher is faster, so 200% means that you can cast spells twice as fast as normal
 Minimum:  40%
 ]], [[#GOLD#施法速度#LAST#
 表示你施放法术的速度有多快。
-越高越快，当你有200%施法速度时，你施法的速度是平常的两倍。
+越高越快，当你有 200% 施法速度时，你施法的速度是平常的两倍。
 最小值：40%
 ]], "_t")
 t([[#GOLD#Attack Speed#LAST#
@@ -1737,7 +1737,7 @@ The actual speed may also be affected by the weapon used.
 Minimum:  40%
 ]], [[#GOLD#攻击速度#LAST#
 表示你近战或远程攻击的速度。
-越高越快，当你有200%攻击速度时，你攻击的速度是平常的两倍。
+越高越快，当你有 200% 攻击速度时，你攻击的速度是平常的两倍。
 攻击速度还受到你使用的武器的影响。
 最小值：40%
 ]], "_t")
@@ -1747,7 +1747,7 @@ Higher is faster, so 200% means that you can use mind powers twice as fast as no
 Minimum:  40%
 ]], [[#GOLD#精神速度#LAST#
 表示你使用精神能力的速度。
-越高越快，当你有200%精神速度时，你使用精神能力的速度是平常的两倍。
+越高越快，当你有 200% 精神速度时，你使用精神能力的速度是平常的两倍。
 最小值：40%
 ]], "_t")
 t([[#GOLD#Stats#LAST#
@@ -1783,7 +1783,7 @@ Willpower defines your character's ability to concentrate. It increases your man
 t([[#GOLD#Cunning#LAST#
 Cunning defines your character's ability to learn, think, and react. It allows you to learn many worldly abilities, and increases your Mindpower, Mental Save, and critical chance.
 ]], [[#GOLD#灵巧#LAST#
-灵巧决定你角色学习、思考和反应的能力。它让你能够学习许多世俗的技艺，并提升你的精神强度、精神豁免和暴击几率。
+灵巧属性决定角色学习、思考和反应的能力。它让你能够学习许多世俗技艺，并提升你的精神强度、精神豁免和暴击几率。
 ]], "_t")
 t([[#AQUAMARINE#Physical stats#LAST#
 ---
@@ -1809,7 +1809,7 @@ Measures your ability to deal physical damage in combat.
 When you use Physical Power to inflict temporary physical effects on an enemy, every point your opponent's relevant saving throw exceeds your physical power will reduce the duration of the effect by 5%.
 ]], [[#GOLD#物理强度#LAST#
 物理强度表示你在战斗中造成物理伤害的能力。
-当造成基于物理强度的持续性物理效果的时候，敌人的相关豁免每超过物理强度一点减少5%持续时间。
+当造成基于物理强度的持续性物理效果的时候，敌人的相关豁免每超过物理强度一点减少 5% 持续时间。
 ]], "_t")
 t([[#GOLD#Damage#LAST#
 This is the damage you inflict on your foes when you hit them.
@@ -1941,7 +1941,7 @@ Your physical power represents how overwhelming your physcial abilities are. It 
 In addition, when your physical attacks inflict temporary detrimental effects, every point your opponent's save exceeds your physical power will reduce the duration of the effect by 5%.
 ]], [[#GOLD#物理强度#LAST#
 你的物理强度代表了你的物理能力，该属性受力量加成，但也受到你武器的影响。敌人用物理豁免对抗你的物理强度。
-另外，当你造成基于物理强度的负面效果时，敌人的相应豁免每超过物理强度一点将减少5%持续时间。
+另外，当你造成基于物理强度的负面效果时，敌人的相应豁免每超过物理强度一点将减少 5% 持续时间。
 ]], "_t")
 t([[#GOLD#Physical critical chance#LAST#
 Each time you deal damage with a physical ability you may have a chance to perform a critical hit that deals extra damage.
@@ -1957,7 +1957,7 @@ Your spellpower represents how powerful your magical spells are.  It is opposed 
 In addition, when your spells inflict temporary detrimental effects, every point your opponent's save exceeds your spellpower will reduce the duration of the effect by 5%.
 ]], [[#GOLD#法术强度#LAST#
 你的法术强度决定了你施放法术技能的威力。敌人用法术豁免对抗你的法术强度。
-另外当你的法术造成临时性负面效果时，敌人的相应豁免每超过法术强度一点将减少5%持续时间。
+另外当你的法术造成临时性负面效果时，敌人的相应豁免每超过法术强度一点将减少 5% 持续时间。
 ]], "_t")
 t([[#GOLD#Spell critical chance#LAST#
 Each time you deal damage with a spell you may have a chance to perform a critical hit that deals extra damage.
@@ -1973,7 +1973,7 @@ Spellcasting speed represents how fast your spellcasting is compared to normal.
 Higher is faster - 200% means that you cast spells twice as fast as someone at 100%.
 ]], [[#GOLD#施法速度#LAST#
 施法速度表示你在每个回合内施法的速度。
-越高越好——200%速度下，你的施法速度是100%时的两倍。
+越高越好——200% 速度下，你的施法速度是 100% 时的两倍。
 ]], "_t")
 t([[#GOLD#Spellcooldown#LAST#
 Spell cooldown represents how fast your spells will come off of cooldown.
@@ -1987,7 +1987,7 @@ Your mindpower represents how powerful your mental abilities are.  It is opposed
 In addition, when your mental abilities inflict temporary detrimental effects, every point your opponent's save exceeds your mindpower will reduce the duration of the effect by 5%.
 ]], [[#GOLD#精神强度#LAST#
 你的精神强度决定了你施放精神能力的威力。敌人用精神豁免对抗你的精神强度。
-另外当造成基于精神强度的负面效果时，敌人的相应豁免每超过精神强度一点将减少5%持续时间。
+另外当造成基于精神强度的负面效果时，敌人的相应豁免每超过精神强度一点将减少 5% 持续时间。
 ]], "_t")
 t([[#GOLD#Mental critical chance#LAST#
 Each time you deal damage with a mental attack you may have a chance to perform a critical hit that deals extra damage.
@@ -2024,8 +2024,8 @@ All damage you deal to creatures of this type, through any means, is increased b
 ]], "_t")
 t([[#GOLD#Critical multiplier#LAST#
 All critical hits (melee, spells, ...) do this much damage compared to normal.
-]], [[#GOLD#暴击加成#LAST#
-所有暴击（近战、魔法等）造成的伤害为普通伤害乘以此比例。
+]], [[#GOLD#暴击伤害#LAST#
+所有暴击（近战、法术等）造成的伤害为普通伤害乘以此比例。
 ]], "_t")
 t([[#GOLD#Damage resistance#LAST#
 Whenever you take damage, the percent resistance you have to its type, if any, is checked.  The damage is reduced by this percentage (which may be partially negated by the attacker's Damage Penetration) before being applied.
@@ -2106,7 +2106,7 @@ This represents your chance to avoid most chronomatic anomaly effects.
 t([[#GOLD#Instant death resistance#LAST#
 This represents your chance to avoid being instantly killed, severely incapacitated, or controlled by certain abilities.
 ]], [[#GOLD#即死免疫#LAST#
-表示你对一系列导致立即死亡，失去行动能力，或是被控制的效果的抵抗几率。
+表示你避免被特定技能立即杀死、严重丧失行动能力或受到控制的几率。
 ]], "_t")
 t([[#GOLD#Negative status effect immunity chance#LAST#
 This represents your chance to completely avoid ANY persistent bad effects applied to you from others.
@@ -2155,10 +2155,10 @@ If you have 50% penetration against a creature with 50% resistance it will have 
 This stacks with individual damage type penetrations.
 You can never have more than 70% penetration.
 ]], [[#GOLD#伤害穿透：全体#LAST#
-减少你造成伤害时目标的所有有效伤害抗性。
-如果你对某种生物有50%全体伤害穿透，而那个生物有50%抗性，则最终这个生物的抗性为25%。
+按此比例降低你造成任何伤害时，目标对该伤害的有效抗性。
+例如，若你拥有 50% 全体伤害穿透，而目标拥有 50% 对应抗性，则其实际有效抗性为 25%。
 可以与独立类型的伤害穿透效果叠加。
-抗性穿透最高不超过70%。
+抗性穿透最高不超过 70%。
 ]], "_t")
 t([[#GOLD#Damage penetration: specific#LAST#
 Reduces the effective resistance of your foes to all damage of this type you deal by this percent.
@@ -2171,8 +2171,8 @@ You can never have more than 70% penetration.
 ]], "_t")
 t([[#GOLD#Flat resistances#LAST#
 Reduces each hit of a certain damage type (or all) by this amount.
-]], [[#GOLD#伤害减免#LAST#
-按固定数值减免某种类型（或所有类型）伤害。
+]], [[#GOLD#固定伤害减免#LAST#
+每次受到特定类型（或所有类型）伤害时，按此固定数值减免伤害。
 ]], "_t")
 t([[#GOLD#Telepathy#LAST#
 Allows you to sense creatures of the given type(s) even if they are not currently in your line of sight.
@@ -2265,7 +2265,7 @@ Higher is faster, so at 200% global speed you can perform twice as many actions 
 Note that the amount of time to perform various actions like moving, casting spells, and attacking is also affected by their respective speeds.
 ]], [[#GOLD#整体速度#LAST#
 整体速度代表你的行动快慢，并影响你的一切行动。
-数值越高速度越快，因此在200%整体速度下，你能进行的行动次数是100%速度下的两倍。
+数值越高速度越快，因此在 200% 整体速度下，你能进行的行动次数是 100% 速度下的两倍。
 注意，移动、施法和攻击等动作所需的时间，也会受到各自对应速度的影响。
 ]], "_t")
 t([[#GOLD#Shield Block Value#LAST#
@@ -2273,7 +2273,7 @@ The base amount of damage a shield will block when actively used in defense.
 Mind damage cannot be blocked. Against other damage types you gain a 50%% bonus to the block value if the shield used grants resistance to that damage type.
 ]], [[#GOLD#盾牌格挡值#LAST#
 盾牌在主动用于防御时所能阻挡的基础伤害量。
-精神伤害无法被格挡。面对其他伤害类型时，如果所用盾牌提供该类型的抗性，你的格挡值会获得 50%% 加成。
+精神伤害无法被格挡。面对其他伤害类型时，如果所用盾牌提供该类型的抗性，你的格挡值会获得 50% 加成。
 ]], "_t")
 
 section "mod-tome/class/interface/WorldAchievements.lua"
@@ -2444,7 +2444,7 @@ t("Wave %d %s", "波次 %d %s", "tformat")
 t("Bonus: %d (x%.1f)", "奖励：%d (x%.1f)", "tformat")
 t(" VS", " 对战", "_t")
 t("Rank: ", "分级：", "_t")
-t("Saving... %d%%", "正在保存…%d%%", "tformat")
+t("Saving... %d%%", "正在保存……%d%%", "tformat")
 t("%s reduced the duration of this effect by %d turns, from %d to %d.", "%s使该效果的持续时间缩短了%d回合（从%d回合减至%d回合）。", "tformat")
 t([[#{bold}##GOLD#%s
 (%s: %s)#WHITE##{normal}#
@@ -41302,8 +41302,8 @@ t("max", "最大值", "_t")
 t("No Description", "没有介绍", "_t")
 t("%s%-8.8s: #00ff00#%s ", "%s%s：#00ff00#%s ", "tformat")
 t([[#GOLD#%s Recovery/Depletion#LAST#
-The amount of %s automatically gained or lost each turn.]], [[#GOLD#%s 回复/流失#LAST#
-每回合自动增加或减少的 %s 数值。]], "tformat")
+The amount of %s automatically gained or lost each turn.]], [[#GOLD#%s回复/流失#LAST#
+每回合自动增加或减少的%s。]], "tformat")
 t("Current Feedback gain is %0.1f%% of damage taken.", "现在获得的反馈值为受到伤害的 %0.1f%%。", "tformat")
 t("#7fffd4#Feedback: #00ff00#%d/%s", "#7fffd4#反馈值：#00ff00#%d/%s", "tformat")
 t("#LIGHT_BLUE#Speeds:", "#LIGHT_BLUE#速度：", "_t")
@@ -41344,7 +41344,7 @@ t("Crit. power  : #00ff00#%s", "暴击伤害：#00ff00#%s", "tformat")
 t("Attack Speed : #00ff00#%s", "攻击速度：#00ff00#%s", "tformat")
 t("range %2d", "范围 %2d", "_t")
 t("speed %3d%%", "速度 %3d%%", "_t")
-t("Archery      : #00ff00#%s, %s", "射击：#00ff00#%s, %s", "tformat")
+t("Archery      : #00ff00#%s, %s", "射击：#00ff00#%s，%s", "tformat")
 t("#LIGHT_BLUE#Main Hand", "#LIGHT_BLUE#主手", "_t")
 t("#LIGHT_BLUE#Unarmed", "#LIGHT_BLUE#徒手", "_t")
 t("#LIGHT_BLUE#Offhand%s", "#LIGHT_BLUE#副手%s", "tformat")
@@ -41831,7 +41831,7 @@ t("Impossible", "不可能", "_t")
 t("You cannot learn this talent(s): ", "你无法学习该技能：", "_t")
 t([[#LIGHT_BLUE#Warning: You have increased some of your statistics or talent. Talent(s) actually sustained: 
  %s If these are dependent on one of the stats you changed, you need to re-use them for the changes to take effect.]], [[#LIGHT_BLUE#警告：你提升了部分属性或技能。当前已开启的持续技能：
- %s 如果其中有技能依赖你改动过的属性，你需要重新开启该技能，变动才会生效。]], "_t")
+%s如果其中有技能依赖你改动过的属性，你需要重新开启该技能，变动才会生效。]], "_t")
 t("#LIGHT_RED#Requirements for %s not met, prodigy not learnt.", "#LIGHT_RED#未满足%s的学习条件，未能习得该觉醒技。", "log")
 t("Not enough stat points", "属性点不足", "_t")
 t("You have no stat points left!", "你的属性点不足！", "_t")
@@ -42266,7 +42266,7 @@ t("1 to %d", "1 到 %d", "tformat")
 t("Attach to item", "安装到物品", "_t")
 t("You do not have any equipped items that it can be attached to.", "你没有装备任何可以安装它的物品。", "_t")
 t("Select which item to attach it to:", "选择要安装到哪件物品上：", "_t")
-t("Really %s %s", "真的要 %s %s", "tformat")
+t("Really %s %s", "真的要%s%s吗？", "tformat")
 t("Tag object (tagged objects can not be destroyed or dropped)", "标记物品（被标记的物品无法丢下或摧毁）", "_t")
 t("Tag:", "标记：", "_t")
 t("Identify", "鉴定", "_t")
@@ -42307,7 +42307,7 @@ t("Status", "状态", "_t")
 t("Hotkey", "快捷键", "_t")
 t("Mouse Click", "鼠标点击", "_t")
 t("Hotkey %s assigned", "快捷键 %s 已绑定", "tformat")
-t("%s assigned to hotkey %s", "%s 已绑定到快捷键 %s", "tformat")
+t("%s assigned to hotkey %s", "%s已绑定到快捷键 %s", "tformat")
 t("Unbind", "取消绑定", "_t")
 t("Bind to left mouse click (on a target)", "绑定至鼠标左键（点击目标）", "_t")
 t("Bind to middle mouse click (on a target)", "绑定至鼠标中键（点击目标）", "_t")
@@ -42751,7 +42751,7 @@ You can modify the tactical weights of various talents to increase or decrease t
 Word travels fast in Maj'Eyal, and if %s is a summon all future summons of the same type will remember your preferences.
 ]], [[%s正在专心聆听，想知道该使用哪些技能。
 你可以调整各项技能的战术权重，以增减它们的使用频率。权重按倍率生效（设为 0 则禁用该技能）且具有相对性（将所有技能权重都改为 2，各技能间的相对使用频率不变）。
-马基·埃亚尔的消息传得很快，如果 %s 是召唤生物，今后所有同类召唤生物都会记住你的偏好设置。
+马基·埃亚尔的消息传得很快，如果%s是召唤生物，今后所有同类召唤生物都会记住你的偏好设置。
 ]], "tformat")
 t("Talent Name", "技能名", "_t")
 t("Weight", "权重", "_t")
