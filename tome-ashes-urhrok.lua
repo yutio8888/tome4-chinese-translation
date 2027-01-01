@@ -1546,7 +1546,7 @@ t("#Target# is no longer filled with power.", "#Target#失去了力量。", "_t"
 t("-Armoured Leviathan", "-铁甲利维坦", "_t")
 t("blight", "枯萎", "effect subtype")
 t("Doomed Nature", "自然末日", "_t")
-t("The target is affected by blight, all natural and psionic talent it tries to use has %d%% chance to fail and instead explode into %0.2f fire damage in radius 1.", "目标被枯萎力量感染，使用自然或灵能技能时有 %d%% 几率失败并释放半径 1 的火球，伤害 %0.2f。", "tformat")
+t("The target is affected by blight, all natural and psionic talent it tries to use has %d%% chance to fail and instead explode into %0.2f fire damage in radius 1.", "目标被枯萎力量感染，使用自然或灵能技能时有 %d%% 几率失败，改为在半径 1 格范围内引发爆炸，造成 %0.2f 点火焰伤害。", "tformat")
 t("#Target# is cut off from nature!", "#Target#与自然的联系被切断了！", "_t")
 t("+Doomed Nature", "+自然末日", "_t")
 t("#Target# is no longer cut off from nature.", "#Target#与自然的联系恢复了。", "_t")

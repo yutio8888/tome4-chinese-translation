@@ -5104,7 +5104,7 @@ t([[You deliberately fire a missing shot at a target, startling it for 3 turns.
 		If the target fails a mental save it instinctively recoils two steps back.
 		The next shot that hits the startled creature will deal %d%% more damage.]], [[你故意朝目标射出偏离的子弹，令其惊讶 3 回合。
 		若目标未通过精神豁免检定，将后退 2 步。
-		下一发命中惊讶状态目标的射击将造成额外 %d%% 伤害。]], "tformat")
+		下一发命中惊讶状态目标的射击伤害变为原来的 %d%%。]], "tformat")
 t("#Source# fires a retaliatory shot at #Target#!", "#Source#朝#Target#发动反击射击！", "logCombat")
 t("Evasive Shots", "闪避射击", "talent name")
 t([[Using small engines to augment your reflexes you are able to automatically fire retaliatory shots at your foes doing %d%% weapon damage.
@@ -6311,7 +6311,7 @@ t("Strafing", "扫射中", "_t")
 t("The target is moving while shooting, and will reload %sammo when finished strafing.", "目标在移动中射击，效果结束后恢复 %s 弹药。", "tformat")
 t("%s reloads.", "%s装载弹药。", "logSeen")
 t("Startled", "惊讶", "_t")
-t("The target is startled after being strangely missed by a shot. The next shot it takes will deal %d%% more damage.", "目标因一发子弹莫名其妙地没有命中而受到惊吓。下一发命中它的子弹将额外造成 %d%% 伤害。", "tformat")
+t("The target is startled after being strangely missed by a shot. The next shot it takes will deal %d%% more damage.", "目标因一发子弹莫名其妙地没有命中而受到惊吓。下一发命中它的射击伤害变为原来的 %d%%。", "tformat")
 t("steamtech", "蒸汽科技", "effect subtype")
 t("Iron Grip", "铁腕", "_t")
 t("The target has been crushed, pinning it and reducing defense and armour by %d.", "目标被碾压，处于定身状态，护甲和闪避下降 %d。", "tformat")
@@ -6343,7 +6343,7 @@ t("#Target# re-appears.", "#Target#重新出现了。", "_t")
 t("-Cloak", "-斗篷", "_t")
 t("nature", "自然", "effect subtype")
 t("Pain Suppressor Salve", "痛苦压制药剂", "_t")
-t("Fight to the brink of death, can not die before going under -%d life (but life under 0 is not shown) and increases all resistances by %d%%.", "获得 -%d 生命下限（但生命值低于0时不会显示），全部抗性提高 %d%%。", "tformat")
+t("Fight to the brink of death, can not die before going under -%d life (but life under 0 is not shown) and increases all resistances by %d%%.", "奋战至死亡边缘，死亡阈值降低 %d 点（但生命值低于 0 时不会显示），全部抗性提高 %d%%。", "tformat")
 t("#Target# uses a pain suppressor salve.", "#Target#使用了痛苦压制药剂。", "_t")
 t("+Pain Suppressor", "+痛苦压制", "_t")
 t("#Target# is not affected anymore by the salve.", "#Target#不再受药剂影响。", "_t")
