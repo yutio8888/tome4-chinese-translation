@@ -7395,7 +7395,7 @@ t("#VIOLET# As you leave the crypt, the stairway collapses in upon itself.", "#V
 t("dusty rat skull", "落满灰尘的鼠头骨", "_t")
 t("Skull of the Rat Lich", "鼠巫妖头骨", "_t")
 t("This ancient skull is all that remains of the Rat Lich. Some fragments of its power remain and a faint red light still glows within its eye sockets.", "这枚古老的头骨是鼠巫妖仅存于世的遗骸，上面仍残留着它些许力量，眼窝中也闪烁着微弱的红光。", "_t")
-t("raise one or two undead rats to fight beside you", "召唤1-2只亡灵鼠为你作战", "_t")
+t("raise one or two undead rats to fight beside you", "召唤 1-2 只亡灵鼠为你作战", "_t")
 t("You cannot summon; you are suppressed!", "你不能召唤，你被压制了！", "logPlayer")
 t("%s raises %s %s, and a red light flashes from it's eye sockets!", "%s举起了%s%s，一道红光从它的眼窝中闪过！", "logSeen")
 t("From the dust of decay a %s forms!", "一只%s从腐朽的尘埃中成形了！", "logSeen")
@@ -8323,7 +8323,7 @@ t("#AQUAMARINE#A rift opens and a free floating blade emerges!", "#AQUAMARINE#�
 t("#AQUAMARINE#The %s no longer seems to be controlled and clatters to the ground before vanishing into a rift.", "#AQUAMARINE#%s似乎失去了控制，坠落在地面，消失在时空裂隙中。", "logSeen")
 t("Distorted Animated Sword", "扭曲活化之剑", "entity name")
 t("This floating weapon shifts and shimmers, time and space warping and bending as it moves. It appears to vibrate, as if it may explode at any moment.", "这件漂浮的武器不断晃动闪烁，移动时连时空也随之扭曲弯折。它似乎在震颤，仿佛随时都会爆炸。", "_t")
-t("#AQUAMARINE#A rift opens and a free floating blade emerges! It looks unstable...", "#AQUAMARINE#时空裂缝打开了，里面出现了一把浮空的刀刃！它看起来很不稳定…", "logSeen")
+t("#AQUAMARINE#A rift opens and a free floating blade emerges! It looks unstable...", "#AQUAMARINE#时空裂缝打开了，里面出现了一把浮空的刀刃！它看起来很不稳定……", "logSeen")
 
 ------------------------------------------------
 section "mod-tome/data/general/npcs/horror_aquatic.lua"
@@ -8933,7 +8933,7 @@ t("Squeak??", "吱吱？？", "_t")
 t("SQUEAK!!!!!", "吱吱吱！！！", "_t")
 t("ghoulish rat", "僵尸鼠", "entity name")
 t("Layers of rotting skin are peeling off of this rat. One of the eye sockets appears empty.", "一层层腐烂的皮肤正从这只老鼠身上剥落，它的一只眼窝似乎是空的。", "_t")
-t("*s.q.u.e.a.k*", "吱…吱…", "_t")
+t("*s.q.u.e.a.k*", "吱……吱……", "_t")
 t("Squeeeeeeak!", "吱—嘎！", "_t")
 t("Squeakkkkkkk??", "吱—嘎吱？？", "_t")
 t("spectral rat", "幽灵鼠", "entity name")
@@ -13448,12 +13448,12 @@ t("nature", "自然", "entity subtype")
 t("poison spore", "毒性孢子陷阱", "entity name")
 t("@Target@ walks on a poison spore.", "@Target@踩到了毒性孢子。", "_t")
 t("spore colony", "孢子菌落", "_t")
-t("Releases a cloud of poison spores (radius %d), poisoning for #LIGHT_GREEN#%d#LAST# damage over 5 turns.", "释放一团毒气孢子（半径%d），在5回合内造成#LIGHT_GREEN#%d#LAST#毒素伤害。", "tformat")
+t("Releases a cloud of poison spores (radius %d), poisoning for #LIGHT_GREEN#%d#LAST# damage over 5 turns.", "释放一团毒气孢子（半径 %d），在 5 回合内造成 #LIGHT_GREEN#%d#LAST# 点毒素伤害。", "tformat")
 t("The poison spore looks somewhat drained.", "毒性孢子看起来有些枯竭了。", "logSeen")
 t("delayed explosion trap", "延时爆炸陷阱", "entity name")
 t("Flames start to appear around @target@.", "@target@的周围出现了火焰。", "_t")
 t("hot spot", "灼热地点", "_t")
-t("Releases up to 4 delayed fuse fireballs within range %d that each explode for #LIGHT_RED#%d#LAST# fire damage after %d turns.", "在%d范围内释放最多4颗延迟引爆的火球，每颗在%d回合后爆炸，造成#LIGHT_RED#%d#LAST#火焰伤害。", "tformat", {1,3,2})
+t("Releases up to 4 delayed fuse fireballs within range %d that each explode for #LIGHT_RED#%d#LAST# fire damage after %d turns.", "在 %d 格范围内释放最多 4 颗延迟引爆的火球，每颗在 %d 回合后爆炸，造成 #LIGHT_RED#%d#LAST# 点火焰伤害。", "tformat", {1,3,2})
 t("cold flames trap", "冷焰陷阱", "entity name")
 t("Cold flames start to appear around @target@.", "@target@的周围出现了冷焰。", "_t")
 t("cold spot", "寒冷地点", "_t")
@@ -13500,7 +13500,7 @@ t("Deals up to %d manaburn damage, draining mana, vim, and positive and negative
 t("dragon fire trap", "龙火陷阱", "entity name")
 t("A powerful blast of fire impacts @target@!", "一团大火球炸向@target@！", "_t")
 t("burned area", "被烧灼的地点", "_t")
-t("All within radius %d are dealt %d fire damage, set on fire for %d more fire damage over 3 turns, and may be stunned.", "%d格范围内的所有目标受到%d火焰伤害，在3回合内额外受到%d燃烧伤害，并有几率被震慑。", "tformat")
+t("All within radius %d are dealt %d fire damage, set on fire for %d more fire damage over 3 turns, and may be stunned.", "%d 格范围内的所有目标受到 %d 点火焰伤害，在 3 回合内额外受到 %d 点燃烧伤害，并有几率被震慑。", "tformat")
 
 ------------------------------------------------
 section "mod-tome/data/general/traps/natural_forest.lua"
@@ -13511,7 +13511,7 @@ t("trap", "陷阱", "_t")
 t("sliding rock", "光滑的石块", "entity name")
 t("@Target@ slides on a rock!", "@Target@在石头上滑倒了！", "_t")
 t("slippery rock", "湿滑的石块", "_t")
-t("Stuns for 4 turns.", "震慑4回合。", "_t")
+t("Stuns for 4 turns.", "震慑 4 回合。", "_t")
 t("%s resists!", "%s抵抗了效果！", "logSeen")
 t("poison vine", "毒性藤蔓", "entity name")
 t("A poisonous vine strikes at @Target@!", "@Target@受到剧毒藤蔓的攻击！", "_t")
@@ -37821,11 +37821,11 @@ t("Stealthy fighters trying to achieve victory with trickery. Be careful or they
 t("fire wyrmic", "炎龙战士", "entity name")
 t("A fire wyrmic aspiring to win the tournament. He comes paired with an ice wyrmic.", "一位立志赢得比赛的炎龙战士。他常与一位冰龙战士结伴出战。", "_t")
 t("ice wyrmic", "冰龙战士", "entity name")
-t("An ice wyrmic aspiring to win the tournament. He comes paired with a fire wyrmic.", "一位立志赢得比赛的冰龙战士。他常与一位炎龙战士结伴出战。", "_t")
+t("An ice wyrmic aspiring to win the tournament. He comes paired with a fire wyrmic.", "一位立志赢得比赛的冰龙战士。她常与一位炎龙战士结伴出战。", "_t")
 t("sand wyrmic", "沙龙战士", "entity name")
 t("A sand wyrmic aspiring to win the tournament. He comes paired with a storm wyrmic.", "一位立志赢得比赛的沙龙战士。他常与一位风龙战士结伴出战。", "_t")
 t("storm wyrmic", "风龙战士", "entity name")
-t("A storm wyrmic aspiring to win the tournament. He comes paired with a sand wyrmic.", "一位立志赢得比赛的风龙战士。他常与一位沙龙战士结伴出战。", "_t")
+t("A storm wyrmic aspiring to win the tournament. He comes paired with a sand wyrmic.", "一位立志赢得比赛的风龙战士。她常与一位沙龙战士结伴出战。", "_t")
 t("high gladiator", "高阶角斗者", "entity name")
 t("great gladiator", "宗师角斗者", "entity name")
 t("martyr", "殉教者", "entity name")
@@ -38323,10 +38323,10 @@ t([[The noxious fumes have invaded all your body, you suddenty fall into a deep 
 ... you feel weak ...
 ... you feel unimportant ...
 ... you feel like ... food ...
-You feel like running away!]], [[有毒的气息渗入你的全身，你突然陷入沉眠之中…
-…你感觉自己很虚弱…
-…你感觉自己很渺小…
-…你感觉自己…就像是猎物…
+You feel like running away!]], [[有毒的气息渗入你的全身，你突然陷入沉眠之中……
+……你感觉自己很虚弱……
+……你感觉自己很渺小……
+……你感觉自己……就像是猎物……
 你感觉你必须赶紧逃跑！]], "_t")
 t([[As your mind-mouse enters the dream portal you suddenly wake up.
 You feel good!]], [[当梦中的老鼠进入梦境传送门时，你突然醒来。
@@ -38336,10 +38336,10 @@ t([[The noxious fumes have invaded all your body, you suddenty fall into a deep 
 ... you feel you forgot something ...
 ... you feel lost ...
 ... you feel sad ...
-You forgot your wife! Find her!]], [[有毒的气息渗入你的全身，你突然陷入沉眠之中…
-…你感觉自己忘了什么…
-…你感觉自己很迷茫…
-…你感觉自己很悲伤…
+You forgot your wife! Find her!]], [[有毒的气息渗入你的全身，你突然陷入沉眠之中……
+……你感觉自己忘了什么……
+……你感觉自己很迷茫……
+……你感觉自己很悲伤……
 你忘了你的妻子！快找到她！]], "_t")
 t([[As you enter the dream portal you suddenly wake up.
 You feel good!]], [[当你进入梦境传送门时，你突然醒来。
@@ -38563,7 +38563,7 @@ t("Emergency recall", "紧急启动回归之杖", "_t")
 t("Stay and fight!", "留下继续战斗！", "_t")
 t("Halfling?! DIE!!!!!", "半身人？！去死吧！！！", "_t")
 t("The Way sent you?", "是维网派你来的吗？", "_t")
-t("You.. saved me?", "你…救了我？", "_t")
+t("You.. saved me?", "你……救了我？", "_t")
 t("Yeek Wayist", "夺心魔维网信徒", "entity name")
 t("yeek", "夺心魔", "entity subtype")
 t("This creature is about as tall as a halfling. It is covered in white silky fur and has a disproportionate head. The weirdest thing about it though, its weapon simply floats in front of it.", "这只生物与半身人差不多高，浑身覆着丝滑的白色毛发，长着一颗与身躯不相称的大头。最不可思议的是，它的武器就那样悬浮在身前。", "_t")
@@ -38643,7 +38643,7 @@ t("Invocation Portal: Destruction", "召唤传送门：毁灭", "entity name")
 t("Portal: The Sanctum", "圣所传送门", "entity name")
 t("This portal seems to connect to another part of this level.", "这个传送门似乎连接到地图上的另一个区域。", "_t")
 t("#GOLD#This portal looks like it reacts only to the Orb of Many Ways.", "#GOLD#这个传送门似乎只对多元水晶球起反应。", "say")
-t("#VIOLET#You enter the swirling portal and appear in a large room with other portals and the two wizards.", "#VIOLET#你进入了传送漩涡，出现在一间巨大的房间里，室内还有其他传送门和那两名魔导师。", "_t")
+t("#VIOLET#You enter the swirling portal and appear in a large room with other portals and the two wizards.", "#VIOLET#你进入了传送漩涡，出现在一间巨大的房间里，室内还有其他传送门和那两名巫师。", "_t")
 t("Elandar", "埃兰达", "_t")
 t("next level", "通往下一层的通道", "entity name")
 
@@ -39117,7 +39117,7 @@ section "mod-tome/data/zones/noxious-caldera/zone.lua"
 
 t("Noxious Caldera", "剧毒火山", "_t")
 t("Dogroth Caldera", "达格罗斯火山", "_t")
-t("The noxious fumes of the caldera are slowly affecting you...", "火山的毒烟正在渐渐影响你…", "_t")
+t("The noxious fumes of the caldera are slowly affecting you...", "火山的毒烟正在渐渐影响你……", "_t")
 t("dream", "梦境", "_t")
 
 ------------------------------------------------
@@ -39378,7 +39378,7 @@ t("Blood!", "鲜血！", "_t")
 t("Fight!", "战斗！", "_t")
 t("To the death!", "战斗至死！", "_t")
 t("Oh this is great", "哦，太酷了！", "_t")
-t("I love the smell of death...", "我喜欢死亡的味道…", "_t")
+t("I love the smell of death...", "我喜欢死亡的味道……", "_t")
 t("Slavers forever!", "奴隶贩子万岁！", "_t")
 t("human", "人类", "entity subtype")
 t("slave combatant", "奴隶斗士", "entity name")
@@ -39479,7 +39479,7 @@ t("skeleton", "骷髅", "entity subtype")
 t("The Shade", "暗影骷髅", "entity name")
 t("This skeleton looks nasty. There are red flames in its empty eye sockets. It wields a nasty sword and strides toward you, throwing spells.", "这只骷髅看起来很邪恶，空洞的眼眶中燃烧着红色火焰。它手持一把邪恶的利剑大步向你逼近，同时不断施放法术。", "_t")
 t("and left to rot", "并任其腐烂", "_t")
-t(".. yes I tell you! The old ruins of Kor'Pul are still haunted!", "…没错，我跟你说真的！卡·普尔的古老废墟现在还在闹鬼！", "_t")
+t(".. yes I tell you! The old ruins of Kor'Pul are still haunted!", "……没错，我跟你说真的！卡·普尔的古老废墟现在还在闹鬼！", "_t")
 t("The Possessed", "幽灵附体的强盗头目", "entity name")
 t("He is the leader of a gang of bandits that killed the Shade of Kor'Pul, however it is obvious the Shade was merely displaced. It is now possessing the corpse of his killer.", "他是杀死暗影骷髅那伙强盗的头目，但暗影骷髅显然只是被驱离了原本的躯壳，如今已附身在杀它之人的尸体上。", "_t")
 t("and used as a new host", "并将其作为新的宿主", "_t")
@@ -39511,7 +39511,7 @@ t("huge sandworm burrower", "巨型沙虫挖掘者", "entity name")
 t("Sandworm Queen", "沙虫女皇", "entity name")
 t("Before you stands the queen of the sandworms. Massive and bloated, she slithers toward you, calling for her offspring!", "盘踞在你面前的是沙虫女皇。她庞大而臃肿，一边蜿蜒蠕行着向你逼近，一边召唤着自己的子嗣！", "_t")
 t("and swallowed whole", "并将其整个吞下", "_t")
-t("Rumbling...", "轰隆隆…", "_t")
+t("Rumbling...", "轰隆隆……", "_t")
 t("The ground shakes.  Something very large is stirring in the distance.", "大地震颤起来。远处似乎有什么庞然大物正在蠢动。", "_t")
 t("Did you hear? Something seems to have devoured all the last sandworms!", "你听说了吗？似乎有什么东西把剩下的沙虫全都吞噬了！", "_t")
 t("dragon", "龙", "entity type")
@@ -39580,7 +39580,7 @@ t("exploration log", "探索日志", "entity name")
 section "mod-tome/data/zones/scintillating-caves/zone.lua"
 
 t("Scintillating Caves", "闪光洞穴", "_t")
-t("Caves...", "洞穴…", "_t")
+t("Caves...", "洞穴……", "_t")
 t("As you enter the caves you notice the magic here has distorted the land, making sharp angles and turns.", "走进洞穴时，你发现这里的魔法力量扭曲了地形，形成了许多尖锐的棱角和弯折。", "_t")
 
 ------------------------------------------------
@@ -39620,7 +39620,7 @@ It should automatically create a portal back, but it might not be near your arri
 这道远行传送门没有和其他传送门相连，它是为探索而建造的，你无法知道它会把你送到哪里。
 它应该会自动建立一道返程传送门，但那道门未必在你抵达区域的附近。]], "_t")
 t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot in a strangely familiar zone, right next to a farportal...", "#VIOLET#你步入传送漩涡，眨眼之间便置身于一个莫名熟悉的地方，身旁正是一座远行传送门……", "log")
-t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot in strange empty space...", "#VIOLET#你进入了传送漩涡，一眨眼功夫，你便置身于一片陌生的虚空之中…", "log")
+t("#VIOLET#You enter the swirling portal and in the blink of an eye you set foot in strange empty space...", "#VIOLET#你进入了传送漩涡，一眨眼功夫，你便置身于一片陌生的虚空之中……", "log")
 t("Exploratory Farportal", "探索远行传送门", "_t")
 t("The farportal seems to be inactive", "这个远行传送门关闭着", "_t")
 t("The farportal is broken and will not be usable anymore.", "远行传送门损坏了，已经无法使用。", "_t")
@@ -39839,7 +39839,7 @@ t("Melinda", "梅琳达", "entity name")
 t("humanoid", "人形生物", "entity type")
 t("human", "人类", "entity subtype")
 t("Enjoying a lovely day at the beach.", "在海滩上度过美好的一天。", "_t")
-t("What..! Please lets run!", "什么…！快跑！", "_t")
+t("What..! Please lets run!", "什么……！快跑！", "_t")
 t("#DARK_GREEN#As Melinda is about to die a powerful wave of blight emanates from her!", "#DARK_GREEN#在梅琳达临死的时候，一股枯萎能量从她的体内喷出！", "say")
 
 ------------------------------------------------
@@ -40594,7 +40594,7 @@ t("Prox the Mighty", "大力巨魔普罗克斯", "entity name")
 t("A huge troll, he might move slowly but he does look dangerous nonetheless.", "一只庞大的巨魔，尽管行动迟缓，但看起来依然危险无比。", "_t")
 t("and eaten raw", "并将其生吞活剥", "_t")
 t("Prox staggers for a moment. A note seems to drop at his feet.", "普罗克斯蹒跚了几步，一张纸条似乎掉在了他脚下。", "logSeen")
-t("... and we thought the trollmire was safer now!", "…谁说巨魔沼泽比以前安全了！", "_t")
+t("... and we thought the trollmire was safer now!", "……谁说巨魔沼泽比以前安全了！", "_t")
 t("Shax the Slimy", "黏滑的夏克斯", "entity name")
 t("A huge troll, he seems to be adapted to aquatic life.", "一只巨大的巨魔，他似乎已经习惯了水中的生活。", "_t")
 t("Shax staggers for a moment. A note seems to drop at his feet.", "夏克斯蹒跚了几步，一张纸条似乎掉在了他脚下。", "logSeen")
@@ -40629,7 +40629,7 @@ t("half-dead forest troll", "半死的森林巨魔", "entity name")
 t([[Green-skinned and ugly, this massive humanoid glares at you, clenching wart-covered green fists.
 He looks hurt.]], "这只巨大的人形生物生着绿皮、面目丑陋，正怒视着你，握紧了满是肉瘤的绿色拳头。\n他看起来受伤了。", "_t")
 t("Lone Wolf", "孤狼", "entity name")
-t("It is a large wolf with eyes full of cunning, only 3 times bigger than a normal wolf. It looks hungry. You look tasty!", "这是一只眼中满是狡黠的大狼，也就比普通狼大3倍而已。它看起来很饿，而你——看起来很美味！", "_t")
+t("It is a large wolf with eyes full of cunning, only 3 times bigger than a normal wolf. It looks hungry. You look tasty!", "这是一只眼中满是狡黠的大狼，也就比普通狼大 3 倍而已。它看起来很饿，而你——看起来很美味！", "_t")
 t("Tutorial: Finish", "教程：完成", "_t")
 
 ------------------------------------------------
@@ -40714,7 +40714,7 @@ t("half-dead forest troll", "半死的森林巨魔", "entity name")
 t([[Green-skinned and ugly, this massive humanoid glares at you, clenching wart-covered green fists.
 He looks hurt.]], "这只巨大的人形生物生着绿皮、面目丑陋，正怒视着你，握紧了满是肉瘤的绿色拳头。\n他看起来受伤了。", "_t")
 t("Lone Wolf", "孤狼", "entity name")
-t("It is a large wolf with eyes full of cunning, only 3 times bigger than a normal wolf. It looks hungry. You look tasty!", "这是一只眼中满是狡黠的大狼，也就比普通狼大3倍而已。它看起来很饿，而你——看起来很美味！", "_t")
+t("It is a large wolf with eyes full of cunning, only 3 times bigger than a normal wolf. It looks hungry. You look tasty!", "这是一只眼中满是狡黠的大狼，也就比普通狼大 3 倍而已。它看起来很饿，而你——看起来很美味！", "_t")
 t("Orc", "兽人", "entity name")
 t("Quick-healing orc", "快速自愈的兽人", "entity name")
 t("Robe-clad elf", "披着长袍的精灵", "entity name")
@@ -40770,11 +40770,11 @@ t("tutorial", "教程", "entity subtype")
 t("tutorial", "教程", "_t")
 t("A tutorial", "教程", "_t")
 t("Tutorial: %s", "教程：%s", "tformat")
-t("tutorial2", "教程2", "entity subtype")
-t("tutorial3", "教程3", "entity subtype")
-t("tutorial4", "教程4", "entity subtype")
-t("tutorial5", "教程5", "entity subtype")
-t("tutorial6", "教程6", "entity subtype")
+t("tutorial2", "教程 2", "entity subtype")
+t("tutorial3", "教程 3", "entity subtype")
+t("tutorial4", "教程 4", "entity subtype")
+t("tutorial5", "教程 5", "entity subtype")
+t("tutorial6", "教程 6", "entity subtype")
 t("Movement", "移动", "entity name")
 t("Melee Combat", "近战格斗", "entity name")
 t("Objects", "物品", "entity name")

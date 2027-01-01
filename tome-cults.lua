@@ -4171,7 +4171,7 @@ t("The Place Which Does Not Exist", "不存在的地方", "_t")
 section "tome-cults/data/zones/ft-illusory-castle/generatorMap.lua"
 
 t("shortcut to chapter \"%s\"", "章节捷径：“%s”", "tformat")
-t("[actual level %d, on branch %s]", "[实际楼层%d，分支%s]", "tformat")
+t("[actual level %d, on branch %s]", "[实际楼层 %d，分支%s]", "tformat")
 t("Illusory Castle", "虚幻城堡", "_t")
 t("Something blocks the way to this chapter...", "有东西挡住了通往这一章的路……", "_t")
 
@@ -4293,7 +4293,7 @@ t("Not Invented Here", "非我发明", "_t")
 t("Illusory Castle", "虚幻城堡", "_t")
 t("Illusory Castle - %s", "虚幻城堡 - %s", "tformat")
 t("illusory beam endpoint", "虚幻光束端点", "_t")
-t("#%s#Welcome to chapter \"%s\"!", "#%s#欢迎来到章节 \"%s\"！", "log")
+t("#%s#Welcome to chapter \"%s\"!", "#%s#欢迎来到章节“%s”！", "log")
 t("Strange, it seems the book only serves as an entry to an actual physical zone... somewhere.", "奇怪，这本书似乎只是通往某处真实存在区域的入口……", "_t")
 
 ------------------------------------------------
