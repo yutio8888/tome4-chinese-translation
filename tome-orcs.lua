@@ -4239,8 +4239,8 @@ t([[You let your mind tap into your steam generators for energy, increasing your
 t("Improved Gestalt", "强化格式塔", "talent name")
 t([[When you use a steamtech talent while Gestalt is active you drain some residual power to form a psionic shield.
 		The shield forms for 3 turns and absorbs %d damage.
-		The effects increase with your Mindpower.]], [[每当你在格式塔激活状态中使用蒸汽技能时，你会吸取一些残留的力量来形成一个精神护盾。
-		这个护盾持续 3 回合，并能吸收 %d 伤害。
+		The effects increase with your Mindpower.]], [[格式塔激活期间，每当你使用蒸汽科技技能时，都会汲取部分残余能量形成精神护盾。
+		护盾持续 3 回合，可吸收 %d 点伤害。
 		效果受精神强度加成。]], "tformat")
 t("Instant Channeling", "瞬间引导", "talent name")
 t("You must have either a psionic damage shield active or Improved Gestalt available to use this talent.", "你必须有一个激活的精神护盾，或强化格式塔不在冷却中，才能使用这一技能。", "logPlayer")
@@ -5534,8 +5534,8 @@ t("Project Saw", "发射链锯", "talent name")
 t([[You activate hidden springs to project a saw towards your foes.
 		Any creature caught in the beam takes %0.2f physical damage and bleeds for half more in 5 turns.
 		The damage increases with your Steampower.]], [[你启动隐藏的弹簧，向敌人射出一片锯刃。
-锯刃直线路径上的任何生物都会受到 %0.2f 点物理伤害，并在 5 回合内额外受到相当于一半伤害的流血伤害。
-伤害随蒸汽强度提高。]], "tformat")
+		锯刃直线路径上的任何生物都会受到 %0.2f 点物理伤害，并在 5 回合内额外受到相当于一半伤害的流血伤害。
+		伤害随蒸汽强度提高。]], "tformat")
 t("Voltaic Bolt", "电弧箭", "talent name")
 t([[Fires a bolt of lightning, doing %0.2f lightning damage.
 		The damage will increase with your Steampower.]], [[发射一枚闪电箭，造成 %0.2f 闪电伤害。
@@ -5565,8 +5565,8 @@ t("Flare Shell", "闪光炮弹", "talent name")
 t([[You fire a special explosive shot with your steamgun(s) at a spot within range.
 		When each shot reaches its target, it does normal steamgun damage and explodes within radius %d, which lights up the area and blinds for %d turns.
 		This talent does not use ammo as it is the ammo.]], [[你用蒸汽枪向射程内的一处地点发射特殊爆炸弹。
-每发子弹命中目标时都会造成正常蒸汽枪伤害，并在半径 %d 格内爆炸，照亮该区域并致盲其中的生物 %d 回合。
-这个技能本身就是弹药，因此不消耗弹药。]], "tformat")
+		每发子弹命中目标时都会造成正常蒸汽枪伤害，并在半径 %d 格内爆炸，照亮该区域并致盲其中的生物 %d 回合。
+		这个技能本身就是弹药，因此不消耗弹药。]], "tformat")
 t("Incendiary Shell", "燃烧弹", "talent name")
 t("clusterbomb", "集束炸弹", "_t")
 t([[You fire a special explosive shot with your steamgun(s) at a spot within range.
@@ -5610,9 +5610,9 @@ t([[You fire a special magnetic shot with your steamgun(s) at a target for norma
 		The shot will magnetise the target for %d turns. This lowers their defense and increases fatigue by %d.
 		This talent does not use ammo as it is the ammo.
 		Effect strength scales with Steampower.]], [[你用蒸汽枪向目标发射特殊磁化弹，造成正常武器伤害。
-子弹会使目标磁化 %d 回合，闪避降低、疲劳值增加，变化量均为 %d 点。
-这个技能本身就是弹药，因此不消耗弹药。
-效果强度随蒸汽强度提高。]], "tformat")
+		子弹会使目标磁化 %d 回合，闪避降低、疲劳值增加，变化量均为 %d。
+		这个技能本身就是弹药，因此不消耗弹药。
+		效果强度随蒸汽强度提高。]], "tformat")
 t("Voltaic Shell", "伏特弹", "talent name")
 t([[You fire a special voltaic shot with your steamgun(s) at a target for 100%% weapon damage as lightning.
 		The shot will release powerful electrical currents at up to %d nearby enemies. 
@@ -6061,7 +6061,7 @@ section "tome-orcs/data/talents/uber/str.lua"
 
 t("Pain Enhancement System", "痛苦强化系统", "talent name")
 t("Earned the achievement 'Size Matters' on this character.", "当前角色解锁了“伤害很重要”成就。", "_t")
-t("When you deal a critical hit your embedded system activates, increasing all your primary stats except Strength by 50%% of your Strength for 6 turns.", "系统将会在你暴击时启动，你的全属性（力量除外）提高相当于你力量 50%% 的数值，持续 6 回合。", "tformat")
+t("When you deal a critical hit your embedded system activates, increasing all your primary stats except Strength by 50%% of your Strength for 6 turns.", "造成暴击时，你的内置系统随之启动，使除力量外的所有基础属性提高，数值相当于力量的 50%%，持续 6 回合。", "tformat")
 
 ------------------------------------------------
 section "tome-orcs/data/talents/uber/wil.lua"

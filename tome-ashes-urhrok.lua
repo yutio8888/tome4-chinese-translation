@@ -822,10 +822,10 @@ t([[Whenever you are on an unlit grid you can meld with the shadows, gaining %d 
 		While stealthed you wrap shadows around you in a defensive cloak, giving you a %d%% chance to ignore physical or magical detrimental effects.
 		Your equiped lite does not count and will be turned off when activating.
 		Moving will cancel the effect.
-		Stealth power depends on Spellpower.]], [[每当你站在黑暗地形时，你能与黑暗融合，获得 %d 潜行强度。
-		当你潜行时，黑暗在你身周形成一道防御屏障，你有 %d%% 几率无视物理或魔法负面效果。
-		你的灯具不会计算在内，同时效果激活时灯具将自动关闭。
-		移动会取消该效果。
+		Stealth power depends on Spellpower.]], [[站在无光地格上时，你可以融入暗影，获得 %d 点潜行强度。
+		潜行期间，暗影会在你身周化作防护斗篷，使你有 %d%% 几率无视物理或魔法负面效果。
+		已装备的灯具不计入照明判定，且会在技能开启时自动关闭。
+		主动移动会取消该效果。
 		潜行强度受法术强度加成。]], "tformat")
 t("Blood Shield", "鲜血护盾", "talent name")
 t("You require a weapon and a shield to use this talent.", "使用此技能需要同时装备武器和盾牌。", "logPlayer")
@@ -1167,7 +1167,7 @@ t([[Exhale a wave of dark fire with radius %d, lasting 4 turns. Any non-demon ca
 t("Maw of Urh'rok", "乌鲁洛克之口", "talent name")
 t([[Your body becomes a nexus for the Fearscape, causing you to drag enemies towards you in a cone with a radius of %d, dealing %0.2f fire damage every turn.
 		The damage will increase with your Spellpower.]], [[你的身体成为恶魔空间与现实的纽带，每回合将 %d 格锥形范围内的敌人向你拖近，并造成 %0.2f 点火焰伤害。
-伤害受法术强度加成。]], "tformat")
+		伤害受法术强度加成。]], "tformat")
 
 ------------------------------------------------
 section "tome-ashes-urhrok/data/talents/corruptions/heart-of-fire.lua"
@@ -1297,7 +1297,7 @@ t([[You chant the destruction of Mal'Rok, the demon's homeworld.
 		Each time you kill a creature you send out a magical ripple in radius %d that applies a bane of blindness or confusion for %d turns.
 		Baned creatures also suffer %0.2f darkness damage per turn.
 		Damage increases with your spellpower.]], [[你咏唱恶魔故乡玛·洛克的毁灭。
-		每当你击杀生物时，便会释放魔法波动，在半径 %d 格内施加持续 %d 回合的目盲或混乱灾祸。
+		每当你击杀生物时，便会释放魔法波动，在半径 %d 格内施加持续 %d 回合的致盲灾祸或混乱灾祸。
 		受到灾祸影响的生物每回合还将受到 %0.2f 点暗影伤害。
 		伤害受法术强度加成。]], "tformat")
 
