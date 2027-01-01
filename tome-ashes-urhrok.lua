@@ -1754,7 +1754,7 @@ Features:
 ------------------------------------------------
 section "tome-ashes-urhrok/overload/data/chats/ashes-urhrok-walrog-pop.lua"
 
-t("Vengeance for...  companions...", "为同胞…复仇…", "_t")
+t("Vengeance for...  companions...", "为同胞……复仇……", "_t")
 t([[As the %s falls dead, bubbles start forming beneath you, then frothing as the water grows uncomfortably warm.
 #AQUAMARINE#"Thank you...  interloper..."#WHITE# a low voice rumbles.
 #AQUAMARINE#"Two obstacles to my rule of the sea...  too cowardly to fight themselves for me to finish off the victor..."#WHITE#
@@ -1781,7 +1781,7 @@ t([[You did not think it possible for an amorphous mass of bubbles to scowl.
 A jet of boiling water barely misses you, dissipating into bubbles above your head.
 #AQUAMARINE#"Your 'loyalty...' would give me their fate..."#WHITE#
 The frothing and bubbling around him grows to new heights as he charges you!]], [[你原以为一团无定形的气泡不可能露出怒容。
-#AQUAMARINE#“%s纳鲁精灵……背叛乌克勒姆斯维奇……我可不是傻瓜…… ”#WHITE#
+#AQUAMARINE#“%s纳鲁精灵……背叛乌克勒姆斯维奇……我可不是傻瓜……”#WHITE#
 一束沸水擦身而过，在你头顶化为气泡消散。
 #AQUAMARINE#“信任你的‘忠诚’……只会让我落得他们的下场……”#WHITE#
 他周围翻腾的泡沫越涌越高，他随即向你冲来！]], "tformat")

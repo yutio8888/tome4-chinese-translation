@@ -295,8 +295,8 @@ section "tome-orcs/data/chats/aaf.lua"
 
 t([[#LIGHT_GREEN#*Before you stands a strange triangular device, some kind of automated facility.*#WHITE#
 It seems to be able to teach you the tinker crafting techniques, but requires input to do so (500 gold and a talent category point).]], [[#LIGHT_GREEN#*你面前有一个奇怪的三角形设备，似乎是某种自动设施。*#WHITE#
-它似乎能教授你配件制作技巧，但需要你付出一些代价（500金币和一点技能树解锁点）。]], "_t")
-t("[pay 500 gold and a talent category points]", "[支付500金币和一点技能树解锁点]", "_t")
+它似乎能教授你配件制作技巧，但需要你付出一些代价（500 金币和一点技能树解锁点）。]], "_t")
+t("[pay 500 gold and a talent category points]", "[支付 500 金币和一点技能树解锁点]", "_t")
 t("#PURPLE#The %s teaches you: #GOLD#Steamtech/Physics#LAST#, #GOLD#Steamtech/Chemistry#LAST# and two starter crafting talents.", "#PURPLE#%s教会你：#GOLD#蒸汽科技/物理#LAST#、#GOLD#蒸汽科技/化学#LAST#和两项入门制造技能。", "log")
 t("[access store]", "[进入商店]", "_t")
 t("[leave]", "[离开]", "_t")
@@ -391,7 +391,7 @@ t("You cannot summon; you are suppressed!", "你不能召唤，你被压制了�
 t("HATE!", "仇恨！", "_t")
 t("PAIN!", "痛苦！", "_t")
 t("REGRET!", "悔恨！", "_t")
-t("My love...", "我的爱人…", "_t")
+t("My love...", "我的爱人……", "_t")
 t("I feel so lost.", "我迷失了。", "_t")
 t("Please let me die!", "让我去死吧！", "_t")
 t("RAAAAARGGGG!", "呃啊啊啊啊啊啊！", "_t")
@@ -399,8 +399,8 @@ t("Someday you will pay!", "总有一天你会付出代价的！", "_t")
 t("DEATH!", "去死吧！", "_t")
 t("*Sobs*", "*哭泣*", "_t")
 t([[#LIGHT_GREEN#*The Crimson Templar looks exhausted, nearly dead. You feel the ring attuning to him and suddenly you understand you could absorb his essence to power the ring.*#WHITE#
-Go on kill me @playername@! My life is destroyed, my friends are dead, my dear Aeryn is dead. All dead by your murderous hands! Finish me, let me have some #{italic}#rest#{normal}#.]], [[#LIGHT_GREEN#*血色圣殿骑士看上去极其疲惫，濒临死亡。你感觉戒指在和他共鸣，突然你意识到你能吸收他的力量来强化戒指。*#WHITE#
-来杀了我吧@playername@! 我的一切都毁了，我的朋友死了，我的爱人艾琳也死了。全都惨死在你手里！干掉我吧，让我就这样 #{italic}#安息#{normal}#吧。]], "_t")
+Go on kill me @playername@! My life is destroyed, my friends are dead, my dear Aeryn is dead. All dead by your murderous hands! Finish me, let me have some #{italic}#rest#{normal}#.]], [[#LIGHT_GREEN#*血色圣殿骑士看上去极其疲惫，濒临死亡。你感觉戒指在和他共鸣，突然意识到可以吸收他的力量来强化戒指。*#WHITE#
+来杀了我吧，@playername@！我的一切都毁了，我的朋友死了，我的爱人艾琳也死了。全都惨死在你手里！干掉我吧，让我就这样#{italic}#安息#{normal}#吧。]], "_t")
 t("#LIGHT_GREEN#[destroy him to power the ring]#WHITE# So be it!", "#LIGHT_GREEN#[杀死他来强化戒指]#WHITE# 如你所愿！", "_t")
 t("#LIGHT_GREEN#[bind him to the ring]#WHITE# No, you are more useful alive and broken to me!", "#LIGHT_GREEN#[将他束缚在戒指中]#WHITE# 不，活着却彻底崩溃的你，对我更有用！", "_t")
 t([[#LIGHT_GREEN#*The malevolent energies around you condensate into the ring, absorbing the last remains of John.
@@ -460,7 +460,7 @@ Well, I'm not one to turn down anyone with gold, and seeing as you've already ma
 t([[Welcome back, @playername@!  You see this, customers?  This fearsome, savage master of battle was so impressed by my products that he came back for more!
 #LIGHT_GREEN#*He points to a new poster on the wall next to him, showing your face and the caption #{bold}#"KALTOR: THE CHOICE OF DESTROYERS!"#{normal}#*#WHITE#
 
-So, what'll it be?]], [[欢迎回来，@playername@！顾客们，看见了吗？这位可怕而野蛮的战斗大师也对我的产品印象深刻，现在他又回来买东西了！
+So, what'll it be?]], [[欢迎回来，@playername@！顾客们，看见了吗？这位可怕而野蛮的战斗大师也对我的产品印象深刻，现在又回来买东西了！
 #LIGHT_GREEN#*他指向墙上贴着的新海报，上面是你的脸和一行大字 #{bold}#“卡托尔：破坏者的选择！”#{normal}#*#WHITE#
 
 那么，这次想买点什么？]], "_t")
@@ -468,8 +468,8 @@ t([[#LIGHT_GREEN#*Kaltor is busy packing some of his goods away in crates; he ha
 	Make it quick, @playername@. Not to be rude, but there's a private airship out there with my name on it, and I'd rather have a bird's-eye view of what you're about to do than a front-row seat.]], [[#LIGHT_GREEN#*卡托尔忙着打包货物；他将箱子递给一个工人，由工人从后门搬出去，然后转过头和你说话。*#WHITE#
 	快点吧，@playername@。无意冒犯，但外面有一艘为我准备的私人飞船，我宁愿在上面鸟瞰你要做的事情，也不想坐在前排近距离观赏。]], "_t")
 t([[#LIGHT_GREEN#*He frowns in mock disappointment, as he presses a button on his stylish coat; it hisses, and you hear motors whirring*#WHITE#
-Oh, what a pity.  Guards?  Ten thousand gold to whoever gets the killing blow.  Store credit, of course.]], [[#LIGHT_GREEN#*他假装失望地皱起眉头，按下外套上的按钮；外套随即发出嘶嘶声，接着传出马达嗡嗡运转的声音。*#WHITE#
-真遗憾。警卫？谁杀了他，就有一万金的赏钱。当然，只能在本店消费。]], "_t")
+Oh, what a pity.  Guards?  Ten thousand gold to whoever gets the killing blow.  Store credit, of course.]], [[#LIGHT_GREEN#*他假装失望地皱起眉头，按下时髦外套上的按钮；外套随即发出嘶嘶声，接着传出马达嗡嗡运转的声音。*#WHITE#
+哦，真遗憾。警卫？谁拿下致命一击，就有一万金币的赏钱。当然，只能在本店消费。]], "_t")
 t("DEATH!", "去死吧！", "_t")
 
 ------------------------------------------------
@@ -515,9 +515,9 @@ t("I will!", "我会的！", "_t")
 t("I will!", "我会的！", "chat_metash")
 t([[He...  he found a wand?  And he realized it was running dry, but only after taking over the tribe?  I pity him, but I cannot forgive him for being willing to sacrifice so many Whitehooves and Orcs to escape the consequences of his brief lapse into madness...  still, as a personal request I ask that you not tell others of his last thoughts.  The Nektosh we once knew saved our tribe from the corrupted magic deep under Eyal; he deserves to, at worst, be remembered as one who tragically succumbed to its influence.
 
-Ultimately, though, the choice is yours; it is more important that he is no longer a threat.  There are some who may still cling to the false hope he gave them, but we will retake the Mana Caves from them in time.  We owe you a great debt, and now that we have no more pressing concerns, we can aid Kruk Pride in their rebellion.  Good travels, @playername@.]], [[他……  他找到了一根魔棒？然后等到他掌控了我们氏族，才发现能量快用完了？我同情他，但我不能原谅他。为了逃避自己一时陷入疯狂的后果，他竟不惜牺牲这么多白蹄族人和兽人……尽管如此，我还是以个人名义请求你，不要把他最后的想法告诉别人。我们曾经认识的纳克托什将我们氏族从埃亚尔深处的堕落魔法中拯救了出来；即使人们只记得他最终受那魔法影响而沉沦，也该视他为一个悲剧人物。
+Ultimately, though, the choice is yours; it is more important that he is no longer a threat.  There are some who may still cling to the false hope he gave them, but we will retake the Mana Caves from them in time.  We owe you a great debt, and now that we have no more pressing concerns, we can aid Kruk Pride in their rebellion.  Good travels, @playername@.]], [[他……他找到了一根魔杖？而且直到掌控了我们氏族，才发现它的能量快用完了？我同情他，但我不能原谅他——为了逃避自己一时陷入疯狂的后果，他竟不惜牺牲这么多白蹄族人和兽人……尽管如此，我还是以个人名义请求你，不要把他最后的想法告诉别人。我们曾经认识的纳克托什将我们氏族从埃亚尔深处的腐化魔法中拯救了出来；退一步说，他也至少该作为不幸屈从于那股魔力的悲剧人物被人铭记。
 
-当然，选择权在你手中；重要的是他的威胁解除了。虽然仍有人沉醉于他给予的虚假希望中，但我们迟早会从他们手中夺回魔法洞穴。我们都欠你很多。现在，我们紧迫的危机已经解除了，我们可以帮助克鲁克部落进行反抗了。祝你好运，@playername@。]], "_t")
+不过归根结底，选择权在你手中；更重要的是他已不再构成威胁。虽然或许仍有人执迷于他许下的虚假希望，但我们迟早会从他们手中夺回魔法洞穴。我们欠你一份大人情；如今紧迫的危机已经解除，我们也可以帮助克鲁克部落反抗压迫了。祝你好运，@playername@。]], "_t")
 t("To you too, Metash.", "也祝你好运，梅塔什。", "_t")
 
 ------------------------------------------------
@@ -564,7 +564,7 @@ t([[#LIGHT_GREEN#*The muscle tissue suddenly vanishes from your inventory.*#WHIT
 Thank you @playername@, this is indeed a suitable specimen. We shall honor our bargain with you. What do you wish to learn?]], [[#LIGHT_GREEN#*背包中的肌肉组织突然消失了。*#WHITE#
 感谢你@playername@，这确实是一份合适的样本。我们会履行与你的约定。你想学什么？]], "_t")
 t("What do you wish to learn?", "你想学什么？", "_t")
-t("You cannot use your %s anymore; it is tainted by magic.", "你不能再使用 %s，它已被魔法所污染。", "logPlayer")
+t("You cannot use your %s anymore; it is tainted by magic.", "你不能再使用%s，它已被魔法所污染。", "logPlayer")
 t([[Antimagic is a very special category. If you learn it you will never be able to use arcane powered items or talents again.
 Do you still wish to take this path?]], [[反魔法是一个非常特殊的技能树。一旦学习，你将再也无法使用奥术驱动的物品或技能。
 你仍然要走这条路吗？]], "_t")

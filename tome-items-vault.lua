@@ -23,8 +23,8 @@ The offline vault is only available when offline and contains 3 slots.]], [[*#LI
 你在其他宇宙中的所有角色都可以从这里访问它。
 只有经过验证的游戏版本中的物品才能上传。#WHITE#*
 
-#CRIMSON#离线模式#WHITE#: 即使没有网络连接，共享仓库也可以工作，但物品因此只能保存在你的计算机上，不能与其他电脑共享。
-离线共享仓库仅在离线时可用，有3个物品槽。]], "_t")
+#CRIMSON#离线模式#WHITE#：即使没有网络连接，共享仓库也可以工作，但物品因此只能保存在你的计算机上，不能与其他电脑共享。
+离线共享仓库仅在离线时可用，有 3 个物品槽。]], "_t")
 t("[Place an item in the vault]", "[将物品放入共享仓库中]", "_t")
 t("Item's Vault", "共享仓库", "_t")
 t("You can not place an item in the vault from debug mode game.", "你不能在调试模式游戏下将物品放入共享仓库。", "_t")
@@ -48,12 +48,12 @@ I, DarkGod, the maker of this game want to personaly thank all donators because 
 你在其他宇宙中的所有角色都可以从这里访问它。
 只有经过验证的游戏版本中的物品才能上传。#WHITE#*
 
-#GOLD#捐赠者特权#ANCIENT_WHITE#: 物品保存在服务器上，只有捐赠者有权使用此功能，同时存储的物品数量取决于你的慷慨程度。
+#GOLD#捐赠者特权#ANCIENT_WHITE#：物品保存在服务器上，只有捐赠者有权使用此功能，同时存储的物品数量取决于你的慷慨程度。
 我，DarkGod，这个游戏的制作人，想要亲自感谢所有的捐赠者，是你们让这个游戏继续下去。谢谢，祝你玩得愉快！]], "_t")
 t("\
 #CRIMSON#Note for Steam Players#ANCIENT_WHITE#: This feature requires you to have registered a profile & bound it to steam (automatic if you register ingame) because it needs to store things on the server.\
 Until you do so you will get an error.", "\
-#CRIMSON#对Steam玩家的提醒#ANCIENT_WHITE#: 因为这项功能需要在服务器上存储数据，使用共享仓库前你需要注册游戏账户，并将其绑定到Steam（如果你在游戏内注册，这个过程将会自动完成）。\
+#CRIMSON#对 Steam 玩家的提醒#ANCIENT_WHITE#：因为这项功能需要在服务器上存储数据，使用共享仓库前你需要注册游戏账户，并将其绑定到 Steam（如果你在游戏内注册，这个过程将会自动完成）。\
 否则，你将会遇到一个错误。", "_t")
 t("[Place an item in the vault]", "[将物品放入共享仓库中]", "_t")
 t("Item's Vault", "共享仓库", "_t")

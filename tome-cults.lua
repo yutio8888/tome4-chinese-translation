@@ -191,7 +191,7 @@ t("Oh this will sure come in handy! Thanks!", "哦，这个技能很有用！谢
 t("Take care!", "保重！", "_t")
 t("I always did want to learn how to do these kind of things!", "我一直都想学会怎么做这种事！", "_t")
 t("Oh, I suddenly feel like I have potential to grow.", "哦，我突然觉得自己还有成长的潜力。", "_t")
-t("...Fine, be that way. Good luck out there, though.", "…好吧，就这样吧。祝你一路顺风。", "_t")
+t("...Fine, be that way. Good luck out there, though.", "……好吧，就这样吧。祝你一路顺风。", "_t")
 t("You too!", "你也是！", "_t")
 
 ------------------------------------------------
@@ -204,7 +204,7 @@ t("[try to shout your way out]", "[试着喊救命]", "_t")
 t([[#DARK_SEA_GREEN##{italic}#As were starting to lose hope you hear some kind of cutting.#{normal}##LAST#
 There's someone else in here?]], [[#DARK_SEA_GREEN##{italic}#就在你快要绝望时，耳边传来一阵切割声。#{normal}##LAST#
 这里面还有别人？]], "_t")
-t("Who..what.. YES!", "是谁…什么…对！我在里面！", "_t")
+t("Who..what.. YES!", "是谁……什么……对！我在里面！", "_t")
 t([[#DARK_SEA_GREEN##{italic}#As the sack gets cut and you regain your mobility you see your savior is some kind of adventurer, she was probably eaten by the Godfeaster too.#{normal}##LAST#
 This thing ate you too? Hey, at least you've got company. Name's Malyu, I've been stuck in here for a few days now and had to tough it out alone. I was about to go for this thing's brain when you showed up. What say we team up and get out of here together?
 ]], [[#DARK_SEA_GREEN##{italic}#袋子被割开后，你恢复了行动能力。你发现救你的是位冒险者，看来她也被噬神者吞进了肚里。#{normal}##LAST#
@@ -221,7 +221,7 @@ Uplink established with remote satellite. Activating emergency communication arr
 Current user does not match with previous user records. Performing scan.]], [[#YELLOW_GREEN##{bold}#突然，这台奇怪的金属装置发出一阵哔哔声，不知怎么回事，竟然开口说话了。#{normal}##LAST#
 已与远程卫星建立上行链路。正在启动紧急通信阵列。
 当前用户与先前用户记录不匹配。正在进行扫描。]], "_t")
-t("..what?", "…啥啥啥？", "_t")
+t("..what?", "……啥啥啥？", "_t")
 t([[#YELLOW_GREEN##{bold}#The device beeps again and speaks.#{normal}##LAST#
 User's biological signature matches expected species, but does not match any identity records in database. Sending information for further analysis.
 
@@ -243,7 +243,7 @@ User's biological signature does not match any currently known species in databa
 用户生物特征与数据库中的任何已知物种均不匹配。正在发送信息以供进一步分析。]], "_t")
 t("Database?", "数据库？", "_t")
 t("#YELLOW_GREEN##{bold}#The machine beeps twice, then goes completely silent. Any further attempts to get it to speak prove futile.#{normal}##LAST#", "#YELLOW_GREEN##{bold}#机器哔哔响了两声，随后彻底沉寂下来。之后无论怎么尝试，都再也无法让它开口了。#{normal}##LAST#", "_t")
-t("That was weird...", "真奇怪…", "_t")
+t("That was weird...", "真奇怪……", "_t")
 
 ------------------------------------------------
 section "tome-cults/data/damage_types.lua"

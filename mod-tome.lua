@@ -4035,7 +4035,7 @@ t("I want to change your tactics.", "我想调整你的战术。", "_t")
 t("I want to take direct control.", "我想直接操控你。", "_t")
 t("I want to change your name.", "我想修改你的名字。", "_t")
 t("Telos the Great and Powerful (reluctant follower of %s)", "伟大而强大的泰勒斯（不情愿追随%s）", "tformat")
-t("#ROYAL_BLUE#The golem decides to change it's name to #{bold}#%s#{normal}#.", "#ROYAL_BLUE#傀儡决定将名字更改为 #{bold}#%s#{normal}#。", "log")
+t("#ROYAL_BLUE#The golem decides to change it's name to #{bold}#%s#{normal}#.", "#ROYAL_BLUE#傀儡决定将名字更改为#{bold}#%s#{normal}#。", "log")
 t("How is it that you speak?", "你怎么会开口说话？", "_t")
 t("I want to change your appearance (one-time only).", "我想修改你的外观（仅限一次）。", "_t")
 t("Nothing, let's go.", "没事，我们走吧。", "_t")
@@ -4053,7 +4053,7 @@ section "mod-tome/data/chats/alchemist-hermit.lua"
 
 t("SON OF A RITCH! YOU SHOW UP TEN MINUTES AFTER I GET THE NEWS THAT SOME JACKASS ALREADY FINISHED THE ELIXIRS AND IS GETTING ACCEPTED BY THE BROTHERHOOD. WHAT THE HELL TOOK YOU SO LONG? MIRVENIA'S MAMMARIES, I'LL TAKE THESE AND MAKE YOU YOUR REWARD, BUT ONLY BECAUSE A CURSE WILL KILL ME IF I DON'T. AND IF IT TASTES LIKE PISS, THAT'S YOUR IMAGINATION, I'M SURE.", "见鬼！我刚收到消息说某个蠢货已经配成了药剂、要被兄弟会接纳了，十分钟后你才冒出来，到底是什么该死的事耽误了你这么久？！米雯尼雅的奶子！把材料拿来，我会给你做好报酬——但这只是因为不做的话诅咒会要了我的命。要是尝起来像马尿，那肯定是你的错觉，我敢保证。", "_t")
 t([[#LIGHT_GREEN#*The halfling hands you a note that says, 'Heard %s managed to make a %s while you've been loafing. Hurry the hell up next time.*#WHITE#
-		I STILL CAN'T HEAR A DAMNED THING. FORTUNATELY, YOU DON'T LOOK LIKE THE SORT THAT MAKES INTERESTING CONVERSATION.]], [[#LIGHT_GREEN#*那个半身人递给你一张纸条，上面写着：“听说 %s 趁你磨洋工的工夫配出了一瓶 %s。下次给我快点。”*#WHITE#
+		I STILL CAN'T HEAR A DAMNED THING. FORTUNATELY, YOU DON'T LOOK LIKE THE SORT THAT MAKES INTERESTING CONVERSATION.]], [[#LIGHT_GREEN#*那个半身人递给你一张纸条，上面写着：“听说%s趁你磨洋工的工夫配出了一瓶%s。下次给我快点。”*#WHITE#
 		我还是什么都听不见。好在看你这副样子，跟你聊天也没什么意思。]], "tformat")
 t([[#LIGHT_GREEN#*After a great deal of pounding, a halfling wrapped in charred, smoking robes opens the door. He looks irritated.*#WHITE#
 IT'S NOT ENOUGH THAT I WORK ALL MORNING TO MAKE A POTION THAT ENDS UP NEARLY BLOWING MY ASS OFF, BUT NOW I'VE GOT IDIOTS BEATING DOWN MY DAMNED FRONT DOOR WITH WHAT SOUNDS LIKE A BATTERING RAM, AND YES, I HEARD IT, THOUGH I CAN HARDLY MAKE OUT A BLEEDING THING WITH THESE BLEEDING, CONCUSSED EARS. WHAT DO YOU WANT?]], [[#LIGHT_GREEN#*你猛敲了半天门，终于有个裹着烧焦冒烟长袍的半身人打开了门，一脸恼火。*#WHITE#
@@ -4072,7 +4072,7 @@ t("I CANNOT AID YOU AT THIS TIME.", "我暂时无法帮助你。", "_t")
 t([[#LIGHT_GREEN#*He hands you a slip of paper with the names and properties of some elixirs on it.*#WHITE#
 THE INGREDIENTS TO THESE SUCKERS ARE SORT OF A TRADE SECRET, SO I'LL TELL YOU ABOUT ONE AND WE'LL SEE HOW THAT GOES. OH, AND I'LL MAKE ENOUGH FOR YOU TO HAVE A SWIG WHEN I'M DONE, SO GOOD FOR YOU. WHICH ONE WILL IT BE? JUST POINT AT THE DAMNED LIST. I HAVEN'T HEARD A THING YOU'VE SAID YET. I HOPE TO HELL YOU'RE NOT STANDING THERE TRYING TO SELL ME SOMETHING.]], [[#LIGHT_GREEN#*他递给你一张写着药剂名称和特性的纸片。*#WHITE#
 这些玩意儿的配料算是商业机密，所以我一次只告诉你一种，先看看你干得怎么样。哦，等我配好了，会多留出够你喝一口的份，算你走运。选哪一个？直接指一下这该死的单子就行，你说的话我一个字都没听见。但愿你不是站在那儿想向我推销什么东西。]], "_t")
-t("[Indicate the %s.]", "[指向 %s。]", "tformat")
+t("[Indicate the %s.]", "[指向%s。]", "tformat")
 t("HERE'S A LIST OF THE STUFF I NEED. MOST OF IT WILL TRY TO KILL YOU, SO I HOPE YOU'RE NOT INCOMPETENT. I'VE GOT PLENTY OF INCOMPETENT HELP ALREADY. I HOPE FOR YOUR SAKE THAT YOU'RE SMARTER AND FASTER THAN THEM.", "这是我需要的材料清单，里头大半玩意儿都想要你的小命，但愿你不是个废物，我手下没用的帮手已经够多了。为了你自己着想，希望你比他们聪明点，手脚也麻利点。", "_t")
 t("I'LL BE OFF.", "我走了。", "_t")
 t("#LIGHT_GREEN#*The door is locked and nobody responds to your knocks*#WHITE#", "#LIGHT_GREEN#*门锁着，无人回应你的敲门声*#WHITE#", "_t")
@@ -4105,8 +4105,8 @@ t("Hrmph.", "哼。", "_t")
 ------------------------------------------------
 section "mod-tome/data/chats/alchemist-last-hope.lua"
 
-t("Damn it all. You're too late. %s has already finished. But I suppose you did your best, so I'll take these and keep my end of the bargian.", "见鬼，你来得太晚了。%s 已经完成了。不过我想你已经尽力了，所以把材料给我吧，我会履行我这边的约定。", "tformat")
-t("Great work! And you're still in one piece, I see. Always nice. I feel the same way after safely brewing up a particularly tricky mixture. I've near blown my face clean off several times. Oh, while you were gone a little bird told me that %s has managed to create a %s. Don't let him finish before me!", "干得好！而且你还完好无损，这可真不错。我每次平安调好一瓶特别棘手的药剂后，也是这种感觉。我有好几次都差点把自己的脸炸飞了。哦对了，你不在的时候有人悄悄告诉我 %s 已经调出了 %s。别让他抢在我前头！", "tformat")
+t("Damn it all. You're too late. %s has already finished. But I suppose you did your best, so I'll take these and keep my end of the bargian.", "见鬼，你来得太晚了。%s已经完成了。不过我想你已经尽力了，所以把材料给我吧，我会履行我这边的约定。", "tformat")
+t("Great work! And you're still in one piece, I see. Always nice. I feel the same way after safely brewing up a particularly tricky mixture. I've near blown my face clean off several times. Oh, while you were gone a little bird told me that %s has managed to create a %s. Don't let him finish before me!", "干得好！而且你还完好无损，这可真不错。我每次平安调好一瓶特别棘手的药剂后，也是这种感觉。我有好几次都差点把自己的脸炸飞了。哦对了，你不在的时候有人悄悄告诉我%s已经调出了%s。别让他抢在我前头！", "tformat")
 t([[#LIGHT_GREEN#*A dwarf in stained, battered mail armor opens the door.*#WHITE#
 Say, you interested in dismembering stuff and getting paid?]], [[#LIGHT_GREEN#*一位穿着肮脏破旧锁甲的矮人开了门。*#WHITE#
 喂，有没有兴趣肢解点东西，顺便赚笔钱？]], "_t")
@@ -4207,7 +4207,7 @@ t("I can teach you staff combat (talent category Spell/Staff combat).  Learning 
 t("Just give me the basics (reveals locked talent category) - 100 gold.", "只学基础（显示未解锁的技能树）- 100 金币。", "_t")
 t("The staff carver spends some time with you, teaching you the basics of staff combat.", "制杖师花了一些时间指导你，向你传授法杖格斗的基础技巧。", "logPlayer")
 t("He is surprised at how quickly you are able to follow his tutelage.", "他很惊讶你竟能如此迅速地领会他的指点。", "logPlayer")
-t("Please teach me what I need to know (unlocks talent category) - %d gold.", "请传授我所需知晓的一切（解锁技能类别）- %d 金币。", "tformat")
+t("Please teach me what I need to know (unlocks talent category) - %d gold.", "请传授我所需知晓的一切（解锁技能树）- %d 金币。", "tformat")
 t("The staff carver spends a substantial amount of time teaching you all of the techniques of staff combat.", "制杖师花了大量时间指导你，向你传授法杖格斗的全部技巧。", "logPlayer")
 t("He is impressed with your mastery and shows you a few extra techniques.", "他对你娴熟的技艺赞叹不已，又额外传授了你几招技巧。", "logPlayer")
 t("I'm already proficient, but I want to be an expert (improves talent mastery by 0.2) - 750 gold.", "我已经熟练掌握了，但我想成为大师（增加技能树系数 0.2）- 750 金币。", "_t")
@@ -4482,11 +4482,11 @@ So! I am Riala, the Crimson. I came directly from Angolwen. Despite, you know, t
 Fryjia told me about you, the poor thing, so I will not underestimate such a promising aspirant #LIGHT_GREEN#*She smiles warmly* #WHITE#So, let's make haste my dear!
 There is a battle to fight here!]], [[#LIGHT_GREEN#*大门开启，一名身着深红长袍的成熟女子出现在门后。
 #LIGHT_GREEN#她灿烂地微笑着看向你*
-#WHITE#哎呀，哎呀，多出色的一位 @playerdescriptor.race@ 啊。你叫什么来着，@playername@？今天能成为你的对手，我可真是太高兴了。
-#LIGHT_GREEN#*她压低声音，仿佛在说一个秘密* #WHITE#你知道吗，最近能闯过那个小家伙那一关的人实在太少了，真是无聊透顶。#LIGHT_GREEN#*她咯咯轻笑*#WHITE#
+#WHITE#哎呀，哎呀，多出色的一位@playerdescriptor.race@啊。你叫什么来着，@playername@？今天能成为你的对手，我可真是太高兴了。
+#LIGHT_GREEN#*她压低声音，仿佛在说一个秘密*#WHITE#你知道吗，最近能闯过那个小家伙那一关的人实在太少了，真是无聊透顶。#LIGHT_GREEN#*她咯咯轻笑*#WHITE#
 那么！我就是绯红里娅拉，刚从安格利文赶来。虽说嘛，魔法大爆炸闹出了那些事，但人们还是喜欢看点魔法把戏！
 #LIGHT_GREEN#*她打了个响指，火焰随即在她周围起舞！*#WHITE#
-弗里嘉已经跟我说过你了，可怜的孩子。所以，我绝不会低估你这样前途无量的挑战者。#LIGHT_GREEN#*她和煦地微笑着* #WHITE#那么，亲爱的，我们赶快开始吧！
+弗里嘉已经跟我说过你了，可怜的孩子。所以，我绝不会低估你这样前途无量的挑战者。#LIGHT_GREEN#*她和煦地微笑着*#WHITE#那么，亲爱的，我们赶快开始吧！
 这里还有一场战斗等着我们！]], "_t")
 t("Let's go!", "开始吧！", "_t")
 t([[#LIGHT_GREEN#*With the final blow, Riala falls...to suddenly burst in flames!!
@@ -4648,8 +4648,8 @@ section "mod-tome/data/chats/artifice-mastery.lua"
 
 t("Cancel", "取消", "_t")
 t("#CADET_BLUE#%s already mastered.", "#CADET_BLUE#%s已经强化过了。", "log")
-t("#LIGHT_BLUE# You enhance your preparation of %s.", "#LIGHT_BLUE#你强化了已准备的 %s。", "log")
-t("%s[%s -- mastery: %s]#LAST#", "%s[%s -- 强化：%s]#LAST#", "tformat")
+t("#LIGHT_BLUE# You enhance your preparation of %s.", "#LIGHT_BLUE#你强化了已准备的%s。", "log")
+t("%s[%s -- mastery: %s]#LAST#", "%s[%s——强化：%s]#LAST#", "tformat")
 t("Master which tool?", "强化哪件工具？", "_t")
 -- untranslated text
 --[==[
@@ -4664,10 +4664,10 @@ section "mod-tome/data/chats/artifice.lua"
 
 t("[Cancel]", "[取消]", "_t")
 t("#CADET_BLUE#%s already equipped at level %d.", "#CADET_BLUE#%s已经装备，等级 %d。", "log")
-t("#CADET_BLUE#Equipping %s with %s (level %d).", "#CADET_BLUE#将 %s 装备至 %s（等级 %d）。", "log")
-t("[%sEquip %s%s#LAST#]", "[%s装备 %s%s#LAST#]", "tformat")
-t("[Equip %s]", "[装备 %s]", "tformat")
-t("Equip which tool for #YELLOW#%s#LAST#?", "为 #YELLOW#%s#LAST# 装备哪件工具？", "tformat")
+t("#CADET_BLUE#Equipping %s with %s (level %d).", "#CADET_BLUE#将%s装备至%s（等级 %d）。", "log")
+t("[%sEquip %s%s#LAST#]", "[%s装备%s%s#LAST#]", "tformat")
+t("[Equip %s]", "[装备%s]", "tformat")
+t("Equip which tool for #YELLOW#%s#LAST#?", "为#YELLOW#%s#LAST#装备哪件工具？", "tformat")
 -- untranslated text
 --[==[
 t([[#GOLD#%s#LAST#
@@ -4824,7 +4824,7 @@ t("#CRIMSON#NARGOL SCUM!  WE'RE UNDER ATTACK!", "#CRIMSON#纳格尔杂种！我�
 t([[#LIGHT_GREEN#*Entering the room, you see two massive ogres standing guard, blinking as though awakened from a long sleep. They see you, and immediately snap to attention. The one on the right speaks:*#WHITE#
 Ah!  Reinforcements!  I don't know how long it's been, but I'll get Astelrid up here to--  wait a minute, where are the rest of them?  #LIGHT_GREEN#*He frowns.*#WHITE# What's your identification number?
 ]], [[#LIGHT_GREEN#*进入房间，你看到两个体型巨大的食人魔正在站岗，眨着眼睛，仿佛刚从漫长的沉睡中醒来。他们看到了你，立刻立正站好。右边那个开口道：*#WHITE#
-啊！援军！我不知道已经过了多久，不过我去把亚斯特莉叫上来——等等，其他人呢？  #LIGHT_GREEN#*他皱起眉头。*#WHITE# 你的身份编号是多少？
+啊！援军！我不知道已经过了多久，不过我去把亚斯特莉叫上来——等等，其他人呢？#LIGHT_GREEN#*他皱起眉头。*#WHITE#你的身份编号是多少？
 ]], "_t")
 t("Wait! The war's over! It's been thousands of years, the Conclave doesn't exist anymore!", "等等！战争已经结束了！已经过去了几千年，孔克雷夫早就不复存在了！", "_t")
 t([[#LIGHT_GREEN#*They look at each other and scowl, drawing their weapons.  The one on the left growls:*#WHITE#
@@ -5007,13 +5007,13 @@ t("Woah, thanks, Elisa. This is really nice!", "哇，多谢你，埃莉萨。�
 section "mod-tome/data/chats/escort-quest-start.lua"
 
 t([[#LIGHT_GREEN#[Pretend to help but when it is time you will use a Ziguranth technique to make the portal fizzle. @npcname@ will be sent to Zigur to be 'dealt with' properly.]#WHITE#
-Lead on; I will protect you.]], [[#LIGHT_GREEN#[假装提供帮助，但等到时机成熟，你将使用伊格兰斯技巧让传送门失效。@npcname@ 将被送往伊格得到“妥善”处置。]#WHITE#
+Lead on; I will protect you.]], [[#LIGHT_GREEN#[假装提供帮助，但等到时机成熟，你将使用伊格兰斯技巧让传送门失效。@npcname@将被送往伊格得到“妥善”处置。]#WHITE#
 带路吧，我会保护你的。]], "_t")
 t("Escort", "护送", "_t")
 t("Go away; I do not help filthy arcane users!", "走开；我绝不帮助肮脏的奥术使用者！", "_t")
 t("Lead on; I will protect you.", "带路吧，我会保护你的。", "_t")
 t([[#LIGHT_GREEN#[Pretend to help but when it is time you will use a technique to make the portal fizzle. @npcname@ will be sent to Zigur to be 'dealt with' properly.]#WHITE#
-Lead on; I will protect you.]], [[#LIGHT_GREEN#[假装提供帮助，但等到时机成熟，你将使用技巧让传送门失效。@npcname@ 将被送往伊格得到“妥善”处置。]#WHITE#
+Lead on; I will protect you.]], [[#LIGHT_GREEN#[假装提供帮助，但等到时机成熟，你将使用技巧让传送门失效。@npcname@将被送往伊格得到“妥善”处置。]#WHITE#
 带路吧，我会保护你的。]], "_t")
 t("Go away; I do not care for the weak.", "走开；我可不在乎弱者的死活。", "_t")
 
@@ -5021,7 +5021,7 @@ t("Go away; I do not care for the weak.", "走开；我可不在乎弱者的死�
 section "mod-tome/data/chats/escort-quest.lua"
 
 t([[At the last moment you invoke the power of nature.  The portal fizzles and transports @npcname@ to Zigur.
-You can feel Nature thanking you.]], [[在最后一刻，你引动了自然之力。传送门发生紊乱，将 @npcname@ 传送到了伊格。
+You can feel Nature thanking you.]], [[在最后一刻，你引动了自然之力。传送门发生紊乱，将@npcname@传送到了伊格。
 你能感受到大自然对你的谢意。]], "_t")
 t([[Thank you, my friend. I do not think I would have survived without you.
 Please let me reward you:]], [[谢谢你，我的朋友。要是没有你，我想我根本活不下来。
@@ -5068,9 +5068,9 @@ t([[There are two main groups in the population here, Humans and Elves.
 Humans came here in the Age of Pyre. Our ancestors were part of a Mardrop expedition to find what had happened to the Naloren lands that sunk under the sea. Their ship was wrecked and the survivors landed on this continent.
 They came across a group of elves, seemingly native to those lands, and befriended them - founding the Sunwall and the Gates of Morning.
 Then the orc pride came and we have been fighting for our survival ever since.]], [[这里主要有两个种族，人类和精灵。
-人类在烈火纪便来到了这里。我们的祖先是马卓普探险队的成员，前去调查纳鲁精灵大陆沉入海底的经过。他们的船失事沉没，侥幸活下来的人就漂流到了这块大陆。
+人类在烈火纪便来到了这里。我们的祖先是马卓普探险队的成员，前去调查纳鲁精灵领地沉入海底的经过。他们的船失事沉没，侥幸活下来的人就漂流到了这块大陆。
 他们碰到了一群似乎是这块大陆原住民的精灵，与他们结为朋友，共同创建了太阳堡垒和晨曦之门。
-后来兽人来到了这里，从那时开始我们就一直与他们战斗。]], "_t")
+后来兽人部落来到了这里，从那时开始我们就一直为了生存与他们战斗。]], "_t")
 t("Thank you, my lady.", "谢谢您，女士。", "_t")
 t("Ahh, so they survived? That is good news...", "啊，这么说他们活下来了？真是个好消息……", "_t")
 t("Go on.", "继续。", "_t")
@@ -5199,7 +5199,7 @@ t("Not enough money", "金钱不足", "_t")
 t("This costs %d gold, you need more gold.", "这将花费 %d 金币，你需要更多金币。", "tformat")
 t("Imbue cost", "镶嵌价格", "_t")
 t("This will cost you %s gold, do you accept?", "这需要花费 %s 金币，你接受吗？", "tformat")
-t("%s %s ring", "%s %s戒指", "tformat")
+t("%s %s ring", "%s%s戒指", "tformat")
 t("weird", "奇怪的", "_t")
 t("%s creates: %s", "%s打造了：%s", "logPlayer")
 t("Imbue which amulet?", "镶嵌哪条项链？", "_t")
@@ -5423,7 +5423,7 @@ t("You wish to join our noble crusade against magic? Wonderful! I will talk to t
 t("That would be very nice!", "那真是太好了！", "_t")
 t("I happen to be welcome among the people of Angolwen, I could say a word for you.", "我恰好在安格利文挺受欢迎，我可以替你美言几句。", "_t")
 t("What?!? Just because you rescued me from a moderately-to-extremely gruesome death, you think that entitles you to take liberties?!", "什么？！就因为你救了我一命，让我免于相当——甚至极其——凄惨地死去，你就觉得可以对我放肆了？！", "_t")
-t("WHY AREN'T WOMEN ATTRACTED TO ME I'M A NICE %s.", "为什么女人就是不喜欢我呢？我明明是个大好%s啊。", "tformat")
+t("WHY AREN'T WOMEN ATTRACTED TO ME I'M A NICE %s.", "为什么女人就是不喜欢我呢？我明明是个好%s啊。", "tformat")
 t("GIRL", "女孩", "_t")
 t("GUY", "男人", "_t")
 t("Uhh, sorry I hear my father calling, see you.", "呃，不好意思，我听到我父亲在叫我了，再见。", "_t")
@@ -5569,9 +5569,9 @@ section "mod-tome/data/chats/magic-store.lua"
 
 t("Select the item to recharge", "选择要充能的物品", "_t")
 t("Not enough money", "金钱不足", "_t")
-t("This costs %d gold.", "这将花费%d金币。", "tformat")
+t("This costs %d gold.", "这将花费 %d 金币。", "tformat")
 t("Recharge?", "充能？", "_t")
-t("This will cost you %d gold.", "你需要花费%d金币。", "tformat")
+t("This will cost you %d gold.", "你需要花费 %d 金币。", "tformat")
 t("Welcome, @playername@, to my shop.", "欢迎来我的商店，@playername@。", "_t")
 t("Let me see your wares.", "让我看看你的商品吧。", "_t")
 t("I want to recharge some of my equipment.", "我想给一些装备充能。", "_t")
@@ -6168,7 +6168,7 @@ t("sacrificing %s to stop the mad sun's plans", "牺牲了%s，以阻止疯狂�
 t([[<<<The precious seconds fly by, but as you feel your mind breaking and burning you see a strange figure appearing in front of you, it radiates of immense power.>>>
 <<<The strange, amorphous figure in front of you remains completely silent. With a gesture of one of its tendrils, the staff is ripped from your hands. A surge of energy goes through the room as it grips the staff. Then you remember the old myth of the Godslayers. This is none other than a ***Sher'Tul***#{italic}#, and it knows you have been colluding with a god. That alone tells you everything you need to know.>>>
 ]], [[<<<宝贵的几秒飞逝而过。就在你感觉心智即将崩溃、燃烧之际，一个散发着无穷威能的奇异身影出现在你面前。>>>
-<<<面前这个奇异而无定形的身影始终一言不发。它挥动一根触须，法杖便从你手中被夺走；当它握住法杖时，一股能量席卷了整个房间。你忽然想起关于弑神者的古老传说：这正是一位 ***夏·图尔***#{italic}#，而它知道你一直在与神明勾结。仅此一点，就足以说明一切。>>>
+<<<面前这个奇异而无定形的身影始终一言不发。它挥动一根触须，法杖便从你手中被夺走；当它握住法杖时，一股能量席卷了整个房间。你忽然想起关于弑神者的古老传说：这正是一位***夏·图尔***#{italic}#，而它知道你一直在与神明勾结。仅此一点，就足以说明一切。>>>
 ]], "_t")
 t("#CRIMSON#[Your mind is burnt by your patron sun! Fight for your sun god now!]", "#CRIMSON#[你的心智已被太阳主上焚毁！现在就为你的太阳神而战！]", "_t")
 t([[#LIGHT_GREEN#*The two Sorcerers lie dead before you.*#WHITE#
@@ -6366,7 +6366,7 @@ I cannot stay. I still have much to do. But take this-- it should help you.
 #LIGHT_GREEN#*He disappears again before you can even reply. A rift opens, to Maj'Eyal... you hope.*#WHITE#]], [[#LIGHT_GREEN#*一名浑身如星辰般闪耀的高大男子凭空出现。*#WHITE#
 你把它们都摧毁了？真抱歉，初次见面时我语气太冲了，不过修复时间线实在让人神经紧绷。
 我不能久留，还有很多事要做。带上这个，它应该能帮到你。
-#LIGHT_GREEN#*你还没来得及回应，他便再次消失。一道时空裂缝在面前开启，希望它通往马基·埃亚尔……*#WHITE#]], "_t")
+#LIGHT_GREEN#*你还没来得及回应，他便再次消失。一道时空裂隙在面前开启，希望它通往马基·埃亚尔……*#WHITE#]], "_t")
 t("Ok...", "好吧……", "_t")
 t("The temporal warden gives you: %s.", "时空守卫给了你：%s。", "log")
 
@@ -6485,11 +6485,11 @@ t("Oh, is that so? Well, COME GET THEM!", "哦，你确定？好啊，来拿啊�
 t("I spoke with Slasul, and he did not seem hostile, or mad.", "我与萨拉苏尔交谈过，他似乎并无敌意，也没有发疯。", "_t")
 t("Farewell, dragon.", "告辞了，巨龙。", "_t")
 t([[#LIGHT_GREEN#*@npcname@ roars!*#WHITE# You listen to the lies of this mad naga!
-You are corrupted! TAINTED!]], [[#LIGHT_GREEN#*@npcname@ 发出了怒吼！*#WHITE# 你居然听信这个疯子娜迦的谎言！
+You are corrupted! TAINTED!]], [[#LIGHT_GREEN#*@npcname@发出了怒吼！*#WHITE# 你居然听信这个疯子娜迦的谎言！
 你已被腐化！被玷污了！]], "_t")
 t("DO NOT MEDDLE IN THE AFFAIRS OF DRAGONS!", "休得插手巨龙的事务！", "_t")
 t("#LIGHT_GREEN#*Shake your head.*#LAST#He swayed my mind! Please, I am not your enemy.", "#LIGHT_GREEN#*你摇摇头。*#LAST#他蛊惑了我的心智！求你了，我不是你的敌人。", "_t")
-t("#LIGHT_GREEN#*@npcname@ calms down!*#WHITE# Very well; he is indeed a trickster.  Now go finish your task, or do not come back!", "#LIGHT_GREEN#*@npcname@ 冷静了下来！*#WHITE# 好吧，他的确是个骗子，那现在去完成你的任务吧，要不然就不要回来了！", "_t")
+t("#LIGHT_GREEN#*@npcname@ calms down!*#WHITE# Very well; he is indeed a trickster.  Now go finish your task, or do not come back!", "#LIGHT_GREEN#*@npcname@冷静了下来！*#WHITE# 好吧，他的确是个骗子，那现在去完成你的任务吧，要不然就不要回来了！", "_t")
 t("Thank you, mighty one.", "谢谢你，强大的巨龙。", "_t")
 
 ------------------------------------------------
@@ -6559,8 +6559,8 @@ t("Thank you, @playername@. I hate to admit it, but you saved my life.", "谢谢
 t("At your service. But may I ask what you were doing in this dark place?", "效劳而已。不过冒昧问一句，你在这片幽暗之地做什么？", "_t")
 t("At your service. I have been gone for months, but I can feel it, at last this is my homeland!", "我乐意效劳。我已经离开几个月了，不过我能够感觉到，这里就是我的故乡！", "_t")
 t([[I am an Anorithil, a mage of the Sun and Moons; we fight all that is evil. I was with a group of Sun Paladins; we came from the Gates of Morning to the east.
-My companions were... were slaughtered by orcs, and I nearly died as well. Thank you again for your help.]], [[我是借用太阳和月亮力量的星月术士，来自东面的晨曦之门，同太阳骑士一起对抗邪恶。
-我的伙伴们…都被兽人杀死了，我也差点丧命，再次感谢你的帮助。]], "_t")
+My companions were... were slaughtered by orcs, and I nearly died as well. Thank you again for your help.]], [[我是借用太阳和月亮力量的星月术士，以对抗一切邪恶为己任。我原本和一队太阳骑士同行，从东面的晨曦之门而来。
+我的伙伴们……都被兽人杀死了，我也差点丧命，再次感谢你的帮助。]], "_t")
 t("It was my pleasure. But may I ask a favor myself? I am not from these lands. I used a farportal guarded by orcs deep below the Iron Throne and was brought here.", "我的荣幸，不过我也有个请求。我并非这片大陆的人，我启动了钢铁王座地下深处一座由兽人把守的远行传送门，随后便被传送到了这里。", "_t")
 t([[Yes, I noticed you were not from here. Your only hope is the Gates of Morning, the last bastion of freedom in this orc territory. When you leave the caves, head southeast; you cannot miss it.
 Tell High Sun Paladin Aeryn that you met me. I'll send word to let you pass.]], [[是的，我也注意到了你不是这里的人。晨曦之门是兽人领地中仅存的自由堡垒，将是你的唯一希望。离开洞穴后往东南走；你一定能找到那里。
@@ -6600,7 +6600,7 @@ t("Never mind", "算了。", "_t")
 ------------------------------------------------
 section "mod-tome/data/chats/worldly-knowledge.lua"
 
-t("[%s (at mastery %0.2f)]", "[%s（技能树系数%0.2f）]", "tformat")
+t("[%s (at mastery %0.2f)]", "[%s（熟练度 %0.2f）]", "tformat")
 t([[#GOLD#%s / %s#LAST#
 %s]], [[#GOLD#%s/%s#LAST#
 %s]], "tformat")
@@ -6623,7 +6623,7 @@ t("What is the Way, and what are you?", "维网是什么，你是什么种族？
 t("The Way is enlightenment, peace and protection. I am a Yeek. I came through this tunnel to explore this part of the world that was closed to us for centuries.", "维网是启迪、和平和守护，我是一个夺心魔。我穿过隧道，希望探索这个已经与我们隔绝了数个世纪的地方。", "_t")
 t("Can you tell me more about the Way?", "你能告诉我更多有关维网的事么？", "_t")
 t("Select the party member to receive the mental shield:", "选择接受精神防护的队伍成员：", "_t")
-t("The contact with the Wayist mind has improved your mental shields. (+15 mental save, +10%% confusion resistance)", "与维网信徒的心灵接触提高了你的精神防御。（+15精神豁免，+10%%混乱抵抗）", "logPlayer")
+t("The contact with the Wayist mind has improved your mental shields. (+15 mental save, +10%% confusion resistance)", "与维网信徒的心灵接触提高了你的精神防御。（+15 精神豁免，+10%% 混乱免疫）", "logPlayer")
 t("I am never alone. I have the Way.", "我并不孤单，我拥有维网。", "_t")
 t("Farewell, then.", "那么，再见。", "_t")
 t([[I cannot, but I may show you a glimpse.
@@ -6731,7 +6731,7 @@ t("Well met, friend.", "幸会，朋友。", "_t")
 t("Farewell.", "再见。", "_t")
 t("Sister", "姐妹", "_t")
 t("Brother", "兄弟", "_t")
-t("You cannot use your %s anymore; it is tainted by magic.", "你不能再使用 %s，它已被魔法所污染。", "logPlayer")
+t("You cannot use your %s anymore; it is tainted by magic.", "你不能再使用%s，它已被魔法所污染。", "logPlayer")
 t([[#LIGHT_GREEN#*A grim-looking Fighter stands there, clad in mail armour and a large olive cloak. He doesn't appear hostile - his sword is sheathed.*#WHITE#
 %s, our guild has been watching you and we believe that you have potential.
 We see that the hermetic arts have always been at the root of each and every trial this land has endured, and we also see that one day they will bring about our destruction. So we have decided to take action by calling upon Nature to help us combat those who wield the arcane.
@@ -12417,7 +12417,7 @@ t("The fusing fails!", "熔合失败了！", "logPlayer")
 t("#CRIMSON#Telos's gem seems to flare and glows an unearthly colour.", "#CRIMSON#泰勒斯的宝石骤然耀动，散发出诡异的光彩。", "logSeen")
 t("#CRIMSON#The unearthly glow fades away.", "#CRIMSON#诡异的光芒消退了。", "logPlayer")
 t("Telos Golem (reluctant follower of %s)", "泰勒斯傀儡（不情愿地追随%s）", "tformat")
-t("#ROYAL_BLUE#The golem decides to change it's name to #{bold}#%s#{normal}#.", "#ROYAL_BLUE#傀儡决定将名字更改为 #{bold}#%s#{normal}#。", "log")
+t("#ROYAL_BLUE#The golem decides to change it's name to #{bold}#%s#{normal}#.", "#ROYAL_BLUE#傀儡决定将名字更改为#{bold}#%s#{normal}#。", "log")
 t("I feel lost!", "我感觉迷失了！", "_t")
 t("Voice of Telos", "泰勒斯之声", "entity name")
 t("scintillating white staff", "闪耀的白色法杖", "_t")
@@ -38755,7 +38755,7 @@ t("phial filled with slimy liquid", "装满黏稠液体的小瓶", "_t")
 t("This potent elixir extracted from a powerful wyrm can grant the power to repel arcane forces.", "这种强大的药剂提取自一头巨龙的胆汁，可以给予你对抗魔法的力量。", "_t")
 t("Antimagic", "反魔法", "_t")
 t("Quaffing this potion will grant you access to the antimagic talents but at the cost of all access to runes, arcane items and spells.", "喝下这支药剂，可以使你获得反魔技能，代价则是不能使用符文、法术类技能或奥术物品。", "_t")
-t("You cannot use your %s anymore; it is tainted by magic.", "你不能再使用 %s，它已被魔法所污染。", "logPlayer")
+t("You cannot use your %s anymore; it is tainted by magic.", "你不能再使用%s，它已被魔法所污染。", "logPlayer")
 
 ------------------------------------------------
 section "mod-tome/data/zones/infinite-dungeon/zone.lua"
