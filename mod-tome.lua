@@ -2532,19 +2532,19 @@ section "mod-tome/data/achievements/arena.lua"
 t("The Arena", "竞技场", "achievement name")
 t("Unlocked Arena mode.", "开启竞技场模式。", "_t")
 t("Arena Battler 20", "竞技场20波", "achievement name")
-t("Got to wave 20 in the arena.", "竞技场生存至第20波。", "_t")
+t("Got to wave 20 in the arena.", "竞技场生存至第 20 波。", "_t")
 t("Arena Battler 50", "竞技场50波", "achievement name")
-t("Got to wave 50 in the arena.", "竞技场生存至第50波。", "_t")
+t("Got to wave 50 in the arena.", "竞技场生存至第 50 波。", "_t")
 t("Almost Master of Arena", "接近竞技场主宰", "achievement name")
-t("Became the new master of the arena in 30-wave mode.", "在30波模式中成为新的竞技场主宰。", "_t")
+t("Became the new master of the arena in 30-wave mode.", "在 30 波模式中成为新的竞技场主宰。", "_t")
 t("Master of Arena", "竞技场主宰", "achievement name")
-t("Became the new master of the arena in 60-wave mode.", "在60波模式中成为新的竞技场主宰。", "_t")
+t("Became the new master of the arena in 60-wave mode.", "在 60 波模式中成为新的竞技场主宰。", "_t")
 t("XXX the Destroyer", "毁灭者XXX", "achievement name")
 t("Earned the rank of Destroyer in the arena.", "在竞技场中获得“毁灭者”称号。", "_t")
 t("Grand Master", "竞技大师", "achievement name")
 t("Earned the rank of Grand Master in the arena.", "在竞技场中获得“竞技大师”称号。", "_t")
 t("Ten at one blow", "横扫千军", "achievement name")
-t("Killed 10 or more enemies in one single attack in the arena.", "在竞技场中用一次攻击杀死10个或更多敌人。", "_t")
+t("Killed 10 or more enemies in one single attack in the arena.", "在竞技场中用一次攻击杀死 10 个或更多敌人。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/achievements/donator.lua"
@@ -2594,35 +2594,35 @@ t("Have 500 walls on the sludgenest turn into hostile creatures.", "让淤泥巢
 section "mod-tome/data/achievements/infinite-dungeon.lua"
 
 t("Infinite x10", "无尽10层", "achievement name")
-t("Got to level 10 of the infinite dungeon.", "到达无尽地下城第10层。", "_t")
+t("Got to level 10 of the infinite dungeon.", "到达无尽地下城第 10 层。", "_t")
 t("Infinite x20", "无尽20层", "achievement name")
-t("Got to level 20 of the infinite dungeon.", "到达无尽地下城第20层。", "_t")
+t("Got to level 20 of the infinite dungeon.", "到达无尽地下城第 20 层。", "_t")
 t("Infinite x30", "无尽30层", "achievement name")
-t("Got to level 30 of the infinite dungeon.", "到达无尽地下城第30层。", "_t")
+t("Got to level 30 of the infinite dungeon.", "到达无尽地下城第 30 层。", "_t")
 t("Infinite x40", "无尽40层", "achievement name")
-t("Got to level 40 of the infinite dungeon.", "到达无尽地下城第40层。", "_t")
+t("Got to level 40 of the infinite dungeon.", "到达无尽地下城第 40 层。", "_t")
 t("Infinite x50", "无尽50层", "achievement name")
-t("Got to level 50 of the infinite dungeon.", "到达无尽地下城第50层。", "_t")
+t("Got to level 50 of the infinite dungeon.", "到达无尽地下城第 50 层。", "_t")
 t("Infinite x60", "无尽60层", "achievement name")
-t("Got to level 60 of the infinite dungeon.", "到达无尽地下城第60层。", "_t")
+t("Got to level 60 of the infinite dungeon.", "到达无尽地下城第 60 层。", "_t")
 t("Infinite x70", "无尽70层", "achievement name")
-t("Got to level 70 of the infinite dungeon.", "到达无尽地下城第70层。", "_t")
+t("Got to level 70 of the infinite dungeon.", "到达无尽地下城第 70 层。", "_t")
 t("Infinite x80", "无尽80层", "achievement name")
-t("Got to level 80 of the infinite dungeon.", "到达无尽地下城第80层。", "_t")
+t("Got to level 80 of the infinite dungeon.", "到达无尽地下城第 80 层。", "_t")
 t("Infinite x90", "无尽90层", "achievement name")
-t("Got to level 90 of the infinite dungeon.", "到达无尽地下城第90层。", "_t")
+t("Got to level 90 of the infinite dungeon.", "到达无尽地下城第 90 层。", "_t")
 t("Infinite x100", "无尽100层", "achievement name")
-t("Got to level 100 of the infinite dungeon.", "到达无尽地下城第100层。", "_t")
+t("Got to level 100 of the infinite dungeon.", "到达无尽地下城第 100 层。", "_t")
 t("Infinite x150", "无尽150层", "achievement name")
-t("Got to level 150 of the infinite dungeon.", "到达无尽地下城第150层。", "_t")
+t("Got to level 150 of the infinite dungeon.", "到达无尽地下城第 150 层。", "_t")
 t("Infinite x200", "无尽200层", "achievement name")
-t("Got to level 200 of the infinite dungeon.", "到达无尽地下城第200层。", "_t")
+t("Got to level 200 of the infinite dungeon.", "到达无尽地下城第 200 层。", "_t")
 t("Infinite x300", "无尽300层", "achievement name")
-t("Got to level 300 of the infinite dungeon.", "到达无尽地下城第300层。", "_t")
+t("Got to level 300 of the infinite dungeon.", "到达无尽地下城第 300 层。", "_t")
 t("Infinite x400", "无尽400层", "achievement name")
-t("Got to level 400 of the infinite dungeon.", "到达无尽地下城第400层。", "_t")
+t("Got to level 400 of the infinite dungeon.", "到达无尽地下城第 400 层。", "_t")
 t("Infinite x500", "无尽500层", "achievement name")
-t("Got to level 500 of the infinite dungeon.", "到达无尽地下城第500层。", "_t")
+t("Got to level 500 of the infinite dungeon.", "到达无尽地下城第 500 层。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/achievements/items.lua"
@@ -2630,33 +2630,33 @@ section "mod-tome/data/achievements/items.lua"
 t("Deus Ex Machina", "上帝之佑", "achievement name")
 t("Found the Blood of Life and the four unique inscriptions: Primal Infusion, Infusion of Wild Growth, Rune of Reflection and Rune of the Rift.", "获得生命之血与四种特殊刻印：原初之纹身、纹身：野性生长、反射符文、符文：时空裂隙。", "_t")
 t("Treasure Hunter", "宝藏猎人", "achievement name")
-t("Amassed 1000 gold pieces.", "积累1000金币。", "_t")
+t("Amassed 1000 gold pieces.", "积累 1000 金币。", "_t")
 t("Treasure Hoarder", "财宝囤积者", "achievement name")
-t("Amassed 3000 gold pieces.", "积累3000金币。", "_t")
+t("Amassed 3000 gold pieces.", "积累 3000 金币。", "_t")
 t("Dragon's Greed", "龙之贪婪", "achievement name")
-t("Amassed 8000 gold pieces.", "积累8000金币。", "_t")
+t("Amassed 8000 gold pieces.", "积累 8000 金币。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/achievements/kills.lua"
 
 t("That was close", "千钧一发", "achievement name")
-t("Killed your target while having only 1 life left.", "当你只剩1滴血时杀死目标。", "_t")
+t("Killed your target while having only 1 life left.", "当你只剩 1 滴血时杀死目标。", "_t")
 t("Size matters", "伤害很重要", "achievement name")
 t("Did over 600 damage in one attack.", "在一次攻击中造成超过 600 点伤害。", "_t")
 t("Size is everything", "伤害就是一切", "achievement name")
-t("Did over 1500 damage in one attack.", "在一次攻击中造成超过1500点伤害。", "_t")
+t("Did over 1500 damage in one attack.", "在一次攻击中造成超过 1500 点伤害。", "_t")
 t("The bigger the better!", "越大越好！", "achievement name")
 t("Did over 3000 damage in one attack.", "在一次攻击中造成超过 3000 点伤害。", "_t")
 t("Overpowered!", "强到离谱！", "achievement name")
 t("Did over 6000 damage in one attack.", "单次伤害达到 6000 点。", "_t")
 t("Exterminator", "屠夫", "achievement name")
-t("Killed 1000 creatures.", "杀死1000个怪物。", "_t")
+t("Killed 1000 creatures.", "杀死 1000 个怪物。", "_t")
 t("Pest Control", "害虫防治", "achievement name")
-t("Killed 1000 reproducing vermin.", "杀死1000个自行繁殖的害虫。", "_t")
+t("Killed 1000 reproducing vermin.", "杀死 1000 个自行繁殖的害虫。", "_t")
 t("Reaver", "收割者", "achievement name")
-t("Killed 1000 humanoids.", "杀死1000个人形怪物。", "_t")
+t("Killed 1000 humanoids.", "杀死 1000 个人形生物。", "_t")
 t("Backstabbing Traitor", "背后伤人", "achievement name")
-t("Killed 6 escorted adventurers while you were supposed to save them.", "在护送任务中杀死6名本该由你拯救的冒险者。", "_t")
+t("Killed 6 escorted adventurers while you were supposed to save them.", "在护送任务中杀死 6 名本该由你拯救的冒险者。", "_t")
 t("Bad Driver", "路痴", "achievement name")
 t("Failed to save any escorted adventurers.", "在护送任务中未成功护送任何冒险者。", "_t")
 t("Guiding Hand", "最佳护卫", "achievement name")
@@ -2668,13 +2668,13 @@ t("Killed Bill in the Trollmire without leveling beyond your starting level.", "
 t("Atamathoned!", "阿塔玛森！", "achievement name")
 t("Killed the giant golem Atamathon after foolishly reactivating it.", "愚蠢地重新激活傀儡之王阿塔玛森后将其杀死。", "_t")
 t("Huge Appetite", "大胃王", "achievement name")
-t("Ate 20 bosses.", "吃掉20个BOSS。", "_t")
+t("Ate 20 bosses.", "吃掉 20 个 BOSS。", "_t")
 t("Headbanger", "铁头功大师", "achievement name")
-t("Headbanged 20 bosses to death.", "用头槌撞死了20个BOSS。", "_t")
+t("Headbanged 20 bosses to death.", "用头槌撞死了 20 个 BOSS。", "_t")
 t("Are you out of your mind?!", "你疯了吗？！", "achievement name")
 t("Caught the attention of overpowered greater multi-hued wyrms in Vor Armoury. Perhaps fleeing is in order.", "在沃尔军械库引起了超强七彩龙精英的注意。也许逃跑才是明智之举。", "_t")
 t("I cleared the room of death and all I got was this lousy achievement!", "我清完“死亡之屋”后发现我只得到了这个无聊的成就！", "achievement name")
-t("Killed the seven overpowered wyrms in the \"Room of Death\" in Vor Armoury.", "在沃尔军械库的“死亡之屋”杀死7只超强的七彩龙精英。", "_t")
+t("Killed the seven overpowered wyrms in the \"Room of Death\" in Vor Armoury.", "在沃尔军械库的“死亡之屋”杀死 7 只超强的七彩龙精英。", "_t")
 t("I'm a cool hero", "我是超级英雄！", "achievement name")
 t("Saved Derth without a single inhabitant dying.", "在拯救德斯镇任务中没有村民死亡。", "_t")
 t("Kickin' it old-school", "老派打法", "achievement name")
@@ -2688,35 +2688,35 @@ t("Killed Myssil, causing her to drop the Rod of Recall.", "杀死米歇尔，�
 t("Now, this is impressive!", "了不起！", "achievement name")
 t("Killed Linaniil, the Supreme Archmage of Angolwen.", "杀死安格利文的超阶魔导师莱娜尼尔。", "_t")
 t("Fear of Fours", "恐四症", "achievement name")
-t("Killed all four bosses of the Slime Tunnels.", "杀死史莱姆通道的全部4个BOSS。", "_t")
+t("Killed all four bosses of the Slime Tunnels.", "杀死史莱姆通道的全部 4 个 BOSS。", "_t")
 t("Well trained", "训练有素", "achievement name")
 t("Deal one million damage to training dummies in a single training session.", "在一次训练中对训练假人造成一百万点伤害。", "_t")
 t("I meant to do that...", "我就是故意的……", "achievement name")
-t("Avoid death 50 times with a life-saving talent.", "借助保命技能避免死亡50次。", "_t")
+t("Avoid death 50 times with a life-saving talent.", "借助保命技能避免死亡 50 次。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/achievements/lore.lua"
 
 t("Tales of the Spellblaze", "魔法大爆炸的故事", "achievement name")
-t("Learned the eight chapters of the Spellblaze Chronicles.", "阅读了有关魔法大爆炸的8章文献。", "_t")
+t("Learned the eight chapters of the Spellblaze Chronicles.", "阅读了有关魔法大爆炸的 8 章文献。", "_t")
 t("The Legend of Garkul", "加库尔的传说", "achievement name")
-t("Learned the five chapters of the Legend of Garkul.", "阅读了有关兽人传奇加库尔的5章文献。", "_t")
+t("Learned the five chapters of the Legend of Garkul.", "阅读了有关兽人传奇加库尔的 5 章文献。", "_t")
 t("A different point of view", "另一种立场", "achievement name")
-t("Learned the five chapters of Orc history through loremaster Hadak's tales.", "阅读哈达克撰写的5章故事，了解兽人历史。", "_t")
+t("Learned the five chapters of Orc history through loremaster Hadak's tales.", "阅读哈达克撰写的 5 章故事，了解兽人历史。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/achievements/player.lua"
 
 t("Level 10", "10级", "achievement name")
-t("Got a character to level 10.", "角色达到10级。", "_t")
+t("Got a character to level 10.", "角色达到 10 级。", "_t")
 t("Level 20", "20级", "achievement name")
-t("Got a character to level 20.", "角色达到20级。", "_t")
+t("Got a character to level 20.", "角色达到 20 级。", "_t")
 t("Level 30", "30级", "achievement name")
-t("Got a character to level 30.", "角色达到30级。", "_t")
+t("Got a character to level 30.", "角色达到 30 级。", "_t")
 t("Level 40", "40级", "achievement name")
-t("Got a character to level 40.", "角色达到40级。", "_t")
+t("Got a character to level 40.", "角色达到 40 级。", "_t")
 t("Level 50", "50级", "achievement name")
-t("Got a character to level 50.", "角色达到50级。", "_t")
+t("Got a character to level 50.", "角色达到 50 级。", "_t")
 t("Unstoppable", "势不可挡", "achievement name")
 t("Returned from the dead.", "死而复生。", "_t")
 t("Utterly Destroyed", "完全毁灭", "achievement name")
@@ -2724,9 +2724,9 @@ t("Died on the Eidolon Plane.", "在艾德隆位面死亡。", "_t")
 t("Fool of a Took!", "蠢货！", "achievement name")
 t("Killed oneself as a halfling.", "选择半身人种族并杀死自己。", "_t")
 t("Emancipation", "自由了！", "achievement name")
-t("Had the golem kill a boss while its master was already dead.", "在炼金术士已死亡时，让傀儡杀死一个BOSS。", "_t")
+t("Had the golem kill a boss while its master was already dead.", "在炼金术士已死亡时，让傀儡杀死一个 BOSS。", "_t")
 t("Take you with me", "同归于尽", "achievement name")
-t("Killed a boss while already dead.", "在已死亡的状态下杀死一个BOSS。", "_t")
+t("Killed a boss while already dead.", "在已死亡的状态下杀死一个 BOSS。", "_t")
 t("Look at me, I'm playing a roguelike!", "看！我正在玩Roguelike！", "achievement name")
 t("Linked yourself in the in-game chat.", "将自己的数据链接到聊天框。", "_t")
 t("Fear me not!", "恐惧无法挡我！", "achievement name")
@@ -2736,7 +2736,7 @@ t("Survived the Fearscape!", "在恶魔空间幸存下来！", "_t")
 section "mod-tome/data/achievements/quests.lua"
 
 t("Baby steps", "启程！", "achievement name")
-t("Completed ToME4 tutorial mode.", "完成ToME4教程模式。", "_t")
+t("Completed ToME4 tutorial mode.", "完成 ToME4 教程模式。", "_t")
 t("Vampire crusher", "吸血鬼毁灭者", "achievement name")
 t("Destroyed the Master in its lair of the Dreadfell.", "杀死恐惧王座的领主。", "_t")
 t("A dangerous secret", "危险的秘密", "achievement name")
@@ -2758,25 +2758,25 @@ t("Raced through the fires of the Charred Scar to stop the Sorcerers.", "穿过�
 t("Orcrist", "兽人末日", "achievement name")
 t("Killed the leaders of the Orc Pride.", "杀死兽人部落的首领。", "_t")
 t("Evil denied", "铲除邪恶", "achievement name")
-t("Won ToME by preventing the Void portal from opening.", "成功阻止虚空传送门开启，通关ToME。", "_t")
+t("Won ToME by preventing the Void portal from opening.", "成功阻止虚空传送门开启，通关 ToME。", "_t")
 t("The High Lady's destiny", "至高女士的命运", "achievement name")
-t("Won ToME by closing the Void portal using Aeryn as a sacrifice.", "以艾琳为祭品关闭虚空传送门，通关ToME。", "_t")
+t("Won ToME by closing the Void portal using Aeryn as a sacrifice.", "以艾琳为祭品关闭虚空传送门，通关 ToME。", "_t")
 t("The Sun Still Shines", "阳光依旧灿烂", "achievement name")
 t("Aeryn survived the last battle.", "太阳骑士艾琳在最后一战存活。", "_t")
 t("Selfless", "无私奉献", "achievement name")
-t("Won ToME by closing the Void portal using yourself as a sacrifice.", "以自身为祭品关闭虚空传送门，通关ToME。", "_t")
+t("Won ToME by closing the Void portal using yourself as a sacrifice.", "以自身为祭品关闭虚空传送门，通关 ToME。", "_t")
 t("Triumph of the Way", "维网的凯歌", "achievement name")
-t("Won ToME by sacrificing yourself to forcefully spread the Way to every other sentient being on Eyal.", "牺牲自己，强行将维网扩散至埃亚尔上其余所有智慧生命，通关ToME。", "_t")
+t("Won ToME by sacrificing yourself to forcefully spread the Way to every other sentient being on Eyal.", "牺牲自己，强行将维网扩散至埃亚尔上其余所有智慧生命，通关 ToME。", "_t")
 t("No Way!", "我拒绝！", "achievement name")
-t("Won ToME by closing the Void portal and letting yourself be killed by Aeryn to prevent the Way to enslave every sentient being on Eyal.", "关闭虚空传送门并甘愿死于艾琳之手，防止维网奴役埃亚尔上所有智慧生命，通关ToME。", "_t")
+t("Won ToME by closing the Void portal and letting yourself be killed by Aeryn to prevent the Way to enslave every sentient being on Eyal.", "关闭虚空传送门并甘愿死于艾琳之手，防止维网奴役埃亚尔上所有智慧生命，通关 ToME。", "_t")
 t("This is how the world ends: swallowed in fire, but not in darkness.", "这就是世界终结的方式：并非被黑暗，而是被火焰吞噬。", "achievement name")
 t("\"Won\" ToME by sacrificing yourself for your patron Distant Sun, opening a portal for it to burn and consume the world.", "牺牲自己，为你的主上遥远的太阳打开传送门，任其焚烧并吞噬整个世界，以此“通关”ToME。", "_t")
 t("Last Instant of Sanity", "理智，在最后一刻", "achievement name")
-t("Won ToME by closing the Void portal and letting yourself be killed by Aeryn to prevent your mad patron sun from burning the world in a searing flash.", "关闭虚空传送门并甘愿死于艾琳之手，阻止那疯狂的太阳主上在灼目闪光中焚毁世界，通关ToME。", "_t")
+t("Won ToME by closing the Void portal and letting yourself be killed by Aeryn to prevent your mad patron sun from burning the world in a searing flash.", "关闭虚空传送门并甘愿死于艾琳之手，阻止那疯狂的太阳主上在灼目闪光中焚毁世界，通关 ToME。", "_t")
 t("They Came Back For Eyal", "他们为埃亚尔而归", "achievement name")
-t("Won ToME thanks to a Sher'tul stopping you at the last moment from opening a portal to your mad patron sun.", "多亏一名夏·图尔人在最后一刻拦下你，阻止你开启通往疯狂太阳主上的传送门，你才得以通关ToME。", "_t")
+t("Won ToME thanks to a Sher'tul stopping you at the last moment from opening a portal to your mad patron sun.", "多亏一名夏·图尔人在最后一刻拦下你，阻止你开启通往疯狂太阳主上的传送门，你才得以通关 ToME。", "_t")
 t("Tactical master", "战术大师", "achievement name")
-t("Fought the two Sorcerers without closing any invocation portals.", "在未关闭任何召唤传送门的情况下与两名巫师交战。", "_t")
+t("Fought the two Sorcerers without closing any invocation portals.", "在未关闭任何召唤传送门的情况下击败两名巫师。", "_t")
 t("Portal destroyer", "传送门毁灭者", "achievement name")
 t("Fought the two Sorcerers and closed one invocation portal.", "击败两名巫师并关闭了 1 扇召唤传送门。", "_t")
 t("Portal reaver", "传送门收割者", "achievement name")
@@ -2860,13 +2860,13 @@ t("Saved Melinda again and invited her to the Fortress to cure her.", "再次拯
 section "mod-tome/data/achievements/talents.lua"
 
 t("Pyromancer", "烈焰术士", "achievement name")
-t("Unlocked Archmage class and did over one million fire damage (with any item/talent/class).", "解锁元素法师职业并造成超过100万火焰伤害（使用任意物品/技能/职业）。", "_t")
+t("Unlocked Archmage class and did over one million fire damage (with any item/talent/class).", "解锁元素法师职业并造成超过 100 万火焰伤害（使用任意物品/技能/职业）。", "_t")
 t("Cryomancer", "冰霜术士", "achievement name")
-t("Unlocked Archmage class and did over one million cold damage (with any item/talent/class).", "解锁元素法师职业并造成超过100万寒冷伤害（使用任意物品/技能/职业）。", "_t")
+t("Unlocked Archmage class and did over one million cold damage (with any item/talent/class).", "解锁元素法师职业并造成超过 100 万寒冷伤害（使用任意物品/技能/职业）。", "_t")
 t("Lichform", "巫妖转生", "achievement name")
 t("Achieved your wild dreams of power and eternal life: you turned into a Lich!", "成就你的野心并获得永恒的生命，你终于成为了巫妖！", "_t")
 t("Best album ever!", "最佳唱片", "achievement name")
-t("Removed 89 beneficial effects from enemies via Disintegration.", "使用裂解清除敌人身上的89个增益效果。", "_t")
+t("Removed 89 beneficial effects from enemies via Disintegration.", "使用裂解清除敌人身上的 89 个增益效果。", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/birth/classes/adventurer.lua"
@@ -2881,13 +2881,13 @@ t("#LIGHT_BLUE# * +2 Magic, +2 Willpower, +2 Cunning", "#LIGHT_BLUE# * +2 魔力
 t("#GOLD#Life per level:#LIGHT_BLUE# +0", "#GOLD#每等级生命加值：#LIGHT_BLUE# +0", "_t")
 t("Wanderer seed", "流浪者随机种子", "birth facial category")
 t("Wanderer", "流浪者", "birth descriptor name")
-t("Wanderers are adventurers who embrace the chaotic nature of the world. They start the game with the Combat Training talent tree, 3 random class trees and 1 random generic tree.", "流浪者是顺应世界混沌本性的冒险家。他们初始拥有战斗训练系、3个随机职业技能系以及1个随机通用技能系。", "_t")
-t("#{bold}##PURPLE#Every 5 levels they gain a new unlocked class tree, at random.#{normal}##LAST#", "#{bold}##PURPLE#每升5级，获得一系解锁的随机职业技能树。#{normal}##LAST#", "_t")
-t("#{bold}##PURPLE#Every 10 levels starting at level 2 they gain a new unlocked generic tree, at random.#{normal}##LAST#", "#{bold}##PURPLE#从2级开始，每升10级获得一系解锁的随机通用技能树。#{normal}##LAST#", "_t")
+t("Wanderers are adventurers who embrace the chaotic nature of the world. They start the game with the Combat Training talent tree, 3 random class trees and 1 random generic tree.", "流浪者是顺应世界混沌本性的冒险家。他们初始拥有战斗训练系、3 个随机职业技能系以及 1 个随机通用技能系。", "_t")
+t("#{bold}##PURPLE#Every 5 levels they gain a new unlocked class tree, at random.#{normal}##LAST#", "#{bold}##PURPLE#每升 5 级，获得一系解锁的随机职业技能树。#{normal}##LAST#", "_t")
+t("#{bold}##PURPLE#Every 10 levels starting at level 2 they gain a new unlocked generic tree, at random.#{normal}##LAST#", "#{bold}##PURPLE#从 2 级开始，每升 10 级获得一系解锁的随机通用技能树。#{normal}##LAST#", "_t")
 t("#{bold}##GOLD#This is a bonus class for the chaotically inclined. It is by no means balanced, fun or winnable, it is most of all #{italic}#RANDOM#{bold}#.#WHITE##{normal}#", "#{bold}##GOLD#这是为偏爱混乱的玩家准备的奖励职业。它绝不平衡，也不保证有趣或能通关；最重要的是，它完全#{italic}#随机#{bold}#。#WHITE##{normal}#", "_t")
 t("Their most important stats depend on what they get to do.", "他们的随机技能决定了他们的主属性。", "_t")
 t("#GOLD#Life per level:#LIGHT_BLUE# +2", "#GOLD#每等级生命加值：#LIGHT_BLUE# +2", "_t")
-t("#GOLD#As you level up you learn the talent tree: #LIGHT_BLUE#%s", "#GOLD#随着等级提升，你将学会技能树：#LIGHT_BLUE#%s", "say")
+t("#GOLD#As you level up you learn the talent tree: #LIGHT_BLUE#%s", "#GOLD#随着等级提升，你学会了技能树：#LIGHT_BLUE#%s", "say")
 t("Wanderer Seed", "流浪者随机种子", "_t")
 
 ------------------------------------------------
@@ -3133,7 +3133,7 @@ t("#GOLD#Life per level:#LIGHT_BLUE# +0", "#GOLD#每等级生命加值：#LIGHT_
 t("Arcane Blade", "奥术之刃", "birth descriptor name")
 t("The Arcane Blade is a warrior who has been touched by the gift of magic.", "奥术之刃是身具魔法天赋的战士。", "_t")
 t("Their use of magic is innate and not really studied; as such they do not naturally regenerate mana and must use external means of recharging.", "他们的魔法并非习得而是与生俱来的，因此他们的法力无法自然恢复，必须借助外部手段来补充。", "_t")
-t("They can cast spells from a limited selection but have the unique capacity to 'channel' their attack spells through their melee attacks.", "他们能施展的法术种类有限，却拥有将攻击法术「导引」至近战攻击中的独特能力。", "_t")
+t("They can cast spells from a limited selection but have the unique capacity to 'channel' their attack spells through their melee attacks.", "他们能施展的法术种类有限，却拥有将攻击法术“导引”至近战攻击中的独特能力。", "_t")
 t("They are adept with two-handed weapons, for the sheer destruction they can bring.", "他们擅长使用双手武器，看重的是其所能带来的纯粹破坏力。", "_t")
 t("Their most important stats are: Strength, Cunning and Magic", "他们最重要的属性是：力量、灵巧和魔力。", "_t")
 t("#LIGHT_BLUE# * +3 Strength, +0 Dexterity, +0 Constitution", "#LIGHT_BLUE# * +3 力量，+0 敏捷，+0 体质", "_t")
@@ -3176,7 +3176,7 @@ t("#LIGHT_BLUE# * +5 Strength, +0 Dexterity, +1 Constitution", "#LIGHT_BLUE# * +
 t("#LIGHT_BLUE# * +0 Magic, +3 Willpower, +0 Cunning", "#LIGHT_BLUE# * +0 魔力，+3 意志，+0 灵巧", "_t")
 t("#GOLD#Life per level:#LIGHT_BLUE# +2", "#GOLD#每等级生命加值：#LIGHT_BLUE# +2", "_t")
 t("Oozemancer", "软泥使", "birth descriptor name")
-t("Magic must fail, magic must lose, nothing arcane can face the ooze...", "魔法必定失败，魔法终会消亡，任何奥术能量都不能对抗软泥的力量…", "_t")
+t("Magic must fail, magic must lose, nothing arcane can face the ooze...", "魔法必定失败，魔法终会消亡，任何奥术能量都不能对抗软泥的力量……", "_t")
 t("Oozemancers separate themselves from normal civilisation so that they be more in harmony with Nature. Arcane force are reviled by them, and their natural attunement to the wilds lets them do battle with abusive magic-users on an equal footing.", "软泥使主动与世俗文明隔绝，以求与自然更加和谐。他们憎恶奥术之力，而与生俱来的自然亲和让他们足以与滥用魔法者势均力敌地交战。", "_t")
 t("They can spawn oozes to protect and attack from a distance while also being adept at harnessing the power of mindstars and psiblades.", "他们能生成软泥怪以护卫自身或远程攻击敌人，同时也擅长驾驭灵晶与心灵利刃的力量。", "_t")
 t("#LIGHT_BLUE# * +0 Strength, +0 Dexterity, +0 Constitution", "#LIGHT_BLUE# * +0 力量，+0 敏捷，+0 体质", "_t")
@@ -3264,7 +3264,7 @@ t("Adventure", "冒险模式", "birth descriptor name")
 t("#GOLD##{bold}#Adventure mode#WHITE#", "#GOLD##{bold}#冒险模式#WHITE#", "_t")
 t("Provides you with limited extra lives.", "你拥有有限的额外生命。", "_t")
 t("Use it if you want normal playing conditions but do not feel ready for just one life.#{normal}#", "如果你想按常规条件游玩，但还没准备好一条命通关，请选择此模式。#{normal}#", "_t")
-t("At level 1,2,5,7,14,24,35 get one more 'life' that allows you to resurrect at the start of the level.", "在 1,2,5,7,14,24,35 级时各获得一条额外生命，可在本层起点复活。", "_t")
+t("At level 1,2,5,7,14,24,35 get one more 'life' that allows you to resurrect at the start of the level.", "在 1、2、5、7、14、24、35 级时各获得一条额外生命，死亡后可通过艾德隆位面复活。", "_t")
 t("Roguelike", "永久死亡模式", "birth descriptor name")
 t("#GOLD##{bold}#Roguelike mode#WHITE#", "#GOLD##{bold}#永久死亡模式#WHITE#", "_t")
 t("Provides the closer experience to 'classic' roguelike games.", "提供最接近“经典”Roguelike 游戏的体验。", "_t")
@@ -3481,7 +3481,7 @@ section "mod-tome/data/birth/races/giant.lua"
 
 t("Giant", "巨人", "birth descriptor name")
 t("Powerful beings that tower over all, but the bigger they are, the harder they fall...", "庞然的巨物傲视着渺小的生灵。然而须知，个头越大，摔得越狠……", "_t")
-t("#{italic}#\"Giant\"#{normal}# is a catch-all term for humanoids which are typically over eight feet in height.  Their origins, cultures, and relationships to other races differ wildly, but they tend to live as refugees and outcasts, shunned by smaller sentient races who usually see them as a threat.", "#{italic}#“巨人”#{normal}# 是对身高通常超过八英尺的人形生物的统称。巨人各族的起源、文化及与其他种族的关系千差万别，但他们往往沦为难民与被排斥者，被体型较小的智慧种族视为威胁、避之不及。", "_t")
+t("#{italic}#\"Giant\"#{normal}# is a catch-all term for humanoids which are typically over eight feet in height.  Their origins, cultures, and relationships to other races differ wildly, but they tend to live as refugees and outcasts, shunned by smaller sentient races who usually see them as a threat.", "#{italic}#“巨人”#{normal}#是对身高通常超过八英尺的人形生物的统称。巨人各族的起源、文化及与其他种族的关系千差万别，但他们往往沦为难民与被排斥者，被体型较小的智慧种族视为威胁、避之不及。", "_t")
 t("Skin", "皮肤", "birth facial category")
 t("Hairs", "发型", "birth facial category")
 t("Facial features", "脸部特征", "birth facial category")
@@ -3670,7 +3670,7 @@ t("#GOLD#Life per level:#LIGHT_BLUE# 11", "#GOLD#每等级生命加值：#LIGHT_
 t("#GOLD#Experience penalty:#LIGHT_BLUE# 0%", "#GOLD#经验惩罚：#LIGHT_BLUE# 0%", "_t")
 t("Cornac", "科纳克人", "birth descriptor name")
 t("Cornacs are Humans from the northern parts of the Allied Kingdoms.", "科纳克人是来自联合王国北部的普通人类。", "_t")
-t("Humans are an inherently very adaptable race and as such they gain a #GOLD#talent category point#WHITE# at birth (others only gain one at levels 10, 20 and 34). They also gain #GOLD#a class and a generic talent point#WHITE# at birth and every 10 levels.", "人类天生适应性强，出生时即可获得1点#GOLD#技能树解锁点#WHITE#（其他种族只能在10、20和34级时各获得1点）。此外，他们在出生时及每10级时，还能额外获得#GOLD#1点职业技能点和1点通用技能点#WHITE#。", "_t")
+t("Humans are an inherently very adaptable race and as such they gain a #GOLD#talent category point#WHITE# at birth (others only gain one at levels 10, 20 and 34). They also gain #GOLD#a class and a generic talent point#WHITE# at birth and every 10 levels.", "人类天生适应性强，出生时即可获得 1 点#GOLD#技能树解锁点#WHITE#（其他种族只能在 10、20 和 34 级时各获得 1 点）。此外，他们在出生时及每 10 级时，还能额外获得 #GOLD#1 点职业技能点和 1 点通用技能点#WHITE#。", "_t")
 t("#LIGHT_BLUE# * +0 Strength, +0 Dexterity, +0 Constitution", "#LIGHT_BLUE# * +0 力量，+0 敏捷，+0 体质", "_t")
 t("#LIGHT_BLUE# * +0 Magic, +0 Willpower, +0 Cunning", "#LIGHT_BLUE# * +0 魔力，+0 意志，+0 灵巧", "_t")
 t("#GOLD#Life per level:#LIGHT_BLUE# 10", "#GOLD#每等级生命加值：#LIGHT_BLUE# 10", "_t")
@@ -3690,7 +3690,7 @@ section "mod-tome/data/birth/races/undead.lua"
 t("Special", "特殊", "birth facial category")
 t("Undead", "不死族", "birth descriptor name")
 t("Grave strength, dread will, this flesh cannot stay still. Kings die, masters fall, we will outlast them all.", "墓冢之力，慑人意志，此身血肉永不安息。君王身死，主宰陨落，唯有我们长存不朽。", "_t")
-t("Undead are humanoids (Humans, Elves, Dwarves, ...) that have been brought back to life by the corruption of dark magics.", "不死族是被黑暗魔法复活的人形生物（人类，精灵，矮人…）。", "_t")
+t("Undead are humanoids (Humans, Elves, Dwarves, ...) that have been brought back to life by the corruption of dark magics.", "不死族是被黑暗魔法复活的人形生物（人类、精灵、矮人……）。", "_t")
 t("Undead can take many forms, from ghouls to vampires and liches.", "不死族有多种形态，从食尸鬼、吸血鬼到巫妖。", "_t")
 t("Bikini / Mankini", "比基尼/男性比基尼", "_t")
 t("Skin", "皮肤", "birth facial category")
@@ -32115,7 +32115,7 @@ BLAH BLAH BLAH
 You have been sent to a remote island on the southwest coast of the Far East to crush an outpost of the Sunwall, the last remaining bastion of men, elves and dwarves on this continent.
 
 A little to the south lies the outpost. Your task: destroy it and bathe in the blood of its people!
-]], [[欢迎你#LIGHT_GREEN#@name@#WHITE#。
+]], [[欢迎你，#LIGHT_GREEN#@name@#WHITE#。
 你是令人闻风丧胆的兽人种族的一员。
 BLAH BLAH BLAH
 
@@ -32441,17 +32441,17 @@ Now close this dialog and go west (left) until you arrive in a bigger area.
 #GOLD#键盘：#WHITE#
 - 按下方向键或数字键盘的方向键向指定方向移动。
 - 按下 Shift + 方向键或数字键盘的方向键向指定方向奔跑。
-- 按下数字键盘的5键可以原地待命一回合（不做任何动作）。
+- 按下数字键盘的 5 键可以原地待命一回合（不做任何动作）。
 - 按下 z 键可以自动探索，直到发现危险或有趣的事物。
 
 #GOLD#鼠标：#WHITE#
 - 在地图上单击某个地方向那里移动。
 - 如果没有怪物且道路已知，你会跑到那里。
 - 如果沿途有未知或有趣的格子，你可能会停下来。
-- 如果视线内有敌对生物，你每次点击只能移动一格，以免莫名其妙的死掉。
+- 如果视线内有敌对生物，你每次点击只能移动一格，以免莫名其妙地死掉。
 - 单击你自己一次可以原地待命一回合（不做任何动作）。
 
-你可以按住 Shift 并用鼠标点击拖动来滚动地图，或者按下 "L" 键并使用 Shift + 移动键。
+你可以按住 Shift 并用鼠标点击拖动来滚动地图，或者按下“L”键并使用 Shift + 移动键。
 
 现在关闭这个对话框并向西（左侧）移动，直到抵达一个更广阔的区域。
 ]], "_t")
@@ -32481,7 +32481,7 @@ Now move on to the west.
 要选择物品，可用移动键选中后按 Enter 确认，用鼠标左键点击，或直接按下物品名称旁的快捷键。
 
 你找到的物品是一个纹身。纹身和符文能将力量铭刻在你的身体上，赋予你新的技能。
-纹身源于自然之力；符文则使用魔法，刻印后可以无限次使用。
+纹身源于自然之力，符文则使用魔法；两者刻印后都可以无限次使用。
 这个纹身能让你在需要时回复生命值。你能拥有的刻印数量有限，但随时可以轻松替换。
 
 现在继续向西前进。

@@ -2,11 +2,11 @@
 section "tome-ashes-urhrok/data/achievements/all.lua"
 
 t("A Fist Full of Demons", "恶魔杀戮者", "achievement name")
-t("Killed 1000 demons.", "杀死1000个恶魔。", "_t")
+t("Killed 1000 demons.", "杀死 1000 个恶魔。", "_t")
 t("Glory to the Fearscape", "恶魔空间之荣耀", "achievement name")
-t("Activated all 23 different kinds of demon statues.", "累计激活23座恶魔雕像。", "_t")
+t("Activated all 23 different kinds of demon statues.", "累计激活 23 座恶魔雕像。", "_t")
 t("Well Seeded", "种子培育专家", "achievement name")
-t("Created 500 demon seeds.", "累计生成或更新恶魔种子500次。", "_t")
+t("Created 500 demon seeds.", "累计生成或更新恶魔种子 500 次。", "_t")
 t("Demonic Party!", "恶魔狂欢！", "achievement name")
 t("Have your party composed of at least 5 demons.", "让你的队伍中至少有 5 个恶魔。", "_t")
 t("Hell has no fury like a demon scorned!", "恶魔受辱，怒胜地狱！", "achievement name")
@@ -58,7 +58,7 @@ and then you may witness a new elf's conception...]], [[玛·洛克的恶魔绝�
 其一率领她亲手教导的邪教徒，为那第三位而战。
 令他们永远沉默，维系你的伪装，
 你便能见证一种新精灵的诞生……]], "_t")
-t("Doomelves are not a real race, they are Shaloren that have been taken by demons and transformed into harbingers of doom.", "魔化精灵并非真正的种族，他们本是永恒精灵，被恶魔掳去后化作了末日使者。", "_t")
+t("Doomelves are not a real race, they are Shaloren that have been taken by demons and transformed into harbingers of doom.", "魔化精灵并非真正的种族，他们本是永恒精灵，被恶魔掳去后化作了末日的先驱。", "_t")
 t("They enjoy unleashing torments and suffering on their victims.", "他们以折磨受害者、使其痛苦为乐。", "_t")
 t("They possess the #GOLD#Haste of the Doomed#WHITE# talent which allows them to phase away once in a while.", "他们拥有#GOLD#末日加速#WHITE#技能，可以不时脱离相位并传送。", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#属性修正：", "_t")
@@ -1818,7 +1818,7 @@ As you recover, and your platform of searing earth splits from the main continen
 ------------------------------------------------
 section "tome-ashes-urhrok/overload/data/texts/unlock-corrupter_demonologist.lua"
 
-t("New Class: #LIGHT_GREEN#Corruptor (Demonologist)", "新职业：#LIGHT_GREEN#腐化者（恶魔使者）", "_t")
+t("New Class: #LIGHT_GREEN#Corruptor (Demonologist)", "新职业：#LIGHT_GREEN#恶魔使者（堕落系）", "_t")
 t([[Demons in their invasion of Eyal have abducted natives of the planet and mindwiped them to serve as double agents.
 Trained in the use of the demon's own forces they have created many dark cults to spread fear and terror.
 Some have managed to escape their programming and chose to follow their own desires instead.
@@ -1840,14 +1840,14 @@ Vim is the life force of all beings. It does not regenerate, and can only be sto
 
 你打败了无数恶魔，了解了恶魔精华如何运作，也见识了如何束缚恶魔为己所用。现在创建新角色时，你可以选择 #LIGHT_GREEN#恶魔使者#WHITE# 职业。
 
-腐化者是使用魔法的远程施法者。
+恶魔使者是结合腐化魔法与盾牌战技的近战战士。
 职业特点：#YELLOW#
 - 向敌人植入恶魔种子。
 - 将恶魔种子附着在装备上，以强化装备。
 - 召唤并控制恶魔为你效力。
 - 将腐化魔法与盾牌战技结合，保护自己并毁灭敌人。#WHITE#
 
-腐化者使用“活力值”为特殊能力提供能量。
+恶魔使者使用活力值为特殊能力提供能量。
 活力是所有生物的生命力量。它不会自行恢复，只能从敌人身上窃取。
 ]], "_t")
 
@@ -1889,7 +1889,7 @@ Race features:#YELLOW#
 - Can turn into a dúathedlen
 - Can increase detrimental effects and reduce beneficial ones on their foes
 #WHITE#
-]], [[魔化精灵并非真正的种族，他们原本是永恒精灵，被恶魔掳走后改造成了末日使者。
+]], [[魔化精灵并非真正的种族，他们原本是永恒精灵，被恶魔掳走后改造成了末日的先驱。
 他们在恶魔空间历经严苛训练，磨砺出施加与抵御痛苦的精湛本领。
 
 玛·洛克仅有三名探险者本可将真相告知恶魔，而你已将他们悉数斩杀，由此获得了创建#LIGHT_GREEN#魔化精灵#WHITE#角色的资格。

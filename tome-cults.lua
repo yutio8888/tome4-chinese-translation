@@ -12,7 +12,7 @@ t("Discovered the true origin of dwarves and drems.", "发现矮人和德瑞姆�
 t("The True Coward", "真正的懦夫", "achievement name")
 t("Win without having saved Kroshkkur, Derth, the lost merchant, Melinda and lady Aeryn.", "在不拯救克诺什库尔、德斯镇、迷路的商人、梅琳达和艾琳的情况下获得胜利。", "_t")
 t("Sequence Master", "序列大师", "achievement name")
-t("Use 5 different glyph sequences.", "使用5种不同的符文序列。", "_t")
+t("Use 5 different glyph sequences.", "使用 5 种不同的符号序列。", "_t")
 t("Is that how it feels to be an escort quest?!", "这就是被护送的感受么？！", "achievement name")
 t("Got saved from death in the Godfeaster by Malyu and managed to escape.", "在噬神者中被玛露从死亡边缘救下，并成功逃脱。", "_t")
 t("Not Really Yourself", "并非自我", "achievement name")
@@ -106,7 +106,7 @@ t("Special", "特殊", "birth facial category")
 t("Krog", "克罗格", "birth descriptor name")
 t("Once an abomination, now a weapon.", "曾为憎恶，现为兵器。", "_t")
 t("Krogs were formerly Ogres, that have been radically changed. Stripped of the runes from their bodies, the Ziguranth have managed to prevent the Krog from dying by injecting them with a concoction of natural infusions and drake blood. The Krog are entirely devoted to the anti-magic cause and seemingly know of nothing else in their lives.", "克罗格由食人魔彻底转变而来。伊格兰斯剥去了他们身上的符文，并通过注射自然药剂与龙血的合剂才保住他们的性命。克罗格全心投身于反魔事业，生命中似乎除此之外再无他物。", "_t")
-t("They possess the #GOLD#Wrath of the Wilds#WHITE# talent which allows them to stun/daze their foes.", "他们拥有#GOLD#自然之怒#WHITE#技能，让他们能震慑/眩晕敌人。", "_t")
+t("They possess the #GOLD#Wrath of the Wilds#WHITE# talent which allows them to stun/daze their foes.", "他们拥有#GOLD#自然之怒#WHITE#技能，让他们能震慑敌人。", "_t")
 t("#GOLD#Stat modifiers:", "#GOLD#属性修正：", "_t")
 t("#LIGHT_BLUE# * +3 Strength, -1 Dexterity, +2 Constitution", "#LIGHT_BLUE# * +3 力量，-1 敏捷，+2 体质", "_t")
 t("#LIGHT_BLUE# * -2 Magic, +2 Willpower, +0 Cunning", "#LIGHT_BLUE# * -2 魔力，+2 意志，+0 灵巧", "_t")
@@ -4645,7 +4645,7 @@ t("Welcome #LIGHT_GREEN#@name@#WHITE#.\n\nYou are a Krog, a former ogre stripped
 ------------------------------------------------
 section "tome-cults/overload/data/texts/unlock-cosmetic_class_alchemist_glass_golem.lua"
 
-t("New Class Option: #LIGHT_GREEN#Glass Golem", "新职业选项 : #LIGHT_GREEN#玻璃傀儡", "_t")
+t("New Class Option: #LIGHT_GREEN#Glass Golem", "新职业选项：#LIGHT_GREEN#玻璃傀儡", "_t")
 t([[You have defeated the Glass Golem with your Alchemist and took some time to figure how it was built.
 
 You may now create alchemist characters with a glass golem instead of a golem.
@@ -4659,7 +4659,7 @@ Glass Golems look awesome and can eventually learn Glass Splinter talent to disr
 ------------------------------------------------
 section "tome-cults/overload/data/texts/unlock-demented_cultist_entropy.lua"
 
-t("New Class: #LIGHT_GREEN#Cultist of Entropy (Demented)", "新职业 : #LIGHT_GREEN#熵教徒（疯狂系）", "_t")
+t("New Class: #LIGHT_GREEN#Cultist of Entropy (Demented)", "新职业：#LIGHT_GREEN#熵教徒（疯狂系）", "_t")
 t([[Entropy is a force of chaos, always striving to create more disorder in the universe.
 Most say it is impossible to harness and use it, but they are wrong.
 A long time ago a creature came to Eyal and took pity on a group of refugees, teaching them powers to manipulate entropy itself.
@@ -4695,7 +4695,7 @@ Insanity is a measure of their own dementia and makes them more and more chaotic
 ------------------------------------------------
 section "tome-cults/overload/data/texts/unlock-race_drem.lua"
 
-t("New Race: #LIGHT_GREEN#Drem", "新种族 : #LIGHT_GREEN#德瑞姆", "_t")
+t("New Race: #LIGHT_GREEN#Drem", "新种族：#LIGHT_GREEN#德瑞姆", "_t")
 t([[Drems are a mutated offshoot of the dwarven race.
 Long ago the mysterious machines that seem to be the source of dwarves malfunctioned and started to create all kind of monstrous beings, including Drems.
 Something in Kroshkkur seems to try to #{italic}#fix#{normal}# them by making them sentient.
