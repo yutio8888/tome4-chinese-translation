@@ -20132,11 +20132,11 @@ t("#LIGHT_BLUE#Various alchemists around Maj'Eyal are competing to gain entry in
 t("#GREEN#You have aided %s in creating an %s.#WHITE#", "#GREEN#你帮助%s制造了%s。#WHITE#", "tformat")
 t("#RED#%s has completed an %s without your aid.#WHITE#", "#RED#%s在没有你帮助的情况下，自行制成了%s。#WHITE#", "tformat")
 t("#SLATE#Having failed to gain admittance to the Brotherhood of the Alchemists, %s no longer needs your help making the %s.", "#SLATE#由于未能获准加入炼金术士兄弟会，%s不再需要你帮忙制作%s。", "tformat")
-t("%s needs your help making an %s. He has given you some notes on the ingredients:", "%s 需要你帮忙制作 %s。他给了你一张写着配方的小纸条：", "tformat")
-t("#SLATE#  * 'Needed: one %s. %s'#WHITE#", "#SLATE#  * '需要：一个%s。%s'#WHITE#", "tformat")
+t("%s needs your help making an %s. He has given you some notes on the ingredients:", "%s需要你帮忙制作%s。他给了你一张写着配方的小纸条：", "tformat")
+t("#SLATE#  * 'Needed: one %s. %s'#WHITE#", "#SLATE#  * “需要：%s（1 份）。%s”#WHITE#", "tformat")
 t("#LIGHT_GREEN#  * You've found the needed %s.#WHITE#", "#LIGHT_GREEN#  * 你找到了所需要的%s。#WHITE#", "tformat")
 t("#CRIMSON#Your timetravel has no effect on pre-determined outcomes such as this.", "#CRIMSON#你的时间穿越对这种既定的结局没有任何作用。", "_t")
-t("#VIOLET#You can check the ingredients you possess by pressing Escape and selecting 'Show ingredients'.", "#VIOLET#你现在可以按 Esc 键调出游戏菜单，选择“查看材料”检查自己所拥有的材料。", "log")
+t("#VIOLET#You can check the ingredients you possess by pressing Escape and selecting 'Show ingredients'.", "#VIOLET#你现在可以按 Esc 键调出游戏菜单，选择“显示材料”检查自己所拥有的材料。", "log")
 t("You receive: %s", "你收到：%s。", "logPlayer")
 t("elixir of the fox", "狡诈药剂", "_t")
 t("elixir of avoidance", "闪避药剂", "_t")
@@ -20193,7 +20193,7 @@ section "mod-tome/data/quests/east-portal.lua"
 
 t("Back and there again", "归而复往", "_t")
 t("You have created a portal back to Maj'Eyal. You should try to talk to someone in Last Hope about establishing a link back.", "你开启了一座返回马基·埃亚尔的传送门，现在该设法去最后的希望找人商议建立返程通路的事了。", "_t")
-t("You talked to the Elder in Last Hope who in turn told you to talk to Tannen, who lives in the north of the city.", "你和最后的希望的长者交谈，得知要去找城市北边的泰恩。", "_t")
+t("You talked to the Elder in Last Hope who in turn told you to talk to Tannen, who lives in the north of the city.", "你和最后的希望的长老交谈，得知要去找城市北边的泰恩。", "_t")
 t("You gave the Orb of Many Ways to Tannen to study while you look for the athame and diamond in Reknor.", "你把多元水晶球交给泰恩研究，自己则去瑞库纳寻找仪式匕首和共鸣钻石。", "_t")
 t("You kept the Orb of Many Ways despite Tannen's request to study it. You must now look for the athame and diamond in Reknor.", "尽管泰恩想要研究多元水晶球，你还是把它留在了自己手中。现在你必须去瑞库纳寻找仪式匕首和共鸣钻石。", "_t")
 t("You brought back the diamond and athame to Tannen who asked you to check the tower of Telmur, looking for a text of portals, although he is not sure it is even there. He told you to come back in a few days.", "你把共鸣钻石和仪式匕首带回给泰恩；他让你去泰尔玛之塔寻找一本有关传送门的典籍，尽管他也不确定那里是否真有。他让你过几天再回来。", "_t")
@@ -20310,7 +20310,7 @@ t("Your curse has changed the iron acorn which now serves as a cruel reminder of
 t("You have found a small iron acorn which you keep as a reminder of your past", "你找到了一枚小小的铁橡果，并将它留了下来，好让自己铭记过去。", "_t")
 t("Your curse has defiled the iron acorn which now serves as a reminder of your vile nature.", "你的诅咒玷污了铁橡果，它成了提醒你自身卑劣本性的信物。", "_t")
 t("#LIGHT_GREEN#You need to find Berethh, the last person who may be able to help you.", "#LIGHT_GREEN#你得找到贝里斯，也许他是最后一个可以帮助你的人。", "_t")
-t("#LIGHT_GREEN#Seek out Kyless' cave in the northern part of the meadow and end him. Perhaps the curse will end with him.", "#LIGHT_GREEN#去草原北部找到凯勒斯的洞穴并结果了他。或许诅咒会随他的死一同终结。", "_t")
+t("#LIGHT_GREEN#Seek out Kyless' cave in the northern part of the meadow and end him. Perhaps the curse will end with him.", "#LIGHT_GREEN#去草地北部找到凯勒斯的洞穴并结果了他。或许诅咒会随他的死一同终结。", "_t")
 t("#LIGHT_GREEN#Discover the meaning of the acorn and the dream.", "#LIGHT_GREEN#搞清楚铁橡果与这个梦境的含义。", "_t")
 t("#LIGHT_GREEN#You may have to revist your past to unlock some secret buried there.", "#LIGHT_GREEN#你可能需要重访过去，以解开埋藏在那里的秘密。", "_t")
 t("#VIOLET#The time has come to learn the true nature of your curse.", "#VIOLET#是时候认清你身上诅咒的本质了。", "logPlayer")
@@ -20321,7 +20321,7 @@ t("#VIOLET#The merchant caravan from the past has appeared in your dream.", "#VI
 t("Last of the Caravan", "商队的最后一人", "_t")
 t("secret path to the cave", "通向山洞的秘密通道", "_t")
 t("#VIOLET#You have begun your hunt for Kyless!", "#VIOLET#你开始追杀凯勒斯！", "logPlayer")
-t("#VIOLET#You have a marker to the entrance of Kyless' cave!", "#VIOLET#你获得了通往凯勒斯洞穴入口的标记！", "logPlayer")
+t("#VIOLET#You have a marker to the entrance of Kyless' cave!", "#VIOLET#你发现了凯勒斯洞穴入口处的标记！", "logPlayer")
 t("#VIOLET#You have found the entrance to Kyless' cave!", "#VIOLET#你找到了通往凯勒斯洞穴的入口！", "logPlayer")
 t("#VIOLET#You have found the entrance to a vault!", "#VIOLET#你找到了通往一处宝库的入口！", "logPlayer")
 t("#VIOLET#The shadows have noticed you!", "#VIOLET#阴影注意到了你！", "logPlayer")
@@ -20398,7 +20398,7 @@ t("Trapped!", "被困！", "_t")
 t("You heard a plea for help and decided to investigate...", "你听到了求救声，决定去调查一下……", "_t")
 t("Only to find yourself trapped inside an unknown tunnel complex.", "却发现自己被困在一片陌生的地下通道群中。", "_t")
 t("A stairway out appears at your feet. The Lord says: 'And remember, you are MINE. I will call you.'", "一道通往外界的楼梯出现在你脚下。刺客领主说道：“记住，你是我的人。我会召唤你的。”", "logPlayer")
-t("#LIGHT_BLUE#The merchant thanks you for saving his life. He gives you 8 gold and asks you to meet him again in Last Hope.", "#LIGHT_BLUE#商人感谢你救了他的命。他给了你8金币，邀请你在最后的希望见他。", "logPlayer")
+t("#LIGHT_BLUE#The merchant thanks you for saving his life. He gives you 8 gold and asks you to meet him again in Last Hope.", "#LIGHT_BLUE#商人感谢你救了他的命。他给了你 8 金币，邀请你在最后的希望见他。", "logPlayer")
 
 ------------------------------------------------
 section "mod-tome/data/quests/love-melinda.lua"
@@ -20425,7 +20425,7 @@ t("Small lumberjack village", "伐木工人的小村庄", "_t")
 t("He points in the direction of the Riljek forest to the north.", "他指着北方的里尔约克森林。", "logPlayer")
 t("Thanks", "谢谢", "_t")
 t("The remaining lumberjacks collect some gold to thank you (%0.2f).", "幸存的伐木工人们凑了些金币来感谢你（%0.2f）。", "tformat")
-t("You saved %s of us, please take this as a reward. (They give you %s)", "你救下了我们中的%s人，请收下这个作为谢礼吧。（他们给了你 %s）", "tformat")
+t("You saved %s of us, please take this as a reward. (They give you %s)", "你救下了我们中的%s人，请收下这个作为谢礼吧。（他们给了你%s）", "tformat")
 t("all", "所有", "quest_lumberjack")
 t("most", "大部分", "_t")
 t("#LIGHT_RED#A lumberjack falls to the ground, dead.", "#LIGHT_RED#一名伐木工人倒地身亡。", "logSeen")
@@ -20482,7 +20482,7 @@ t("Let's hunt some Orc", "狩猎兽人", "_t")
 t("The elder in Last Hope sent you to the old Dwarven kingdom of Reknor, deep under the Iron Throne, to investigate the orc presence.", "最后的希望的长老派你前往钢铁王座地下深处的古老矮人王国瑞库纳，调查兽人的踪迹。", "_t")
 t("Find out if they are in any way linked to the lost staff.", "查清楚他们是不是和遗失的法杖有关。", "_t")
 t("But be careful -- even the Dwarves have not ventured in these old halls for many years.", "小心，矮人们已经很多年没有进过那些古老的大厅了。", "_t")
-t("The elder points to Reknor on your map, to the north on the western side of the Iron Throne.", "长老在你的地图上指出了瑞库纳的位置，就在钢铁王座西侧的北方。", "logPlayer")
+t("The elder points to Reknor on your map, to the north on the western side of the Iron Throne.", "长老在你的地图上指出了瑞库纳的位置，就在北方、钢铁王座的西侧。", "logPlayer")
 
 ------------------------------------------------
 section "mod-tome/data/quests/orc-pride.lua"
@@ -20592,9 +20592,9 @@ t("Master, you have sent enough energy to improve your rod of recall. Please ret
 t([[Master, you have sent enough energy to activate the exploratory farportal.
 However, there seems to be a disturbance in that room. Please return as soon as possible.]], [[主人，你已经注入了足够启动探索远行传送门的能量。
 然而，那个房间里似乎有些异动。请尽快回来。]], "_t")
-t("The energy is too low. It needs to be at least 15.", "能量过低，至少需要15点能量。", "_t")
+t("The energy is too low. It needs to be at least 15.", "能量过低，至少需要 15 点能量。", "_t")
 t("#VIOLET#Your rod of recall glows brightly for a moment.", "#VIOLET#你的回归之杖短暂地闪耀起来。", "log")
-t("The energy is too low. It needs to be at least 25.", "能量过低，至少需要25点能量。", "_t")
+t("The energy is too low. It needs to be at least 25.", "能量过低，至少需要 25 点能量。", "_t")
 t("#VIOLET#Your transmogrification chest glows brightly for a moment.", "#VIOLET#你的转化之盒闪了一下光。", "log")
 t("The fortress is not found!", "找不到堡垒！", "log")
 
@@ -20639,7 +20639,7 @@ section "mod-tome/data/quests/start-allied.lua"
 
 t("Of trolls and damp caves", "巨魔与潮湿洞窟", "_t")
 t([[Explore the caves below the ruins of Kor'Pul and the Trollmire in search of treasure and glory!
-]], [[深入卡·普尔废墟和巨魔沼泽的地下城，追寻宝藏与荣耀吧！
+]], [[探索卡·普尔废墟下方的洞窟与巨魔沼泽，追寻宝藏与荣耀吧！
 ]], "_t")
 t("#LIGHT_GREEN#* You have explored the Trollmire and vanquished Shax the Troll.#WHITE#", "#LIGHT_GREEN#* 你已经探索了巨魔沼泽并击败了巨魔夏克斯。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have explored the Trollmire and vanquished Prox the Troll.#WHITE#", "#LIGHT_GREEN#* 你已经探索了巨魔沼泽并击败了巨魔普罗克斯。#WHITE#", "_t")
@@ -20659,7 +20659,7 @@ t([[It has recently begun to destabilize, threatening to crash onto Eyal, destro
 ]], [[它最近开始变得不稳定，随时可能撞向埃亚尔，摧毁沿途的一切。
 ]], "_t")
 t([[You have entered it and must now stabilize three wormholes by firing any spell at them.
-]], [[你已经进入了那里，现在必须对三个虫洞施法以稳定它们。
+]], [[你已经进入了那里，现在必须向三个虫洞发射任意法术以稳定它们。
 ]], "_t")
 t([[Remember, the floating islands are not stable and might teleport randomly. However, the disturbances also help you: your Phase Door spell is fully controllable even if not of high level yet.
 ]], [[记住，浮岛并不稳定，可能会随机传送。不过这种扰动也对你有利：即使你的相位之门法术等级还不高，也能完全控制传送位置。
@@ -20723,7 +20723,7 @@ t([[The Thaloren forest is disrupted. Corruption is spreading. Norgos the guardi
 ]], [[自然精灵森林一片混乱，堕落正在四处蔓延。据说守护巨熊诺尔格斯已经陷入了疯狂。
 ]], "_t")
 t([[On the western border of the forest a gloomy aura has been set up. Things inside are... twisted.
-]], [[森林西部边境布下了一层黑暗光环，其中的一切都变得……扭曲了。
+]], [[森林东部边境布下了一层黑暗光环，其中的一切都变得……扭曲了。
 ]], "_t")
 t("#LIGHT_GREEN#* You have explored Norgos' Lair and stopped the shivgoroth invasion.#WHITE#", "#LIGHT_GREEN#* 你已经探索了诺尔格斯的巢穴并阻止了西弗格罗斯的入侵。#WHITE#", "_t")
 t("#LIGHT_GREEN#* You have explored Norgos' Lair and put it to rest.#WHITE#", "#LIGHT_GREEN#* 你已经探索了诺尔格斯的巢穴，并让诺尔格斯安息了。#WHITE#", "_t")
@@ -20804,7 +20804,7 @@ t("#LIGHT_GREEN#* You have sided with Slasul and killed Ukllmswwik.#WHITE#", "#L
 t("Portal to the Temple of Creation", "通向造物者神庙的传送门", "_t")
 t("A portal opens behind Ukllmswwik.", "乌克勒姆斯维奇身后开启了一道传送门。", "logPlayer")
 t("Portal to the Flooded Cave", "通向淹没的洞穴的传送门", "_t")
-t("A portal opens to the flooded cave.", "一道通往被淹没洞穴的传送门开启了。", "logPlayer")
+t("A portal opens to the flooded cave.", "一道通往淹没的洞穴的传送门开启了。", "logPlayer")
 
 ------------------------------------------------
 section "mod-tome/data/quests/temporal-rift.lua"
@@ -32504,7 +32504,7 @@ When this tutorial started you were tasked to kill the Lone Wolf, you are nearin
 
 你可以按下“j”键或右键点击你自己来查看当前获得的任务。
 
-当任务完成或者失败，会从任务列表消失。ToME4中大多数任务是可选的。假如你觉得自己无法活着完成某个任务，就不要去做。
+任务完成或失败后，会从任务日志中消失。ToME 中大多数任务是可选的。假如你觉得自己无法活着完成某个任务，就不要去做。
 
 教程开始时，你接到的任务是杀死孤狼；你已经接近它的位置了。
 #GOLD#小心，并光明正大地战斗！#WHITE#

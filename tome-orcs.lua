@@ -3636,7 +3636,7 @@ t("#GOLD#Well done! You have won the Tales of Maj'Eyal: Embers of Rage!#WHITE#",
 t("You have thwarted the Steam Giants' genocidal plans, and avenged those killed in the attack on Kruk Pride.  Their desperate pact with the High Priest did nothing to stop you; the priest and his god lay dead at your feet, and you have ensured they will #{italic}#stay#{normal}# dead for the foreseeable future.", "你挫败了蒸汽巨人灭绝你们的计划，并为在克鲁克部落遇袭时丧生的同胞复仇。他们绝望中与夏·图尔高阶祭司订立的契约也未能阻止你，祭司和他的神倒在你的脚下，你已经确保他们在可预见的将来会#{italic}#一直#{normal}#长眠下去。", "_t")
 t("The humans, elves, and halflings will not be able to hurt your people again.  By destroying the farportal and denying King Tolak's army its glorious battle, you have ensured the safety of your people from the Allied Kingdoms, and by storming the Gates of Morning you have eliminated the last bearers of the West's hateful aggression in Var'Eyal.", "无论是人类、精灵还是半身人，都再也无法伤害你的族人。你摧毁了远行传送门，让托拉克国王的军队无从打响他们期盼的光荣之战，从而确保族人免受联合王国侵害。你攻下晨曦之门，也消灭了西方在瓦·埃亚尔施行可恨侵略的最后一批爪牙。", "_t")
 t("For now, peace reigns.  You know that this will not last forever.  You may have repelled its vanguard, but the Kar'Haïb Dominion bides its time waiting for a weakness it can exploit; the smugglers' portals from Maj'Eyal remain undiscovered, and while neither you nor King Tolak has any remaining desire to take the other's continent, the fear of invasion will linger in the backs of your minds.", "眼下，和平降临了。但你知道这不会永远持续下去。虽然你击退了卡尔·亥巴巨魔帝国的先锋，它却仍在等待可乘之机；走私者们从马基·埃亚尔通往这里的传送门依然没有被发现。即使你和托拉克国王都已无意夺取对方的大陆，对入侵的恐惧仍会萦绕在你们心底。", "_t")
-t("  The messages of the Lost City give you cause to remain ever vigilant for the threats they warned of, including their authors, and you wonder what your people will do now that their struggle to escape eradication, one that has defined them for their entire recorded history, has ceased to be a concern.", "  来自失落之城的消息让你时刻警惕他们所警告的种种威胁——包括发信者自己。你的族人为免遭灭绝而进行的抗争贯穿了有史以来的全部岁月，如今灭顶之灾已不再是忧患，你不禁思索他们今后将何去何从。", "_t")
+t("  The messages of the Lost City give you cause to remain ever vigilant for the threats they warned of, including their authors, and you wonder what your people will do now that their struggle to escape eradication, one that has defined them for their entire recorded history, has ceased to be a concern.", "来自失落之城的消息让你时刻警惕他们所警告的种种威胁——包括发信者自己。你的族人为免遭灭绝而进行的抗争贯穿了有史以来的全部岁月，如今灭顶之灾已不再是忧患，你不禁思索他们今后将何去何从。", "_t")
 t("Regardless...  You just killed a god and gave your people the first chance to relax in thousands of years.  It's been a pretty good day.", "不管怎样……你刚刚弑杀了一尊神明，让你的族人数千年来头一次有了喘息之机。今天真是不错的一天。", "_t")
 t("You may continue playing and enjoy the rest of the world.  Your soldiers may want to speak with you outside...", "你可以继续游戏，享受这个世界。你的士兵在外面，有些话要说……", "_t")
 -- untranslated text
@@ -3672,7 +3672,7 @@ section "tome-orcs/data/quests/free-prides.lua"
 t("Children of Garkul, Unite!", "加库尔的子民们，联合起来！", "_t")
 t("All the few remaining orcs of the mainland have been captured by Sunwall and their western allies.", "大陆上仅存的少数兽人都被太阳堡垒及其西方盟友抓了起来。", "_t")
 t("To ensure a future, any future, for our race they must be freed.", "为了保住我们种族的未来——哪怕只有一线希望，也必须解放他们。", "_t")
-t("The internment camp is located somewhere to the north. The orcs are subdued into obedience by a powerful #{halfling}# psionic, Mindwall, and guarded by elite Sunwall troops.", "拘留营位于北方某处。兽人受到一名强大的 #{halfling}#半身人灵能者“意念之墙”的精神压制，被迫服从，并由太阳堡垒的精锐部队看守。", "_t")
+t("The internment camp is located somewhere to the north. The orcs are subdued into obedience by a powerful #{halfling}# psionic, Mindwall, and guarded by elite Sunwall troops.", "拘留营位于北方某处。兽人受到一名强大的#{halfling}#半身人灵能者“意念之墙”的精神压制，被迫服从，并由太阳堡垒的精锐部队看守。", "_t")
 t("Mindwall must be taken care of and the prides set free.", "必须除掉意念之墙，让被囚禁的各部落重获自由。", "_t")
 t("But #{bold}#BEFORE#{normal}# that you should go and destroy the Sunwall Observatory to the east, as our spies have found a way to resist Mindwall's psionic powers which requries #{italic}#ingredients#{normal}# from there.", "但在那#{bold}#之前#{normal}#，你应该前往东边摧毁太阳堡垒观星台。我们的间谍已经找到了抵抗意念之墙灵能力量的方法，但需要从那里取得#{italic}#材料#{normal}#。", "_t")
 t("#LIGHT_GREEN#* You have destroyed Mindwall body but he managed to split his mind into many pieces and taken direct control of the subdued orcs. Destroy the pillars in each level four other levels.#WHITE#", "#LIGHT_GREEN#* 你摧毁了意念之墙的肉身，但他设法将心智分裂成许多碎片，直接控制了那些被压服的兽人。摧毁其余四层中的心灵控制柱。#WHITE#", "_t")
@@ -3724,7 +3724,7 @@ t("A potent bomb was given to you, you must place it at a weak spot of the tower
 t("It would be a good idea for you to not be there anymore when the bomb explodes however.", "在炸弹爆炸前，你最好提前逃走。", "_t")
 t("#LIGHT_GREEN#* You have destroyed the Dominion port, the trolls will not be a problem in the near future.#WHITE#", "#LIGHT_GREEN#* 你已经摧毁了巨魔帝国的港口，巨魔侵袭的危险短期内不会再出现了。#WHITE#", "_t")
 t("Tower Detonator", "塔楼炸弹", "_t")
-t("This bomb was tailored to weaken the structure of the Dominion's port tower. If placed at the right spot it will explode after 100 turns and destroy the whole port.", "这枚炸弹是为削弱帝国港口塔楼的结构而特制的。如果放在正确的位置，它会在100回合后爆炸并摧毁整个港口。", "_t")
+t("This bomb was tailored to weaken the structure of the Dominion's port tower. If placed at the right spot it will explode after 100 turns and destroy the whole port.", "这枚炸弹是为削弱帝国港口塔楼的结构而特制的。如果放在正确的位置，它会在 100 回合后爆炸并摧毁整个港口。", "_t")
 t("place the bomb on the structural weakness.", "将炸弹放在建筑的弱点处。", "_t")
 t("Sewer Detonator", "下水道炸弹", "_t")
 t("You must first locate the structural weakness in the Dominion's port tower.", "你必须先找到帝国港口塔楼的结构弱点。", "_t")
@@ -3765,7 +3765,7 @@ t("Cave Detonator", "洞穴炸弹", "_t")
 t("This bomb was tailored to crumble the tunnel used by the Steam Giants to invade Kruk Pride.", "这枚特制炸弹专门用来炸塌蒸汽巨人入侵克鲁克部落的隧道。", "_t")
 t([[You place the detonator, you have 220 turns to get out or be destroyed by the explosion.
 Use your #{bold}##GOLD#Rod of Recall#LAST##{normal}#!]], [[你安置好了炸弹，只有 220 回合的时间撤离，否则将被爆炸吞没。
-快使用 #{bold}##GOLD#回归之杖#LAST##{normal}#！]], "_t")
+快使用#{bold}##GOLD#回归之杖#LAST##{normal}#！]], "_t")
 t("#LIGHT_GREEN#Kruk Pride is safe for now. Now is time for revenge!", "#LIGHT_GREEN#克鲁克部落暂时安全了。现在是复仇的时刻！", "saySimple")
 
 ------------------------------------------------
@@ -3875,7 +3875,7 @@ t("#LIGHT_GREEN#* Travelling deep within Eyal you found the source of all corrup
 section "tome-orcs/data/quests/weissi.lua"
 
 t("Mystery of the Yetis", "雪人之谜", "_t")
-t("You have found a bit of preserved yeti muscle, probably somebody somewhere will be interested.", "你找到了一些保存好的雪人肌肉，或许某处有人会对它感兴趣吧…", "_t")
+t("You have found a bit of preserved yeti muscle, probably somebody somewhere will be interested.", "你找到了一些保存好的雪人肌肉，或许某处有人会对它感兴趣吧……", "_t")
 t("For each yeti muscle you return to the psy-machines in the ruins of a lost city you will gain a great reward.", "每将一份雪人肌肉交给失落之城废墟中的灵能机器，你就会获得一份丰厚的奖励。", "_t")
 t("#LIGHT_GREEN#* You have helped the strange psionic machines and got rewards out of them. You still feel like somehow you did wrong...", "#LIGHT_GREEN#* 你帮助了那些奇怪的灵能机器，并从它们那里获得了奖励。可是，你总觉得自己好像做错了什么……", "_t")
 -- untranslated text
@@ -3890,7 +3890,7 @@ section "tome-orcs/data/quests/yeti-abduction.lua"
 t("Yeti Reinforcements", "雪人援军", "_t")
 t("You found a yeti mind control tinker. If you can tame 8 wild yetis and send them back to Kruk Pride they can be trained and sent back to you at your request using a psychoportation beacon.", "你找到了一个雪人精神控制仪配件。如果你能驯服 8 只野生雪人并将它们送回克鲁克部落，它们便可接受训练；之后你可以通过精神传送信标，随时将它们召回身边。", "_t")
 t("Wild yetis are mostly found in yeti's caves.", "野生雪人主要出现在雪人洞穴。", "_t")
-t("#LIGHT_GREEN#* Captured eight yetis (will be available to summon at level 20).#WHITE#", "#LIGHT_GREEN#* 抓住了八只雪人（你至少需要20级才能召唤它们）#WHITE#", "_t")
+t("#LIGHT_GREEN#* Captured eight yetis (will be available to summon at level 20).#WHITE#", "#LIGHT_GREEN#* 抓住了八只雪人（你至少需要 20 级才能召唤它们）。#WHITE#", "_t")
 t("#LIGHT_GREY#* Captured %d/8 yetis.#WHITE#", "#LIGHT_GREY#* 捕获了 %d/8 个雪人。#WHITE#", "tformat")
 t("Yeti's Psychoportation Beacon", "雪人精神传送信标", "_t")
 t("Call a trained yeti to your side.", "召唤一只受过训练的雪人到你身边。", "_t")
