@@ -12893,7 +12893,7 @@ t("These brilliant voratun gauntlets shine with an almost otherworldly glow. Ori
 t("attempt to destroy all magic effects and sustains on creatures in a radius %d cone (unnatural creatures are additionally dealt %0.2f arcane damage and stunned)", "在半径%d格锥形范围内尝试驱散生物身上的魔法效果和魔法持续技能（至多两项；非自然生物还会额外受到%0.2f奥术伤害并被震慑）", "tformat")
 t("%s unleashes antimagic forces from %s %s!", "%s从%s%s中放出反魔法力量！", "logSeen")
 t("%s's animating magic is disrupted by the burst of power!", "%s的活化魔法被爆发的力量干扰了！", "logSeen")
-t("destroy an arcane item (of a higher tier than the gauntlets)", "摧毁一件奥术装备（比臂铠材质级别高）", "_t")
+t("destroy an arcane item (of a higher tier than the gauntlets)", "摧毁一件奥术物品（材质等级高于此臂铠）", "_t")
 t("#LIGHT_RED#You can not do that with a tinker attached. Remove it first.", "#LIGHT_RED#装有配件时不能这么做，请先移除配件。", "log")
 t("Destroy which item?", "摧毁哪一件物品？", "_t")
 t("You crush the %s, and the gloves take on an illustrious shine!", "你碾碎了%s，手套随之焕发出耀眼的光泽！", "logPlayer")
@@ -14442,18 +14442,18 @@ Nothing but hatchlings so far. Honestly, if this keeps up we won't have enough d
 到目前为止只遇上了幼龙。老实说，照这样下去，我们得到的龙皮连一条龙都盖不住，更别说弥补损失了。这次我也确实不惜血本：高岚是我认识的最优秀的巡林客之一；至于苏达罗斯特……他的要价高得离谱，不过钢铁王座那群贪财的矮人还能是什么样？我得承认，自己并不了解希安。当地人说这一带没有比她更出色的龙战士，而她在战斗中确实不同凡响。现在只盼她能把操控龙族力量的本事用来找出几条龙！]], "_t")
 t([[#{bold}#Sodelost, Dwarf Rogue#{normal}#
 Can't believe I agreed to this expedition. I suppose it's because I've known Relle for a while. We've crossed paths many times at Derth's trading post. I even gave her a special rate for my services. Sentimental fool! All it's got me is boots filled with snow and a light coinpurse. I still don't understand why these Kingdom types are so enamoured with drakeskin... makes superior armour they say. Pah! If you can't handle metal armour, what business do you have even wearing armour? Leather has about as much use as a halfling tied to a... noises up ahead, must stop writing.]], [[#{bold}#矮人盗贼，苏达罗斯特#{normal}#
-真不敢相信我居然答应参加这次远征。大概是因为我和瑞丽相识已久吧。我们曾多次在德斯镇的贸易站碰面，看在老交情上，我连佣金都少收了。怪我心软！结果只换来满靴子的雪和空瘪的钱袋。我还是不明白联合王国那些人为什么如此迷恋飞龙皮……他们说能制成上好的护甲。呸！连金属护甲都穿不动，还有什么资格穿护甲？皮革的用处就跟半身人被绑在……前面有动静，得停笔了。]], "_t")
+真不敢相信我居然答应参加这次远征。大概是因为我和瑞丽相识已久吧。我们曾多次在德斯镇的贸易站碰面，看在老交情上，我连佣金都少收了。怪我心软！结果只换来满靴子的雪和空瘪的钱袋。我还是不明白联合王国那些人为什么如此迷恋龙皮……他们说能制成上好的护甲。呸！连金属护甲都穿不动，还有什么资格穿护甲？皮革的用处就跟半身人被绑在……前面有动静，得停笔了。]], "_t")
 t([[#{bold}#Gorran, Cornac Archer#{normal}#
 That snake. That addlepated beardling. That coin-hounding, blackhearted, stump-kneed dwarf! A scout he calls himself! The finest eyes of the Iron Throne, able to read the sign of the tavern in Last Hope from the tavern in Derth! Surely someone with such grandiose praise for his own eyesight would have spotted that cold drake waiting in ambush for us! Damnable thing, I'll be lucky if I can ever use my left arm again. I can't use my bow now ... I'm effectively dead wood to the team. I'm beginning to think that Sodelost has ulterior motives... I wouldn't put it past a dwarf to lead us up this forsaken mountain to die just so he could rifle through our pockets! I keep telling Relle, but she won't listen. The fool...]], [[#{bold}#科纳克人弓箭手，高岚#{normal}#
 那条毒蛇。那个没脑子的胡子小子。那个见钱眼开、黑心肠、两腿短粗的矮人！还自称斥候！还说自己是钢铁王座眼力最好的家伙，坐在德斯镇的酒馆里就能看清最后的希望城酒馆的招牌！把自己的眼力吹得天花乱坠，按理早该发现那条埋伏我们的冰龙才对！该死的东西，我这辈子左臂还能用就算走运了。现在我拉不了弓……在队伍里简直成了累赘。我开始怀疑苏达罗斯特另有所图……矮人为了搜刮我们的口袋，故意把我们领上这座鬼山送死，也不是干不出来！我一再提醒瑞丽，她却听不进去。这个蠢货……]], "_t")
 t([[#{bold}#Relle, Cornac Fighter & Expedition Captain#{normal}#
 Sodelost is dead, and so is Gorran. The former by Gorran's hand, the latter by my hand. Even in these wastes I cannot abide such an act of mutiny. I was aware of Gorran's anger ever since the drake attack, but I never dreamed he would turn on Sodelost like he did. He had taken my longsword as I slept the previous night, strode up to Sodelost, unheeding of I and Xann watching him, ran him through and laughed. Simply laughed. There was nothing for it; I wrenched my sword from his hand and brought it down on his neck. The commotion seems to have stirred up a nearby drake's nest, and now I fear we don't have the strength to repel a concentrated attack. We may have to abandon this expedition.]], [[#{bold}#探险队队长，科纳克人战士瑞丽#{normal}#
-苏达罗斯特死了，高岚也死了。前者死于高岚之手，后者死于我手。即便身处这片荒野，我也不能容忍这种叛乱行为。自从飞龙袭击后，我就知道高岚心怀愤怒，却从未想到他会那样袭击苏达罗斯特。前一晚我熟睡时，他拿走了我的长剑，径直走到苏达罗斯特面前，丝毫不顾我和希安就在一旁看着，一剑将他刺穿，然后放声大笑。只是笑个不停。我别无选择，只得从他手中夺回长剑，挥剑斩向他的脖颈。这场骚乱似乎惊动了附近的飞龙巢，如今我担心我们已无力抵挡它们的集中进攻。我们或许只能放弃这次远征。]], "_t")
+苏达罗斯特死了，高岚也死了。前者死于高岚之手，后者死于我手。即便身处这片荒野，我也不能容忍这种叛乱行为。自从遭巨龙袭击后，我就知道高岚心怀愤怒，却从未想到他竟会那样对苏达罗斯特下手。他趁我前一晚熟睡时拿走了我的长剑，随后径直走到苏达罗斯特面前，丝毫不顾我和希安就在一旁看着，一剑将他刺穿，然后放声大笑。只是笑个不停。我别无选择，只得从他手中夺回长剑，挥剑斩向他的脖颈。这场骚乱似乎惊动了附近的龙巢，如今我担心我们已无力抵挡它们的集中进攻。我们或许只能放弃这次远征。]], "_t")
 t([[#{bold}#Xann, Shaloren Wyrmic#{normal}# (This entry was scrawled by an unsteady hand)
 #{italic}#impudent fools treading upon dragon's ground. slaying my dear kin just for their skin they will pay they will pay. i called the drake, told it to be cunning, avoid the dwarf's gaze. i laughed as it bit into that ranger's arm ahaahaa. they're killing each other now, simple creatures, simple soft skinned creatures. not like dragons, so perfect, symbols of power, perfection... their captain still lives, but not for long. i will bring her to you to feast.
 
 rantha i will see you soon#{normal}#]], [[#{bold}#永恒精灵龙战士，希安#{normal}#（这段日记字迹颤抖潦草）
-#{italic}#狂妄的蠢货竟敢踏足龙族的领地。只为剥皮就杀害我亲爱的同族，他们会付出代价，他们会付出代价。我召来那条飞龙，叫它机灵些，避开矮人的视线。它咬住那个巡林客手臂的时候，我笑了，啊哈哈。他们现在自相残杀起来了，愚蠢的生灵，愚蠢的软皮生灵。哪像龙，龙如此完美，是力量与完美的化身……他们的队长还活着，但活不了多久了。我会把她带给你享用。
+#{italic}#狂妄的蠢货竟敢踏足龙族的领地。只为剥皮就杀害我亲爱的同族，他们会付出代价，他们会付出代价。我召来那条冰龙，叫它机灵些，避开矮人的视线。它咬住那个巡林客手臂的时候，我笑了，啊哈哈。他们现在自相残杀起来了，愚蠢的生灵，愚蠢的软皮生灵。哪像龙，龙如此完美，是力量与完美的化身……他们的队长还活着，但活不了多久了。我会把她带给你享用。
 
 兰莎，我很快就会见到你#{normal}#]], "_t")
 t("Dragonsfire Trap", "龙火陷阱", "_t")
@@ -23832,10 +23832,10 @@ t("You need a shadow in sight range!", "你需要视野内有阴影才能使用�
 t([[Command all Shadows within sight to tele-dash to a target location, damaging any enemies they pass through for %0.1f Physical damage.
 		Each successive shadow deal 40%% less damage.
 		For the purpose of this talent, you force your shadows through any walls in their way.
-		Damage increases with your Mindpower.]], [[命令所有视野内阴影传送至目标处，对所有经过的敌人造成 %0.1f 物理伤害。
-每个传送的阴影会使后续阴影造成的伤害减少40%%。
-阴影能穿过墙壁到达目的地。
-伤害受精神强度加成。]], "tformat")
+		Damage increases with your Mindpower.]], [[命令视野内的所有阴影向目标位置瞬移冲锋，对途经的所有敌人造成 %0.1f 物理伤害。
+		后续每个阴影造成的伤害递减 40%%。
+		施展此技能时，你会强行令阴影穿过路径上的任何墙壁。
+		伤害受精神强度加成。]], "tformat")
 t("Cursed Bolt", "诅咒之箭", "talent name")
 t([[Share your hatred with all shadows within sight range, gaining temporary full control. You then fire a blast of pure hatred from all affected shadows, dealing %0.1f Mind damage per blast.
 		You cannot cancel this talent once the first bolt is cast.
@@ -35013,7 +35013,7 @@ t("The target is waiting to be recalled back to Angolwen.", "目标正等待传�
 t("There are creatures that could be watching you; you cannot take the risk of teleporting to Angolwen.", "可能有生物正在监视你，你不能冒险传送到安格利文。", "log")
 t("You are yanked out of this place!", "你猛地被拽离了这个地方！", "logPlayer")
 t("Space restabilizes around you.", "你周围的空间稳定了下来。", "logPlayer")
-t("timeport", "延时传送", "effect subtype")
+t("timeport", "时空传送", "effect subtype")
 t("Timeport: Point Zero", "传送：零点圣域", "_t")
 t("The target is waiting to be recalled back to Point Zero.", "目标等待被传送回零点圣域。", "_t")
 t("There are creatures that could be watching you; you cannot take the risk of timeporting to Point Zero.", "可能有生物正在注视你；你不能冒险传送至零点圣域。", "log")
@@ -38023,7 +38023,7 @@ t("This ogre seems to have tried to graft golem parts on its own body. To variou
 t("ogre sentry", "食人魔哨兵", "entity name")
 t("This greatsword-wielding ogre looks at you with contempt and hatred.", "这个挥舞着大剑的食人魔正用轻蔑而仇恨的眼神凝视着你。", "_t")
 t("Healer Astelrid", "孔克雷夫治疗师亚斯特莉", "entity name")
-t("An enormous ogre, clad in a tattered set of robes with an officer's badge.  She clutches a healer's staff, wrapped in casting plaster and scalpels for use as a massive spiked club.", "一个巨大的食人魔，身穿一件别着官员徽章的破烂长袍。她紧握一把治疗用的法杖，法杖上裹满了铸型石膏和手术刀，被当作一根巨大的狼牙棒使用。", "_t")
+t("An enormous ogre, clad in a tattered set of robes with an officer's badge.  She clutches a healer's staff, wrapped in casting plaster and scalpels for use as a massive spiked club.", "一个巨大的食人魔，身穿一件别着军官徽章的破烂长袍。她紧握一把治疗用的法杖，法杖上裹满了医用石膏和手术刀，被当作一根巨大的狼牙棒使用。", "_t")
 t("and spliced for experiments", "并将其拼接用于实验", "_t")
 
 ------------------------------------------------
