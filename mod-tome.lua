@@ -2688,7 +2688,7 @@ t("Killed Myssil, causing her to drop the Rod of Recall.", "杀死米歇尔，�
 t("Now, this is impressive!", "了不起！", "achievement name")
 t("Killed Linaniil, the Supreme Archmage of Angolwen.", "杀死安格利文的超阶魔导师莱娜尼尔。", "_t")
 t("Fear of Fours", "恐四症", "achievement name")
-t("Killed all four bosses of the Slime Tunnels.", "杀死史莱姆通道的4个boss。", "_t")
+t("Killed all four bosses of the Slime Tunnels.", "杀死史莱姆通道的全部4个BOSS。", "_t")
 t("Well trained", "训练有素", "achievement name")
 t("Deal one million damage to training dummies in a single training session.", "在一次训练中对训练假人造成一百万点伤害。", "_t")
 t("I meant to do that...", "我就是故意的……", "achievement name")
@@ -6026,7 +6026,7 @@ t("#WHITE#*#{italic}#\"Insert control rod.\"#{normal}#", "#WHITE#*#{italic}#“�
 t("[Examine the orb]", "[检查水晶球]", "_t")
 t("[Fly the fortress -- #LIGHT_RED#FOR TESTING ONLY#LAST#]", "[让堡垒起飞——#LIGHT_RED#仅供测试#LAST#]", "_t")
 t("[Begin the Lichform ceremory]", "[开始巫妖转生仪式]", "_t")
-t("[Leave the orb alone]", "[离开水晶球]", "_t")
+t("[Leave the orb alone]", "[不去动水晶球]", "_t")
 t([[*#LIGHT_GREEN#The device seems to be made of pure crystal. It projects a very accurate map of the known world - including the forbidden continent of the south.
 There seems to be a hole about the size and form of your Rod of Recall.#WHITE#*]], [[*#LIGHT_GREEN#这个装置似乎完全由水晶制成，里面显现出已知世界的精确地图，包括南部的禁秘大陆。
 上面似乎有一个孔洞，其大小和形状都与回归之杖相仿。#WHITE#*]], "_t")
@@ -6044,7 +6044,7 @@ section "mod-tome/data/chats/shertul-fortress-gladium-orb.lua"
 
 t("*#LIGHT_GREEN#This orb is used to control the gladium arena.#WHITE#*", "*#LIGHT_GREEN#这个水晶球用于控制堡垒竞技场。#WHITE#*", "_t")
 t("[Go back to the Fortress]", "[返回堡垒]", "_t")
-t("[Leave the orb alone]", "[离开水晶球]", "_t")
+t("[Leave the orb alone]", "[不去动水晶球]", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/chats/shertul-fortress-shimmer.lua"
@@ -6056,7 +6056,7 @@ t("[Alter the appearance of your hair]", "[改变你的发型]", "_t")
 t("[Alter the appearance of your cosmetic aura]", "[改变你的装饰光环]", "_t")
 t("[Load/Save outfit]", "[读取/保存装束]", "_t")
 t("[Disable the visual effects of your sustains]", "[禁用持续技能的视觉效果]", "_t")
-t("[Leave the mirror alone]", "[离开镜子]", "_t")
+t("[Leave the mirror alone]", "[不去动镜子]", "_t")
 t("*#LIGHT_GREEN#As you gaze into the mirror you see an infinite number of slightly different reflections of yourself. You feel dizzy.#WHITE#*", "*#LIGHT_GREEN#你凝视着镜子，看见无数个略有差异的自身倒影，不禁感到一阵头晕。#WHITE#*", "_t")
 
 ------------------------------------------------
@@ -6076,7 +6076,7 @@ t("[Create ten target dummy]", "[制造十个训练假人]", "_t")
 t("[Change dummies armour]", "[调整训练假人的护甲]", "_t")
 t("[Change dummies resistances]", "[调整训练假人的抗性]", "_t")
 t("[Reset]", "[重置]", "_t")
-t("[Leave the orb alone]", "[离开水晶球]", "_t")
+t("[Leave the orb alone]", "[不去动水晶球]", "_t")
 
 ------------------------------------------------
 section "mod-tome/data/chats/slasul.lua"
@@ -6845,7 +6845,7 @@ t("eviscerated", "被掏出内脏", "_t")
 t("arcane", "奥术", "damage type")
 t("blasted", "被能量引爆", "_t")
 t("energised", "被能量冲击", "_t")
-t("mana-torn", "被法术折磨", "_t")
+t("mana-torn", "被法力撕裂", "_t")
 t("dweomered", "被咒术伤害", "_t")
 t("imploded", "因内爆", "_t")
 t("fire", "火焰", "damage type")
@@ -10812,7 +10812,7 @@ t("Not enough space to summon!", "没有足够的空间召唤！", "logPlayer")
 t("Lashing Tentacle", "鞭挞触手", "_t")
 t("A lashing tentacle.", "一条猛烈抽打的触手。", "_t")
 t("#Source# points %s %s at #target#, releasing a writhing tentacle!", "#Source#将%s%s指向#target#，释放出扭曲的触手！", "logCombat")
-t("a spot nearby", "周围的地点", "_t")
+t("a spot nearby", "附近某处", "_t")
 t("Summon", "召唤", "_t")
 
 ------------------------------------------------
@@ -13181,7 +13181,7 @@ t("summon a stationary shining orb within range %d for 15 turns that will illumi
 t("Lightbringer", "光明使者", "_t")
 t("A shining orb.", "一颗发光的球体。", "_t")
 t("#Source# points %s %s at #target#, releasing a brilliant orb of light!", "#Source#将%s%s指向#target#，放出一个耀眼的光球！", "logCombat")
-t("a spot nearby", "周围的地点", "_t")
+t("a spot nearby", "附近某处", "_t")
 t("Temporal Rift", "时空裂隙", "entity name")
 t("handled hole in space", "带手柄的空间之洞", "_t")
 t("Some mad Chronomancer appears to have affixed a handle to this hole in spacetime. It looks highly effective, in its own strange way.", "似乎是某个疯狂的时空法师给这个时空洞装上了手柄。虽然方式古怪，但这东西看起来却意外地管用。", "_t")
@@ -30240,7 +30240,7 @@ t([[You learn to maintain your agility and manage your combat posture while wear
 t("Combat Accuracy", "强化命中", "talent name")
 t("Increases the accuracy of unarmed, melee and ranged weapons by %d.", "增加你的徒手、近身和远程武器命中 %d 点。", "tformat")
 t("Weapons Mastery", "武器掌握", "talent name")
-t("Increases weapon damage by %d%% and physical power by 30 when using swords, axes or maces.", "使用剑、斧、狼牙棒时，增加 %d%% 伤害，增加 30 物理强度。", "tformat")
+t("Increases weapon damage by %d%% and physical power by 30 when using swords, axes or maces.", "使用剑、斧或狼牙棒时，增加 %d%% 武器伤害和 30 物理强度。", "tformat")
 t("Dagger Mastery", "匕首掌握", "talent name")
 t("Increases weapon damage by %d%% and physical power by 30 when using daggers.", "使用匕首时，增加 %d%% 伤害，增加 30 物理强度。", "tformat")
 t("Exotic Weapons Mastery", "特殊武器掌握", "talent name")
@@ -37850,7 +37850,7 @@ t("a pair of leather boots of phasing", "一双相位之皮靴", "entity name")
 t("blink to a nearby random location within range %d (based on Magic)", "随机传送到%d格范围内的位置（基于魔力）", "tformat")
 t("%s uses %s!", "%s使用了%s！", "logSeen")
 t("a pair of leather boots of rushing", "一双冲锋之皮靴", "entity name")
-t("elm longbow of piercing arrows", "穿透的榆木长弓", "entity name")
+t("elm longbow of piercing arrows", "穿透箭之榆木长弓", "entity name")
 t("rough leather sling of flare", "闪光弹的粗制皮投石索", "entity name")
 
 ------------------------------------------------
